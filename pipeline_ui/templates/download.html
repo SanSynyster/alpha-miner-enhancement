@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Download Outputs</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="p-4">
+  <h2>Available Outputs</h2>
+  
+  <h4>PNML Outputs</h4>
+  {% if pnml_files %}
+    {% for method, files in pnml_files.items() %}
+      <h5>{{ method|capitalize }}</h5>
+      <ul class="list-group mb-3">
+        {% for file in files %}
+          <li class="list-group-item">
+            <a href="{{ url_for('download_file', filename=file) }}">{{ file.split('/')[-1] }}</a>
+          </li>
+        {% endfor %}
+      </ul>
+    {% endfor %}
+  {% else %}
+    <p class="text-muted">No PNML outputs found.</p>
+  {% endif %}
+
+  <h4>PNG Outputs</h4>
+  {% if png_files %}
+    {% for method, files in png_files.items() %}
+      <h5>{{ method|capitalize }}</h5>
+      <div class="row mb-4">
+        {% for file in files %}
+          <div class="col-12 mb-4">
+            <div class="card mb-3">
+              <img src="{{ url_for('download_file', filename=file) }}" class="card-img-top img-fluid" style="max-width: 100%; width: 100%; height: auto; object-fit: contain;" alt="{{ file }}">
+              <div class="card-body">
+                <a href="{{ url_for('download_file', filename=file) }}" class="btn btn-primary">Download {{ file.split('/')[-1] }}</a>
+              </div>
+            </div>
+          </div>
+        {% endfor %}
+      </div>
+    {% endfor %}
+  {% else %}
+    <p class="text-muted">No PNG outputs found.</p>
+  {% endif %}
+
+  {% if layered_graph %}
+    <h4>DFG Layered Graph</h4>
+    <div class="mb-4">
+      <img src="{{ url_for('download_file', filename=layered_graph) }}" class="img-fluid" style="max-width: 100%; width: 100%; height: auto; object-fit: contain;" alt="Layered Graph Preview">
+      <br>
+      <a href="{{ url_for('download_file', filename=layered_graph) }}" class="btn btn-outline-primary mt-2">Download Layered Graph</a>
+    </div>
+  {% endif %}
+
+  <form action="{{ url_for('convert_bpmn') }}" method="post">
+    <div class="mt-4">
+      <h5>Convert Petri Net to BPMN</h5>
+      <select name="pnml_file" class="form-select mb-2" required>
+        {% for method, files in pnml_files.items() %}
+          {% for file in files %}
+            <option value="{{ file }}">{{ method|capitalize }} – {{ file.split('/')[-1] }}</option>
+          {% endfor %}
+        {% endfor %}
+      </select>
+      <button type="submit" class="btn btn-success">Convert & Deploy to Camunda</button>
+    </div>
+  </form>
+  <a href="/" class="btn btn-secondary mt-3">Back</a>
+</body>
+<script>
+</script>
+</html>

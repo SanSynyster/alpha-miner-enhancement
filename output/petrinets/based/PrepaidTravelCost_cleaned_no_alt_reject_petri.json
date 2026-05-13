@@ -1,0 +1,624 @@
+{
+    "places": [
+        "({'Permit Approve By Administration'}, {'Payment Handled', 'Request For Payment Approve By Administration'})",
+        "({'Permit Approve By Administration'}, {'Request For Payment Approve By Administration', 'Submit Payment Request'})",
+        "({'Payment Handled'}, {'Permit Rejected By Missing'})",
+        "({'Permit Approve By Supervisor', 'Request For Payment Rejected By Missing', 'Request For Payment Rejected By Administration', 'Permit Rejected By Missing'}, {'Synthetic End'})",
+        "({'Request For Payment Approve By Director', 'Permit Approve By Administration', 'Request For Payment Approve By Budget Owner'}, {'Submit Payment Request'})",
+        "({'Request For Payment Approve By Administration'}, {'Request For Payment Rejected By Employee', 'Permit Approve By Director'})",
+        "({'Request For Payment Approve By Administration'}, {'Request For Payment Approve By Supervisor', 'Request For Payment Rejected By Employee', 'Request For Payment Saved By Employee'})",
+        "({'Synthetic Start', 'Permit Approve By Administration', 'Permit Approve By Director'}, {'Request For Payment Saved By Employee'})",
+        "({'Permit Approve By Director', 'Request For Payment Rejected By Missing', 'Request For Payment Rejected By Employee', 'Permit Rejected By Missing', 'Request For Payment Rejected By Administration'}, {'Synthetic End'})",
+        "({'Request For Payment Saved By Employee', 'Submit Payment Request'}, {'Synthetic End', 'Permit Approve By Budget Owner'})",
+        "({'Request For Payment Approve By Budget Owner'}, {'Request For Payment Rejected By Employee', 'Submit Payment Request'})",
+        "({'Permit Approve By Administration', 'Request For Payment Approve By Pre Approver'}, {'Permit Approve By Supervisor'})",
+        "({'Request For Payment Approve By Administration', 'Request For Payment Approve By Pre Approver'}, {'Request For Payment Approve By Supervisor'})",
+        "({'Request For Payment Approve By Pre Approver', 'Permit Approve By Budget Owner'}, {'Permit Approve By Supervisor'})",
+        "({'Request For Payment Approve By Budget Owner'}, {'Request For Payment Approve By Supervisor', 'Request For Payment Rejected By Employee'})",
+        "({'Request For Payment Approve By Pre Approver', 'Request For Payment Approve By Budget Owner'}, {'Request For Payment Approve By Supervisor'})",
+        "({'Request For Payment Approve By Administration'}, {'Request For Payment Saved By Employee', 'Request For Payment Approve By Budget Owner'})",
+        "({'Submit Payment Request'}, {'Request For Payment Rejected By Missing', 'Permit Approve By Budget Owner'})",
+        "({'Permit Approve By Director', 'Permit Approve By Administration'}, {'Request For Payment Saved By Employee', 'Payment Handled'})",
+        "({'Permit Approve By Supervisor'}, {'Synthetic End', 'Request For Payment Approve By Director'})",
+        "({'Request For Payment Approve By Supervisor'}, {'Payment Handled', 'Request For Payment Rejected By Missing'})",
+        "({'Request For Payment Approve By Pre Approver', 'Permit Approve By Budget Owner'}, {'Request For Payment Approve By Supervisor'})",
+        "({'Request For Payment Approve By Supervisor'}, {'Request For Payment Approve By Director', 'Permit Rejected By Missing'})",
+        "start",
+        "({'Request For Payment Approve By Administration', 'Synthetic Start'}, {'Request For Payment Saved By Employee'})",
+        "({'Request For Payment Approve By Supervisor'}, {'Request For Payment Rejected By Missing', 'Permit Rejected By Missing'})",
+        "({'Payment Handled', 'Request For Payment Rejected By Missing', 'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee', 'Request For Payment Rejected By Administration'}, {'Synthetic End'})",
+        "({'Permit Approve By Pre Approver', 'Permit Approve By Budget Owner'}, {'Permit Approve By Director'})",
+        "({'Permit Approve By Supervisor'}, {'Request For Payment Approve By Director', 'Request For Payment Rejected By Employee'})",
+        "({'Permit Approve By Director'}, {'Synthetic End', 'Request For Payment Approve By Budget Owner'})",
+        "({'Permit Approve By Director'}, {'Payment Handled', 'Request For Payment Saved By Employee', 'Request For Payment Approve By Budget Owner'})",
+        "({'Permit Approve By Administration'}, {'Permit Approve By Budget Owner'})",
+        "end",
+        "({'Request For Payment Rejected By Missing', 'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee', 'Permit Rejected By Missing', 'Request For Payment Rejected By Administration'}, {'Synthetic End'})",
+        "({'Request For Payment Approve By Supervisor', 'Permit Approve By Administration'}, {'Payment Handled'})",
+        "({'Request For Payment Approve By Director', 'Permit Approve By Budget Owner'}, {'Payment Handled'})",
+        "({'Request For Payment Approve By Director', 'Permit Approve By Administration'}, {'Payment Handled'})",
+        "({'Request For Payment Approve By Director'}, {'Payment Handled', 'Request For Payment Rejected By Missing'})",
+        "({'Request For Payment Rejected By Administration', 'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee', 'Permit Rejected By Missing', 'Submit Payment Request'}, {'Synthetic End'})",
+        "({'Permit Approve By Administration'}, {'Request For Payment Saved By Employee', 'Submit Payment Request'})",
+        "({'Permit Approve By Pre Approver', 'Request For Payment Approve By Administration'}, {'Permit Approve By Director'})"
+    ],
+    "transitions": [
+        "Permit Approve By Pre Approver",
+        "Request For Payment Saved By Employee",
+        "Request For Payment Approve By Administration",
+        "Submit Payment Request",
+        "Request For Payment Rejected By Missing",
+        "Request For Payment Approve By Pre Approver",
+        "Permit Approve By Administration",
+        "Request For Payment Rejected By Administration",
+        "Permit Approve By Budget Owner",
+        "Permit Approve By Director",
+        "Request For Payment Approve By Supervisor",
+        "Synthetic Start",
+        "Request For Payment Submit By Employee",
+        "Permit Rejected By Missing",
+        "Payment Handled",
+        "Request For Payment Rejected By Employee",
+        "Permit Approve By Supervisor",
+        "Synthetic End",
+        "Request For Payment Approve By Director",
+        "Permit Submit By Employee",
+        "Request For Payment Approve By Budget Owner"
+    ],
+    "arcs": [
+        {
+            "source": "Synthetic Start",
+            "target": "({'Request For Payment Approve By Administration', 'Synthetic Start'}, {'Request For Payment Saved By Employee'})"
+        },
+        {
+            "source": "Request For Payment Approve By Pre Approver",
+            "target": "({'Request For Payment Approve By Pre Approver', 'Permit Approve By Budget Owner'}, {'Permit Approve By Supervisor'})"
+        },
+        {
+            "source": "Request For Payment Approve By Budget Owner",
+            "target": "({'Request For Payment Approve By Budget Owner'}, {'Request For Payment Rejected By Employee', 'Submit Payment Request'})"
+        },
+        {
+            "source": "({'Payment Handled', 'Request For Payment Rejected By Missing', 'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee', 'Request For Payment Rejected By Administration'}, {'Synthetic End'})",
+            "target": "Synthetic End"
+        },
+        {
+            "source": "({'Request For Payment Approve By Director', 'Permit Approve By Budget Owner'}, {'Payment Handled'})",
+            "target": "Payment Handled"
+        },
+        {
+            "source": "({'Permit Approve By Pre Approver', 'Request For Payment Approve By Administration'}, {'Permit Approve By Director'})",
+            "target": "Permit Approve By Director"
+        },
+        {
+            "source": "({'Permit Approve By Supervisor'}, {'Request For Payment Approve By Director', 'Request For Payment Rejected By Employee'})",
+            "target": "Request For Payment Approve By Director"
+        },
+        {
+            "source": "Request For Payment Approve By Supervisor",
+            "target": "({'Request For Payment Approve By Supervisor'}, {'Request For Payment Approve By Director', 'Permit Rejected By Missing'})"
+        },
+        {
+            "source": "Payment Handled",
+            "target": "({'Payment Handled', 'Request For Payment Rejected By Missing', 'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee', 'Request For Payment Rejected By Administration'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Permit Approve By Administration",
+            "target": "({'Request For Payment Approve By Supervisor', 'Permit Approve By Administration'}, {'Payment Handled'})"
+        },
+        {
+            "source": "Request For Payment Saved By Employee",
+            "target": "({'Request For Payment Rejected By Administration', 'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee', 'Permit Rejected By Missing', 'Submit Payment Request'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Permit Approve By Director",
+            "target": "({'Synthetic Start', 'Permit Approve By Administration', 'Permit Approve By Director'}, {'Request For Payment Saved By Employee'})"
+        },
+        {
+            "source": "Permit Approve By Pre Approver",
+            "target": "({'Permit Approve By Pre Approver', 'Permit Approve By Budget Owner'}, {'Permit Approve By Director'})"
+        },
+        {
+            "source": "({'Submit Payment Request'}, {'Request For Payment Rejected By Missing', 'Permit Approve By Budget Owner'})",
+            "target": "Permit Approve By Budget Owner"
+        },
+        {
+            "source": "Request For Payment Rejected By Administration",
+            "target": "({'Request For Payment Rejected By Missing', 'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee', 'Permit Rejected By Missing', 'Request For Payment Rejected By Administration'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Permit Approve By Administration",
+            "target": "({'Request For Payment Approve By Director', 'Permit Approve By Administration', 'Request For Payment Approve By Budget Owner'}, {'Submit Payment Request'})"
+        },
+        {
+            "source": "({'Payment Handled'}, {'Permit Rejected By Missing'})",
+            "target": "Permit Rejected By Missing"
+        },
+        {
+            "source": "({'Request For Payment Approve By Budget Owner'}, {'Request For Payment Approve By Supervisor', 'Request For Payment Rejected By Employee'})",
+            "target": "Request For Payment Rejected By Employee"
+        },
+        {
+            "source": "Request For Payment Approve By Director",
+            "target": "({'Request For Payment Approve By Director'}, {'Payment Handled', 'Request For Payment Rejected By Missing'})"
+        },
+        {
+            "source": "({'Request For Payment Approve By Administration'}, {'Request For Payment Approve By Supervisor', 'Request For Payment Rejected By Employee', 'Request For Payment Saved By Employee'})",
+            "target": "Request For Payment Approve By Supervisor"
+        },
+        {
+            "source": "({'Permit Approve By Director', 'Permit Approve By Administration'}, {'Request For Payment Saved By Employee', 'Payment Handled'})",
+            "target": "Request For Payment Saved By Employee"
+        },
+        {
+            "source": "Permit Approve By Director",
+            "target": "({'Permit Approve By Director'}, {'Payment Handled', 'Request For Payment Saved By Employee', 'Request For Payment Approve By Budget Owner'})"
+        },
+        {
+            "source": "({'Permit Approve By Director', 'Request For Payment Rejected By Missing', 'Request For Payment Rejected By Employee', 'Permit Rejected By Missing', 'Request For Payment Rejected By Administration'}, {'Synthetic End'})",
+            "target": "Synthetic End"
+        },
+        {
+            "source": "({'Request For Payment Saved By Employee', 'Submit Payment Request'}, {'Synthetic End', 'Permit Approve By Budget Owner'})",
+            "target": "Permit Approve By Budget Owner"
+        },
+        {
+            "source": "Request For Payment Rejected By Administration",
+            "target": "({'Permit Approve By Supervisor', 'Request For Payment Rejected By Missing', 'Request For Payment Rejected By Administration', 'Permit Rejected By Missing'}, {'Synthetic End'})"
+        },
+        {
+            "source": "({'Request For Payment Approve By Administration', 'Synthetic Start'}, {'Request For Payment Saved By Employee'})",
+            "target": "Request For Payment Saved By Employee"
+        },
+        {
+            "source": "Permit Approve By Budget Owner",
+            "target": "({'Request For Payment Approve By Pre Approver', 'Permit Approve By Budget Owner'}, {'Permit Approve By Supervisor'})"
+        },
+        {
+            "source": "({'Request For Payment Approve By Budget Owner'}, {'Request For Payment Rejected By Employee', 'Submit Payment Request'})",
+            "target": "Request For Payment Rejected By Employee"
+        },
+        {
+            "source": "Request For Payment Approve By Administration",
+            "target": "({'Request For Payment Approve By Administration'}, {'Request For Payment Rejected By Employee', 'Permit Approve By Director'})"
+        },
+        {
+            "source": "({'Permit Approve By Administration'}, {'Request For Payment Saved By Employee', 'Submit Payment Request'})",
+            "target": "Request For Payment Saved By Employee"
+        },
+        {
+            "source": "({'Permit Approve By Supervisor'}, {'Request For Payment Approve By Director', 'Request For Payment Rejected By Employee'})",
+            "target": "Request For Payment Rejected By Employee"
+        },
+        {
+            "source": "Permit Approve By Director",
+            "target": "({'Permit Approve By Director', 'Request For Payment Rejected By Missing', 'Request For Payment Rejected By Employee', 'Permit Rejected By Missing', 'Request For Payment Rejected By Administration'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Request For Payment Approve By Administration",
+            "target": "({'Request For Payment Approve By Administration', 'Request For Payment Approve By Pre Approver'}, {'Request For Payment Approve By Supervisor'})"
+        },
+        {
+            "source": "Request For Payment Approve By Administration",
+            "target": "({'Request For Payment Approve By Administration'}, {'Request For Payment Saved By Employee', 'Request For Payment Approve By Budget Owner'})"
+        },
+        {
+            "source": "Request For Payment Rejected By Missing",
+            "target": "({'Payment Handled', 'Request For Payment Rejected By Missing', 'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee', 'Request For Payment Rejected By Administration'}, {'Synthetic End'})"
+        },
+        {
+            "source": "({'Request For Payment Approve By Supervisor'}, {'Request For Payment Approve By Director', 'Permit Rejected By Missing'})",
+            "target": "Request For Payment Approve By Director"
+        },
+        {
+            "source": "({'Request For Payment Approve By Supervisor', 'Permit Approve By Administration'}, {'Payment Handled'})",
+            "target": "Payment Handled"
+        },
+        {
+            "source": "Request For Payment Rejected By Employee",
+            "target": "({'Request For Payment Rejected By Administration', 'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee', 'Permit Rejected By Missing', 'Submit Payment Request'}, {'Synthetic End'})"
+        },
+        {
+            "source": "({'Synthetic Start', 'Permit Approve By Administration', 'Permit Approve By Director'}, {'Request For Payment Saved By Employee'})",
+            "target": "Request For Payment Saved By Employee"
+        },
+        {
+            "source": "Permit Approve By Budget Owner",
+            "target": "({'Permit Approve By Pre Approver', 'Permit Approve By Budget Owner'}, {'Permit Approve By Director'})"
+        },
+        {
+            "source": "Request For Payment Approve By Budget Owner",
+            "target": "({'Request For Payment Approve By Director', 'Permit Approve By Administration', 'Request For Payment Approve By Budget Owner'}, {'Submit Payment Request'})"
+        },
+        {
+            "source": "Permit Approve By Supervisor",
+            "target": "({'Permit Approve By Supervisor'}, {'Synthetic End', 'Request For Payment Approve By Director'})"
+        },
+        {
+            "source": "Request For Payment Approve By Supervisor",
+            "target": "({'Request For Payment Approve By Supervisor'}, {'Request For Payment Rejected By Missing', 'Permit Rejected By Missing'})"
+        },
+        {
+            "source": "({'Request For Payment Rejected By Missing', 'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee', 'Permit Rejected By Missing', 'Request For Payment Rejected By Administration'}, {'Synthetic End'})",
+            "target": "Synthetic End"
+        },
+        {
+            "source": "({'Request For Payment Approve By Director'}, {'Payment Handled', 'Request For Payment Rejected By Missing'})",
+            "target": "Payment Handled"
+        },
+        {
+            "source": "({'Request For Payment Approve By Administration'}, {'Request For Payment Approve By Supervisor', 'Request For Payment Rejected By Employee', 'Request For Payment Saved By Employee'})",
+            "target": "Request For Payment Rejected By Employee"
+        },
+        {
+            "source": "({'Permit Approve By Director', 'Permit Approve By Administration'}, {'Request For Payment Saved By Employee', 'Payment Handled'})",
+            "target": "Payment Handled"
+        },
+        {
+            "source": "({'Permit Approve By Director'}, {'Payment Handled', 'Request For Payment Saved By Employee', 'Request For Payment Approve By Budget Owner'})",
+            "target": "Payment Handled"
+        },
+        {
+            "source": "Permit Approve By Administration",
+            "target": "({'Permit Approve By Administration'}, {'Payment Handled', 'Request For Payment Approve By Administration'})"
+        },
+        {
+            "source": "({'Permit Approve By Administration'}, {'Payment Handled', 'Request For Payment Approve By Administration'})",
+            "target": "Payment Handled"
+        },
+        {
+            "source": "Permit Rejected By Missing",
+            "target": "({'Permit Approve By Supervisor', 'Request For Payment Rejected By Missing', 'Request For Payment Rejected By Administration', 'Permit Rejected By Missing'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Request For Payment Rejected By Missing",
+            "target": "({'Request For Payment Rejected By Missing', 'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee', 'Permit Rejected By Missing', 'Request For Payment Rejected By Administration'}, {'Synthetic End'})"
+        },
+        {
+            "source": "({'Request For Payment Approve By Pre Approver', 'Permit Approve By Budget Owner'}, {'Permit Approve By Supervisor'})",
+            "target": "Permit Approve By Supervisor"
+        },
+        {
+            "source": "Permit Approve By Administration",
+            "target": "({'Permit Approve By Administration'}, {'Permit Approve By Budget Owner'})"
+        },
+        {
+            "source": "({'Request For Payment Approve By Budget Owner'}, {'Request For Payment Rejected By Employee', 'Submit Payment Request'})",
+            "target": "Submit Payment Request"
+        },
+        {
+            "source": "Request For Payment Approve By Director",
+            "target": "({'Request For Payment Approve By Director', 'Permit Approve By Administration'}, {'Payment Handled'})"
+        },
+        {
+            "source": "({'Request For Payment Approve By Administration'}, {'Request For Payment Rejected By Employee', 'Permit Approve By Director'})",
+            "target": "Request For Payment Rejected By Employee"
+        },
+        {
+            "source": "({'Permit Approve By Administration'}, {'Request For Payment Saved By Employee', 'Submit Payment Request'})",
+            "target": "Submit Payment Request"
+        },
+        {
+            "source": "Permit Approve By Director",
+            "target": "({'Permit Approve By Director'}, {'Synthetic End', 'Request For Payment Approve By Budget Owner'})"
+        },
+        {
+            "source": "Request For Payment Rejected By Missing",
+            "target": "({'Permit Approve By Director', 'Request For Payment Rejected By Missing', 'Request For Payment Rejected By Employee', 'Permit Rejected By Missing', 'Request For Payment Rejected By Administration'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Request For Payment Saved By Employee",
+            "target": "({'Payment Handled', 'Request For Payment Rejected By Missing', 'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee', 'Request For Payment Rejected By Administration'}, {'Synthetic End'})"
+        },
+        {
+            "source": "({'Request For Payment Approve By Supervisor'}, {'Request For Payment Approve By Director', 'Permit Rejected By Missing'})",
+            "target": "Permit Rejected By Missing"
+        },
+        {
+            "source": "Request For Payment Approve By Pre Approver",
+            "target": "({'Request For Payment Approve By Administration', 'Request For Payment Approve By Pre Approver'}, {'Request For Payment Approve By Supervisor'})"
+        },
+        {
+            "source": "({'Request For Payment Approve By Administration'}, {'Request For Payment Saved By Employee', 'Request For Payment Approve By Budget Owner'})",
+            "target": "Request For Payment Saved By Employee"
+        },
+        {
+            "source": "Permit Rejected By Missing",
+            "target": "({'Request For Payment Rejected By Administration', 'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee', 'Permit Rejected By Missing', 'Submit Payment Request'}, {'Synthetic End'})"
+        },
+        {
+            "source": "({'Permit Approve By Pre Approver', 'Permit Approve By Budget Owner'}, {'Permit Approve By Director'})",
+            "target": "Permit Approve By Director"
+        },
+        {
+            "source": "Request For Payment Approve By Pre Approver",
+            "target": "({'Request For Payment Approve By Pre Approver', 'Request For Payment Approve By Budget Owner'}, {'Request For Payment Approve By Supervisor'})"
+        },
+        {
+            "source": "start",
+            "target": "Synthetic Start"
+        },
+        {
+            "source": "Permit Approve By Administration",
+            "target": "({'Permit Approve By Administration', 'Request For Payment Approve By Pre Approver'}, {'Permit Approve By Supervisor'})"
+        },
+        {
+            "source": "Request For Payment Saved By Employee",
+            "target": "({'Request For Payment Saved By Employee', 'Submit Payment Request'}, {'Synthetic End', 'Permit Approve By Budget Owner'})"
+        },
+        {
+            "source": "({'Request For Payment Approve By Supervisor'}, {'Request For Payment Rejected By Missing', 'Permit Rejected By Missing'})",
+            "target": "Request For Payment Rejected By Missing"
+        },
+        {
+            "source": "({'Permit Approve By Supervisor'}, {'Synthetic End', 'Request For Payment Approve By Director'})",
+            "target": "Synthetic End"
+        },
+        {
+            "source": "({'Request For Payment Approve By Director', 'Permit Approve By Administration', 'Request For Payment Approve By Budget Owner'}, {'Submit Payment Request'})",
+            "target": "Submit Payment Request"
+        },
+        {
+            "source": "({'Request For Payment Approve By Director'}, {'Payment Handled', 'Request For Payment Rejected By Missing'})",
+            "target": "Request For Payment Rejected By Missing"
+        },
+        {
+            "source": "({'Request For Payment Approve By Administration'}, {'Request For Payment Approve By Supervisor', 'Request For Payment Rejected By Employee', 'Request For Payment Saved By Employee'})",
+            "target": "Request For Payment Saved By Employee"
+        },
+        {
+            "source": "({'Permit Approve By Director'}, {'Payment Handled', 'Request For Payment Saved By Employee', 'Request For Payment Approve By Budget Owner'})",
+            "target": "Request For Payment Saved By Employee"
+        },
+        {
+            "source": "({'Permit Approve By Administration'}, {'Permit Approve By Budget Owner'})",
+            "target": "Permit Approve By Budget Owner"
+        },
+        {
+            "source": "Request For Payment Approve By Pre Approver",
+            "target": "({'Request For Payment Approve By Pre Approver', 'Permit Approve By Budget Owner'}, {'Request For Payment Approve By Supervisor'})"
+        },
+        {
+            "source": "Request For Payment Approve By Supervisor",
+            "target": "({'Request For Payment Approve By Supervisor'}, {'Payment Handled', 'Request For Payment Rejected By Missing'})"
+        },
+        {
+            "source": "Request For Payment Saved By Employee",
+            "target": "({'Request For Payment Rejected By Missing', 'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee', 'Permit Rejected By Missing', 'Request For Payment Rejected By Administration'}, {'Synthetic End'})"
+        },
+        {
+            "source": "({'Permit Approve By Supervisor', 'Request For Payment Rejected By Missing', 'Request For Payment Rejected By Administration', 'Permit Rejected By Missing'}, {'Synthetic End'})",
+            "target": "Synthetic End"
+        },
+        {
+            "source": "Permit Approve By Administration",
+            "target": "({'Request For Payment Approve By Director', 'Permit Approve By Administration'}, {'Payment Handled'})"
+        },
+        {
+            "source": "({'Request For Payment Approve By Administration'}, {'Request For Payment Rejected By Employee', 'Permit Approve By Director'})",
+            "target": "Permit Approve By Director"
+        },
+        {
+            "source": "({'Permit Approve By Director'}, {'Synthetic End', 'Request For Payment Approve By Budget Owner'})",
+            "target": "Synthetic End"
+        },
+        {
+            "source": "Permit Approve By Administration",
+            "target": "({'Permit Approve By Administration'}, {'Request For Payment Approve By Administration', 'Submit Payment Request'})"
+        },
+        {
+            "source": "Request For Payment Rejected By Employee",
+            "target": "({'Permit Approve By Director', 'Request For Payment Rejected By Missing', 'Request For Payment Rejected By Employee', 'Permit Rejected By Missing', 'Request For Payment Rejected By Administration'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Request For Payment Rejected By Administration",
+            "target": "({'Permit Approve By Director', 'Request For Payment Rejected By Missing', 'Request For Payment Rejected By Employee', 'Permit Rejected By Missing', 'Request For Payment Rejected By Administration'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Request For Payment Approve By Director",
+            "target": "({'Request For Payment Approve By Director', 'Permit Approve By Budget Owner'}, {'Payment Handled'})"
+        },
+        {
+            "source": "({'Request For Payment Approve By Administration', 'Request For Payment Approve By Pre Approver'}, {'Request For Payment Approve By Supervisor'})",
+            "target": "Request For Payment Approve By Supervisor"
+        },
+        {
+            "source": "({'Request For Payment Approve By Administration'}, {'Request For Payment Saved By Employee', 'Request For Payment Approve By Budget Owner'})",
+            "target": "Request For Payment Approve By Budget Owner"
+        },
+        {
+            "source": "Request For Payment Rejected By Employee",
+            "target": "({'Payment Handled', 'Request For Payment Rejected By Missing', 'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee', 'Request For Payment Rejected By Administration'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Submit Payment Request",
+            "target": "({'Request For Payment Rejected By Administration', 'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee', 'Permit Rejected By Missing', 'Submit Payment Request'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Permit Approve By Pre Approver",
+            "target": "({'Permit Approve By Pre Approver', 'Request For Payment Approve By Administration'}, {'Permit Approve By Director'})"
+        },
+        {
+            "source": "Permit Approve By Supervisor",
+            "target": "({'Permit Approve By Supervisor', 'Request For Payment Rejected By Missing', 'Request For Payment Rejected By Administration', 'Permit Rejected By Missing'}, {'Synthetic End'})"
+        },
+        {
+            "source": "({'Permit Approve By Supervisor'}, {'Synthetic End', 'Request For Payment Approve By Director'})",
+            "target": "Request For Payment Approve By Director"
+        },
+        {
+            "source": "Request For Payment Approve By Pre Approver",
+            "target": "({'Permit Approve By Administration', 'Request For Payment Approve By Pre Approver'}, {'Permit Approve By Supervisor'})"
+        },
+        {
+            "source": "Request For Payment Approve By Budget Owner",
+            "target": "({'Request For Payment Approve By Pre Approver', 'Request For Payment Approve By Budget Owner'}, {'Request For Payment Approve By Supervisor'})"
+        },
+        {
+            "source": "Submit Payment Request",
+            "target": "({'Request For Payment Saved By Employee', 'Submit Payment Request'}, {'Synthetic End', 'Permit Approve By Budget Owner'})"
+        },
+        {
+            "source": "({'Request For Payment Approve By Supervisor'}, {'Request For Payment Rejected By Missing', 'Permit Rejected By Missing'})",
+            "target": "Permit Rejected By Missing"
+        },
+        {
+            "source": "Synthetic Start",
+            "target": "({'Synthetic Start', 'Permit Approve By Administration', 'Permit Approve By Director'}, {'Request For Payment Saved By Employee'})"
+        },
+        {
+            "source": "({'Permit Approve By Director'}, {'Payment Handled', 'Request For Payment Saved By Employee', 'Request For Payment Approve By Budget Owner'})",
+            "target": "Request For Payment Approve By Budget Owner"
+        },
+        {
+            "source": "({'Permit Approve By Administration'}, {'Payment Handled', 'Request For Payment Approve By Administration'})",
+            "target": "Request For Payment Approve By Administration"
+        },
+        {
+            "source": "({'Request For Payment Approve By Supervisor'}, {'Payment Handled', 'Request For Payment Rejected By Missing'})",
+            "target": "Payment Handled"
+        },
+        {
+            "source": "Request For Payment Approve By Budget Owner",
+            "target": "({'Request For Payment Approve By Budget Owner'}, {'Request For Payment Approve By Supervisor', 'Request For Payment Rejected By Employee'})"
+        },
+        {
+            "source": "Submit Payment Request",
+            "target": "({'Submit Payment Request'}, {'Request For Payment Rejected By Missing', 'Permit Approve By Budget Owner'})"
+        },
+        {
+            "source": "Request For Payment Rejected By Employee",
+            "target": "({'Request For Payment Rejected By Missing', 'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee', 'Permit Rejected By Missing', 'Request For Payment Rejected By Administration'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Permit Approve By Budget Owner",
+            "target": "({'Request For Payment Approve By Pre Approver', 'Permit Approve By Budget Owner'}, {'Request For Payment Approve By Supervisor'})"
+        },
+        {
+            "source": "({'Request For Payment Approve By Director', 'Permit Approve By Administration'}, {'Payment Handled'})",
+            "target": "Payment Handled"
+        },
+        {
+            "source": "Permit Approve By Director",
+            "target": "({'Permit Approve By Director', 'Permit Approve By Administration'}, {'Request For Payment Saved By Employee', 'Payment Handled'})"
+        },
+        {
+            "source": "({'Permit Approve By Director'}, {'Synthetic End', 'Request For Payment Approve By Budget Owner'})",
+            "target": "Request For Payment Approve By Budget Owner"
+        },
+        {
+            "source": "({'Permit Approve By Administration'}, {'Request For Payment Approve By Administration', 'Submit Payment Request'})",
+            "target": "Request For Payment Approve By Administration"
+        },
+        {
+            "source": "Permit Rejected By Missing",
+            "target": "({'Permit Approve By Director', 'Request For Payment Rejected By Missing', 'Request For Payment Rejected By Employee', 'Permit Rejected By Missing', 'Request For Payment Rejected By Administration'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Request For Payment Approve By Administration",
+            "target": "({'Request For Payment Approve By Administration', 'Synthetic Start'}, {'Request For Payment Saved By Employee'})"
+        },
+        {
+            "source": "Request For Payment Rejected By Administration",
+            "target": "({'Payment Handled', 'Request For Payment Rejected By Missing', 'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee', 'Request For Payment Rejected By Administration'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Permit Approve By Budget Owner",
+            "target": "({'Request For Payment Approve By Director', 'Permit Approve By Budget Owner'}, {'Payment Handled'})"
+        },
+        {
+            "source": "({'Request For Payment Rejected By Administration', 'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee', 'Permit Rejected By Missing', 'Submit Payment Request'}, {'Synthetic End'})",
+            "target": "Synthetic End"
+        },
+        {
+            "source": "Request For Payment Approve By Administration",
+            "target": "({'Permit Approve By Pre Approver', 'Request For Payment Approve By Administration'}, {'Permit Approve By Director'})"
+        },
+        {
+            "source": "Permit Approve By Supervisor",
+            "target": "({'Permit Approve By Supervisor'}, {'Request For Payment Approve By Director', 'Request For Payment Rejected By Employee'})"
+        },
+        {
+            "source": "({'Request For Payment Saved By Employee', 'Submit Payment Request'}, {'Synthetic End', 'Permit Approve By Budget Owner'})",
+            "target": "Synthetic End"
+        },
+        {
+            "source": "Request For Payment Approve By Supervisor",
+            "target": "({'Request For Payment Approve By Supervisor', 'Permit Approve By Administration'}, {'Payment Handled'})"
+        },
+        {
+            "source": "Request For Payment Rejected By Missing",
+            "target": "({'Permit Approve By Supervisor', 'Request For Payment Rejected By Missing', 'Request For Payment Rejected By Administration', 'Permit Rejected By Missing'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Synthetic End",
+            "target": "end"
+        },
+        {
+            "source": "({'Permit Approve By Administration', 'Request For Payment Approve By Pre Approver'}, {'Permit Approve By Supervisor'})",
+            "target": "Permit Approve By Supervisor"
+        },
+        {
+            "source": "({'Request For Payment Approve By Pre Approver', 'Request For Payment Approve By Budget Owner'}, {'Request For Payment Approve By Supervisor'})",
+            "target": "Request For Payment Approve By Supervisor"
+        },
+        {
+            "source": "Request For Payment Rejected By Administration",
+            "target": "({'Request For Payment Rejected By Administration', 'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee', 'Permit Rejected By Missing', 'Submit Payment Request'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Permit Approve By Administration",
+            "target": "({'Permit Approve By Administration'}, {'Request For Payment Saved By Employee', 'Submit Payment Request'})"
+        },
+        {
+            "source": "Permit Approve By Administration",
+            "target": "({'Synthetic Start', 'Permit Approve By Administration', 'Permit Approve By Director'}, {'Request For Payment Saved By Employee'})"
+        },
+        {
+            "source": "Permit Rejected By Missing",
+            "target": "({'Request For Payment Rejected By Missing', 'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee', 'Permit Rejected By Missing', 'Request For Payment Rejected By Administration'}, {'Synthetic End'})"
+        },
+        {
+            "source": "({'Request For Payment Approve By Supervisor'}, {'Payment Handled', 'Request For Payment Rejected By Missing'})",
+            "target": "Request For Payment Rejected By Missing"
+        },
+        {
+            "source": "({'Request For Payment Approve By Pre Approver', 'Permit Approve By Budget Owner'}, {'Request For Payment Approve By Supervisor'})",
+            "target": "Request For Payment Approve By Supervisor"
+        },
+        {
+            "source": "Request For Payment Approve By Director",
+            "target": "({'Request For Payment Approve By Director', 'Permit Approve By Administration', 'Request For Payment Approve By Budget Owner'}, {'Submit Payment Request'})"
+        },
+        {
+            "source": "Payment Handled",
+            "target": "({'Payment Handled'}, {'Permit Rejected By Missing'})"
+        },
+        {
+            "source": "({'Request For Payment Approve By Budget Owner'}, {'Request For Payment Approve By Supervisor', 'Request For Payment Rejected By Employee'})",
+            "target": "Request For Payment Approve By Supervisor"
+        },
+        {
+            "source": "({'Submit Payment Request'}, {'Request For Payment Rejected By Missing', 'Permit Approve By Budget Owner'})",
+            "target": "Request For Payment Rejected By Missing"
+        },
+        {
+            "source": "Request For Payment Approve By Administration",
+            "target": "({'Request For Payment Approve By Administration'}, {'Request For Payment Approve By Supervisor', 'Request For Payment Rejected By Employee', 'Request For Payment Saved By Employee'})"
+        },
+        {
+            "source": "Permit Approve By Administration",
+            "target": "({'Permit Approve By Director', 'Permit Approve By Administration'}, {'Request For Payment Saved By Employee', 'Payment Handled'})"
+        },
+        {
+            "source": "({'Permit Approve By Administration'}, {'Request For Payment Approve By Administration', 'Submit Payment Request'})",
+            "target": "Submit Payment Request"
+        }
+    ],
+    "initial_marking": [
+        "start"
+    ],
+    "final_marking": [
+        "end"
+    ]
+}

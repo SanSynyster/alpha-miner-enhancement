@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<pnml>
+  <net id="alpha_classic_net_1747084507.040991" type="http://www.pnml.org/version-2009/grammar/pnmlcoremodel">
+    <name>
+      <text>alpha_classic_net_1747084507.040991</text>
+    </name>
+    <page id="n0">
+      <place id="start">
+        <name>
+          <text>start</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+      </place>
+      <place id="({'Approval - Identity Verifier'}, {'End', 'Approval - Reviewer'})">
+        <name>
+          <text>({'Approval - Identity Verifier'}, {'End', 'Approval - Reviewer'})</text>
+        </name>
+      </place>
+      <place id="({'Start'}, {'Approval - Identity Verifier'})">
+        <name>
+          <text>({'Start'}, {'Approval - Identity Verifier'})</text>
+        </name>
+      </place>
+      <place id="({'Start'}, {'Approval - Reviewer'})">
+        <name>
+          <text>({'Start'}, {'Approval - Reviewer'})</text>
+        </name>
+      </place>
+      <place id="end">
+        <name>
+          <text>end</text>
+        </name>
+      </place>
+      <transition id="Approval - Reviewer">
+        <name>
+          <text>Approval - Reviewer</text>
+        </name>
+      </transition>
+      <transition id="End">
+        <name>
+          <text>End</text>
+        </name>
+      </transition>
+      <transition id="Approval - Identity Verifier">
+        <name>
+          <text>Approval - Identity Verifier</text>
+        </name>
+      </transition>
+      <transition id="Approval - approve request">
+        <name>
+          <text>Approval - approve request</text>
+        </name>
+      </transition>
+      <transition id="Start">
+        <name>
+          <text>Start</text>
+        </name>
+      </transition>
+      <transition id="Rejection - reject request">
+        <name>
+          <text>Rejection - reject request</text>
+        </name>
+      </transition>
+      <transition id="Request - submit request">
+        <name>
+          <text>Request - submit request</text>
+        </name>
+      </transition>
+      <transition id="Approval - Other Reviewer">
+        <name>
+          <text>Approval - Other Reviewer</text>
+        </name>
+      </transition>
+      <arc id="5052247392" source="start" target="Start"/>
+      <arc id="5052247584" source="End" target="end"/>
+      <arc id="5052247872" source="({'Start'}, {'Approval - Identity Verifier'})" target="Approval - Identity Verifier"/>
+      <arc id="5052247776" source="Start" target="({'Start'}, {'Approval - Identity Verifier'})"/>
+      <arc id="5052297280" source="Start" target="({'Start'}, {'Approval - Reviewer'})"/>
+      <arc id="5052297376" source="({'Start'}, {'Approval - Reviewer'})" target="Approval - Reviewer"/>
+      <arc id="5052297568" source="Approval - Identity Verifier" target="({'Approval - Identity Verifier'}, {'End', 'Approval - Reviewer'})"/>
+      <arc id="5052297664" source="({'Approval - Identity Verifier'}, {'End', 'Approval - Reviewer'})" target="End"/>
+      <arc id="5052297760" source="({'Approval - Identity Verifier'}, {'End', 'Approval - Reviewer'})" target="Approval - Reviewer"/>
+    </page>
+    <finalmarkings>
+      <marking>
+        <place idref="end">
+          <text>1</text>
+        </place>
+      </marking>
+    </finalmarkings>
+  </net>
+</pnml>

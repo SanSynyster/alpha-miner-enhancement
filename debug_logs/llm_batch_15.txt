@@ -1,0 +1,25 @@
+Batch content:
+[
+  "permit approved by pre_approver",
+  "({'declaration final_approved by supervisor', 'declaration approved by supervisor'}, {'request payment'})",
+  "({'declaration approved by administration'}, {'declaration final_approved by supervisor', 'declaration rejected by budget owner', 'declaration rejected by supervisor', 'declaration approved by supervisor'})",
+  "({'declaration submitted by employee'}, {'permit rejected by missing', 'declaration approved by supervisor'})",
+  "({'permit submitted by employee', 'permit approved by budget owner'}, {'permit approved by supervisor', 'permit final_approved by supervisor'})"
+]
+
+LLM Output:
+ Here is the JSON dictionary mapping the non-standard or alternate forms to a standard form. I have provided three possible standard forms for "declaration approved by supervisor" as it appears in multiple entries.
+
+```json
+{
+  "permit approved by pre_approver": "permit approved by supervisor",
+  "declaration final_approved by supervisor": "declaration approved by supervisor",
+  "record service entry sheet": "record service receipt",
+  "request payment": "declaration final_approved by supervisor", // Assuming that 'request payment' is related to the declaration and implies its approval by a supervisor.
+  "declaration approved by administration": "declaration approved by supervisor",
+  "declaration submitted by employee": "permit submitted by employee",
+  "permit submitted by employee, permit approved by budget owner": ["permit approved by supervisor", "permit final_approved by supervisor"], // Assuming that the 'permit' process is similar to the 'declaration' process and its approval by a budget owner implies further approval by a supervisor.
+  "permit approved by budget owner": "permit approved by supervisor"
+}
+```
+

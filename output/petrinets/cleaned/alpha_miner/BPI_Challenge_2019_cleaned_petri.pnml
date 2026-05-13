@@ -1,0 +1,556 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<pnml>
+  <net id="alpha_classic_net_1745114119.08715" type="http://www.pnml.org/version-2009/grammar/pnmlcoremodel">
+    <name>
+      <text>alpha_classic_net_1745114119.08715</text>
+    </name>
+    <page id="n0">
+      <place id="({'Srm: Deleted', 'Create Purchase Order Item'}, {'Synthetic End', 'Srm: Complete'})">
+        <name>
+          <text>({'Srm: Deleted', 'Create Purchase Order Item'}, {'Synthetic End', 'Srm: Complete'})</text>
+        </name>
+      </place>
+      <place id="({'Synthetic Start', 'Srm: Document Completed'}, {'Create Purchase Order Item'})">
+        <name>
+          <text>({'Synthetic Start', 'Srm: Document Completed'}, {'Create Purchase Order Item'})</text>
+        </name>
+      </place>
+      <place id="({'Create Purchase Requisition Item', 'Srm: Document Completed'}, {'Create Purchase Order Item'})">
+        <name>
+          <text>({'Create Purchase Requisition Item', 'Srm: Document Completed'}, {'Create Purchase Order Item'})</text>
+        </name>
+      </place>
+      <place id="({'Srm: Awaiting Approval'}, {'Srm: Document Completed'})">
+        <name>
+          <text>({'Srm: Awaiting Approval'}, {'Srm: Document Completed'})</text>
+        </name>
+      </place>
+      <place id="({'Srm: Awaiting Approval'}, {'Srm: Ordered'})">
+        <name>
+          <text>({'Srm: Awaiting Approval'}, {'Srm: Ordered'})</text>
+        </name>
+      </place>
+      <place id="({'Create Purchase Requisition Item'}, {'Purchase Events'})">
+        <name>
+          <text>({'Create Purchase Requisition Item'}, {'Purchase Events'})</text>
+        </name>
+      </place>
+      <place id="({'Srm: Deleted', 'Create Purchase Order Item'}, {'Change Final Invoice Indicator'})">
+        <name>
+          <text>({'Srm: Deleted', 'Create Purchase Order Item'}, {'Change Final Invoice Indicator'})</text>
+        </name>
+      </place>
+      <place id="({'Change Final Invoice Indicator', 'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})">
+        <name>
+          <text>({'Change Final Invoice Indicator', 'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})</text>
+        </name>
+      </place>
+      <place id="({'Reactivate Purchase Order Item', 'Change Final Invoice Indicator', 'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})">
+        <name>
+          <text>({'Reactivate Purchase Order Item', 'Change Final Invoice Indicator', 'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})</text>
+        </name>
+      </place>
+      <place id="({'Change Final Invoice Indicator', 'Srm: Change Was Transmitted'}, {'Synthetic End', 'Srm: Complete'})">
+        <name>
+          <text>({'Change Final Invoice Indicator', 'Srm: Change Was Transmitted'}, {'Synthetic End', 'Srm: Complete'})</text>
+        </name>
+      </place>
+      <place id="({'Change Final Invoice Indicator', 'Srm: Held', 'Srm: Change Was Transmitted'}, {'Srm: Complete'})">
+        <name>
+          <text>({'Change Final Invoice Indicator', 'Srm: Held', 'Srm: Change Was Transmitted'}, {'Srm: Complete'})</text>
+        </name>
+      </place>
+      <place id="start">
+        <name>
+          <text>start</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+      </place>
+      <place id="({'Srm: Ordered'}, {'Srm: Deleted'})">
+        <name>
+          <text>({'Srm: Ordered'}, {'Srm: Deleted'})</text>
+        </name>
+      </place>
+      <place id="({'Reactivate Purchase Order Item', 'Create Purchase Order Item'}, {'Receive Order Confirmation'})">
+        <name>
+          <text>({'Reactivate Purchase Order Item', 'Create Purchase Order Item'}, {'Receive Order Confirmation'})</text>
+        </name>
+      </place>
+      <place id="({'Create Purchase Order Item'}, {'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Complete', 'Change Payment Term', 'Block Purchase Order Item'})">
+        <name>
+          <text>({'Create Purchase Order Item'}, {'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Complete', 'Change Payment Term', 'Block Purchase Order Item'})</text>
+        </name>
+      </place>
+      <place id="({'Reactivate Purchase Order Item', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Srm: Deleted', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})">
+        <name>
+          <text>({'Reactivate Purchase Order Item', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Srm: Deleted', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})</text>
+        </name>
+      </place>
+      <place id="({'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Deleted', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})">
+        <name>
+          <text>({'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Deleted', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})</text>
+        </name>
+      </place>
+      <place id="({'Srm: Deleted', 'Srm: Change Was Transmitted'}, {'Synthetic End', 'Srm: Complete'})">
+        <name>
+          <text>({'Srm: Deleted', 'Srm: Change Was Transmitted'}, {'Synthetic End', 'Srm: Complete'})</text>
+        </name>
+      </place>
+      <place id="({'Srm: Held', 'Srm: Deleted', 'Srm: Change Was Transmitted'}, {'Srm: Complete'})">
+        <name>
+          <text>({'Srm: Held', 'Srm: Deleted', 'Srm: Change Was Transmitted'}, {'Srm: Complete'})</text>
+        </name>
+      </place>
+      <place id="({'Srm: Document Completed'}, {'Srm: Change Was Transmitted'})">
+        <name>
+          <text>({'Srm: Document Completed'}, {'Srm: Change Was Transmitted'})</text>
+        </name>
+      </place>
+      <place id="({'Reactivate Purchase Order Item', 'Srm: Deleted', 'Set Payment Block', 'Srm: Transfer Failed (E.Sys.)', 'Create Purchase Order Item'}, {'Synthetic End'})">
+        <name>
+          <text>({'Reactivate Purchase Order Item', 'Srm: Deleted', 'Set Payment Block', 'Srm: Transfer Failed (E.Sys.)', 'Create Purchase Order Item'}, {'Synthetic End'})</text>
+        </name>
+      </place>
+      <place id="({'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Deleted', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})">
+        <name>
+          <text>({'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Deleted', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})</text>
+        </name>
+      </place>
+      <place id="({'Reactivate Purchase Order Item', 'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Srm: Deleted', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})">
+        <name>
+          <text>({'Reactivate Purchase Order Item', 'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Srm: Deleted', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})</text>
+        </name>
+      </place>
+      <place id="({'Srm: Held', 'Srm: Deleted', 'Create Purchase Order Item'}, {'Srm: Complete'})">
+        <name>
+          <text>({'Srm: Held', 'Srm: Deleted', 'Create Purchase Order Item'}, {'Srm: Complete'})</text>
+        </name>
+      </place>
+      <place id="({'Srm: Complete'}, {'Srm: Awaiting Approval'})">
+        <name>
+          <text>({'Srm: Complete'}, {'Srm: Awaiting Approval'})</text>
+        </name>
+      </place>
+      <place id="end">
+        <name>
+          <text>end</text>
+        </name>
+      </place>
+      <place id="({'Srm: Incomplete'}, {'Srm: Held'})">
+        <name>
+          <text>({'Srm: Incomplete'}, {'Srm: Held'})</text>
+        </name>
+      </place>
+      <place id="({'Change Currency'}, {'Change Payment Term'})">
+        <name>
+          <text>({'Change Currency'}, {'Change Payment Term'})</text>
+        </name>
+      </place>
+      <place id="({'Synthetic Start'}, {'Change Currency', 'Create Purchase Requisition Item'})">
+        <name>
+          <text>({'Synthetic Start'}, {'Change Currency', 'Create Purchase Requisition Item'})</text>
+        </name>
+      </place>
+      <place id="({'Synthetic Start'}, {'Change Currency', 'Purchase Events'})">
+        <name>
+          <text>({'Synthetic Start'}, {'Change Currency', 'Purchase Events'})</text>
+        </name>
+      </place>
+      <place id="({'Change Final Invoice Indicator', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})">
+        <name>
+          <text>({'Change Final Invoice Indicator', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})</text>
+        </name>
+      </place>
+      <place id="({'Reactivate Purchase Order Item', 'Change Final Invoice Indicator', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})">
+        <name>
+          <text>({'Reactivate Purchase Order Item', 'Change Final Invoice Indicator', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})</text>
+        </name>
+      </place>
+      <place id="({'Create Purchase Order Item'}, {'Change Final Invoice Indicator', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Change Payment Term', 'Block Purchase Order Item'})">
+        <name>
+          <text>({'Create Purchase Order Item'}, {'Change Final Invoice Indicator', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Change Payment Term', 'Block Purchase Order Item'})</text>
+        </name>
+      </place>
+      <transition id="Purchase Events">
+        <name>
+          <text>Purchase Events</text>
+        </name>
+      </transition>
+      <transition id="Change Storage Location">
+        <name>
+          <text>Change Storage Location</text>
+        </name>
+      </transition>
+      <transition id="Cancel Invoice Receipt">
+        <name>
+          <text>Cancel Invoice Receipt</text>
+        </name>
+      </transition>
+      <transition id="Record Invoice Receipt">
+        <name>
+          <text>Record Invoice Receipt</text>
+        </name>
+      </transition>
+      <transition id="Vendor Creates Debit Memo">
+        <name>
+          <text>Vendor Creates Debit Memo</text>
+        </name>
+      </transition>
+      <transition id="Srm: Transfer Failed (E.Sys.)">
+        <name>
+          <text>Srm: Transfer Failed (E.Sys.)</text>
+        </name>
+      </transition>
+      <transition id="Change Delivery Indicator">
+        <name>
+          <text>Change Delivery Indicator</text>
+        </name>
+      </transition>
+      <transition id="Cancel Subsequent Invoice">
+        <name>
+          <text>Cancel Subsequent Invoice</text>
+        </name>
+      </transition>
+      <transition id="Vendor Creates Invoice">
+        <name>
+          <text>Vendor Creates Invoice</text>
+        </name>
+      </transition>
+      <transition id="Block Purchase Order Item">
+        <name>
+          <text>Block Purchase Order Item</text>
+        </name>
+      </transition>
+      <transition id="Srm: Document Completed">
+        <name>
+          <text>Srm: Document Completed</text>
+        </name>
+      </transition>
+      <transition id="Change Final Invoice Indicator">
+        <name>
+          <text>Change Final Invoice Indicator</text>
+        </name>
+      </transition>
+      <transition id="Set Payment Block">
+        <name>
+          <text>Set Payment Block</text>
+        </name>
+      </transition>
+      <transition id="Synthetic Start">
+        <name>
+          <text>Synthetic Start</text>
+        </name>
+      </transition>
+      <transition id="Reactivate Purchase Order Item">
+        <name>
+          <text>Reactivate Purchase Order Item</text>
+        </name>
+      </transition>
+      <transition id="Receive Order Confirmation">
+        <name>
+          <text>Receive Order Confirmation</text>
+        </name>
+      </transition>
+      <transition id="Change Rejection Indicator">
+        <name>
+          <text>Change Rejection Indicator</text>
+        </name>
+      </transition>
+      <transition id="Clear Invoice">
+        <name>
+          <text>Clear Invoice</text>
+        </name>
+      </transition>
+      <transition id="Srm: Incomplete">
+        <name>
+          <text>Srm: Incomplete</text>
+        </name>
+      </transition>
+      <transition id="Synthetic End">
+        <name>
+          <text>Synthetic End</text>
+        </name>
+      </transition>
+      <transition id="Cancel Goods Receipt">
+        <name>
+          <text>Cancel Goods Receipt</text>
+        </name>
+      </transition>
+      <transition id="Remove Payment Block">
+        <name>
+          <text>Remove Payment Block</text>
+        </name>
+      </transition>
+      <transition id="Srm: Awaiting Approval">
+        <name>
+          <text>Srm: Awaiting Approval</text>
+        </name>
+      </transition>
+      <transition id="Create Purchase Order Item">
+        <name>
+          <text>Create Purchase Order Item</text>
+        </name>
+      </transition>
+      <transition id="Srm: Transaction Completed">
+        <name>
+          <text>Srm: Transaction Completed</text>
+        </name>
+      </transition>
+      <transition id="Change Approval For Purchase Order">
+        <name>
+          <text>Change Approval For Purchase Order</text>
+        </name>
+      </transition>
+      <transition id="Srm: Change Was Transmitted">
+        <name>
+          <text>Srm: Change Was Transmitted</text>
+        </name>
+      </transition>
+      <transition id="Change Payment Term">
+        <name>
+          <text>Change Payment Term</text>
+        </name>
+      </transition>
+      <transition id="Record Goods Receipt">
+        <name>
+          <text>Record Goods Receipt</text>
+        </name>
+      </transition>
+      <transition id="Srm: Deleted">
+        <name>
+          <text>Srm: Deleted</text>
+        </name>
+      </transition>
+      <transition id="Create Purchase Requisition Item">
+        <name>
+          <text>Create Purchase Requisition Item</text>
+        </name>
+      </transition>
+      <transition id="Delete Purchase Order Item">
+        <name>
+          <text>Delete Purchase Order Item</text>
+        </name>
+      </transition>
+      <transition id="Srm: Held">
+        <name>
+          <text>Srm: Held</text>
+        </name>
+      </transition>
+      <transition id="Srm: Ordered">
+        <name>
+          <text>Srm: Ordered</text>
+        </name>
+      </transition>
+      <transition id="Record Subsequent Invoice">
+        <name>
+          <text>Record Subsequent Invoice</text>
+        </name>
+      </transition>
+      <transition id="Change Currency">
+        <name>
+          <text>Change Currency</text>
+        </name>
+      </transition>
+      <transition id="Srm: In Transfer To Execution Syst.">
+        <name>
+          <text>Srm: In Transfer To Execution Syst.</text>
+        </name>
+      </transition>
+      <transition id="Record Service Entry Sheet">
+        <name>
+          <text>Record Service Entry Sheet</text>
+        </name>
+      </transition>
+      <transition id="Change Price">
+        <name>
+          <text>Change Price</text>
+        </name>
+      </transition>
+      <transition id="Change Quantity">
+        <name>
+          <text>Change Quantity</text>
+        </name>
+      </transition>
+      <transition id="Srm: Complete">
+        <name>
+          <text>Srm: Complete</text>
+        </name>
+      </transition>
+      <transition id="Update Order Confirmation">
+        <name>
+          <text>Update Order Confirmation</text>
+        </name>
+      </transition>
+      <transition id="Srm: Created">
+        <name>
+          <text>Srm: Created</text>
+        </name>
+      </transition>
+      <arc id="23654342608" source="Change Payment Term" target="({'Change Final Invoice Indicator', 'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"/>
+      <arc id="23654319632" source="({'Create Purchase Order Item'}, {'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Complete', 'Change Payment Term', 'Block Purchase Order Item'})" target="Change Payment Term"/>
+      <arc id="23654321168" source="({'Synthetic Start'}, {'Change Currency', 'Purchase Events'})" target="Purchase Events"/>
+      <arc id="23652170768" source="Srm: Ordered" target="({'Srm: Ordered'}, {'Srm: Deleted'})"/>
+      <arc id="23654304784" source="Create Purchase Order Item" target="({'Srm: Held', 'Srm: Deleted', 'Create Purchase Order Item'}, {'Srm: Complete'})"/>
+      <arc id="23654340112" source="Purchase Events" target="({'Reactivate Purchase Order Item', 'Change Final Invoice Indicator', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"/>
+      <arc id="23654341648" source="({'Reactivate Purchase Order Item', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Srm: Deleted', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})" target="Synthetic End"/>
+      <arc id="23654381072" source="Srm: Transfer Failed (E.Sys.)" target="({'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Deleted', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"/>
+      <arc id="23654382608" source="Change Payment Term" target="({'Reactivate Purchase Order Item', 'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Srm: Deleted', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"/>
+      <arc id="23652170288" source="({'Srm: Complete'}, {'Srm: Awaiting Approval'})" target="Srm: Awaiting Approval"/>
+      <arc id="23654302768" source="({'Change Final Invoice Indicator', 'Srm: Change Was Transmitted'}, {'Synthetic End', 'Srm: Complete'})" target="Srm: Complete"/>
+      <arc id="23654304304" source="({'Srm: Deleted', 'Create Purchase Order Item'}, {'Synthetic End', 'Srm: Complete'})" target="Synthetic End"/>
+      <arc id="23654320688" source="({'Synthetic Start'}, {'Change Currency', 'Create Purchase Requisition Item'})" target="Change Currency"/>
+      <arc id="23654339632" source="Srm: Change Was Transmitted" target="({'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Deleted', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"/>
+      <arc id="23654341168" source="Srm: Transaction Completed" target="({'Reactivate Purchase Order Item', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Srm: Deleted', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"/>
+      <arc id="23654380592" source="Purchase Events" target="({'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Deleted', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"/>
+      <arc id="23654382128" source="Srm: Transfer Failed (E.Sys.)" target="({'Reactivate Purchase Order Item', 'Change Final Invoice Indicator', 'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"/>
+      <arc id="23654305360" source="({'Srm: Deleted', 'Srm: Change Was Transmitted'}, {'Synthetic End', 'Srm: Complete'})" target="Srm: Complete"/>
+      <arc id="23654318672" source="({'Srm: Held', 'Srm: Deleted', 'Srm: Change Was Transmitted'}, {'Srm: Complete'})" target="Srm: Complete"/>
+      <arc id="23654320208" source="Srm: Transfer Failed (E.Sys.)" target="({'Reactivate Purchase Order Item', 'Srm: Deleted', 'Set Payment Block', 'Srm: Transfer Failed (E.Sys.)', 'Create Purchase Order Item'}, {'Synthetic End'})"/>
+      <arc id="23652171344" source="Srm: Incomplete" target="({'Srm: Incomplete'}, {'Srm: Held'})"/>
+      <arc id="23652169808" source="Synthetic End" target="end"/>
+      <arc id="23654302288" source="({'Create Purchase Requisition Item'}, {'Purchase Events'})" target="Purchase Events"/>
+      <arc id="23654303824" source="Srm: Document Completed" target="({'Create Purchase Requisition Item', 'Srm: Document Completed'}, {'Create Purchase Order Item'})"/>
+      <arc id="23654321744" source="Receive Order Confirmation" target="({'Change Final Invoice Indicator', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"/>
+      <arc id="23654339152" source="Receive Order Confirmation" target="({'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Deleted', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"/>
+      <arc id="23654340688" source="({'Reactivate Purchase Order Item', 'Change Final Invoice Indicator', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})" target="Synthetic End"/>
+      <arc id="23654318192" source="({'Change Final Invoice Indicator', 'Srm: Held', 'Srm: Change Was Transmitted'}, {'Srm: Complete'})" target="Srm: Complete"/>
+      <arc id="23654319728" source="({'Create Purchase Order Item'}, {'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Complete', 'Change Payment Term', 'Block Purchase Order Item'})" target="Block Purchase Order Item"/>
+      <arc id="23652170864" source="({'Srm: Ordered'}, {'Srm: Deleted'})" target="Srm: Deleted"/>
+      <arc id="23654303344" source="Synthetic Start" target="({'Synthetic Start', 'Srm: Document Completed'}, {'Create Purchase Order Item'})"/>
+      <arc id="23654304880" source="({'Srm: Held', 'Srm: Deleted', 'Create Purchase Order Item'}, {'Srm: Complete'})" target="Srm: Complete"/>
+      <arc id="23654338672" source="({'Change Final Invoice Indicator', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})" target="Synthetic End"/>
+      <arc id="23654340208" source="Set Payment Block" target="({'Reactivate Purchase Order Item', 'Change Final Invoice Indicator', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"/>
+      <arc id="23654379632" source="Purchase Events" target="({'Change Final Invoice Indicator', 'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"/>
+      <arc id="23654381168" source="Block Purchase Order Item" target="({'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Deleted', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"/>
+      <arc id="23654382704" source="Purchase Events" target="({'Reactivate Purchase Order Item', 'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Srm: Deleted', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"/>
+      <arc id="23654342224" source="({'Create Purchase Order Item'}, {'Change Final Invoice Indicator', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Change Payment Term', 'Block Purchase Order Item'})" target="Change Payment Term"/>
+      <arc id="23654304400" source="({'Srm: Deleted', 'Create Purchase Order Item'}, {'Synthetic End', 'Srm: Complete'})" target="Srm: Complete"/>
+      <arc id="23654320784" source="({'Synthetic Start'}, {'Change Currency', 'Create Purchase Requisition Item'})" target="Create Purchase Requisition Item"/>
+      <arc id="23654319248" source="Create Purchase Order Item" target="({'Create Purchase Order Item'}, {'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Complete', 'Change Payment Term', 'Block Purchase Order Item'})"/>
+      <arc id="23654339728" source="({'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Deleted', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})" target="Synthetic End"/>
+      <arc id="23654341264" source="Srm: Deleted" target="({'Reactivate Purchase Order Item', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Srm: Deleted', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"/>
+      <arc id="23654380688" source="Set Payment Block" target="({'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Deleted', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"/>
+      <arc id="23654382224" source="Srm: Change Was Transmitted" target="({'Reactivate Purchase Order Item', 'Change Final Invoice Indicator', 'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"/>
+      <arc id="23654380496" source="Change Payment Term" target="({'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Deleted', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"/>
+      <arc id="23652171440" source="({'Srm: Incomplete'}, {'Srm: Held'})" target="Srm: Held"/>
+      <arc id="23652169904" source="Vendor Creates Invoice" target="end"/>
+      <arc id="23654303920" source="({'Create Purchase Requisition Item', 'Srm: Document Completed'}, {'Create Purchase Order Item'})" target="Create Purchase Order Item"/>
+      <arc id="23654320304" source="Create Purchase Order Item" target="({'Reactivate Purchase Order Item', 'Srm: Deleted', 'Set Payment Block', 'Srm: Transfer Failed (E.Sys.)', 'Create Purchase Order Item'}, {'Synthetic End'})"/>
+      <arc id="23654321840" source="Change Currency" target="({'Change Final Invoice Indicator', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"/>
+      <arc id="23654339248" source="Srm: Deleted" target="({'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Deleted', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"/>
+      <arc id="23654342320" source="({'Create Purchase Order Item'}, {'Change Final Invoice Indicator', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Change Payment Term', 'Block Purchase Order Item'})" target="Block Purchase Order Item"/>
+      <arc id="23654380208" source="Srm: Change Was Transmitted" target="({'Change Final Invoice Indicator', 'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"/>
+      <arc id="23654381744" source="Change Payment Term" target="({'Reactivate Purchase Order Item', 'Change Final Invoice Indicator', 'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"/>
+      <arc id="23654383280" source="({'Reactivate Purchase Order Item', 'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Srm: Deleted', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})" target="Synthetic End"/>
+      <arc id="23654301904" source="Change Currency" target="({'Change Currency'}, {'Change Payment Term'})"/>
+      <arc id="23654303440" source="Srm: Document Completed" target="({'Synthetic Start', 'Srm: Document Completed'}, {'Create Purchase Order Item'})"/>
+      <arc id="23654321360" source="Change Final Invoice Indicator" target="({'Change Final Invoice Indicator', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"/>
+      <arc id="23654340304" source="Srm: Transaction Completed" target="({'Reactivate Purchase Order Item', 'Change Final Invoice Indicator', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"/>
+      <arc id="23654341840" source="Create Purchase Order Item" target="({'Create Purchase Order Item'}, {'Change Final Invoice Indicator', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Change Payment Term', 'Block Purchase Order Item'})"/>
+      <arc id="23654379728" source="Set Payment Block" target="({'Change Final Invoice Indicator', 'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"/>
+      <arc id="23654381264" source="Srm: Change Was Transmitted" target="({'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Deleted', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"/>
+      <arc id="23654382800" source="Set Payment Block" target="({'Reactivate Purchase Order Item', 'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Srm: Deleted', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"/>
+      <arc id="23654382032" source="Srm: Transaction Completed" target="({'Reactivate Purchase Order Item', 'Change Final Invoice Indicator', 'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"/>
+      <arc id="23654319344" source="({'Create Purchase Order Item'}, {'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Complete', 'Change Payment Term', 'Block Purchase Order Item'})" target="Srm: Transaction Completed"/>
+      <arc id="23652170480" source="Srm: Awaiting Approval" target="({'Srm: Awaiting Approval'}, {'Srm: Document Completed'})"/>
+      <arc id="23654302960" source="Srm: Deleted" target="({'Srm: Deleted', 'Create Purchase Order Item'}, {'Change Final Invoice Indicator'})"/>
+      <arc id="23654341360" source="Change Currency" target="({'Reactivate Purchase Order Item', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Srm: Deleted', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"/>
+      <arc id="23654380784" source="Srm: Transaction Completed" target="({'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Deleted', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"/>
+      <arc id="23654382320" source="({'Reactivate Purchase Order Item', 'Change Final Invoice Indicator', 'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})" target="Synthetic End"/>
+      <arc id="23654381936" source="Set Payment Block" target="({'Reactivate Purchase Order Item', 'Change Final Invoice Indicator', 'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"/>
+      <arc id="23652170000" source="Vendor Creates Debit Memo" target="end"/>
+      <arc id="23654302480" source="Change Final Invoice Indicator" target="({'Change Final Invoice Indicator', 'Srm: Change Was Transmitted'}, {'Synthetic End', 'Srm: Complete'})"/>
+      <arc id="23654305552" source="Change Final Invoice Indicator" target="({'Change Final Invoice Indicator', 'Srm: Held', 'Srm: Change Was Transmitted'}, {'Srm: Complete'})"/>
+      <arc id="23654320400" source="({'Reactivate Purchase Order Item', 'Srm: Deleted', 'Set Payment Block', 'Srm: Transfer Failed (E.Sys.)', 'Create Purchase Order Item'}, {'Synthetic End'})" target="Synthetic End"/>
+      <arc id="23654318864" source="Reactivate Purchase Order Item" target="({'Reactivate Purchase Order Item', 'Create Purchase Order Item'}, {'Receive Order Confirmation'})"/>
+      <arc id="23654321936" source="Srm: Transfer Failed (E.Sys.)" target="({'Change Final Invoice Indicator', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"/>
+      <arc id="23654339344" source="Change Currency" target="({'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Deleted', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"/>
+      <arc id="23654340880" source="Reactivate Purchase Order Item" target="({'Reactivate Purchase Order Item', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Srm: Deleted', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"/>
+      <arc id="23654380304" source="({'Change Final Invoice Indicator', 'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})" target="Synthetic End"/>
+      <arc id="23654381840" source="Purchase Events" target="({'Reactivate Purchase Order Item', 'Change Final Invoice Indicator', 'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"/>
+      <arc id="23654380112" source="Block Purchase Order Item" target="({'Change Final Invoice Indicator', 'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"/>
+      <arc id="23654319920" source="Reactivate Purchase Order Item" target="({'Reactivate Purchase Order Item', 'Srm: Deleted', 'Set Payment Block', 'Srm: Transfer Failed (E.Sys.)', 'Create Purchase Order Item'}, {'Synthetic End'})"/>
+      <arc id="23654302000" source="({'Change Currency'}, {'Change Payment Term'})" target="Change Payment Term"/>
+      <arc id="23652171056" source="Srm: Document Completed" target="({'Srm: Document Completed'}, {'Srm: Change Was Transmitted'})"/>
+      <arc id="23654303536" source="({'Synthetic Start', 'Srm: Document Completed'}, {'Create Purchase Order Item'})" target="Create Purchase Order Item"/>
+      <arc id="23654305072" source="Srm: Deleted" target="({'Srm: Deleted', 'Srm: Change Was Transmitted'}, {'Synthetic End', 'Srm: Complete'})"/>
+      <arc id="23654321456" source="Purchase Events" target="({'Change Final Invoice Indicator', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"/>
+      <arc id="23654318384" source="Srm: Held" target="({'Srm: Held', 'Srm: Deleted', 'Srm: Change Was Transmitted'}, {'Srm: Complete'})"/>
+      <arc id="23654338864" source="Purchase Events" target="({'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Deleted', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"/>
+      <arc id="23654340400" source="Change Currency" target="({'Reactivate Purchase Order Item', 'Change Final Invoice Indicator', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"/>
+      <arc id="23654341936" source="({'Create Purchase Order Item'}, {'Change Final Invoice Indicator', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Change Payment Term', 'Block Purchase Order Item'})" target="Change Final Invoice Indicator"/>
+      <arc id="23654319440" source="({'Create Purchase Order Item'}, {'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Complete', 'Change Payment Term', 'Block Purchase Order Item'})" target="Receive Order Confirmation"/>
+      <arc id="23652170576" source="({'Srm: Awaiting Approval'}, {'Srm: Document Completed'})" target="Srm: Document Completed"/>
+      <arc id="23654303056" source="Create Purchase Order Item" target="({'Srm: Deleted', 'Create Purchase Order Item'}, {'Change Final Invoice Indicator'})"/>
+      <arc id="23654304592" source="Srm: Held" target="({'Srm: Held', 'Srm: Deleted', 'Create Purchase Order Item'}, {'Srm: Complete'})"/>
+      <arc id="23654320976" source="Synthetic Start" target="({'Synthetic Start'}, {'Change Currency', 'Purchase Events'})"/>
+      <arc id="23654339920" source="Reactivate Purchase Order Item" target="({'Reactivate Purchase Order Item', 'Change Final Invoice Indicator', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"/>
+      <arc id="23654341456" source="Srm: Transfer Failed (E.Sys.)" target="({'Reactivate Purchase Order Item', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Srm: Deleted', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"/>
+      <arc id="23654380880" source="Receive Order Confirmation" target="({'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Deleted', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"/>
+      <arc id="23654381648" source="Change Final Invoice Indicator" target="({'Reactivate Purchase Order Item', 'Change Final Invoice Indicator', 'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"/>
+      <arc id="23654305648" source="Srm: Held" target="({'Change Final Invoice Indicator', 'Srm: Held', 'Srm: Change Was Transmitted'}, {'Srm: Complete'})"/>
+      <arc id="23654318960" source="Create Purchase Order Item" target="({'Reactivate Purchase Order Item', 'Create Purchase Order Item'}, {'Receive Order Confirmation'})"/>
+      <arc id="23652171632" source="Srm: Awaiting Approval" target="({'Srm: Awaiting Approval'}, {'Srm: Ordered'})"/>
+      <arc id="23654302576" source="Srm: Change Was Transmitted" target="({'Change Final Invoice Indicator', 'Srm: Change Was Transmitted'}, {'Synthetic End', 'Srm: Complete'})"/>
+      <arc id="23654304112" source="Srm: Deleted" target="({'Srm: Deleted', 'Create Purchase Order Item'}, {'Synthetic End', 'Srm: Complete'})"/>
+      <arc id="23654322032" source="Block Purchase Order Item" target="({'Change Final Invoice Indicator', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"/>
+      <arc id="23654339440" source="Srm: Transfer Failed (E.Sys.)" target="({'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Deleted', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"/>
+      <arc id="23654340976" source="Purchase Events" target="({'Reactivate Purchase Order Item', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Srm: Deleted', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"/>
+      <arc id="23654342512" source="Change Final Invoice Indicator" target="({'Change Final Invoice Indicator', 'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"/>
+      <arc id="23654381552" source="Reactivate Purchase Order Item" target="({'Reactivate Purchase Order Item', 'Change Final Invoice Indicator', 'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"/>
+      <arc id="23654379824" source="Srm: Transaction Completed" target="({'Change Final Invoice Indicator', 'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"/>
+      <arc id="23654383184" source="Srm: Change Was Transmitted" target="({'Reactivate Purchase Order Item', 'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Srm: Deleted', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"/>
+      <arc id="23654320016" source="Srm: Deleted" target="({'Reactivate Purchase Order Item', 'Srm: Deleted', 'Set Payment Block', 'Srm: Transfer Failed (E.Sys.)', 'Create Purchase Order Item'}, {'Synthetic End'})"/>
+      <arc id="23652169616" source="start" target="Synthetic Start"/>
+      <arc id="23652171152" source="({'Srm: Document Completed'}, {'Srm: Change Was Transmitted'})" target="Srm: Change Was Transmitted"/>
+      <arc id="23654305168" source="Srm: Change Was Transmitted" target="({'Srm: Deleted', 'Srm: Change Was Transmitted'}, {'Synthetic End', 'Srm: Complete'})"/>
+      <arc id="23654318480" source="Srm: Deleted" target="({'Srm: Held', 'Srm: Deleted', 'Srm: Change Was Transmitted'}, {'Srm: Complete'})"/>
+      <arc id="23654321552" source="Set Payment Block" target="({'Change Final Invoice Indicator', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"/>
+      <arc id="23654338960" source="Set Payment Block" target="({'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Deleted', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"/>
+      <arc id="23654340496" source="Srm: Transfer Failed (E.Sys.)" target="({'Reactivate Purchase Order Item', 'Change Final Invoice Indicator', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"/>
+      <arc id="23654342032" source="({'Create Purchase Order Item'}, {'Change Final Invoice Indicator', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Change Payment Term', 'Block Purchase Order Item'})" target="Srm: Transaction Completed"/>
+      <arc id="23654379920" source="Receive Order Confirmation" target="({'Change Final Invoice Indicator', 'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"/>
+      <arc id="23654383088" source="Srm: Transfer Failed (E.Sys.)" target="({'Reactivate Purchase Order Item', 'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Srm: Deleted', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"/>
+      <arc id="23654381360" source="({'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Deleted', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})" target="Synthetic End"/>
+      <arc id="23654319536" source="({'Create Purchase Order Item'}, {'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Complete', 'Change Payment Term', 'Block Purchase Order Item'})" target="Srm: Complete"/>
+      <arc id="23654303152" source="({'Srm: Deleted', 'Create Purchase Order Item'}, {'Change Final Invoice Indicator'})" target="Change Final Invoice Indicator"/>
+      <arc id="23654304688" source="Srm: Deleted" target="({'Srm: Held', 'Srm: Deleted', 'Create Purchase Order Item'}, {'Srm: Complete'})"/>
+      <arc id="23654321072" source="({'Synthetic Start'}, {'Change Currency', 'Purchase Events'})" target="Change Currency"/>
+      <arc id="23654340016" source="Change Final Invoice Indicator" target="({'Reactivate Purchase Order Item', 'Change Final Invoice Indicator', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"/>
+      <arc id="23654341552" source="Srm: Change Was Transmitted" target="({'Reactivate Purchase Order Item', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Srm: Deleted', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"/>
+      <arc id="23654380976" source="Srm: Deleted" target="({'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Deleted', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"/>
+      <arc id="23654382512" source="Reactivate Purchase Order Item" target="({'Reactivate Purchase Order Item', 'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Srm: Deleted', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"/>
+      <arc id="23654382992" source="Srm: Deleted" target="({'Reactivate Purchase Order Item', 'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Srm: Deleted', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"/>
+      <arc id="23654305744" source="Srm: Change Was Transmitted" target="({'Change Final Invoice Indicator', 'Srm: Held', 'Srm: Change Was Transmitted'}, {'Srm: Complete'})"/>
+      <arc id="23654319056" source="({'Reactivate Purchase Order Item', 'Create Purchase Order Item'}, {'Receive Order Confirmation'})" target="Receive Order Confirmation"/>
+      <arc id="23652171728" source="({'Srm: Awaiting Approval'}, {'Srm: Ordered'})" target="Srm: Ordered"/>
+      <arc id="23652170192" source="Srm: Complete" target="({'Srm: Complete'}, {'Srm: Awaiting Approval'})"/>
+      <arc id="23654302672" source="({'Change Final Invoice Indicator', 'Srm: Change Was Transmitted'}, {'Synthetic End', 'Srm: Complete'})" target="Synthetic End"/>
+      <arc id="23654304208" source="Create Purchase Order Item" target="({'Srm: Deleted', 'Create Purchase Order Item'}, {'Synthetic End', 'Srm: Complete'})"/>
+      <arc id="23654320592" source="Synthetic Start" target="({'Synthetic Start'}, {'Change Currency', 'Create Purchase Requisition Item'})"/>
+      <arc id="23654322128" source="Srm: Change Was Transmitted" target="({'Change Final Invoice Indicator', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"/>
+      <arc id="23654339536" source="Block Purchase Order Item" target="({'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Deleted', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"/>
+      <arc id="23654341072" source="Set Payment Block" target="({'Reactivate Purchase Order Item', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Srm: Deleted', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"/>
+      <arc id="23654382896" source="Srm: Transaction Completed" target="({'Reactivate Purchase Order Item', 'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Srm: Deleted', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"/>
+      <arc id="23654305264" source="({'Srm: Deleted', 'Srm: Change Was Transmitted'}, {'Synthetic End', 'Srm: Complete'})" target="Synthetic End"/>
+      <arc id="23654318576" source="Srm: Change Was Transmitted" target="({'Srm: Held', 'Srm: Deleted', 'Srm: Change Was Transmitted'}, {'Srm: Complete'})"/>
+      <arc id="23654320112" source="Set Payment Block" target="({'Reactivate Purchase Order Item', 'Srm: Deleted', 'Set Payment Block', 'Srm: Transfer Failed (E.Sys.)', 'Create Purchase Order Item'}, {'Synthetic End'})"/>
+      <arc id="23654302192" source="Create Purchase Requisition Item" target="({'Create Purchase Requisition Item'}, {'Purchase Events'})"/>
+      <arc id="23654303728" source="Create Purchase Requisition Item" target="({'Create Purchase Requisition Item', 'Srm: Document Completed'}, {'Create Purchase Order Item'})"/>
+      <arc id="23654321648" source="Srm: Transaction Completed" target="({'Change Final Invoice Indicator', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"/>
+      <arc id="23654339056" source="Srm: Transaction Completed" target="({'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Deleted', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"/>
+      <arc id="23654340592" source="Srm: Change Was Transmitted" target="({'Reactivate Purchase Order Item', 'Change Final Invoice Indicator', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"/>
+      <arc id="23654342128" source="({'Create Purchase Order Item'}, {'Change Final Invoice Indicator', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Change Payment Term', 'Block Purchase Order Item'})" target="Receive Order Confirmation"/>
+      <arc id="23654380016" source="Srm: Transfer Failed (E.Sys.)" target="({'Change Final Invoice Indicator', 'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"/>
+    </page>
+    <finalmarkings>
+      <marking>
+        <place idref="end">
+          <text>1</text>
+        </place>
+      </marking>
+    </finalmarkings>
+  </net>
+</pnml>

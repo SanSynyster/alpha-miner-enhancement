@@ -1,0 +1,50 @@
+
+[Cluster: Submission → regrouped into subclusters:]
+
+  - begin journey => Initiation
+  - employee submits permit => Employee Submissions
+  - employee submits declaration => Employee Submissions
+  - declaration saved by employee => Permit and Declaration Saving
+
+[Cluster: Approval → regrouped into subclusters:]
+
+  - supervisor approves permit => Supervisor Approvals
+  - permit approved by pre_approver => Pre-Approver Approvals
+  - declaration is approved (implicitly by a pre-approver) => Implicit Approvals
+  - permit approved by supervisor => Implicit Approvals
+  - supervisor approves declaration => Pre-Approver Approvals
+  - director approves permit => Higher Level Approvals
+  - director approves declaration => Higher Level Approvals
+  - permit approved by administration => Higher Level Approvals
+  - administration approves declaration => Higher Level Approvals
+  - budget owner approves declaration => Budget Owner Approvals
+  - budget owner approves permit => Budget Owner Approvals
+
+[Cluster: Request → regrouped into subclusters:]
+
+  - request payment => Initial Payment Requests
+  - payment received => Payment Acknowledgements
+  - payment initiated => Payment Acknowledgements
+  - dispute payment => Payment Disputes
+  - payment rejected => Payment Rejections
+  - supervisor review request => Payment Escalations
+
+[Cluster: Rejection → regrouped into subclusters:]
+
+  - employee rejects declaration => Employee Declaration Rejections
+  - employee rejects permit => Employee Declaration Rejections
+  - supervisor rejects declaration => Supervisor Declaration Rejections
+  - supervisor rejects permit => Supervisor Declaration Rejections
+  - pre-approver rejects declaration => Pre-Approver Declaration Rejections
+  - pre-approver rejects permit => Pre-Approver Declaration Rejections
+  - director rejects declaration => Director Declaration and Permit Rejections
+  - permit rejected by director => Director Declaration and Permit Rejections
+  - administration rejects declaration => Administration and Budget Owner Declaration and Permit Rejections
+  - administration rejects permit => Administration and Budget Owner Declaration and Permit Rejections
+  - budget owner rejects declaration => Administration and Budget Owner Declaration and Permit Rejections
+  - budget owner rejects permit => Administration and Budget Owner Declaration and Permit Rejections
+
+[Cluster: Handling → regrouped into subclusters:]
+
+  - process payment => Payment Processing
+  - send notification => Notification Sending

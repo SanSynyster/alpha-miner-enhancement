@@ -1,0 +1,36 @@
+
+[Cluster: Request → regrouped into subclusters:]
+
+  ⚠️ No subclusters returned.
+
+[Cluster: Approval → regrouped into subclusters:]
+
+  - request for payment approve by pre approver => Preliminary Approval Stages
+  - request for payment approve by administration => Preliminary Approval Stages
+  - request for payment approve by supervisor => Supervisory Approval Stage
+  - request for payment approve by director => Directorial Approval Stage
+  - request for payment approve by budget owner => Budget Owner Approval Stage
+  - request for payment for approval by administration => Payment Forwarding Stages
+  - request for payment for approval by supervisor => Payment Forwarding Stages
+
+[Cluster: Rejection → regrouped into subclusters:]
+
+  - request for payment rejected by employee => User Rejections
+  - request for payment rejected by supervisor => User Rejections
+  - request for payment rejected by pre approver => Pre-Approval Rejections
+  - request for payment rejected by administration => Administration Rejections
+  - request for payment rejected by budget owner => Budget Owner Rejections
+  - request for payment rejected by missing => System Rejection (Missing Information)
+
+[Cluster: Submission → regrouped into subclusters:]
+
+  - submit payment request => Initial Submission
+  - payment request reviewed by manager => Payment Request Review
+  - payment request approved => Payment Request Approval
+  - payment processed by bank => Payment Processing
+  - confirmation of successful payment => Final Payment Confirmation
+
+[Cluster: Handling → regrouped into subclusters:]
+
+  - payment handled => Payment Processing
+  - request for payment saved by employee => Employee Record Keeping

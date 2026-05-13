@@ -1,0 +1,45 @@
+
+[Cluster: Submission → regrouped into subclusters:]
+
+  - permit submit by employee => Initial Employee Submission
+  - submit payment request => Payment Request Initiation
+
+[Cluster: Approval → regrouped into subclusters:]
+
+  - permit approve by supervisor => Supervisor Approval Stage
+  - request for payment approve by supervisor => Supervisor Approval Stage
+  - permit approve by pre approver => Pre-Approver Approval Stage
+  - request for payment approve by pre approver => Pre-Approver Approval Stage
+  - permit approve by director => Director Approval Stage
+  - request for payment approve by director => Director Approval Stage
+  - permit approve by administration => Administration Approval Stage
+  - request for payment approve by administration => Administration Approval Stage
+  - permit approve by budget owner => Budget Owner Approval Stage
+  - request for payment approve by budget owner => Budget Owner Approval Stage
+
+[Cluster: Request → regrouped into subclusters:]
+
+  ⚠️ No subclusters returned.
+
+[Cluster: Rejection → regrouped into subclusters:]
+
+  - request for payment rejected by user => Initial User Rejection
+  - permit rejected by user => Initial User Rejection
+  - request for payment rejected by pre approver => Pre-Approver Rejection
+  - permit rejected by pre approver => Pre-Approver Rejection
+  - request for payment rejected by employee => Employee-Level Rejection
+  - permit rejected by employee => Employee-Level Rejection
+  - request for payment rejected by supervisor => Supervisor-Level Rejection
+  - permit rejected by supervisor => Supervisor-Level Rejection
+  - request for payment rejected by administration => Upper Management Rejection
+  - permit rejected by administration => Upper Management Rejection
+  - request for payment rejected by budget owner => Upper Management Rejection
+  - permit rejected by budget owner => Upper Management Rejection
+
+[Cluster: Handling → regrouped into subclusters:]
+
+  - payment handled => Payment Processing Initiated
+  - request for payment saved by employee => Employee Records Management
+  - event where budget is allocated for the payment => Budget Allocation Decision
+  - event when payment is verified and approved => Payment Verification and Approval
+  - payment executed after all checks and approvals => Final Payment Execution

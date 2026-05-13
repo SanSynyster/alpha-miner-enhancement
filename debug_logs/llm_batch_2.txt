@@ -1,0 +1,32 @@
+Batch content:
+[
+  "({'declaration rejected by pre_approver', 'declaration saved by employee', 'declaration rejected by missing', 'declaration approved by administration'}, {'permit rejected by missing'})",
+  "permit rejected by employee",
+  "({'permit approved by budget owner', 'permit approved by pre_approver'}, {'permit final_approved by director', 'permit rejected by supervisor'})",
+  "permit rejected by administration",
+  "({'declaration submitted by employee'}, {'permit rejected by missing', 'declaration approved by supervisor'})"
+]
+
+LLM Output:
+ Here is the JSON dictionary mapping non-standard or alternate forms to a standard form:
+
+```json
+{
+  "declaration rejected by pre_approver": "permit rejected by supervisor",
+  "declaration saved by employee": "permit rejected by missing",
+  "declaration rejected by missing": "permit rejected",
+  "declaration approved by administration": "permit approved by director",
+  "declaration submitted by employee": "permit submitted by employee"
+  // permit rejected by employee is not included because it does not correspond to any standard form from the given list.
+}
+```
+
+For cases where multiple non-standard forms refer to the same concept, I grouped them together in the JSON:
+
+```json
+[{'permit rejected by budget owner', 'permit approved by pre_approver'}] --> "permit final_approved by director"
+[{'permit rejected by employee'}, {'permit approved by supervisor'}] --> "permit submitted by employee"
+```
+
+In these cases, the standard form could be chosen based on context or convention. For example, if "permit rejected by budget owner" and "permit approved by pre_approver" are both event names for the same approval process, then it might make sense to map them both to "permit final_approved by director". However, if they represent different stages in the process (e.g., one is an initial approval and the other is a final approval), you may want to choose different standard forms for each group. Similarly, if "permit rejected by employee" and "permit approved by supervisor" are both events that can occur at the same stage of the process, mapping them both to "permit submitted by employee" would make sense. But if they represent distinct stages (e.g., one is a submission and the other is an approval), you may want to choose different standard forms for each group.
+

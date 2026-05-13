@@ -4,7 +4,7 @@ from pm4py.objects.log.util import sorting
 from pm4py.objects.log.util import xes as xes_util
 import os
 
-def normalize_trace_order(xes_path):
+def normalize_trace_order(xes_path, output_path=None):
     print(f"🔍 Normalizing trace order in: {xes_path}")
     log = xes_importer.apply(xes_path)
     print(f"📂 Total traces loaded: {len(log)}")
@@ -43,7 +43,8 @@ def normalize_trace_order(xes_path):
 
     # Export to new file
     base, ext = os.path.splitext(xes_path)
-    out_path = base + "_normalized.xes"
+    out_path = output_path or base + "_normalized.xes"
+    os.makedirs(os.path.dirname(out_path) or ".", exist_ok=True)
     print(f"💾 Exporting normalized log to: {out_path}")
     from pm4py.objects.log.exporter.xes import exporter as xes_exporter_module
     xes_exporter_module.apply(log, out_path)
@@ -54,7 +55,7 @@ def normalize_trace_order(xes_path):
     from pm4py.objects.conversion.log import converter as log_converter
 
     df = log_converter.apply(log, variant=log_converter.Variants.TO_DATA_FRAME)
-    csv_out_path = base + "_normalized.csv"
+    csv_out_path = os.path.splitext(out_path)[0] + ".csv"
     df.to_csv(csv_out_path, index=False)
     print(f"✅ Normalized log also saved to CSV: {csv_out_path}")
 
@@ -62,4 +63,4 @@ if __name__ == "__main__":
     if len(sys.argv) < 2:
         print("Usage: python trace_normalizer.py path_to_log.xes")
         sys.exit(1)
-    normalize_trace_order(sys.argv[1])
+    normalize_trace_order(sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else None)

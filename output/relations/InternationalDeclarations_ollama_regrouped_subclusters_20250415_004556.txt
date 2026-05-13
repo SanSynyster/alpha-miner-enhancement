@@ -1,0 +1,75 @@
+
+[Cluster: Submission → regrouped into subclusters:]
+
+  - event start => Submission Initiation
+  - employee submits permit => Employee Permit Submission
+  - employee saves declaration => Declaration Saving
+
+[Cluster: Handling → regrouped into subclusters:]
+
+  - event end => Initiations
+  - payment processed => Processing
+  - send notification => Communication
+
+[Cluster: Approval → regrouped into subclusters:]
+
+  - supervisor approves permit => Supervisor Approvals
+  - pre-approver approves permit => Supervisor Approvals
+  - pre-approver approves declaration => Pre-Approver Approvals
+  - permit approved by supervisor => Permit Approval Escalation
+  - director approves permit => Permit Approval Escalation
+  - director approves declaration => Declaration Approval Escalation
+  - administration approves permit => Final Approvals
+  - administration approves declaration => Final Approvals
+  - budget owner approves declaration => Final Approvals
+
+[Cluster: Request → regrouped into subclusters:]
+
+  - request payment => Initial Payment Requests
+  - update payment status => Payment Updates
+  - update payment details => Payment Updates
+  - approve payment request => Payment Approvals
+  - reject payment request => Payment Rejections
+  - dispute payment => Disputes and Refunds
+  - request refund => Disputes and Refunds
+
+[Cluster: Rejection → regrouped into subclusters:]
+
+  - employee rejects declaration => Employee Declaration Rejections
+  - employee rejects permit => Employee Declaration Rejections
+  - pre-approver rejects declaration => Pre-Approver Declaration Rejections
+  - pre-approver rejects permit => Pre-Approver Declaration Rejections
+  - supervisor rejects declaration => Supervisor Declaration and Permit Rejections
+  - supervisor rejects permit => Supervisor Declaration and Permit Rejections
+  - director rejects declaration => Director Declaration and Permit Rejections
+  - permit rejected by director => Director Declaration and Permit Rejections
+  - administration rejects declaration => Administration Declination Rejections
+  - administration rejects permit => Administration Declination Rejections
+
+[Cluster: event start → regrouped into subclusters:]
+
+  - Event A => Initialization Events
+  - Event B => Initialization Events
+  - Event C => Initialization Events
+  - Event D => User Input Requests
+  - Event E => User Input Requests
+  - Event F => Data Collection & Processing
+  - Event G => Data Collection & Processing
+  - Event H => System Validation
+  - Event I => Approval/Rejection Steps
+  - Event J => Approval/Rejection Steps
+
+[Cluster: event end → regrouped into subclusters:]
+
+  - event1 => Customer Payments Completed
+  - event2 => Customer Payments Completed
+  - event3 => Customer Payments Completed
+  - event4 => Returns Processed
+  - event5 => Returns Processed
+  - event6 => Returns Processed
+  - event7 => Order Cancellations
+  - event8 => Order Cancellations
+  - event9 => Refunds Issued
+  - event10 => Refunds Issued
+  - event11 => Disputes Resolved
+  - event12 => Disputes Resolved

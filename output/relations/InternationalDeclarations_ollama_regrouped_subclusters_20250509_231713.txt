@@ -1,0 +1,43 @@
+
+[Cluster: Submission → regrouped into subclusters:]
+
+  - permit submit by employee => Employee Submission Gate
+  - declaration submit by employee => Employee Submission Gate
+  - submit payment request => Payment Request Approval
+
+[Cluster: Approval → regrouped into subclusters:]
+
+  - permit approve by budget owner => Budget Approval
+  - declaration approve by budget owner => Budget Approval
+  - permit approve by supervisor => Supervisor Approval
+  - declaration approve by supervisor => Supervisor Approval
+  - permit approve by administration => Administration Approval
+  - declaration approve by administration => Administration Approval
+  - permit approve by pre approver => Pre-Approver Approval
+  - declaration approve by pre approver => Pre-Approver Approval
+  - permit approve by director => Director Approval
+  - declaration approve by director => Director Approval
+
+[Cluster: Handling → direct mapping to subclusters:]
+
+  - payment handled => Handling - payment handled
+  - declaration saved by employee => Handling - declaration saved by employee
+
+[Cluster: Rejection → regrouped into subclusters:]
+
+  - declaration rejected by administration => Administration Rejection
+  - permit rejected by administration => Administration Rejection
+  - declaration rejected by employee => Employee Rejection
+  - permit rejected by employee => Employee Rejection
+  - declaration rejected by budget owner => Budget Owner Rejection
+  - permit rejected by budget owner => Budget Owner Rejection
+  - declaration rejected by supervisor => Supervisor Rejection
+  - permit rejected by supervisor => Supervisor Rejection
+  - declaration rejected by director => Director Rejection
+  - permit rejected by director => Director Rejection
+  - declaration rejected by pre approver => Pre Approver Rejection
+  - permit rejected by pre approver => Pre Approver Rejection
+
+[Cluster: Request → direct mapping to subclusters:]
+
+  - submit reminder => Request - submit reminder

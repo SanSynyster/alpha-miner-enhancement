@@ -1,0 +1,32 @@
+Batch content:
+[
+  "({'declaration submitted by employee'}, {'permit rejected by missing', 'declaration final_approved by director'})",
+  "({'declaration submitted by employee'}, {'declaration rejected by pre_approver', 'declaration final_approved by supervisor', 'declaration final_approved by director'})",
+  "permit final_approved by supervisor",
+  "({'permit approved by pre_approver', 'permit approved by administration'}, {'permit approved by supervisor', 'permit rejected by supervisor'})",
+  "permit rejected by missing"
+]
+
+LLM Output:
+ Here is the JSON dictionary that maps the non-standard or alternate forms to a standard form:
+
+```json
+{
+  "declaration submitted by employee": "", // No standard form provided as it seems to be a common term and not an alternative or variant
+
+  "permit rejected by missing": "declaration rejected (insufficient information)",
+
+  "declaration final_approved by director": "declaration approved (final approval)",
+
+  "declaration rejected by pre_approver": "declaration rejected (pre-approval rejection)",
+  "declaration final_approved by supervisor": "declaration approved (supervisory approval)",
+  "declaration final_approved by director": "declaration approved (final approval)", // This is a repetition, but it's included for the sake of completeness as it has been mentioned twice in the data provided
+
+  "permit final_approved by supervisor": "permit approved (supervisory approval)",
+
+  "permit approved by pre_approver": "permit approved (pre-approval)",
+  "permit approved by administration": "permit approved (administrative approval)",
+  "permit rejected by supervisor": "permit rejected (supervisory rejection)" // This is also a repetition, but it's included for the sake of completeness as it has been mentioned twice in the data provided
+}
+```
+

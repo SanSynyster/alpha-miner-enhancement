@@ -1,0 +1,38 @@
+Batch content:
+[
+  "({'permit approved by budget owner'}, {'permit final_approved by director', 'permit rejected by supervisor', 'permit final_approved by supervisor'})",
+  "({'declaration rejected by employee', 'permit final_approved by director', 'permit final_approved by supervisor'}, {'declaration saved by employee'})",
+  "({'permit rejected by missing'}, {'permit submitted by employee', 'payment handled'})",
+  "start",
+  "({'declaration rejected by missing', 'declaration rejected by pre_approver', 'permit final_approved by supervisor', 'permit final_approved by director', 'declaration approved by administration'}, {'permit rejected by missing'})"
+]
+
+LLM Output:
+ Here is the JSON dictionary mapping non-standard or alternate forms to a standard form based on your list:
+
+```json
+{
+  // Mapping for first example
+  "permit final_approved by budget owner": "permit approved by budget owner",
+  "permit rejected by supervisor": "permit rejected by manager",
+  "permit final_approved by supervisor": "permit approved by supervisor",
+
+  // Mapping for second example
+  "declaration rejected by employee": "declaration denied by employee",
+  "declaration saved by employee": "declaration pending by employee",
+
+  // Mapping for third example
+  "permit submitted by employee": "permit applied by employee",
+  "payment handled": "payment processed",
+
+  // Mapping for fourth example (combining all possibilities)
+  "permit rejected by missing": "permit rejected",
+  "declaration rejected by pre_approver": "declaration rejected by pre-approver",
+  "permit final_approved by director": "permit approved by director",
+  "permit final_approved by supervisor": "permit approved by supervisor",
+  "declaration approved by administration": "declaration approved"
+}
+```
+
+In some cases, I added clarifications to the names for better understanding, but it's up to you to decide what fits best in your context.
+

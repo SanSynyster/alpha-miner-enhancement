@@ -1,0 +1,176 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<pnml>
+  <net id="alpha_classic_net_1746842153.308596" type="http://www.pnml.org/version-2009/grammar/pnmlcoremodel">
+    <name>
+      <text>alpha_classic_net_1746842153.308596</text>
+    </name>
+    <page id="n0">
+      <place id="start">
+        <name>
+          <text>start</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+      </place>
+      <place id="({'submit request'}, {'!!!UnexpectedAction###'})">
+        <name>
+          <text>({'submit request'}, {'!!!UnexpectedAction###'})</text>
+        </name>
+      </place>
+      <place id="end">
+        <name>
+          <text>end</text>
+        </name>
+      </place>
+      <place id="({'Repeat Request Rejection'}, {'Unforeseen Action Correction'})">
+        <name>
+          <text>({'Repeat Request Rejection'}, {'Unforeseen Action Correction'})</text>
+        </name>
+      </place>
+      <place id="({'!!!UnexpectedAction###'}, {'Approve Request'})">
+        <name>
+          <text>({'!!!UnexpectedAction###'}, {'Approve Request'})</text>
+        </name>
+      </place>
+      <place id="({'Incorrect ID Verification Loop'}, {'Close Case'})">
+        <name>
+          <text>({'Incorrect ID Verification Loop'}, {'Close Case'})</text>
+        </name>
+      </place>
+      <place id="({'Send Reminder'}, {'Reject Request'})">
+        <name>
+          <text>({'Send Reminder'}, {'Reject Request'})</text>
+        </name>
+      </place>
+      <place id="({'Follow Up Email', 'Unforeseen Action Correction'}, {'Send Reminder'})">
+        <name>
+          <text>({'Follow Up Email', 'Unforeseen Action Correction'}, {'Send Reminder'})</text>
+        </name>
+      </place>
+      <place id="({'Approve Request', 'Submit Request', 'Reject Request'}, {'Follow Up Email'})">
+        <name>
+          <text>({'Approve Request', 'Submit Request', 'Reject Request'}, {'Follow Up Email'})</text>
+        </name>
+      </place>
+      <transition id="submit request">
+        <name>
+          <text>submit request</text>
+        </name>
+      </transition>
+      <transition id="Check ID">
+        <name>
+          <text>Check ID</text>
+        </name>
+      </transition>
+      <transition id="Unforeseen Action Correction">
+        <name>
+          <text>Unforeseen Action Correction</text>
+        </name>
+      </transition>
+      <transition id="Initial Review">
+        <name>
+          <text>Initial Review</text>
+        </name>
+      </transition>
+      <transition id="Send Reminder">
+        <name>
+          <text>Send Reminder</text>
+        </name>
+      </transition>
+      <transition id="!!!UnexpectedAction###">
+        <name>
+          <text>!!!UnexpectedAction###</text>
+        </name>
+      </transition>
+      <transition id="Finalize Decision">
+        <name>
+          <text>Finalize Decision</text>
+        </name>
+      </transition>
+      <transition id="Repeat Request Rejection">
+        <name>
+          <text>Repeat Request Rejection</text>
+        </name>
+      </transition>
+      <transition id="Approve Request">
+        <name>
+          <text>Approve Request</text>
+        </name>
+      </transition>
+      <transition id="Incorrect ID Verification Loop">
+        <name>
+          <text>Incorrect ID Verification Loop</text>
+        </name>
+      </transition>
+      <transition id="Close Case">
+        <name>
+          <text>Close Case</text>
+        </name>
+      </transition>
+      <transition id="Follow Up Email">
+        <name>
+          <text>Follow Up Email</text>
+        </name>
+      </transition>
+      <transition id="Reject Request">
+        <name>
+          <text>Reject Request</text>
+        </name>
+      </transition>
+      <transition id="Submit Request">
+        <name>
+          <text>Submit Request</text>
+        </name>
+      </transition>
+      <transition id="Verify Identity">
+        <name>
+          <text>Verify Identity</text>
+        </name>
+      </transition>
+      <arc id="5099302144" source="start" target="Submit Request"/>
+      <arc id="5099302528" source="Send Reminder" target="end"/>
+      <arc id="5099344896" source="({'Repeat Request Rejection'}, {'Unforeseen Action Correction'})" target="Unforeseen Action Correction"/>
+      <arc id="5099344512" source="!!!UnexpectedAction###" target="({'!!!UnexpectedAction###'}, {'Approve Request'})"/>
+      <arc id="5099345664" source="Follow Up Email" target="({'Follow Up Email', 'Unforeseen Action Correction'}, {'Send Reminder'})"/>
+      <arc id="5099346048" source="Approve Request" target="({'Approve Request', 'Submit Request', 'Reject Request'}, {'Follow Up Email'})"/>
+      <arc id="5099302048" source="start" target="submit request"/>
+      <arc id="5099302816" source="Follow Up Email" target="end"/>
+      <arc id="5099344032" source="Initial Review" target="end"/>
+      <arc id="5099345184" source="({'Incorrect ID Verification Loop'}, {'Close Case'})" target="Close Case"/>
+      <arc id="5099344800" source="Repeat Request Rejection" target="({'Repeat Request Rejection'}, {'Unforeseen Action Correction'})"/>
+      <arc id="5099346336" source="({'Approve Request', 'Submit Request', 'Reject Request'}, {'Follow Up Email'})" target="Follow Up Email"/>
+      <arc id="5099302336" source="start" target="Initial Review"/>
+      <arc id="5099302720" source="Close Case" target="end"/>
+      <arc id="5099343936" source="Submit Request" target="end"/>
+      <arc id="5099345088" source="Incorrect ID Verification Loop" target="({'Incorrect ID Verification Loop'}, {'Close Case'})"/>
+      <arc id="5099344320" source="({'submit request'}, {'!!!UnexpectedAction###'})" target="!!!UnexpectedAction###"/>
+      <arc id="5099345472" source="({'Send Reminder'}, {'Reject Request'})" target="Reject Request"/>
+      <arc id="5099345856" source="({'Follow Up Email', 'Unforeseen Action Correction'}, {'Send Reminder'})" target="Send Reminder"/>
+      <arc id="5099346240" source="Reject Request" target="({'Approve Request', 'Submit Request', 'Reject Request'}, {'Follow Up Email'})"/>
+      <arc id="5099302240" source="start" target="Verify Identity"/>
+      <arc id="5099302624" source="Finalize Decision" target="end"/>
+      <arc id="5099344224" source="submit request" target="({'submit request'}, {'!!!UnexpectedAction###'})"/>
+      <arc id="5099345376" source="Send Reminder" target="({'Send Reminder'}, {'Reject Request'})"/>
+      <arc id="5099344608" source="({'!!!UnexpectedAction###'}, {'Approve Request'})" target="Approve Request"/>
+      <arc id="5099345760" source="Unforeseen Action Correction" target="({'Follow Up Email', 'Unforeseen Action Correction'}, {'Send Reminder'})"/>
+      <arc id="5099346144" source="Submit Request" target="({'Approve Request', 'Submit Request', 'Reject Request'}, {'Follow Up Email'})"/>
+    </page>
+    <finalmarkings>
+      <marking>
+        <place idref="end">
+          <text>1</text>
+        </place>
+        <place idref="({'Send Reminder'}, {'Reject Request'})">
+          <text>1</text>
+        </place>
+        <place idref="({'Follow Up Email', 'Unforeseen Action Correction'}, {'Send Reminder'})">
+          <text>1</text>
+        </place>
+        <place idref="({'Approve Request', 'Submit Request', 'Reject Request'}, {'Follow Up Email'})">
+          <text>1</text>
+        </place>
+      </marking>
+    </finalmarkings>
+  </net>
+</pnml>

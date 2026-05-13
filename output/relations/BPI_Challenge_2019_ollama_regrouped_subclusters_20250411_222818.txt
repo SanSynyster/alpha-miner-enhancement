@@ -1,0 +1,57 @@
+
+[Cluster: Handling → regrouped into subclusters:]
+
+  - vendor creates invoice => Invoice Management
+  - clear invoice => Invoice Management
+  - record invoice receipt => Invoice Management
+  - change price => Invoice Management
+  - change quantity => Invoice Management
+  - cancel goods receipt => Goods Receipt
+  - srm: delete => SRM Workflow
+  - record goods receipt => Goods Receipt
+  - change delivery indicator => Goods Receipt
+  - change storage location => Goods Receipt
+  - record service receipt => Service Receipt
+  - receive order confirmation => Purchase Order Management
+  - update order confirmation => Purchase Order Management
+  - delete purchase order item => Purchase Order Management
+  - block purchase order item => Purchase Order Management
+  - release purchase order => Purchase Order Management
+  - record subsequent invoice => Purchase Order Management
+  - reactivate purchase order item => Purchase Order Management
+  - srm: close => SRM Workflow
+  - srm: document finalized => SRM Workflow
+  - srm: transfer to execution system => SRM Workflow
+  - srm: transmit => SRM Workflow
+  - srm: on hold => SRM Workflow
+  - srm: transaction finalized => SRM Workflow
+
+[Cluster: Submission → regrouped into subclusters:]
+
+  - create purchase order item => Purchase Order Item Creation
+  - approve purchase order item => Purchase Order Item Approval
+  - reject purchase order item => Purchase Order Item Approval
+  - submit purchase order item => Purchase Order Item Submission
+
+[Cluster: Rejection → regrouped into subclusters:]
+
+  - cancel invoice receipt => Payment Rejections
+  - cancel subsequent invoice => Payment Rejections
+  - srm: transfer failed (e.sys.) => System Errors
+  - change rejection indicator => Change Requests
+
+[Cluster: Request → regrouped into subclusters:]
+
+  - srm: initiate => Initiation Requests
+  - srm: create => Creation Requests
+  - srm: incomplete => Incomplete Requests
+
+[Cluster: Approval → regrouped into subclusters:]
+
+  - srm: pending approval => Initial Approvals
+  - approve purchase order => Approval of Purchase Orders
+  - event X => Secondary Approvals
+  - event Y => Secondary Approvals
+  - event Z => Rejections and Returns
+  - event A => Rejections and Returns
+  - event B => Pending Final Approval

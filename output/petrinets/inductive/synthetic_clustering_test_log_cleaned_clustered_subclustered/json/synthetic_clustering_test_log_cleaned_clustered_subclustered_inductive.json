@@ -1,0 +1,417 @@
+{
+    "places": [
+        "p_5",
+        "p_20",
+        "p_24",
+        "p_30",
+        "p_18",
+        "p_22",
+        "source",
+        "p_10",
+        "p_23",
+        "p_7",
+        "p_12",
+        "p_28",
+        "p_33",
+        "sink",
+        "p_19",
+        "p_6",
+        "p_8",
+        "p_11",
+        "p_14",
+        "p_16",
+        "p_21",
+        "p_26",
+        "p_34",
+        "p_31",
+        "p_9",
+        "p_13",
+        "p_15",
+        "p_27",
+        "p_29"
+    ],
+    "transitions": [
+        "skip_17",
+        "skip_21",
+        "init_loop_22",
+        "Approval - Reviewer",
+        "Approval - approve request",
+        "Rejection - reject request",
+        "skip_24",
+        "Approval - Identity Verifier",
+        "skip_33",
+        "tauSplit_19",
+        "skip_26",
+        "Approval - Other Reviewer",
+        "tauJoin_12",
+        "skip_25",
+        "skip_35",
+        "Request - submit request",
+        "skip_13",
+        "skip_18",
+        "Approval - Decision Maker",
+        "tauSplit_27",
+        "tauJoin_28",
+        "skip_34",
+        "Request - send reminder",
+        "init_loop_14",
+        "tauSplit_7",
+        "skip_9",
+        "tau_1",
+        "skip_6",
+        "skip_16",
+        "tauJoin_20",
+        "skip_29",
+        "init_loop_30",
+        "skip_36",
+        "skip_5",
+        "tauJoin_8",
+        "skip_10",
+        "tauSplit_11",
+        "skip_32"
+    ],
+    "arcs": [
+        {
+            "source": "tauSplit_7",
+            "target": "p_9"
+        },
+        {
+            "source": "skip_13",
+            "target": "p_14"
+        },
+        {
+            "source": "tauSplit_19",
+            "target": "p_26"
+        },
+        {
+            "source": "p_14",
+            "target": "tauJoin_12"
+        },
+        {
+            "source": "p_19",
+            "target": "tauJoin_12"
+        },
+        {
+            "source": "640ce12a-3608-4ff4-80b0-db093d2d10d5",
+            "target": "p_24"
+        },
+        {
+            "source": "c4c692fa-c62c-4b35-b43c-31b539e50a88",
+            "target": "p_34"
+        },
+        {
+            "source": "skip_17",
+            "target": "p_14"
+        },
+        {
+            "source": "skip_18",
+            "target": "p_20"
+        },
+        {
+            "source": "init_loop_22",
+            "target": "p_23"
+        },
+        {
+            "source": "p_30",
+            "target": "e6e14770-c74c-4191-aa07-307f54976c73"
+        },
+        {
+            "source": "skip_5",
+            "target": "p_7"
+        },
+        {
+            "source": "p_29",
+            "target": "tauJoin_28"
+        },
+        {
+            "source": "p_31",
+            "target": "skip_32"
+        },
+        {
+            "source": "tau_1",
+            "target": "p_5"
+        },
+        {
+            "source": "skip_10",
+            "target": "p_6"
+        },
+        {
+            "source": "p_21",
+            "target": "skip_21"
+        },
+        {
+            "source": "fde56fe3-a5d0-4b3c-8f2b-a56d58a1270b",
+            "target": "p_7"
+        },
+        {
+            "source": "653360f1-20d1-48ec-b38d-60369ea884ce",
+            "target": "p_12"
+        },
+        {
+            "source": "p_20",
+            "target": "skip_26"
+        },
+        {
+            "source": "p_24",
+            "target": "skip_25"
+        },
+        {
+            "source": "40e38f4d-b7dc-4438-9235-98806a17355c",
+            "target": "p_10"
+        },
+        {
+            "source": "tauJoin_28",
+            "target": "p_19"
+        },
+        {
+            "source": "p_33",
+            "target": "skip_34"
+        },
+        {
+            "source": "p_5",
+            "target": "fde56fe3-a5d0-4b3c-8f2b-a56d58a1270b"
+        },
+        {
+            "source": "tauSplit_11",
+            "target": "p_13"
+        },
+        {
+            "source": "p_15",
+            "target": "49f93b11-50e7-47bc-a58e-66ea42ceb45a"
+        },
+        {
+            "source": "tauSplit_19",
+            "target": "p_21"
+        },
+        {
+            "source": "skip_16",
+            "target": "p_15"
+        },
+        {
+            "source": "p_16",
+            "target": "skip_16"
+        },
+        {
+            "source": "skip_21",
+            "target": "p_22"
+        },
+        {
+            "source": "p_28",
+            "target": "init_loop_30"
+        },
+        {
+            "source": "p_27",
+            "target": "tauJoin_20"
+        },
+        {
+            "source": "tauSplit_7",
+            "target": "p_11"
+        },
+        {
+            "source": "skip_26",
+            "target": "p_19"
+        },
+        {
+            "source": "skip_6",
+            "target": "p_8"
+        },
+        {
+            "source": "p_12",
+            "target": "tauJoin_8"
+        },
+        {
+            "source": "p_11",
+            "target": "653360f1-20d1-48ec-b38d-60369ea884ce"
+        },
+        {
+            "source": "skip_25",
+            "target": "p_22"
+        },
+        {
+            "source": "tauSplit_27",
+            "target": "p_33"
+        },
+        {
+            "source": "tauJoin_12",
+            "target": "p_6"
+        },
+        {
+            "source": "p_18",
+            "target": "tauSplit_19"
+        },
+        {
+            "source": "e6e14770-c74c-4191-aa07-307f54976c73",
+            "target": "p_31"
+        },
+        {
+            "source": "skip_34",
+            "target": "p_34"
+        },
+        {
+            "source": "p_6",
+            "target": "skip_35"
+        },
+        {
+            "source": "source",
+            "target": "tau_1"
+        },
+        {
+            "source": "skip_35",
+            "target": "p_5"
+        },
+        {
+            "source": "init_loop_30",
+            "target": "p_30"
+        },
+        {
+            "source": "p_11",
+            "target": "skip_9"
+        },
+        {
+            "source": "p_13",
+            "target": "init_loop_14"
+        },
+        {
+            "source": "p_26",
+            "target": "dc1b8e35-8fb8-4b1a-ab00-31f175abd68b"
+        },
+        {
+            "source": "skip_32",
+            "target": "p_30"
+        },
+        {
+            "source": "p_28",
+            "target": "skip_29"
+        },
+        {
+            "source": "p_6",
+            "target": "skip_36"
+        },
+        {
+            "source": "p_5",
+            "target": "skip_5"
+        },
+        {
+            "source": "p_10",
+            "target": "tauJoin_8"
+        },
+        {
+            "source": "tauSplit_11",
+            "target": "p_18"
+        },
+        {
+            "source": "p_23",
+            "target": "640ce12a-3608-4ff4-80b0-db093d2d10d5"
+        },
+        {
+            "source": "p_33",
+            "target": "c4c692fa-c62c-4b35-b43c-31b539e50a88"
+        },
+        {
+            "source": "49f93b11-50e7-47bc-a58e-66ea42ceb45a",
+            "target": "p_16"
+        },
+        {
+            "source": "p_22",
+            "target": "tauJoin_20"
+        },
+        {
+            "source": "p_24",
+            "target": "skip_24"
+        },
+        {
+            "source": "p_31",
+            "target": "skip_33"
+        },
+        {
+            "source": "p_9",
+            "target": "40e38f4d-b7dc-4438-9235-98806a17355c"
+        },
+        {
+            "source": "init_loop_14",
+            "target": "p_15"
+        },
+        {
+            "source": "tauSplit_27",
+            "target": "p_28"
+        },
+        {
+            "source": "skip_36",
+            "target": "sink"
+        },
+        {
+            "source": "p_20",
+            "target": "tauSplit_27"
+        },
+        {
+            "source": "tauJoin_8",
+            "target": "p_8"
+        },
+        {
+            "source": "skip_9",
+            "target": "p_12"
+        },
+        {
+            "source": "p_8",
+            "target": "skip_10"
+        },
+        {
+            "source": "p_18",
+            "target": "skip_18"
+        },
+        {
+            "source": "skip_29",
+            "target": "p_29"
+        },
+        {
+            "source": "p_13",
+            "target": "skip_13"
+        },
+        {
+            "source": "p_34",
+            "target": "tauJoin_28"
+        },
+        {
+            "source": "tauJoin_20",
+            "target": "p_20"
+        },
+        {
+            "source": "skip_33",
+            "target": "p_29"
+        },
+        {
+            "source": "p_7",
+            "target": "tauSplit_7"
+        },
+        {
+            "source": "p_8",
+            "target": "tauSplit_11"
+        },
+        {
+            "source": "p_16",
+            "target": "skip_17"
+        },
+        {
+            "source": "p_21",
+            "target": "init_loop_22"
+        },
+        {
+            "source": "dc1b8e35-8fb8-4b1a-ab00-31f175abd68b",
+            "target": "p_27"
+        },
+        {
+            "source": "p_7",
+            "target": "skip_6"
+        },
+        {
+            "source": "skip_24",
+            "target": "p_23"
+        }
+    ],
+    "initial_marking": [
+        "source"
+    ],
+    "final_marking": [
+        "sink"
+    ]
+}

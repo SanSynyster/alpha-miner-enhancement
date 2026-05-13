@@ -1,0 +1,80 @@
+{
+    "places": [
+        "start",
+        "({'Verify Identity'}, {'Approve Request'})",
+        "end",
+        "({'Reject Request'}, {'Submit Request'})",
+        "({'Verify Identity'}, {'Reject Request'})"
+    ],
+    "transitions": [
+        "Submit Request",
+        "Reject Request",
+        "Approve Request",
+        "Verify Identity",
+        "Notify Outcome",
+        "Archive"
+    ],
+    "arcs": [
+        {
+            "source": "({'Verify Identity'}, {'Reject Request'})",
+            "target": "Reject Request"
+        },
+        {
+            "source": "start",
+            "target": "Reject Request"
+        },
+        {
+            "source": "Submit Request",
+            "target": "end"
+        },
+        {
+            "source": "start",
+            "target": "Approve Request"
+        },
+        {
+            "source": "Notify Outcome",
+            "target": "end"
+        },
+        {
+            "source": "start",
+            "target": "Archive"
+        },
+        {
+            "source": "Reject Request",
+            "target": "end"
+        },
+        {
+            "source": "Archive",
+            "target": "end"
+        },
+        {
+            "source": "Verify Identity",
+            "target": "({'Verify Identity'}, {'Approve Request'})"
+        },
+        {
+            "source": "({'Verify Identity'}, {'Approve Request'})",
+            "target": "Approve Request"
+        },
+        {
+            "source": "Verify Identity",
+            "target": "({'Verify Identity'}, {'Reject Request'})"
+        },
+        {
+            "source": "Reject Request",
+            "target": "({'Reject Request'}, {'Submit Request'})"
+        },
+        {
+            "source": "({'Reject Request'}, {'Submit Request'})",
+            "target": "Submit Request"
+        }
+    ],
+    "initial_marking": [
+        "({'Verify Identity'}, {'Reject Request'})",
+        "start",
+        "({'Verify Identity'}, {'Approve Request'})"
+    ],
+    "final_marking": [
+        "end",
+        "({'Reject Request'}, {'Submit Request'})"
+    ]
+}

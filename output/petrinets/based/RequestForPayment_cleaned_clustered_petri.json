@@ -1,0 +1,506 @@
+{
+    "places": [
+        "({'request for payment approve by administration', 'request for payment approve by pre approver'}, {'request for payment rejected by supervisor', 'request for payment approve by supervisor'})",
+        "({'request for payment approve by budget owner'}, {'submit payment request', 'request for payment submit by employee'})",
+        "({'request for payment approve by director', 'request for payment approve by budget owner'}, {'payment handled'})",
+        "({'request for payment approve by budget owner'}, {'payment handled', 'request for payment submit by employee'})",
+        "({'request for payment rejected by employee', 'submit payment request', 'request for payment for approval by supervisor'}, {'synthetic end'})",
+        "({'request for payment rejected by employee', 'request for payment approve by director', 'request for payment for approval by supervisor', 'request for payment rejected by missing'}, {'synthetic end'})",
+        "({'submit payment request'}, {'request for payment rejected by missing'})",
+        "({'request for payment approve by supervisor'}, {'request for payment approve by director', 'request for payment rejected by missing'})",
+        "({'request for payment rejected by administration', 'request for payment rejected by budget owner', 'request for payment rejected by supervisor', 'request for payment rejected by pre approver'}, {'request for payment rejected by employee'})",
+        "({'request for payment rejected by administration', 'request for payment for approval by supervisor', 'payment handled', 'request for payment rejected by supervisor', 'request for payment rejected by missing', 'request for payment saved by employee'}, {'synthetic end'})",
+        "({'request for payment rejected by administration', 'request for payment approve by supervisor', 'request for payment for approval by supervisor', 'request for payment rejected by supervisor', 'request for payment saved by employee'}, {'synthetic end'})",
+        "({'synthetic start', 'request for payment rejected by employee'}, {'request for payment saved by employee'})",
+        "start",
+        "({'request for payment submit by employee'}, {'request for payment approve by supervisor', 'request for payment rejected by pre approver'})",
+        "({'synthetic start'}, {'request for payment submit by employee', 'request for payment saved by employee'})",
+        "({'request for payment submit by employee'}, {'request for payment approve by pre approver', 'request for payment rejected by pre approver', 'request for payment approve by administration'})",
+        "({'payment handled', 'request for payment rejected by employee', 'request for payment for approval by supervisor', 'request for payment rejected by missing'}, {'synthetic end'})",
+        "({'request for payment rejected by employee', 'request for payment approve by supervisor', 'request for payment for approval by supervisor'}, {'synthetic end'})",
+        "({'request for payment approve by administration'}, {'request for payment approve by supervisor', 'request for payment rejected by budget owner', 'request for payment rejected by supervisor', 'request for payment for approval by supervisor'})",
+        "({'request for payment rejected by administration', 'request for payment approve by director', 'request for payment for approval by supervisor', 'request for payment saved by employee', 'request for payment rejected by supervisor', 'request for payment rejected by missing'}, {'synthetic end'})",
+        "({'request for payment rejected by administration', 'request for payment for approval by supervisor', 'submit payment request', 'request for payment rejected by supervisor', 'request for payment saved by employee'}, {'synthetic end'})",
+        "({'request for payment approve by budget owner'}, {'submit payment request', 'request for payment rejected by supervisor'})",
+        "end",
+        "({'request for payment approve by supervisor'}, {'payment handled', 'request for payment rejected by missing'})",
+        "({'request for payment rejected by missing'}, {'synthetic end', 'request for payment submit by employee'})",
+        "({'synthetic start', 'request for payment approve by budget owner', 'request for payment rejected by missing'}, {'request for payment submit by employee'})",
+        "({'request for payment approve by budget owner', 'request for payment approve by pre approver'}, {'request for payment rejected by supervisor', 'request for payment approve by supervisor'})",
+        "({'request for payment approve by budget owner'}, {'payment handled', 'request for payment rejected by supervisor'})",
+        "({'request for payment approve by administration'}, {'request for payment rejected by budget owner', 'request for payment for approval by supervisor', 'request for payment approve by budget owner'})"
+    ],
+    "transitions": [
+        "request for payment rejected by administration",
+        "request for payment rejected by supervisor",
+        "submit payment request",
+        "request for payment approve by director",
+        "request for payment for approval by supervisor",
+        "request for payment approve by administration",
+        "synthetic end",
+        "request for payment rejected by employee",
+        "request for payment approve by pre approver",
+        "request for payment saved by employee",
+        "request for payment rejected by pre approver",
+        "request for payment for approval by administration",
+        "request for payment approve by budget owner",
+        "payment handled",
+        "synthetic start",
+        "request for payment approve by supervisor",
+        "request for payment rejected by budget owner",
+        "request for payment submit by employee",
+        "request for payment rejected by missing"
+    ],
+    "arcs": [
+        {
+            "source": "({'request for payment approve by budget owner'}, {'payment handled', 'request for payment rejected by supervisor'})",
+            "target": "request for payment rejected by supervisor"
+        },
+        {
+            "source": "({'request for payment submit by employee'}, {'request for payment approve by supervisor', 'request for payment rejected by pre approver'})",
+            "target": "request for payment approve by supervisor"
+        },
+        {
+            "source": "request for payment rejected by employee",
+            "target": "({'payment handled', 'request for payment rejected by employee', 'request for payment for approval by supervisor', 'request for payment rejected by missing'}, {'synthetic end'})"
+        },
+        {
+            "source": "request for payment rejected by employee",
+            "target": "({'synthetic start', 'request for payment rejected by employee'}, {'request for payment saved by employee'})"
+        },
+        {
+            "source": "request for payment saved by employee",
+            "target": "({'request for payment rejected by administration', 'request for payment approve by supervisor', 'request for payment for approval by supervisor', 'request for payment rejected by supervisor', 'request for payment saved by employee'}, {'synthetic end'})"
+        },
+        {
+            "source": "({'request for payment rejected by administration', 'request for payment for approval by supervisor', 'submit payment request', 'request for payment rejected by supervisor', 'request for payment saved by employee'}, {'synthetic end'})",
+            "target": "synthetic end"
+        },
+        {
+            "source": "({'request for payment approve by budget owner'}, {'submit payment request', 'request for payment rejected by supervisor'})",
+            "target": "submit payment request"
+        },
+        {
+            "source": "synthetic start",
+            "target": "({'synthetic start'}, {'request for payment submit by employee', 'request for payment saved by employee'})"
+        },
+        {
+            "source": "request for payment approve by budget owner",
+            "target": "({'synthetic start', 'request for payment approve by budget owner', 'request for payment rejected by missing'}, {'request for payment submit by employee'})"
+        },
+        {
+            "source": "request for payment approve by pre approver",
+            "target": "({'request for payment approve by budget owner', 'request for payment approve by pre approver'}, {'request for payment rejected by supervisor', 'request for payment approve by supervisor'})"
+        },
+        {
+            "source": "({'request for payment approve by administration'}, {'request for payment approve by supervisor', 'request for payment rejected by budget owner', 'request for payment rejected by supervisor', 'request for payment for approval by supervisor'})",
+            "target": "request for payment for approval by supervisor"
+        },
+        {
+            "source": "request for payment rejected by administration",
+            "target": "({'request for payment rejected by administration', 'request for payment for approval by supervisor', 'submit payment request', 'request for payment rejected by supervisor', 'request for payment saved by employee'}, {'synthetic end'})"
+        },
+        {
+            "source": "request for payment rejected by supervisor",
+            "target": "({'request for payment rejected by administration', 'request for payment rejected by budget owner', 'request for payment rejected by supervisor', 'request for payment rejected by pre approver'}, {'request for payment rejected by employee'})"
+        },
+        {
+            "source": "({'request for payment submit by employee'}, {'request for payment approve by pre approver', 'request for payment rejected by pre approver', 'request for payment approve by administration'})",
+            "target": "request for payment approve by administration"
+        },
+        {
+            "source": "synthetic end",
+            "target": "end"
+        },
+        {
+            "source": "request for payment rejected by missing",
+            "target": "({'request for payment rejected by missing'}, {'synthetic end', 'request for payment submit by employee'})"
+        },
+        {
+            "source": "request for payment approve by pre approver",
+            "target": "({'request for payment approve by administration', 'request for payment approve by pre approver'}, {'request for payment rejected by supervisor', 'request for payment approve by supervisor'})"
+        },
+        {
+            "source": "({'request for payment rejected by employee', 'request for payment approve by supervisor', 'request for payment for approval by supervisor'}, {'synthetic end'})",
+            "target": "synthetic end"
+        },
+        {
+            "source": "({'request for payment approve by budget owner'}, {'payment handled', 'request for payment submit by employee'})",
+            "target": "payment handled"
+        },
+        {
+            "source": "payment handled",
+            "target": "({'request for payment rejected by administration', 'request for payment for approval by supervisor', 'payment handled', 'request for payment rejected by supervisor', 'request for payment rejected by missing', 'request for payment saved by employee'}, {'synthetic end'})"
+        },
+        {
+            "source": "request for payment saved by employee",
+            "target": "({'request for payment rejected by administration', 'request for payment approve by director', 'request for payment for approval by supervisor', 'request for payment saved by employee', 'request for payment rejected by supervisor', 'request for payment rejected by missing'}, {'synthetic end'})"
+        },
+        {
+            "source": "request for payment approve by director",
+            "target": "({'request for payment approve by director', 'request for payment approve by budget owner'}, {'payment handled'})"
+        },
+        {
+            "source": "request for payment rejected by missing",
+            "target": "({'request for payment rejected by employee', 'request for payment approve by director', 'request for payment for approval by supervisor', 'request for payment rejected by missing'}, {'synthetic end'})"
+        },
+        {
+            "source": "({'request for payment submit by employee'}, {'request for payment approve by supervisor', 'request for payment rejected by pre approver'})",
+            "target": "request for payment rejected by pre approver"
+        },
+        {
+            "source": "request for payment for approval by supervisor",
+            "target": "({'payment handled', 'request for payment rejected by employee', 'request for payment for approval by supervisor', 'request for payment rejected by missing'}, {'synthetic end'})"
+        },
+        {
+            "source": "({'synthetic start', 'request for payment rejected by employee'}, {'request for payment saved by employee'})",
+            "target": "request for payment saved by employee"
+        },
+        {
+            "source": "request for payment for approval by supervisor",
+            "target": "({'request for payment rejected by employee', 'submit payment request', 'request for payment for approval by supervisor'}, {'synthetic end'})"
+        },
+        {
+            "source": "({'request for payment rejected by administration', 'request for payment approve by supervisor', 'request for payment for approval by supervisor', 'request for payment rejected by supervisor', 'request for payment saved by employee'}, {'synthetic end'})",
+            "target": "synthetic end"
+        },
+        {
+            "source": "({'synthetic start'}, {'request for payment submit by employee', 'request for payment saved by employee'})",
+            "target": "request for payment submit by employee"
+        },
+        {
+            "source": "request for payment rejected by missing",
+            "target": "({'synthetic start', 'request for payment approve by budget owner', 'request for payment rejected by missing'}, {'request for payment submit by employee'})"
+        },
+        {
+            "source": "({'request for payment approve by budget owner', 'request for payment approve by pre approver'}, {'request for payment rejected by supervisor', 'request for payment approve by supervisor'})",
+            "target": "request for payment rejected by supervisor"
+        },
+        {
+            "source": "({'request for payment approve by budget owner'}, {'submit payment request', 'request for payment rejected by supervisor'})",
+            "target": "request for payment rejected by supervisor"
+        },
+        {
+            "source": "request for payment rejected by administration",
+            "target": "({'request for payment rejected by administration', 'request for payment approve by supervisor', 'request for payment for approval by supervisor', 'request for payment rejected by supervisor', 'request for payment saved by employee'}, {'synthetic end'})"
+        },
+        {
+            "source": "request for payment for approval by supervisor",
+            "target": "({'request for payment rejected by administration', 'request for payment for approval by supervisor', 'submit payment request', 'request for payment rejected by supervisor', 'request for payment saved by employee'}, {'synthetic end'})"
+        },
+        {
+            "source": "request for payment rejected by pre approver",
+            "target": "({'request for payment rejected by administration', 'request for payment rejected by budget owner', 'request for payment rejected by supervisor', 'request for payment rejected by pre approver'}, {'request for payment rejected by employee'})"
+        },
+        {
+            "source": "({'request for payment rejected by missing'}, {'synthetic end', 'request for payment submit by employee'})",
+            "target": "synthetic end"
+        },
+        {
+            "source": "({'request for payment approve by administration', 'request for payment approve by pre approver'}, {'request for payment rejected by supervisor', 'request for payment approve by supervisor'})",
+            "target": "request for payment rejected by supervisor"
+        },
+        {
+            "source": "request for payment approve by administration",
+            "target": "({'request for payment approve by administration'}, {'request for payment approve by supervisor', 'request for payment rejected by budget owner', 'request for payment rejected by supervisor', 'request for payment for approval by supervisor'})"
+        },
+        {
+            "source": "({'request for payment approve by budget owner'}, {'payment handled', 'request for payment submit by employee'})",
+            "target": "request for payment submit by employee"
+        },
+        {
+            "source": "request for payment rejected by supervisor",
+            "target": "({'request for payment rejected by administration', 'request for payment for approval by supervisor', 'payment handled', 'request for payment rejected by supervisor', 'request for payment rejected by missing', 'request for payment saved by employee'}, {'synthetic end'})"
+        },
+        {
+            "source": "request for payment rejected by supervisor",
+            "target": "({'request for payment rejected by administration', 'request for payment approve by director', 'request for payment for approval by supervisor', 'request for payment saved by employee', 'request for payment rejected by supervisor', 'request for payment rejected by missing'}, {'synthetic end'})"
+        },
+        {
+            "source": "({'request for payment rejected by employee', 'request for payment approve by director', 'request for payment for approval by supervisor', 'request for payment rejected by missing'}, {'synthetic end'})",
+            "target": "synthetic end"
+        },
+        {
+            "source": "request for payment approve by budget owner",
+            "target": "({'request for payment approve by director', 'request for payment approve by budget owner'}, {'payment handled'})"
+        },
+        {
+            "source": "request for payment approve by administration",
+            "target": "({'request for payment approve by administration'}, {'request for payment rejected by budget owner', 'request for payment for approval by supervisor', 'request for payment approve by budget owner'})"
+        },
+        {
+            "source": "request for payment approve by supervisor",
+            "target": "({'request for payment approve by supervisor'}, {'payment handled', 'request for payment rejected by missing'})"
+        },
+        {
+            "source": "request for payment rejected by missing",
+            "target": "({'payment handled', 'request for payment rejected by employee', 'request for payment for approval by supervisor', 'request for payment rejected by missing'}, {'synthetic end'})"
+        },
+        {
+            "source": "({'request for payment rejected by employee', 'submit payment request', 'request for payment for approval by supervisor'}, {'synthetic end'})",
+            "target": "synthetic end"
+        },
+        {
+            "source": "request for payment approve by budget owner",
+            "target": "({'request for payment approve by budget owner'}, {'submit payment request', 'request for payment submit by employee'})"
+        },
+        {
+            "source": "({'synthetic start'}, {'request for payment submit by employee', 'request for payment saved by employee'})",
+            "target": "request for payment saved by employee"
+        },
+        {
+            "source": "({'synthetic start', 'request for payment approve by budget owner', 'request for payment rejected by missing'}, {'request for payment submit by employee'})",
+            "target": "request for payment submit by employee"
+        },
+        {
+            "source": "({'request for payment approve by budget owner', 'request for payment approve by pre approver'}, {'request for payment rejected by supervisor', 'request for payment approve by supervisor'})",
+            "target": "request for payment approve by supervisor"
+        },
+        {
+            "source": "request for payment approve by supervisor",
+            "target": "({'request for payment rejected by administration', 'request for payment approve by supervisor', 'request for payment for approval by supervisor', 'request for payment rejected by supervisor', 'request for payment saved by employee'}, {'synthetic end'})"
+        },
+        {
+            "source": "submit payment request",
+            "target": "({'request for payment rejected by administration', 'request for payment for approval by supervisor', 'submit payment request', 'request for payment rejected by supervisor', 'request for payment saved by employee'}, {'synthetic end'})"
+        },
+        {
+            "source": "request for payment approve by supervisor",
+            "target": "({'request for payment approve by supervisor'}, {'request for payment approve by director', 'request for payment rejected by missing'})"
+        },
+        {
+            "source": "submit payment request",
+            "target": "({'submit payment request'}, {'request for payment rejected by missing'})"
+        },
+        {
+            "source": "({'request for payment rejected by missing'}, {'synthetic end', 'request for payment submit by employee'})",
+            "target": "request for payment submit by employee"
+        },
+        {
+            "source": "({'request for payment approve by administration', 'request for payment approve by pre approver'}, {'request for payment rejected by supervisor', 'request for payment approve by supervisor'})",
+            "target": "request for payment approve by supervisor"
+        },
+        {
+            "source": "({'request for payment approve by administration'}, {'request for payment approve by supervisor', 'request for payment rejected by budget owner', 'request for payment rejected by supervisor', 'request for payment for approval by supervisor'})",
+            "target": "request for payment approve by supervisor"
+        },
+        {
+            "source": "request for payment rejected by employee",
+            "target": "({'request for payment rejected by employee', 'request for payment approve by director', 'request for payment for approval by supervisor', 'request for payment rejected by missing'}, {'synthetic end'})"
+        },
+        {
+            "source": "({'request for payment rejected by administration', 'request for payment rejected by budget owner', 'request for payment rejected by supervisor', 'request for payment rejected by pre approver'}, {'request for payment rejected by employee'})",
+            "target": "request for payment rejected by employee"
+        },
+        {
+            "source": "request for payment rejected by missing",
+            "target": "({'request for payment rejected by administration', 'request for payment for approval by supervisor', 'payment handled', 'request for payment rejected by supervisor', 'request for payment rejected by missing', 'request for payment saved by employee'}, {'synthetic end'})"
+        },
+        {
+            "source": "request for payment rejected by missing",
+            "target": "({'request for payment rejected by administration', 'request for payment approve by director', 'request for payment for approval by supervisor', 'request for payment saved by employee', 'request for payment rejected by supervisor', 'request for payment rejected by missing'}, {'synthetic end'})"
+        },
+        {
+            "source": "({'request for payment approve by administration'}, {'request for payment rejected by budget owner', 'request for payment for approval by supervisor', 'request for payment approve by budget owner'})",
+            "target": "request for payment rejected by budget owner"
+        },
+        {
+            "source": "({'request for payment approve by supervisor'}, {'payment handled', 'request for payment rejected by missing'})",
+            "target": "payment handled"
+        },
+        {
+            "source": "request for payment submit by employee",
+            "target": "({'request for payment submit by employee'}, {'request for payment approve by pre approver', 'request for payment rejected by pre approver', 'request for payment approve by administration'})"
+        },
+        {
+            "source": "({'payment handled', 'request for payment rejected by employee', 'request for payment for approval by supervisor', 'request for payment rejected by missing'}, {'synthetic end'})",
+            "target": "synthetic end"
+        },
+        {
+            "source": "request for payment rejected by employee",
+            "target": "({'request for payment rejected by employee', 'request for payment approve by supervisor', 'request for payment for approval by supervisor'}, {'synthetic end'})"
+        },
+        {
+            "source": "({'request for payment approve by director', 'request for payment approve by budget owner'}, {'payment handled'})",
+            "target": "payment handled"
+        },
+        {
+            "source": "request for payment rejected by administration",
+            "target": "({'request for payment rejected by administration', 'request for payment approve by director', 'request for payment for approval by supervisor', 'request for payment saved by employee', 'request for payment rejected by supervisor', 'request for payment rejected by missing'}, {'synthetic end'})"
+        },
+        {
+            "source": "request for payment approve by budget owner",
+            "target": "({'request for payment approve by budget owner'}, {'payment handled', 'request for payment rejected by supervisor'})"
+        },
+        {
+            "source": "({'request for payment approve by budget owner'}, {'submit payment request', 'request for payment submit by employee'})",
+            "target": "submit payment request"
+        },
+        {
+            "source": "request for payment for approval by supervisor",
+            "target": "({'request for payment rejected by administration', 'request for payment approve by supervisor', 'request for payment for approval by supervisor', 'request for payment rejected by supervisor', 'request for payment saved by employee'}, {'synthetic end'})"
+        },
+        {
+            "source": "request for payment rejected by supervisor",
+            "target": "({'request for payment rejected by administration', 'request for payment for approval by supervisor', 'submit payment request', 'request for payment rejected by supervisor', 'request for payment saved by employee'}, {'synthetic end'})"
+        },
+        {
+            "source": "request for payment approve by director",
+            "target": "({'request for payment rejected by employee', 'request for payment approve by director', 'request for payment for approval by supervisor', 'request for payment rejected by missing'}, {'synthetic end'})"
+        },
+        {
+            "source": "({'request for payment approve by supervisor'}, {'request for payment approve by director', 'request for payment rejected by missing'})",
+            "target": "request for payment approve by director"
+        },
+        {
+            "source": "({'submit payment request'}, {'request for payment rejected by missing'})",
+            "target": "request for payment rejected by missing"
+        },
+        {
+            "source": "({'request for payment approve by administration'}, {'request for payment approve by supervisor', 'request for payment rejected by budget owner', 'request for payment rejected by supervisor', 'request for payment for approval by supervisor'})",
+            "target": "request for payment rejected by budget owner"
+        },
+        {
+            "source": "request for payment rejected by employee",
+            "target": "({'request for payment rejected by employee', 'submit payment request', 'request for payment for approval by supervisor'}, {'synthetic end'})"
+        },
+        {
+            "source": "request for payment saved by employee",
+            "target": "({'request for payment rejected by administration', 'request for payment for approval by supervisor', 'payment handled', 'request for payment rejected by supervisor', 'request for payment rejected by missing', 'request for payment saved by employee'}, {'synthetic end'})"
+        },
+        {
+            "source": "({'request for payment rejected by administration', 'request for payment approve by director', 'request for payment for approval by supervisor', 'request for payment saved by employee', 'request for payment rejected by supervisor', 'request for payment rejected by missing'}, {'synthetic end'})",
+            "target": "synthetic end"
+        },
+        {
+            "source": "({'request for payment approve by administration'}, {'request for payment rejected by budget owner', 'request for payment for approval by supervisor', 'request for payment approve by budget owner'})",
+            "target": "request for payment for approval by supervisor"
+        },
+        {
+            "source": "start",
+            "target": "synthetic start"
+        },
+        {
+            "source": "({'request for payment submit by employee'}, {'request for payment approve by pre approver', 'request for payment rejected by pre approver', 'request for payment approve by administration'})",
+            "target": "request for payment approve by pre approver"
+        },
+        {
+            "source": "({'request for payment approve by supervisor'}, {'payment handled', 'request for payment rejected by missing'})",
+            "target": "request for payment rejected by missing"
+        },
+        {
+            "source": "request for payment approve by supervisor",
+            "target": "({'request for payment rejected by employee', 'request for payment approve by supervisor', 'request for payment for approval by supervisor'}, {'synthetic end'})"
+        },
+        {
+            "source": "request for payment rejected by administration",
+            "target": "({'request for payment rejected by administration', 'request for payment rejected by budget owner', 'request for payment rejected by supervisor', 'request for payment rejected by pre approver'}, {'request for payment rejected by employee'})"
+        },
+        {
+            "source": "request for payment rejected by administration",
+            "target": "({'request for payment rejected by administration', 'request for payment for approval by supervisor', 'payment handled', 'request for payment rejected by supervisor', 'request for payment rejected by missing', 'request for payment saved by employee'}, {'synthetic end'})"
+        },
+        {
+            "source": "request for payment approve by director",
+            "target": "({'request for payment rejected by administration', 'request for payment approve by director', 'request for payment for approval by supervisor', 'request for payment saved by employee', 'request for payment rejected by supervisor', 'request for payment rejected by missing'}, {'synthetic end'})"
+        },
+        {
+            "source": "({'request for payment approve by budget owner'}, {'payment handled', 'request for payment rejected by supervisor'})",
+            "target": "payment handled"
+        },
+        {
+            "source": "request for payment submit by employee",
+            "target": "({'request for payment submit by employee'}, {'request for payment approve by supervisor', 'request for payment rejected by pre approver'})"
+        },
+        {
+            "source": "payment handled",
+            "target": "({'payment handled', 'request for payment rejected by employee', 'request for payment for approval by supervisor', 'request for payment rejected by missing'}, {'synthetic end'})"
+        },
+        {
+            "source": "synthetic start",
+            "target": "({'synthetic start', 'request for payment rejected by employee'}, {'request for payment saved by employee'})"
+        },
+        {
+            "source": "({'request for payment approve by budget owner'}, {'submit payment request', 'request for payment submit by employee'})",
+            "target": "request for payment submit by employee"
+        },
+        {
+            "source": "request for payment rejected by supervisor",
+            "target": "({'request for payment rejected by administration', 'request for payment approve by supervisor', 'request for payment for approval by supervisor', 'request for payment rejected by supervisor', 'request for payment saved by employee'}, {'synthetic end'})"
+        },
+        {
+            "source": "request for payment saved by employee",
+            "target": "({'request for payment rejected by administration', 'request for payment for approval by supervisor', 'submit payment request', 'request for payment rejected by supervisor', 'request for payment saved by employee'}, {'synthetic end'})"
+        },
+        {
+            "source": "request for payment for approval by supervisor",
+            "target": "({'request for payment rejected by employee', 'request for payment approve by director', 'request for payment for approval by supervisor', 'request for payment rejected by missing'}, {'synthetic end'})"
+        },
+        {
+            "source": "request for payment approve by budget owner",
+            "target": "({'request for payment approve by budget owner'}, {'submit payment request', 'request for payment rejected by supervisor'})"
+        },
+        {
+            "source": "({'request for payment approve by supervisor'}, {'request for payment approve by director', 'request for payment rejected by missing'})",
+            "target": "request for payment rejected by missing"
+        },
+        {
+            "source": "synthetic start",
+            "target": "({'synthetic start', 'request for payment approve by budget owner', 'request for payment rejected by missing'}, {'request for payment submit by employee'})"
+        },
+        {
+            "source": "request for payment approve by budget owner",
+            "target": "({'request for payment approve by budget owner', 'request for payment approve by pre approver'}, {'request for payment rejected by supervisor', 'request for payment approve by supervisor'})"
+        },
+        {
+            "source": "({'request for payment approve by administration'}, {'request for payment approve by supervisor', 'request for payment rejected by budget owner', 'request for payment rejected by supervisor', 'request for payment for approval by supervisor'})",
+            "target": "request for payment rejected by supervisor"
+        },
+        {
+            "source": "submit payment request",
+            "target": "({'request for payment rejected by employee', 'submit payment request', 'request for payment for approval by supervisor'}, {'synthetic end'})"
+        },
+        {
+            "source": "({'request for payment rejected by administration', 'request for payment for approval by supervisor', 'payment handled', 'request for payment rejected by supervisor', 'request for payment rejected by missing', 'request for payment saved by employee'}, {'synthetic end'})",
+            "target": "synthetic end"
+        },
+        {
+            "source": "request for payment for approval by supervisor",
+            "target": "({'request for payment rejected by employee', 'request for payment approve by supervisor', 'request for payment for approval by supervisor'}, {'synthetic end'})"
+        },
+        {
+            "source": "request for payment rejected by budget owner",
+            "target": "({'request for payment rejected by administration', 'request for payment rejected by budget owner', 'request for payment rejected by supervisor', 'request for payment rejected by pre approver'}, {'request for payment rejected by employee'})"
+        },
+        {
+            "source": "({'request for payment submit by employee'}, {'request for payment approve by pre approver', 'request for payment rejected by pre approver', 'request for payment approve by administration'})",
+            "target": "request for payment rejected by pre approver"
+        },
+        {
+            "source": "request for payment approve by administration",
+            "target": "({'request for payment approve by administration', 'request for payment approve by pre approver'}, {'request for payment rejected by supervisor', 'request for payment approve by supervisor'})"
+        },
+        {
+            "source": "({'request for payment approve by administration'}, {'request for payment rejected by budget owner', 'request for payment for approval by supervisor', 'request for payment approve by budget owner'})",
+            "target": "request for payment approve by budget owner"
+        },
+        {
+            "source": "request for payment approve by budget owner",
+            "target": "({'request for payment approve by budget owner'}, {'payment handled', 'request for payment submit by employee'})"
+        },
+        {
+            "source": "request for payment for approval by supervisor",
+            "target": "({'request for payment rejected by administration', 'request for payment for approval by supervisor', 'payment handled', 'request for payment rejected by supervisor', 'request for payment rejected by missing', 'request for payment saved by employee'}, {'synthetic end'})"
+        },
+        {
+            "source": "request for payment for approval by supervisor",
+            "target": "({'request for payment rejected by administration', 'request for payment approve by director', 'request for payment for approval by supervisor', 'request for payment saved by employee', 'request for payment rejected by supervisor', 'request for payment rejected by missing'}, {'synthetic end'})"
+        }
+    ],
+    "initial_marking": [
+        "start"
+    ],
+    "final_marking": [
+        "end"
+    ]
+}

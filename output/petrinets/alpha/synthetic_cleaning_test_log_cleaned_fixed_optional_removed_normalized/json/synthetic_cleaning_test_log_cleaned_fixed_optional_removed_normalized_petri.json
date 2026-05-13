@@ -1,0 +1,102 @@
+{
+    "places": [
+        "({'Redoing Rejection Due to Invalid Event'}, {'Notify Outcome'})",
+        "({'Identity Verification Confirmation Loop'}, {'Start Review'})",
+        "end",
+        "({'!!!Invalidevent###', 'Reject Request'}, {'Archive'})",
+        "({'Start Review', 'Verify Identity'}, {'Synthetic End'})",
+        "({'Synthetic Start'}, {'Retry of Archival Process After Review', 'Verify Identity', 'Identity Verification Confirmation Loop', '!!!Invalidevent###'})",
+        "start"
+    ],
+    "transitions": [
+        "Redoing Rejection Due to Invalid Event",
+        "Notify Outcome",
+        "Approve Request",
+        "Reject Request",
+        "!!!Invalidevent###",
+        "Verify Identity",
+        "Submit Request",
+        "Archive",
+        "Identity Verification Confirmation Loop",
+        "Retry of Archival Process After Review",
+        "Synthetic End",
+        "Start Review",
+        "Synthetic Start"
+    ],
+    "arcs": [
+        {
+            "source": "start",
+            "target": "Synthetic Start"
+        },
+        {
+            "source": "({'Redoing Rejection Due to Invalid Event'}, {'Notify Outcome'})",
+            "target": "Notify Outcome"
+        },
+        {
+            "source": "Synthetic End",
+            "target": "end"
+        },
+        {
+            "source": "Redoing Rejection Due to Invalid Event",
+            "target": "({'Redoing Rejection Due to Invalid Event'}, {'Notify Outcome'})"
+        },
+        {
+            "source": "Identity Verification Confirmation Loop",
+            "target": "({'Identity Verification Confirmation Loop'}, {'Start Review'})"
+        },
+        {
+            "source": "({'Identity Verification Confirmation Loop'}, {'Start Review'})",
+            "target": "Start Review"
+        },
+        {
+            "source": "!!!Invalidevent###",
+            "target": "({'!!!Invalidevent###', 'Reject Request'}, {'Archive'})"
+        },
+        {
+            "source": "Reject Request",
+            "target": "({'!!!Invalidevent###', 'Reject Request'}, {'Archive'})"
+        },
+        {
+            "source": "({'!!!Invalidevent###', 'Reject Request'}, {'Archive'})",
+            "target": "Archive"
+        },
+        {
+            "source": "Start Review",
+            "target": "({'Start Review', 'Verify Identity'}, {'Synthetic End'})"
+        },
+        {
+            "source": "({'Synthetic Start'}, {'Retry of Archival Process After Review', 'Verify Identity', 'Identity Verification Confirmation Loop', '!!!Invalidevent###'})",
+            "target": "Identity Verification Confirmation Loop"
+        },
+        {
+            "source": "({'Synthetic Start'}, {'Retry of Archival Process After Review', 'Verify Identity', 'Identity Verification Confirmation Loop', '!!!Invalidevent###'})",
+            "target": "!!!Invalidevent###"
+        },
+        {
+            "source": "Verify Identity",
+            "target": "({'Start Review', 'Verify Identity'}, {'Synthetic End'})"
+        },
+        {
+            "source": "({'Start Review', 'Verify Identity'}, {'Synthetic End'})",
+            "target": "Synthetic End"
+        },
+        {
+            "source": "Synthetic Start",
+            "target": "({'Synthetic Start'}, {'Retry of Archival Process After Review', 'Verify Identity', 'Identity Verification Confirmation Loop', '!!!Invalidevent###'})"
+        },
+        {
+            "source": "({'Synthetic Start'}, {'Retry of Archival Process After Review', 'Verify Identity', 'Identity Verification Confirmation Loop', '!!!Invalidevent###'})",
+            "target": "Retry of Archival Process After Review"
+        },
+        {
+            "source": "({'Synthetic Start'}, {'Retry of Archival Process After Review', 'Verify Identity', 'Identity Verification Confirmation Loop', '!!!Invalidevent###'})",
+            "target": "Verify Identity"
+        }
+    ],
+    "initial_marking": [
+        "start"
+    ],
+    "final_marking": [
+        "end"
+    ]
+}

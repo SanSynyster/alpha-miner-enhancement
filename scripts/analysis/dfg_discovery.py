@@ -12,10 +12,12 @@ from pm4py.algo.discovery.dfg import utils as dfg_utils
 from pm4py.objects.petri_net.obj import PetriNet, Marking
 
 if len(sys.argv) < 2:
-    print("Usage: python dfg_discovery.py path/to/log.xes")
+    print("Usage: python dfg_discovery.py path/to/log.xes [pnml_path] [png_path]")
     sys.exit(1)
 
 xes_path = sys.argv[1]
+if xes_path.endswith(".csv"):
+    xes_path = os.path.splitext(xes_path)[0] + ".xes"
 log = xes_importer.apply(xes_path)
 print(f"📊 Loaded log with {len(log)} traces")
 
@@ -39,13 +41,15 @@ petri_output_dir = "output/petrinets/dfg/pnml"
 visual_output_dir = "output/petrinets/dfg/png"
 os.makedirs(petri_output_dir, exist_ok=True)
 os.makedirs(visual_output_dir, exist_ok=True)
-pnml_path = os.path.join(petri_output_dir, f"{base_name}_dfg_petri.pnml")
+pnml_path = sys.argv[2] if len(sys.argv) > 2 else os.path.join(petri_output_dir, f"{base_name}_dfg_petri.pnml")
+os.makedirs(os.path.dirname(pnml_path) or ".", exist_ok=True)
 pnml_exporter.apply(net, im, pnml_path, final_marking=fm)
 
 print(f"✅ Petri Net saved to: {pnml_path}")
 
 # Optional visualization
 gviz = pn_visualizer.apply(net, im, fm)
-png_path = os.path.join(visual_output_dir, f"{base_name}_dfg_petri.png")
+png_path = sys.argv[3] if len(sys.argv) > 3 else os.path.join(visual_output_dir, f"{base_name}_dfg_petri.png")
+os.makedirs(os.path.dirname(png_path) or ".", exist_ok=True)
 pn_visualizer.save(gviz, png_path)
 print(f"🖼️ Petri Net visualization saved to: {png_path}")

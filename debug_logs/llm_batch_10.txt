@@ -1,0 +1,35 @@
+Batch content:
+[
+  "declaration rejected by director",
+  "({'end trip'}, {'permit rejected by missing', 'declaration approved by supervisor', 'permit rejected by budget owner'})",
+  "({'permit approved by budget owner'}, {'permit approved by supervisor', 'permit rejected by supervisor', 'permit final_approved by supervisor'})",
+  "declaration final_approved by supervisor",
+  "declaration rejected by pre_approver"
+]
+
+LLM Output:
+ Here is the JSON dictionary mapping non-standard or alternate forms to a standard form based on the provided examples:
+
+```json
+{
+  "declaration rejected by director": "declaration rejected",
+  "declaration approved by supervisor": "declaration approved",
+  "permit rejected by missing": "permit rejected",
+  "permit final_approved by supervisor": "permit final approved",
+  "permit approved by budget owner": "permit approved",
+  "declaration rejected by pre_approver": "declaration rejected"
+}
+```
+
+In cases where the event names are sets containing multiple options (e.g., end trip, permit rejected by missing, permit approved by supervisor), you can create separate dictionary entries for each alternative form and map them to a standard form:
+
+```json
+{
+  "end trip": "end journey",
+  "permit rejected by missing": "permit rejected",
+  "permit approved by supervisor": "permit approved",
+  "permit rejected by budget owner": "permit rejected",
+  // No standard form for 'permit final_approved by supervisor' since it is not a unique alternative form.
+}
+```
+

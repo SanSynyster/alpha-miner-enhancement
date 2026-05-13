@@ -1,0 +1,314 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<pnml>
+  <net id="alpha_classic_net_1745111882.944546" type="http://www.pnml.org/version-2009/grammar/pnmlcoremodel">
+    <name>
+      <text>alpha_classic_net_1745111882.944546</text>
+    </name>
+    <page id="n0">
+      <place id="({'Submit Payment Request', 'Request For Payment Rejected By Administration', 'Request For Payment Rejected By Supervisor'}, {'Synthetic End'})">
+        <name>
+          <text>({'Submit Payment Request', 'Request For Payment Rejected By Administration', 'Request For Payment Rejected By Supervisor'}, {'Synthetic End'})</text>
+        </name>
+      </place>
+      <place id="({'Submit Payment Request', 'Request For Payment Approve By Administration'}, {'Request for Payment Rejections'})">
+        <name>
+          <text>({'Submit Payment Request', 'Request For Payment Approve By Administration'}, {'Request for Payment Rejections'})</text>
+        </name>
+      </place>
+      <place id="({'Request For Payment Approve By Administration'}, {'Request for Payment', 'Request for Payment Rejections', 'Request For Payment Approve By Budget Owner'})">
+        <name>
+          <text>({'Request For Payment Approve By Administration'}, {'Request for Payment', 'Request for Payment Rejections', 'Request For Payment Approve By Budget Owner'})</text>
+        </name>
+      </place>
+      <place id="({'Request For Payment Approve By Budget Owner'}, {'Submit Payment Request', 'Request For Payment Rejected By Supervisor'})">
+        <name>
+          <text>({'Request For Payment Approve By Budget Owner'}, {'Submit Payment Request', 'Request For Payment Rejected By Supervisor'})</text>
+        </name>
+      </place>
+      <place id="({'Request For Payment Approve By Budget Owner'}, {'Payment Handled', 'Request For Payment Rejected By Supervisor'})">
+        <name>
+          <text>({'Request For Payment Approve By Budget Owner'}, {'Payment Handled', 'Request For Payment Rejected By Supervisor'})</text>
+        </name>
+      </place>
+      <place id="({'Request For Payment Rejected By Employee', 'Synthetic Start', 'Request For Payment Approve By Administration'}, {'Request for Payment'})">
+        <name>
+          <text>({'Request For Payment Rejected By Employee', 'Synthetic Start', 'Request For Payment Approve By Administration'}, {'Request for Payment'})</text>
+        </name>
+      </place>
+      <place id="({'Request For Payment Approve By Administration'}, {'Request for Payment', 'Request for Payment Rejections', 'Request For Payment Rejected By Supervisor'})">
+        <name>
+          <text>({'Request For Payment Approve By Administration'}, {'Request for Payment', 'Request for Payment Rejections', 'Request For Payment Rejected By Supervisor'})</text>
+        </name>
+      </place>
+      <place id="({'Request For Payment Submit By Employee'}, {'Request For Payment Approve By Supervisor'})">
+        <name>
+          <text>({'Request For Payment Submit By Employee'}, {'Request For Payment Approve By Supervisor'})</text>
+        </name>
+      </place>
+      <place id="({'Request For Payment Approve By Pre Approver', 'Request For Payment Approve By Budget Owner'}, {'Request For Payment Approve By Supervisor', 'Request For Payment Rejected By Supervisor'})">
+        <name>
+          <text>({'Request For Payment Approve By Pre Approver', 'Request For Payment Approve By Budget Owner'}, {'Request For Payment Approve By Supervisor', 'Request For Payment Rejected By Supervisor'})</text>
+        </name>
+      </place>
+      <place id="({'Request For Payment Rejected By Administration', 'Request for Payment Rejections', 'Request for Payment', 'Request For Payment Rejected By Supervisor'}, {'Synthetic End'})">
+        <name>
+          <text>({'Request For Payment Rejected By Administration', 'Request for Payment Rejections', 'Request for Payment', 'Request For Payment Rejected By Supervisor'}, {'Synthetic End'})</text>
+        </name>
+      </place>
+      <place id="({'Request For Payment Approve By Pre Approver', 'Request For Payment Approve By Administration'}, {'Request For Payment Approve By Supervisor', 'Request For Payment Rejected By Supervisor'})">
+        <name>
+          <text>({'Request For Payment Approve By Pre Approver', 'Request For Payment Approve By Administration'}, {'Request For Payment Approve By Supervisor', 'Request For Payment Rejected By Supervisor'})</text>
+        </name>
+      </place>
+      <place id="({'Synthetic Start', 'Request For Payment Approve By Budget Owner'}, {'Request For Payment Submit By Employee'})">
+        <name>
+          <text>({'Synthetic Start', 'Request For Payment Approve By Budget Owner'}, {'Request For Payment Submit By Employee'})</text>
+        </name>
+      </place>
+      <place id="({'Request For Payment Approve By Supervisor'}, {'Request for Payment', 'Request for Payment Rejections'})">
+        <name>
+          <text>({'Request For Payment Approve By Supervisor'}, {'Request for Payment', 'Request for Payment Rejections'})</text>
+        </name>
+      </place>
+      <place id="({'Request For Payment Approve By Supervisor'}, {'Payment Handled', 'Request for Payment Rejections'})">
+        <name>
+          <text>({'Request For Payment Approve By Supervisor'}, {'Payment Handled', 'Request for Payment Rejections'})</text>
+        </name>
+      </place>
+      <place id="({'Request For Payment Submit By Employee'}, {'Request For Payment Approve By Pre Approver', 'Request For Payment Approve By Administration'})">
+        <name>
+          <text>({'Request For Payment Submit By Employee'}, {'Request For Payment Approve By Pre Approver', 'Request For Payment Approve By Administration'})</text>
+        </name>
+      </place>
+      <place id="({'Payment Handled', 'Request For Payment Rejected By Employee'}, {'Synthetic End'})">
+        <name>
+          <text>({'Payment Handled', 'Request For Payment Rejected By Employee'}, {'Synthetic End'})</text>
+        </name>
+      </place>
+      <place id="({'Request For Payment Rejected By Administration', 'Request for Payment Rejections', 'Request For Payment Rejected By Supervisor'}, {'Request For Payment Rejected By Employee'})">
+        <name>
+          <text>({'Request For Payment Rejected By Administration', 'Request for Payment Rejections', 'Request For Payment Rejected By Supervisor'}, {'Request For Payment Rejected By Employee'})</text>
+        </name>
+      </place>
+      <place id="({'Request For Payment Approve By Budget Owner'}, {'Submit Payment Request', 'Request For Payment Submit By Employee'})">
+        <name>
+          <text>({'Request For Payment Approve By Budget Owner'}, {'Submit Payment Request', 'Request For Payment Submit By Employee'})</text>
+        </name>
+      </place>
+      <place id="({'Request for Payment', 'Request For Payment Approve By Budget Owner'}, {'Payment Handled'})">
+        <name>
+          <text>({'Request for Payment', 'Request For Payment Approve By Budget Owner'}, {'Payment Handled'})</text>
+        </name>
+      </place>
+      <place id="({'Request For Payment Approve By Budget Owner'}, {'Payment Handled', 'Request For Payment Submit By Employee'})">
+        <name>
+          <text>({'Request For Payment Approve By Budget Owner'}, {'Payment Handled', 'Request For Payment Submit By Employee'})</text>
+        </name>
+      </place>
+      <place id="({'Submit Payment Request', 'Request For Payment Rejected By Employee'}, {'Synthetic End'})">
+        <name>
+          <text>({'Submit Payment Request', 'Request For Payment Rejected By Employee'}, {'Synthetic End'})</text>
+        </name>
+      </place>
+      <place id="start">
+        <name>
+          <text>start</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+      </place>
+      <place id="end">
+        <name>
+          <text>end</text>
+        </name>
+      </place>
+      <place id="({'Request For Payment Approve By Supervisor', 'Request For Payment Rejected By Employee'}, {'Synthetic End'})">
+        <name>
+          <text>({'Request For Payment Approve By Supervisor', 'Request For Payment Rejected By Employee'}, {'Synthetic End'})</text>
+        </name>
+      </place>
+      <place id="({'Request For Payment Approve By Supervisor', 'Request For Payment Rejected By Employee', 'Synthetic Start'}, {'Request for Payment'})">
+        <name>
+          <text>({'Request For Payment Approve By Supervisor', 'Request For Payment Rejected By Employee', 'Synthetic Start'}, {'Request for Payment'})</text>
+        </name>
+      </place>
+      <place id="({'Payment Handled', 'Request For Payment Rejected By Administration', 'Request for Payment Rejections', 'Request For Payment Rejected By Supervisor'}, {'Synthetic End'})">
+        <name>
+          <text>({'Payment Handled', 'Request For Payment Rejected By Administration', 'Request for Payment Rejections', 'Request For Payment Rejected By Supervisor'}, {'Synthetic End'})</text>
+        </name>
+      </place>
+      <place id="({'Request For Payment Approve By Supervisor', 'Request For Payment Rejected By Administration', 'Request For Payment Rejected By Supervisor'}, {'Synthetic End'})">
+        <name>
+          <text>({'Request For Payment Approve By Supervisor', 'Request For Payment Rejected By Administration', 'Request For Payment Rejected By Supervisor'}, {'Synthetic End'})</text>
+        </name>
+      </place>
+      <transition id="Synthetic End">
+        <name>
+          <text>Synthetic End</text>
+        </name>
+      </transition>
+      <transition id="Request For Payment Submit By Employee">
+        <name>
+          <text>Request For Payment Submit By Employee</text>
+        </name>
+      </transition>
+      <transition id="Request For Payment Rejected By Employee">
+        <name>
+          <text>Request For Payment Rejected By Employee</text>
+        </name>
+      </transition>
+      <transition id="Request For Payment Rejected By Administration">
+        <name>
+          <text>Request For Payment Rejected By Administration</text>
+        </name>
+      </transition>
+      <transition id="Request for Payment Rejections">
+        <name>
+          <text>Request for Payment Rejections</text>
+        </name>
+      </transition>
+      <transition id="Request For Payment Approve By Budget Owner">
+        <name>
+          <text>Request For Payment Approve By Budget Owner</text>
+        </name>
+      </transition>
+      <transition id="Submit Payment Request">
+        <name>
+          <text>Submit Payment Request</text>
+        </name>
+      </transition>
+      <transition id="Synthetic Start">
+        <name>
+          <text>Synthetic Start</text>
+        </name>
+      </transition>
+      <transition id="Request For Payment Rejected By Supervisor">
+        <name>
+          <text>Request For Payment Rejected By Supervisor</text>
+        </name>
+      </transition>
+      <transition id="Request For Payment Approve By Supervisor">
+        <name>
+          <text>Request For Payment Approve By Supervisor</text>
+        </name>
+      </transition>
+      <transition id="Request for Payment">
+        <name>
+          <text>Request for Payment</text>
+        </name>
+      </transition>
+      <transition id="Request For Payment Approve By Pre Approver">
+        <name>
+          <text>Request For Payment Approve By Pre Approver</text>
+        </name>
+      </transition>
+      <transition id="Request For Payment Approve By Administration">
+        <name>
+          <text>Request For Payment Approve By Administration</text>
+        </name>
+      </transition>
+      <transition id="Payment Handled">
+        <name>
+          <text>Payment Handled</text>
+        </name>
+      </transition>
+      <arc id="6081410576" source="Synthetic Start" target="({'Request For Payment Approve By Supervisor', 'Request For Payment Rejected By Employee', 'Synthetic Start'}, {'Request for Payment'})"/>
+      <arc id="6081426960" source="Request for Payment Rejections" target="({'Payment Handled', 'Request For Payment Rejected By Administration', 'Request for Payment Rejections', 'Request For Payment Rejected By Supervisor'}, {'Synthetic End'})"/>
+      <arc id="6078535184" source="start" target="Synthetic Start"/>
+      <arc id="6078536720" source="({'Request For Payment Approve By Supervisor'}, {'Payment Handled', 'Request for Payment Rejections'})" target="Payment Handled"/>
+      <arc id="6081428496" source="({'Request For Payment Approve By Budget Owner'}, {'Submit Payment Request', 'Request For Payment Submit By Employee'})" target="Submit Payment Request"/>
+      <arc id="6081426480" source="Request For Payment Approve By Administration" target="({'Request For Payment Rejected By Employee', 'Synthetic Start', 'Request For Payment Approve By Administration'}, {'Request for Payment'})"/>
+      <arc id="6078536240" source="Request For Payment Approve By Supervisor" target="({'Request For Payment Approve By Supervisor'}, {'Request for Payment', 'Request for Payment Rejections'})"/>
+      <arc id="6081410096" source="Request For Payment Rejected By Employee" target="({'Submit Payment Request', 'Request For Payment Rejected By Employee'}, {'Synthetic End'})"/>
+      <arc id="6081411632" source="({'Request For Payment Approve By Pre Approver', 'Request For Payment Approve By Budget Owner'}, {'Request For Payment Approve By Supervisor', 'Request For Payment Rejected By Supervisor'})" target="Request For Payment Rejected By Supervisor"/>
+      <arc id="6081428016" source="Request For Payment Rejected By Administration" target="({'Request For Payment Approve By Supervisor', 'Request For Payment Rejected By Administration', 'Request For Payment Rejected By Supervisor'}, {'Synthetic End'})"/>
+      <arc id="6081426000" source="({'Request For Payment Approve By Administration'}, {'Request for Payment', 'Request for Payment Rejections', 'Request For Payment Rejected By Supervisor'})" target="Request for Payment Rejections"/>
+      <arc id="6081409616" source="Request For Payment Approve By Supervisor" target="({'Request For Payment Approve By Supervisor', 'Request For Payment Rejected By Employee'}, {'Synthetic End'})"/>
+      <arc id="6081411152" source="({'Request For Payment Approve By Pre Approver', 'Request For Payment Approve By Administration'}, {'Request For Payment Approve By Supervisor', 'Request For Payment Rejected By Supervisor'})" target="Request For Payment Rejected By Supervisor"/>
+      <arc id="6081412688" source="({'Request For Payment Approve By Budget Owner'}, {'Payment Handled', 'Request For Payment Rejected By Supervisor'})" target="Payment Handled"/>
+      <arc id="6081427536" source="Request for Payment" target="({'Request For Payment Rejected By Administration', 'Request for Payment Rejections', 'Request for Payment', 'Request For Payment Rejected By Supervisor'}, {'Synthetic End'})"/>
+      <arc id="6081412208" source="Request For Payment Approve By Budget Owner" target="({'Request For Payment Approve By Budget Owner'}, {'Submit Payment Request', 'Request For Payment Rejected By Supervisor'})"/>
+      <arc id="6081425520" source="({'Request For Payment Approve By Administration'}, {'Request for Payment', 'Request for Payment Rejections', 'Request For Payment Approve By Budget Owner'})" target="Request for Payment Rejections"/>
+      <arc id="6081427056" source="Request For Payment Rejected By Supervisor" target="({'Payment Handled', 'Request For Payment Rejected By Administration', 'Request for Payment Rejections', 'Request For Payment Rejected By Supervisor'}, {'Synthetic End'})"/>
+      <arc id="6078536816" source="({'Request For Payment Approve By Supervisor'}, {'Payment Handled', 'Request for Payment Rejections'})" target="Request for Payment Rejections"/>
+      <arc id="6081409136" source="Request For Payment Rejected By Administration" target="({'Request For Payment Rejected By Administration', 'Request for Payment Rejections', 'Request For Payment Rejected By Supervisor'}, {'Request For Payment Rejected By Employee'})"/>
+      <arc id="6081410672" source="({'Request For Payment Approve By Supervisor', 'Request For Payment Rejected By Employee', 'Synthetic Start'}, {'Request for Payment'})" target="Request for Payment"/>
+      <arc id="6081428592" source="({'Request For Payment Approve By Budget Owner'}, {'Submit Payment Request', 'Request For Payment Submit By Employee'})" target="Request For Payment Submit By Employee"/>
+      <arc id="6081441904" source="Submit Payment Request" target="({'Submit Payment Request', 'Request For Payment Rejected By Administration', 'Request For Payment Rejected By Supervisor'}, {'Synthetic End'})"/>
+      <arc id="6078536336" source="({'Request For Payment Approve By Supervisor'}, {'Request for Payment', 'Request for Payment Rejections'})" target="Request for Payment"/>
+      <arc id="6081410192" source="({'Submit Payment Request', 'Request For Payment Rejected By Employee'}, {'Synthetic End'})" target="Synthetic End"/>
+      <arc id="6081428112" source="Request For Payment Rejected By Supervisor" target="({'Request For Payment Approve By Supervisor', 'Request For Payment Rejected By Administration', 'Request For Payment Rejected By Supervisor'}, {'Synthetic End'})"/>
+      <arc id="6081426576" source="({'Request For Payment Rejected By Employee', 'Synthetic Start', 'Request For Payment Approve By Administration'}, {'Request for Payment'})" target="Request for Payment"/>
+      <arc id="6081426096" source="({'Request For Payment Approve By Administration'}, {'Request for Payment', 'Request for Payment Rejections', 'Request For Payment Rejected By Supervisor'})" target="Request For Payment Rejected By Supervisor"/>
+      <arc id="6078537392" source="Payment Handled" target="({'Payment Handled', 'Request For Payment Rejected By Employee'}, {'Synthetic End'})"/>
+      <arc id="6078535856" source="Synthetic Start" target="({'Synthetic Start', 'Request For Payment Approve By Budget Owner'}, {'Request For Payment Submit By Employee'})"/>
+      <arc id="6081409712" source="Request For Payment Rejected By Employee" target="({'Request For Payment Approve By Supervisor', 'Request For Payment Rejected By Employee'}, {'Synthetic End'})"/>
+      <arc id="6081427632" source="Request For Payment Rejected By Supervisor" target="({'Request For Payment Rejected By Administration', 'Request for Payment Rejections', 'Request for Payment', 'Request For Payment Rejected By Supervisor'}, {'Synthetic End'})"/>
+      <arc id="6081412784" source="({'Request For Payment Approve By Budget Owner'}, {'Payment Handled', 'Request For Payment Rejected By Supervisor'})" target="Request For Payment Rejected By Supervisor"/>
+      <arc id="6081429168" source="Request For Payment Approve By Budget Owner" target="({'Request For Payment Approve By Budget Owner'}, {'Payment Handled', 'Request For Payment Submit By Employee'})"/>
+      <arc id="6081425616" source="({'Request For Payment Approve By Administration'}, {'Request for Payment', 'Request for Payment Rejections', 'Request For Payment Approve By Budget Owner'})" target="Request For Payment Approve By Budget Owner"/>
+      <arc id="6081427152" source="({'Payment Handled', 'Request For Payment Rejected By Administration', 'Request for Payment Rejections', 'Request For Payment Rejected By Supervisor'}, {'Synthetic End'})" target="Synthetic End"/>
+      <arc id="6078535376" source="Synthetic End" target="end"/>
+      <arc id="6081409232" source="Request for Payment Rejections" target="({'Request For Payment Rejected By Administration', 'Request for Payment Rejections', 'Request For Payment Rejected By Supervisor'}, {'Request For Payment Rejected By Employee'})"/>
+      <arc id="6081412304" source="({'Request For Payment Approve By Budget Owner'}, {'Submit Payment Request', 'Request For Payment Rejected By Supervisor'})" target="Submit Payment Request"/>
+      <arc id="6081442000" source="Request For Payment Rejected By Administration" target="({'Submit Payment Request', 'Request For Payment Rejected By Administration', 'Request For Payment Rejected By Supervisor'}, {'Synthetic End'})"/>
+      <arc id="6081411824" source="Submit Payment Request" target="({'Submit Payment Request', 'Request For Payment Approve By Administration'}, {'Request for Payment Rejections'})"/>
+      <arc id="6081428208" source="({'Request For Payment Approve By Supervisor', 'Request For Payment Rejected By Administration', 'Request For Payment Rejected By Supervisor'}, {'Synthetic End'})" target="Synthetic End"/>
+      <arc id="6078536432" source="({'Request For Payment Approve By Supervisor'}, {'Request for Payment', 'Request for Payment Rejections'})" target="Request for Payment Rejections"/>
+      <arc id="6078537488" source="Request For Payment Rejected By Employee" target="({'Payment Handled', 'Request For Payment Rejected By Employee'}, {'Synthetic End'})"/>
+      <arc id="6078535952" source="Request For Payment Approve By Budget Owner" target="({'Synthetic Start', 'Request For Payment Approve By Budget Owner'}, {'Request For Payment Submit By Employee'})"/>
+      <arc id="6081409808" source="({'Request For Payment Approve By Supervisor', 'Request For Payment Rejected By Employee'}, {'Synthetic End'})" target="Synthetic End"/>
+      <arc id="6081411344" source="Request For Payment Approve By Pre Approver" target="({'Request For Payment Approve By Pre Approver', 'Request For Payment Approve By Budget Owner'}, {'Request For Payment Approve By Supervisor', 'Request For Payment Rejected By Supervisor'})"/>
+      <arc id="6081427728" source="({'Request For Payment Rejected By Administration', 'Request for Payment Rejections', 'Request for Payment', 'Request For Payment Rejected By Supervisor'}, {'Synthetic End'})" target="Synthetic End"/>
+      <arc id="6081429264" source="({'Request For Payment Approve By Budget Owner'}, {'Payment Handled', 'Request For Payment Submit By Employee'})" target="Payment Handled"/>
+      <arc id="6078537008" source="Request For Payment Submit By Employee" target="({'Request For Payment Submit By Employee'}, {'Request For Payment Approve By Pre Approver', 'Request For Payment Approve By Administration'})"/>
+      <arc id="6081409328" source="Request For Payment Rejected By Supervisor" target="({'Request For Payment Rejected By Administration', 'Request for Payment Rejections', 'Request For Payment Rejected By Supervisor'}, {'Request For Payment Rejected By Employee'})"/>
+      <arc id="6081410864" source="Request For Payment Approve By Pre Approver" target="({'Request For Payment Approve By Pre Approver', 'Request For Payment Approve By Administration'}, {'Request For Payment Approve By Supervisor', 'Request For Payment Rejected By Supervisor'})"/>
+      <arc id="6081412400" source="({'Request For Payment Approve By Budget Owner'}, {'Submit Payment Request', 'Request For Payment Rejected By Supervisor'})" target="Request For Payment Rejected By Supervisor"/>
+      <arc id="6081428784" source="Request for Payment" target="({'Request for Payment', 'Request For Payment Approve By Budget Owner'}, {'Payment Handled'})"/>
+      <arc id="6081442096" source="Request For Payment Rejected By Supervisor" target="({'Submit Payment Request', 'Request For Payment Rejected By Administration', 'Request For Payment Rejected By Supervisor'}, {'Synthetic End'})"/>
+      <arc id="6081426768" source="Payment Handled" target="({'Payment Handled', 'Request For Payment Rejected By Administration', 'Request for Payment Rejections', 'Request For Payment Rejected By Supervisor'}, {'Synthetic End'})"/>
+      <arc id="6081410384" source="Request For Payment Approve By Supervisor" target="({'Request For Payment Approve By Supervisor', 'Request For Payment Rejected By Employee', 'Synthetic Start'}, {'Request for Payment'})"/>
+      <arc id="6081411920" source="Request For Payment Approve By Administration" target="({'Submit Payment Request', 'Request For Payment Approve By Administration'}, {'Request for Payment Rejections'})"/>
+      <arc id="6081412976" source="Request For Payment Approve By Administration" target="({'Request For Payment Approve By Administration'}, {'Request for Payment', 'Request for Payment Rejections', 'Request For Payment Approve By Budget Owner'})"/>
+      <arc id="6081426288" source="Request For Payment Rejected By Employee" target="({'Request For Payment Rejected By Employee', 'Synthetic Start', 'Request For Payment Approve By Administration'}, {'Request for Payment'})"/>
+      <arc id="6078537584" source="({'Payment Handled', 'Request For Payment Rejected By Employee'}, {'Synthetic End'})" target="Synthetic End"/>
+      <arc id="6078536048" source="({'Synthetic Start', 'Request For Payment Approve By Budget Owner'}, {'Request For Payment Submit By Employee'})" target="Request For Payment Submit By Employee"/>
+      <arc id="6081411440" source="Request For Payment Approve By Budget Owner" target="({'Request For Payment Approve By Pre Approver', 'Request For Payment Approve By Budget Owner'}, {'Request For Payment Approve By Supervisor', 'Request For Payment Rejected By Supervisor'})"/>
+      <arc id="6081429360" source="({'Request For Payment Approve By Budget Owner'}, {'Payment Handled', 'Request For Payment Submit By Employee'})" target="Request For Payment Submit By Employee"/>
+      <arc id="6081410960" source="Request For Payment Approve By Administration" target="({'Request For Payment Approve By Pre Approver', 'Request For Payment Approve By Administration'}, {'Request For Payment Approve By Supervisor', 'Request For Payment Rejected By Supervisor'})"/>
+      <arc id="6081427344" source="Request For Payment Rejected By Administration" target="({'Request For Payment Rejected By Administration', 'Request for Payment Rejections', 'Request for Payment', 'Request For Payment Rejected By Supervisor'}, {'Synthetic End'})"/>
+      <arc id="6078535568" source="Request For Payment Submit By Employee" target="({'Request For Payment Submit By Employee'}, {'Request For Payment Approve By Supervisor'})"/>
+      <arc id="6078537104" source="({'Request For Payment Submit By Employee'}, {'Request For Payment Approve By Pre Approver', 'Request For Payment Approve By Administration'})" target="Request For Payment Approve By Pre Approver"/>
+      <arc id="6081409424" source="({'Request For Payment Rejected By Administration', 'Request for Payment Rejections', 'Request For Payment Rejected By Supervisor'}, {'Request For Payment Rejected By Employee'})" target="Request For Payment Rejected By Employee"/>
+      <arc id="6081425808" source="Request For Payment Approve By Administration" target="({'Request For Payment Approve By Administration'}, {'Request for Payment', 'Request for Payment Rejections', 'Request For Payment Rejected By Supervisor'})"/>
+      <arc id="6081428880" source="Request For Payment Approve By Budget Owner" target="({'Request for Payment', 'Request For Payment Approve By Budget Owner'}, {'Payment Handled'})"/>
+      <arc id="6081442192" source="({'Submit Payment Request', 'Request For Payment Rejected By Administration', 'Request For Payment Rejected By Supervisor'}, {'Synthetic End'})" target="Synthetic End"/>
+      <arc id="6081426864" source="Request For Payment Rejected By Administration" target="({'Payment Handled', 'Request For Payment Rejected By Administration', 'Request for Payment Rejections', 'Request For Payment Rejected By Supervisor'}, {'Synthetic End'})"/>
+      <arc id="6078536624" source="Request For Payment Approve By Supervisor" target="({'Request For Payment Approve By Supervisor'}, {'Payment Handled', 'Request for Payment Rejections'})"/>
+      <arc id="6081410480" source="Request For Payment Rejected By Employee" target="({'Request For Payment Approve By Supervisor', 'Request For Payment Rejected By Employee', 'Synthetic Start'}, {'Request for Payment'})"/>
+      <arc id="6081412016" source="({'Submit Payment Request', 'Request For Payment Approve By Administration'}, {'Request for Payment Rejections'})" target="Request for Payment Rejections"/>
+      <arc id="6081428400" source="Request For Payment Approve By Budget Owner" target="({'Request For Payment Approve By Budget Owner'}, {'Submit Payment Request', 'Request For Payment Submit By Employee'})"/>
+      <arc id="6081413072" source="({'Request For Payment Approve By Administration'}, {'Request for Payment', 'Request for Payment Rejections', 'Request For Payment Approve By Budget Owner'})" target="Request for Payment"/>
+      <arc id="6081426384" source="Synthetic Start" target="({'Request For Payment Rejected By Employee', 'Synthetic Start', 'Request For Payment Approve By Administration'}, {'Request for Payment'})"/>
+      <arc id="6081410000" source="Submit Payment Request" target="({'Submit Payment Request', 'Request For Payment Rejected By Employee'}, {'Synthetic End'})"/>
+      <arc id="6081411536" source="({'Request For Payment Approve By Pre Approver', 'Request For Payment Approve By Budget Owner'}, {'Request For Payment Approve By Supervisor', 'Request For Payment Rejected By Supervisor'})" target="Request For Payment Approve By Supervisor"/>
+      <arc id="6081427920" source="Request For Payment Approve By Supervisor" target="({'Request For Payment Approve By Supervisor', 'Request For Payment Rejected By Administration', 'Request For Payment Rejected By Supervisor'}, {'Synthetic End'})"/>
+      <arc id="6081412592" source="Request For Payment Approve By Budget Owner" target="({'Request For Payment Approve By Budget Owner'}, {'Payment Handled', 'Request For Payment Rejected By Supervisor'})"/>
+      <arc id="6081425904" source="({'Request For Payment Approve By Administration'}, {'Request for Payment', 'Request for Payment Rejections', 'Request For Payment Rejected By Supervisor'})" target="Request for Payment"/>
+      <arc id="6078537200" source="({'Request For Payment Submit By Employee'}, {'Request For Payment Approve By Pre Approver', 'Request For Payment Approve By Administration'})" target="Request For Payment Approve By Administration"/>
+      <arc id="6078535664" source="({'Request For Payment Submit By Employee'}, {'Request For Payment Approve By Supervisor'})" target="Request For Payment Approve By Supervisor"/>
+      <arc id="6081411056" source="({'Request For Payment Approve By Pre Approver', 'Request For Payment Approve By Administration'}, {'Request For Payment Approve By Supervisor', 'Request For Payment Rejected By Supervisor'})" target="Request For Payment Approve By Supervisor"/>
+      <arc id="6081427440" source="Request for Payment Rejections" target="({'Request For Payment Rejected By Administration', 'Request for Payment Rejections', 'Request for Payment', 'Request For Payment Rejected By Supervisor'}, {'Synthetic End'})"/>
+      <arc id="6081428976" source="({'Request for Payment', 'Request For Payment Approve By Budget Owner'}, {'Payment Handled'})" target="Payment Handled"/>
+    </page>
+    <finalmarkings>
+      <marking>
+        <place idref="end">
+          <text>1</text>
+        </place>
+      </marking>
+    </finalmarkings>
+  </net>
+</pnml>

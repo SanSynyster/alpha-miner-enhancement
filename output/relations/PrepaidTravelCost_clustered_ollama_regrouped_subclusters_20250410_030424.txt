@@ -1,0 +1,43 @@
+
+[Cluster: Submission → regrouped into subclusters:]
+
+  - permit submitted by employee => Employee Submissions
+  - request for payment submitted by employee => Payment Requests from Employees
+
+[Cluster: Handling → regrouped into subclusters:]
+
+  - permit final_approved by supervisor => Overall Approval Progression
+  - request for payment final_approved by supervisor => Overall Approval Progression
+  - request for payment approved by pre_approver => Pre-Approvers Approvals
+  - permit final_approved by director => Overall Approval Progression
+  - payment handled => Payment Handling
+
+[Cluster: Rejection → regrouped into subclusters:]
+
+  - request for payment rejected by missing => Rejections Due to Missing Information
+  - permit rejected by missing => Rejections Due to Missing Information
+  - request for payment rejected by pre_approver => Preliminary Rejections (Pre-Approver)
+  - permit rejected by pre_approver => Preliminary Rejections (Pre-Approver)
+  - request for payment rejected by employee => Employee Rejections
+  - permit rejected by employee => Employee Rejections
+  - request for payment rejected by supervisor => Supervisor and Above Rejections
+  - permit rejected by supervisor => Supervisor and Above Rejections
+  - request for payment rejected by administration => Supervisor and Above Rejections
+  - permit rejected by administration => Supervisor and Above Rejections
+  - request for payment rejected by budget owner => Supervisor and Above Rejections
+  - permit rejected by budget owner => Supervisor and Above Rejections
+
+[Cluster: Approval → regrouped into subclusters:]
+
+  - permit approved by supervisor => Supervisor Approvals
+  - request for payment approved by supervisor => Supervisor Approvals
+  - permit approved by pre_approver => Pre-Approver Approvals
+  - permit approved by administration => Other Approval Types
+  - request for payment approved by administration => Administration Approvals
+  - permit approved by budget owner => Other Approval Types
+  - request for payment approved by budget owner => Budget Owner Approvals
+
+[Cluster: Request → regrouped into subclusters:]
+
+  - request payment => Payment Requests Initiated
+  - request for payment saved by employee => Saved Payment Requests

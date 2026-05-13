@@ -1,0 +1,31 @@
+
+[Cluster: Submission → direct mapping to subclusters:]
+
+  - permit submit by employee => Submission - permit submit by employee
+  - submit payment request => Submission - submit payment request
+
+[Cluster: Approval → regrouped into subclusters:]
+
+  - permit approve by supervisor => Initial Approval Stage
+  - permit approve by budget owner => Budget Review Stage
+  - permit approve by pre approver => Pre-approval Stage
+  - permit approve by administration => Final Approval Stage
+  - permit approve by director => Final Approval Stage
+
+[Cluster: Handling → direct mapping to subclusters:]
+
+  - payment handled => Handling - payment handled
+  - declaration saved by employee => Handling - declaration saved by employee
+
+[Cluster: Rejection → regrouped into subclusters:]
+
+  - declaration rejected by employee => User Rejection
+  - permit rejected by employee => User Rejection
+  - declaration rejected by administration => Administration Rejection
+  - permit rejected by administration => Administration Rejection
+  - declaration rejected by supervisor => Supervisor Rejection
+  - permit rejected by supervisor => Supervisor Rejection
+  - declaration rejected by budget owner => Budget Owner Rejection
+  - permit rejected by budget owner => Budget Owner Rejection
+  - declaration rejected by director => Director Rejection
+  - permit rejected by director => Director Rejection

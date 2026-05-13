@@ -1,0 +1,411 @@
+{
+    "places": [
+        "({'Submit Payment Request', 'Request For Payment Rejected By Administration', 'Request For Payment Rejected By Supervisor'}, {'Synthetic End'})",
+        "({'Submit Payment Request', 'Request For Payment Approve By Administration'}, {'Request for Payment Rejections'})",
+        "({'Request For Payment Approve By Administration'}, {'Request for Payment', 'Request for Payment Rejections', 'Request For Payment Approve By Budget Owner'})",
+        "({'Request For Payment Approve By Budget Owner'}, {'Submit Payment Request', 'Request For Payment Rejected By Supervisor'})",
+        "({'Request For Payment Approve By Budget Owner'}, {'Payment Handled', 'Request For Payment Rejected By Supervisor'})",
+        "({'Request For Payment Rejected By Employee', 'Synthetic Start', 'Request For Payment Approve By Administration'}, {'Request for Payment'})",
+        "({'Request For Payment Approve By Administration'}, {'Request for Payment', 'Request for Payment Rejections', 'Request For Payment Rejected By Supervisor'})",
+        "({'Request For Payment Submit By Employee'}, {'Request For Payment Approve By Supervisor'})",
+        "({'Request For Payment Approve By Pre Approver', 'Request For Payment Approve By Budget Owner'}, {'Request For Payment Approve By Supervisor', 'Request For Payment Rejected By Supervisor'})",
+        "({'Request For Payment Rejected By Administration', 'Request for Payment Rejections', 'Request for Payment', 'Request For Payment Rejected By Supervisor'}, {'Synthetic End'})",
+        "({'Request For Payment Approve By Pre Approver', 'Request For Payment Approve By Administration'}, {'Request For Payment Approve By Supervisor', 'Request For Payment Rejected By Supervisor'})",
+        "({'Synthetic Start', 'Request For Payment Approve By Budget Owner'}, {'Request For Payment Submit By Employee'})",
+        "({'Request For Payment Approve By Supervisor'}, {'Request for Payment', 'Request for Payment Rejections'})",
+        "({'Request For Payment Approve By Supervisor'}, {'Payment Handled', 'Request for Payment Rejections'})",
+        "({'Request For Payment Submit By Employee'}, {'Request For Payment Approve By Pre Approver', 'Request For Payment Approve By Administration'})",
+        "({'Payment Handled', 'Request For Payment Rejected By Employee'}, {'Synthetic End'})",
+        "({'Request For Payment Rejected By Administration', 'Request for Payment Rejections', 'Request For Payment Rejected By Supervisor'}, {'Request For Payment Rejected By Employee'})",
+        "({'Request For Payment Approve By Budget Owner'}, {'Submit Payment Request', 'Request For Payment Submit By Employee'})",
+        "({'Request for Payment', 'Request For Payment Approve By Budget Owner'}, {'Payment Handled'})",
+        "({'Request For Payment Approve By Budget Owner'}, {'Payment Handled', 'Request For Payment Submit By Employee'})",
+        "({'Submit Payment Request', 'Request For Payment Rejected By Employee'}, {'Synthetic End'})",
+        "start",
+        "end",
+        "({'Request For Payment Approve By Supervisor', 'Request For Payment Rejected By Employee'}, {'Synthetic End'})",
+        "({'Request For Payment Approve By Supervisor', 'Request For Payment Rejected By Employee', 'Synthetic Start'}, {'Request for Payment'})",
+        "({'Payment Handled', 'Request For Payment Rejected By Administration', 'Request for Payment Rejections', 'Request For Payment Rejected By Supervisor'}, {'Synthetic End'})",
+        "({'Request For Payment Approve By Supervisor', 'Request For Payment Rejected By Administration', 'Request For Payment Rejected By Supervisor'}, {'Synthetic End'})"
+    ],
+    "transitions": [
+        "Synthetic End",
+        "Request For Payment Submit By Employee",
+        "Request For Payment Rejected By Employee",
+        "Request For Payment Rejected By Administration",
+        "Request for Payment Rejections",
+        "Request For Payment Approve By Budget Owner",
+        "Submit Payment Request",
+        "Synthetic Start",
+        "Request For Payment Rejected By Supervisor",
+        "Request For Payment Approve By Supervisor",
+        "Request for Payment",
+        "Request For Payment Approve By Pre Approver",
+        "Request For Payment Approve By Administration",
+        "Payment Handled"
+    ],
+    "arcs": [
+        {
+            "source": "Synthetic Start",
+            "target": "({'Request For Payment Approve By Supervisor', 'Request For Payment Rejected By Employee', 'Synthetic Start'}, {'Request for Payment'})"
+        },
+        {
+            "source": "Request for Payment Rejections",
+            "target": "({'Payment Handled', 'Request For Payment Rejected By Administration', 'Request for Payment Rejections', 'Request For Payment Rejected By Supervisor'}, {'Synthetic End'})"
+        },
+        {
+            "source": "start",
+            "target": "Synthetic Start"
+        },
+        {
+            "source": "({'Request For Payment Approve By Supervisor'}, {'Payment Handled', 'Request for Payment Rejections'})",
+            "target": "Payment Handled"
+        },
+        {
+            "source": "({'Request For Payment Approve By Budget Owner'}, {'Submit Payment Request', 'Request For Payment Submit By Employee'})",
+            "target": "Submit Payment Request"
+        },
+        {
+            "source": "Request For Payment Approve By Administration",
+            "target": "({'Request For Payment Rejected By Employee', 'Synthetic Start', 'Request For Payment Approve By Administration'}, {'Request for Payment'})"
+        },
+        {
+            "source": "Request For Payment Approve By Supervisor",
+            "target": "({'Request For Payment Approve By Supervisor'}, {'Request for Payment', 'Request for Payment Rejections'})"
+        },
+        {
+            "source": "Request For Payment Rejected By Employee",
+            "target": "({'Submit Payment Request', 'Request For Payment Rejected By Employee'}, {'Synthetic End'})"
+        },
+        {
+            "source": "({'Request For Payment Approve By Pre Approver', 'Request For Payment Approve By Budget Owner'}, {'Request For Payment Approve By Supervisor', 'Request For Payment Rejected By Supervisor'})",
+            "target": "Request For Payment Rejected By Supervisor"
+        },
+        {
+            "source": "Request For Payment Rejected By Administration",
+            "target": "({'Request For Payment Approve By Supervisor', 'Request For Payment Rejected By Administration', 'Request For Payment Rejected By Supervisor'}, {'Synthetic End'})"
+        },
+        {
+            "source": "({'Request For Payment Approve By Administration'}, {'Request for Payment', 'Request for Payment Rejections', 'Request For Payment Rejected By Supervisor'})",
+            "target": "Request for Payment Rejections"
+        },
+        {
+            "source": "Request For Payment Approve By Supervisor",
+            "target": "({'Request For Payment Approve By Supervisor', 'Request For Payment Rejected By Employee'}, {'Synthetic End'})"
+        },
+        {
+            "source": "({'Request For Payment Approve By Pre Approver', 'Request For Payment Approve By Administration'}, {'Request For Payment Approve By Supervisor', 'Request For Payment Rejected By Supervisor'})",
+            "target": "Request For Payment Rejected By Supervisor"
+        },
+        {
+            "source": "({'Request For Payment Approve By Budget Owner'}, {'Payment Handled', 'Request For Payment Rejected By Supervisor'})",
+            "target": "Payment Handled"
+        },
+        {
+            "source": "Request for Payment",
+            "target": "({'Request For Payment Rejected By Administration', 'Request for Payment Rejections', 'Request for Payment', 'Request For Payment Rejected By Supervisor'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Request For Payment Approve By Budget Owner",
+            "target": "({'Request For Payment Approve By Budget Owner'}, {'Submit Payment Request', 'Request For Payment Rejected By Supervisor'})"
+        },
+        {
+            "source": "({'Request For Payment Approve By Administration'}, {'Request for Payment', 'Request for Payment Rejections', 'Request For Payment Approve By Budget Owner'})",
+            "target": "Request for Payment Rejections"
+        },
+        {
+            "source": "Request For Payment Rejected By Supervisor",
+            "target": "({'Payment Handled', 'Request For Payment Rejected By Administration', 'Request for Payment Rejections', 'Request For Payment Rejected By Supervisor'}, {'Synthetic End'})"
+        },
+        {
+            "source": "({'Request For Payment Approve By Supervisor'}, {'Payment Handled', 'Request for Payment Rejections'})",
+            "target": "Request for Payment Rejections"
+        },
+        {
+            "source": "Request For Payment Rejected By Administration",
+            "target": "({'Request For Payment Rejected By Administration', 'Request for Payment Rejections', 'Request For Payment Rejected By Supervisor'}, {'Request For Payment Rejected By Employee'})"
+        },
+        {
+            "source": "({'Request For Payment Approve By Supervisor', 'Request For Payment Rejected By Employee', 'Synthetic Start'}, {'Request for Payment'})",
+            "target": "Request for Payment"
+        },
+        {
+            "source": "({'Request For Payment Approve By Budget Owner'}, {'Submit Payment Request', 'Request For Payment Submit By Employee'})",
+            "target": "Request For Payment Submit By Employee"
+        },
+        {
+            "source": "Submit Payment Request",
+            "target": "({'Submit Payment Request', 'Request For Payment Rejected By Administration', 'Request For Payment Rejected By Supervisor'}, {'Synthetic End'})"
+        },
+        {
+            "source": "({'Request For Payment Approve By Supervisor'}, {'Request for Payment', 'Request for Payment Rejections'})",
+            "target": "Request for Payment"
+        },
+        {
+            "source": "({'Submit Payment Request', 'Request For Payment Rejected By Employee'}, {'Synthetic End'})",
+            "target": "Synthetic End"
+        },
+        {
+            "source": "Request For Payment Rejected By Supervisor",
+            "target": "({'Request For Payment Approve By Supervisor', 'Request For Payment Rejected By Administration', 'Request For Payment Rejected By Supervisor'}, {'Synthetic End'})"
+        },
+        {
+            "source": "({'Request For Payment Rejected By Employee', 'Synthetic Start', 'Request For Payment Approve By Administration'}, {'Request for Payment'})",
+            "target": "Request for Payment"
+        },
+        {
+            "source": "({'Request For Payment Approve By Administration'}, {'Request for Payment', 'Request for Payment Rejections', 'Request For Payment Rejected By Supervisor'})",
+            "target": "Request For Payment Rejected By Supervisor"
+        },
+        {
+            "source": "Payment Handled",
+            "target": "({'Payment Handled', 'Request For Payment Rejected By Employee'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Synthetic Start",
+            "target": "({'Synthetic Start', 'Request For Payment Approve By Budget Owner'}, {'Request For Payment Submit By Employee'})"
+        },
+        {
+            "source": "Request For Payment Rejected By Employee",
+            "target": "({'Request For Payment Approve By Supervisor', 'Request For Payment Rejected By Employee'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Request For Payment Rejected By Supervisor",
+            "target": "({'Request For Payment Rejected By Administration', 'Request for Payment Rejections', 'Request for Payment', 'Request For Payment Rejected By Supervisor'}, {'Synthetic End'})"
+        },
+        {
+            "source": "({'Request For Payment Approve By Budget Owner'}, {'Payment Handled', 'Request For Payment Rejected By Supervisor'})",
+            "target": "Request For Payment Rejected By Supervisor"
+        },
+        {
+            "source": "Request For Payment Approve By Budget Owner",
+            "target": "({'Request For Payment Approve By Budget Owner'}, {'Payment Handled', 'Request For Payment Submit By Employee'})"
+        },
+        {
+            "source": "({'Request For Payment Approve By Administration'}, {'Request for Payment', 'Request for Payment Rejections', 'Request For Payment Approve By Budget Owner'})",
+            "target": "Request For Payment Approve By Budget Owner"
+        },
+        {
+            "source": "({'Payment Handled', 'Request For Payment Rejected By Administration', 'Request for Payment Rejections', 'Request For Payment Rejected By Supervisor'}, {'Synthetic End'})",
+            "target": "Synthetic End"
+        },
+        {
+            "source": "Synthetic End",
+            "target": "end"
+        },
+        {
+            "source": "Request for Payment Rejections",
+            "target": "({'Request For Payment Rejected By Administration', 'Request for Payment Rejections', 'Request For Payment Rejected By Supervisor'}, {'Request For Payment Rejected By Employee'})"
+        },
+        {
+            "source": "({'Request For Payment Approve By Budget Owner'}, {'Submit Payment Request', 'Request For Payment Rejected By Supervisor'})",
+            "target": "Submit Payment Request"
+        },
+        {
+            "source": "Request For Payment Rejected By Administration",
+            "target": "({'Submit Payment Request', 'Request For Payment Rejected By Administration', 'Request For Payment Rejected By Supervisor'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Submit Payment Request",
+            "target": "({'Submit Payment Request', 'Request For Payment Approve By Administration'}, {'Request for Payment Rejections'})"
+        },
+        {
+            "source": "({'Request For Payment Approve By Supervisor', 'Request For Payment Rejected By Administration', 'Request For Payment Rejected By Supervisor'}, {'Synthetic End'})",
+            "target": "Synthetic End"
+        },
+        {
+            "source": "({'Request For Payment Approve By Supervisor'}, {'Request for Payment', 'Request for Payment Rejections'})",
+            "target": "Request for Payment Rejections"
+        },
+        {
+            "source": "Request For Payment Rejected By Employee",
+            "target": "({'Payment Handled', 'Request For Payment Rejected By Employee'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Request For Payment Approve By Budget Owner",
+            "target": "({'Synthetic Start', 'Request For Payment Approve By Budget Owner'}, {'Request For Payment Submit By Employee'})"
+        },
+        {
+            "source": "({'Request For Payment Approve By Supervisor', 'Request For Payment Rejected By Employee'}, {'Synthetic End'})",
+            "target": "Synthetic End"
+        },
+        {
+            "source": "Request For Payment Approve By Pre Approver",
+            "target": "({'Request For Payment Approve By Pre Approver', 'Request For Payment Approve By Budget Owner'}, {'Request For Payment Approve By Supervisor', 'Request For Payment Rejected By Supervisor'})"
+        },
+        {
+            "source": "({'Request For Payment Rejected By Administration', 'Request for Payment Rejections', 'Request for Payment', 'Request For Payment Rejected By Supervisor'}, {'Synthetic End'})",
+            "target": "Synthetic End"
+        },
+        {
+            "source": "({'Request For Payment Approve By Budget Owner'}, {'Payment Handled', 'Request For Payment Submit By Employee'})",
+            "target": "Payment Handled"
+        },
+        {
+            "source": "Request For Payment Submit By Employee",
+            "target": "({'Request For Payment Submit By Employee'}, {'Request For Payment Approve By Pre Approver', 'Request For Payment Approve By Administration'})"
+        },
+        {
+            "source": "Request For Payment Rejected By Supervisor",
+            "target": "({'Request For Payment Rejected By Administration', 'Request for Payment Rejections', 'Request For Payment Rejected By Supervisor'}, {'Request For Payment Rejected By Employee'})"
+        },
+        {
+            "source": "Request For Payment Approve By Pre Approver",
+            "target": "({'Request For Payment Approve By Pre Approver', 'Request For Payment Approve By Administration'}, {'Request For Payment Approve By Supervisor', 'Request For Payment Rejected By Supervisor'})"
+        },
+        {
+            "source": "({'Request For Payment Approve By Budget Owner'}, {'Submit Payment Request', 'Request For Payment Rejected By Supervisor'})",
+            "target": "Request For Payment Rejected By Supervisor"
+        },
+        {
+            "source": "Request for Payment",
+            "target": "({'Request for Payment', 'Request For Payment Approve By Budget Owner'}, {'Payment Handled'})"
+        },
+        {
+            "source": "Request For Payment Rejected By Supervisor",
+            "target": "({'Submit Payment Request', 'Request For Payment Rejected By Administration', 'Request For Payment Rejected By Supervisor'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Payment Handled",
+            "target": "({'Payment Handled', 'Request For Payment Rejected By Administration', 'Request for Payment Rejections', 'Request For Payment Rejected By Supervisor'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Request For Payment Approve By Supervisor",
+            "target": "({'Request For Payment Approve By Supervisor', 'Request For Payment Rejected By Employee', 'Synthetic Start'}, {'Request for Payment'})"
+        },
+        {
+            "source": "Request For Payment Approve By Administration",
+            "target": "({'Submit Payment Request', 'Request For Payment Approve By Administration'}, {'Request for Payment Rejections'})"
+        },
+        {
+            "source": "Request For Payment Approve By Administration",
+            "target": "({'Request For Payment Approve By Administration'}, {'Request for Payment', 'Request for Payment Rejections', 'Request For Payment Approve By Budget Owner'})"
+        },
+        {
+            "source": "Request For Payment Rejected By Employee",
+            "target": "({'Request For Payment Rejected By Employee', 'Synthetic Start', 'Request For Payment Approve By Administration'}, {'Request for Payment'})"
+        },
+        {
+            "source": "({'Payment Handled', 'Request For Payment Rejected By Employee'}, {'Synthetic End'})",
+            "target": "Synthetic End"
+        },
+        {
+            "source": "({'Synthetic Start', 'Request For Payment Approve By Budget Owner'}, {'Request For Payment Submit By Employee'})",
+            "target": "Request For Payment Submit By Employee"
+        },
+        {
+            "source": "Request For Payment Approve By Budget Owner",
+            "target": "({'Request For Payment Approve By Pre Approver', 'Request For Payment Approve By Budget Owner'}, {'Request For Payment Approve By Supervisor', 'Request For Payment Rejected By Supervisor'})"
+        },
+        {
+            "source": "({'Request For Payment Approve By Budget Owner'}, {'Payment Handled', 'Request For Payment Submit By Employee'})",
+            "target": "Request For Payment Submit By Employee"
+        },
+        {
+            "source": "Request For Payment Approve By Administration",
+            "target": "({'Request For Payment Approve By Pre Approver', 'Request For Payment Approve By Administration'}, {'Request For Payment Approve By Supervisor', 'Request For Payment Rejected By Supervisor'})"
+        },
+        {
+            "source": "Request For Payment Rejected By Administration",
+            "target": "({'Request For Payment Rejected By Administration', 'Request for Payment Rejections', 'Request for Payment', 'Request For Payment Rejected By Supervisor'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Request For Payment Submit By Employee",
+            "target": "({'Request For Payment Submit By Employee'}, {'Request For Payment Approve By Supervisor'})"
+        },
+        {
+            "source": "({'Request For Payment Submit By Employee'}, {'Request For Payment Approve By Pre Approver', 'Request For Payment Approve By Administration'})",
+            "target": "Request For Payment Approve By Pre Approver"
+        },
+        {
+            "source": "({'Request For Payment Rejected By Administration', 'Request for Payment Rejections', 'Request For Payment Rejected By Supervisor'}, {'Request For Payment Rejected By Employee'})",
+            "target": "Request For Payment Rejected By Employee"
+        },
+        {
+            "source": "Request For Payment Approve By Administration",
+            "target": "({'Request For Payment Approve By Administration'}, {'Request for Payment', 'Request for Payment Rejections', 'Request For Payment Rejected By Supervisor'})"
+        },
+        {
+            "source": "Request For Payment Approve By Budget Owner",
+            "target": "({'Request for Payment', 'Request For Payment Approve By Budget Owner'}, {'Payment Handled'})"
+        },
+        {
+            "source": "({'Submit Payment Request', 'Request For Payment Rejected By Administration', 'Request For Payment Rejected By Supervisor'}, {'Synthetic End'})",
+            "target": "Synthetic End"
+        },
+        {
+            "source": "Request For Payment Rejected By Administration",
+            "target": "({'Payment Handled', 'Request For Payment Rejected By Administration', 'Request for Payment Rejections', 'Request For Payment Rejected By Supervisor'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Request For Payment Approve By Supervisor",
+            "target": "({'Request For Payment Approve By Supervisor'}, {'Payment Handled', 'Request for Payment Rejections'})"
+        },
+        {
+            "source": "Request For Payment Rejected By Employee",
+            "target": "({'Request For Payment Approve By Supervisor', 'Request For Payment Rejected By Employee', 'Synthetic Start'}, {'Request for Payment'})"
+        },
+        {
+            "source": "({'Submit Payment Request', 'Request For Payment Approve By Administration'}, {'Request for Payment Rejections'})",
+            "target": "Request for Payment Rejections"
+        },
+        {
+            "source": "Request For Payment Approve By Budget Owner",
+            "target": "({'Request For Payment Approve By Budget Owner'}, {'Submit Payment Request', 'Request For Payment Submit By Employee'})"
+        },
+        {
+            "source": "({'Request For Payment Approve By Administration'}, {'Request for Payment', 'Request for Payment Rejections', 'Request For Payment Approve By Budget Owner'})",
+            "target": "Request for Payment"
+        },
+        {
+            "source": "Synthetic Start",
+            "target": "({'Request For Payment Rejected By Employee', 'Synthetic Start', 'Request For Payment Approve By Administration'}, {'Request for Payment'})"
+        },
+        {
+            "source": "Submit Payment Request",
+            "target": "({'Submit Payment Request', 'Request For Payment Rejected By Employee'}, {'Synthetic End'})"
+        },
+        {
+            "source": "({'Request For Payment Approve By Pre Approver', 'Request For Payment Approve By Budget Owner'}, {'Request For Payment Approve By Supervisor', 'Request For Payment Rejected By Supervisor'})",
+            "target": "Request For Payment Approve By Supervisor"
+        },
+        {
+            "source": "Request For Payment Approve By Supervisor",
+            "target": "({'Request For Payment Approve By Supervisor', 'Request For Payment Rejected By Administration', 'Request For Payment Rejected By Supervisor'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Request For Payment Approve By Budget Owner",
+            "target": "({'Request For Payment Approve By Budget Owner'}, {'Payment Handled', 'Request For Payment Rejected By Supervisor'})"
+        },
+        {
+            "source": "({'Request For Payment Approve By Administration'}, {'Request for Payment', 'Request for Payment Rejections', 'Request For Payment Rejected By Supervisor'})",
+            "target": "Request for Payment"
+        },
+        {
+            "source": "({'Request For Payment Submit By Employee'}, {'Request For Payment Approve By Pre Approver', 'Request For Payment Approve By Administration'})",
+            "target": "Request For Payment Approve By Administration"
+        },
+        {
+            "source": "({'Request For Payment Submit By Employee'}, {'Request For Payment Approve By Supervisor'})",
+            "target": "Request For Payment Approve By Supervisor"
+        },
+        {
+            "source": "({'Request For Payment Approve By Pre Approver', 'Request For Payment Approve By Administration'}, {'Request For Payment Approve By Supervisor', 'Request For Payment Rejected By Supervisor'})",
+            "target": "Request For Payment Approve By Supervisor"
+        },
+        {
+            "source": "Request for Payment Rejections",
+            "target": "({'Request For Payment Rejected By Administration', 'Request for Payment Rejections', 'Request for Payment', 'Request For Payment Rejected By Supervisor'}, {'Synthetic End'})"
+        },
+        {
+            "source": "({'Request for Payment', 'Request For Payment Approve By Budget Owner'}, {'Payment Handled'})",
+            "target": "Payment Handled"
+        }
+    ],
+    "initial_marking": [
+        "start"
+    ],
+    "final_marking": [
+        "end"
+    ]
+}

@@ -1,0 +1,323 @@
+{
+    "places": [
+        "start",
+        "({'Approval - Supervisor'}, {'Handling - declaration saved by employee', 'Handling - payment handled', 'Rejection - Director'})",
+        "end",
+        "({'Approval - Supervisor', 'Start', 'Rejection - Employee'}, {'Handling - declaration saved by employee'})",
+        "({'Approval - Director'}, {'Handling - declaration saved by employee', 'Request - submit payment request'})",
+        "({'Handling - payment handled', 'Rejection - Employee'}, {'End'})",
+        "({'Approval - Administration'}, {'Rejection - Budget Owner', 'Approval - Budget Owner'})",
+        "({'Rejection - Administration', 'Rejection - Director', 'Rejection - Supervisor', 'Rejection - Budget Owner', 'Rejection - Pre Approver'}, {'Rejection - Employee'})",
+        "({'Approval - Budget Owner', 'Approval - Pre Approver'}, {'Approval - Director', 'Rejection - Supervisor'})",
+        "({'Approval - Budget Owner'}, {'Request - submit payment request', 'Rejection - Supervisor'})",
+        "({'Request - submit payment request', 'Rejection - Employee'}, {'End'})",
+        "({'Approval - Supervisor', 'Rejection - Employee'}, {'End'})",
+        "({'Approval - Pre Approver', 'Approval - Administration'}, {'Rejection - Supervisor'})",
+        "({'Handling - declaration saved by employee', 'Handling - payment handled', 'Rejection - Supervisor'}, {'End'})",
+        "({'Approval - Director', 'Start', 'Rejection - Employee'}, {'Handling - declaration saved by employee'})",
+        "({'Handling - declaration saved by employee', 'Request - submit payment request', 'Rejection - Supervisor'}, {'End'})",
+        "({'Approval - Budget Owner'}, {'Approval - Supervisor', 'Rejection - Supervisor'})",
+        "({'Approval - Administration'}, {'Rejection - Budget Owner', 'Approval - Supervisor', 'Rejection - Supervisor'})",
+        "({'Approval - Supervisor'}, {'End', 'Rejection - Director'})",
+        "({'Approval - Supervisor', 'Rejection - Supervisor'}, {'End'})"
+    ],
+    "transitions": [
+        "Approval - Budget Owner",
+        "Rejection - Budget Owner",
+        "Handling - payment handled",
+        "Rejection - Supervisor",
+        "Rejection - Other (Employee Not Specified)",
+        "Handling - declaration saved by employee",
+        "Rejection - Administration",
+        "Approval - Director",
+        "Approval - Administration",
+        "Start",
+        "Approval - Pre Approver",
+        "Rejection - Director",
+        "Request - submit payment request",
+        "Rejection - Employee",
+        "End",
+        "Approval - Supervisor",
+        "Rejection - Pre Approver"
+    ],
+    "arcs": [
+        {
+            "source": "Approval - Supervisor",
+            "target": "({'Approval - Supervisor', 'Start', 'Rejection - Employee'}, {'Handling - declaration saved by employee'})"
+        },
+        {
+            "source": "Request - submit payment request",
+            "target": "({'Handling - declaration saved by employee', 'Request - submit payment request', 'Rejection - Supervisor'}, {'End'})"
+        },
+        {
+            "source": "({'Approval - Administration'}, {'Rejection - Budget Owner', 'Approval - Supervisor', 'Rejection - Supervisor'})",
+            "target": "Approval - Supervisor"
+        },
+        {
+            "source": "Handling - payment handled",
+            "target": "({'Handling - payment handled', 'Rejection - Employee'}, {'End'})"
+        },
+        {
+            "source": "Approval - Administration",
+            "target": "({'Approval - Administration'}, {'Rejection - Budget Owner', 'Approval - Budget Owner'})"
+        },
+        {
+            "source": "({'Approval - Budget Owner'}, {'Request - submit payment request', 'Rejection - Supervisor'})",
+            "target": "Request - submit payment request"
+        },
+        {
+            "source": "({'Approval - Budget Owner'}, {'Approval - Supervisor', 'Rejection - Supervisor'})",
+            "target": "Rejection - Supervisor"
+        },
+        {
+            "source": "Rejection - Employee",
+            "target": "({'Request - submit payment request', 'Rejection - Employee'}, {'End'})"
+        },
+        {
+            "source": "Rejection - Employee",
+            "target": "({'Approval - Supervisor', 'Rejection - Employee'}, {'End'})"
+        },
+        {
+            "source": "Approval - Administration",
+            "target": "({'Approval - Pre Approver', 'Approval - Administration'}, {'Rejection - Supervisor'})"
+        },
+        {
+            "source": "Handling - payment handled",
+            "target": "({'Handling - declaration saved by employee', 'Handling - payment handled', 'Rejection - Supervisor'}, {'End'})"
+        },
+        {
+            "source": "Approval - Director",
+            "target": "({'Approval - Director'}, {'Handling - declaration saved by employee', 'Request - submit payment request'})"
+        },
+        {
+            "source": "Approval - Director",
+            "target": "({'Approval - Director', 'Start', 'Rejection - Employee'}, {'Handling - declaration saved by employee'})"
+        },
+        {
+            "source": "({'Approval - Supervisor'}, {'Handling - declaration saved by employee', 'Handling - payment handled', 'Rejection - Director'})",
+            "target": "Rejection - Director"
+        },
+        {
+            "source": "Rejection - Director",
+            "target": "({'Rejection - Administration', 'Rejection - Director', 'Rejection - Supervisor', 'Rejection - Budget Owner', 'Rejection - Pre Approver'}, {'Rejection - Employee'})"
+        },
+        {
+            "source": "Handling - declaration saved by employee",
+            "target": "({'Handling - declaration saved by employee', 'Request - submit payment request', 'Rejection - Supervisor'}, {'End'})"
+        },
+        {
+            "source": "({'Approval - Supervisor'}, {'End', 'Rejection - Director'})",
+            "target": "Rejection - Director"
+        },
+        {
+            "source": "({'Approval - Supervisor', 'Start', 'Rejection - Employee'}, {'Handling - declaration saved by employee'})",
+            "target": "Handling - declaration saved by employee"
+        },
+        {
+            "source": "({'Rejection - Administration', 'Rejection - Director', 'Rejection - Supervisor', 'Rejection - Budget Owner', 'Rejection - Pre Approver'}, {'Rejection - Employee'})",
+            "target": "Rejection - Employee"
+        },
+        {
+            "source": "({'Approval - Administration'}, {'Rejection - Budget Owner', 'Approval - Supervisor', 'Rejection - Supervisor'})",
+            "target": "Rejection - Budget Owner"
+        },
+        {
+            "source": "start",
+            "target": "Rejection - Other (Employee Not Specified)"
+        },
+        {
+            "source": "({'Approval - Budget Owner'}, {'Approval - Supervisor', 'Rejection - Supervisor'})",
+            "target": "Approval - Supervisor"
+        },
+        {
+            "source": "Approval - Budget Owner",
+            "target": "({'Approval - Budget Owner'}, {'Request - submit payment request', 'Rejection - Supervisor'})"
+        },
+        {
+            "source": "Request - submit payment request",
+            "target": "({'Request - submit payment request', 'Rejection - Employee'}, {'End'})"
+        },
+        {
+            "source": "Approval - Supervisor",
+            "target": "({'Approval - Supervisor', 'Rejection - Employee'}, {'End'})"
+        },
+        {
+            "source": "Approval - Pre Approver",
+            "target": "({'Approval - Pre Approver', 'Approval - Administration'}, {'Rejection - Supervisor'})"
+        },
+        {
+            "source": "Handling - declaration saved by employee",
+            "target": "({'Handling - declaration saved by employee', 'Handling - payment handled', 'Rejection - Supervisor'}, {'End'})"
+        },
+        {
+            "source": "Rejection - Budget Owner",
+            "target": "({'Rejection - Administration', 'Rejection - Director', 'Rejection - Supervisor', 'Rejection - Budget Owner', 'Rejection - Pre Approver'}, {'Rejection - Employee'})"
+        },
+        {
+            "source": "Approval - Budget Owner",
+            "target": "({'Approval - Budget Owner', 'Approval - Pre Approver'}, {'Approval - Director', 'Rejection - Supervisor'})"
+        },
+        {
+            "source": "({'Approval - Supervisor'}, {'Handling - declaration saved by employee', 'Handling - payment handled', 'Rejection - Director'})",
+            "target": "Handling - payment handled"
+        },
+        {
+            "source": "({'Approval - Director', 'Start', 'Rejection - Employee'}, {'Handling - declaration saved by employee'})",
+            "target": "Handling - declaration saved by employee"
+        },
+        {
+            "source": "Rejection - Administration",
+            "target": "({'Rejection - Administration', 'Rejection - Director', 'Rejection - Supervisor', 'Rejection - Budget Owner', 'Rejection - Pre Approver'}, {'Rejection - Employee'})"
+        },
+        {
+            "source": "({'Approval - Supervisor'}, {'End', 'Rejection - Director'})",
+            "target": "End"
+        },
+        {
+            "source": "({'Approval - Supervisor', 'Rejection - Supervisor'}, {'End'})",
+            "target": "End"
+        },
+        {
+            "source": "Rejection - Employee",
+            "target": "({'Approval - Supervisor', 'Start', 'Rejection - Employee'}, {'Handling - declaration saved by employee'})"
+        },
+        {
+            "source": "Rejection - Pre Approver",
+            "target": "({'Rejection - Administration', 'Rejection - Director', 'Rejection - Supervisor', 'Rejection - Budget Owner', 'Rejection - Pre Approver'}, {'Rejection - Employee'})"
+        },
+        {
+            "source": "({'Handling - declaration saved by employee', 'Request - submit payment request', 'Rejection - Supervisor'}, {'End'})",
+            "target": "End"
+        },
+        {
+            "source": "Rejection - Supervisor",
+            "target": "({'Approval - Supervisor', 'Rejection - Supervisor'}, {'End'})"
+        },
+        {
+            "source": "Approval - Administration",
+            "target": "({'Approval - Administration'}, {'Rejection - Budget Owner', 'Approval - Supervisor', 'Rejection - Supervisor'})"
+        },
+        {
+            "source": "Approval - Budget Owner",
+            "target": "({'Approval - Budget Owner'}, {'Approval - Supervisor', 'Rejection - Supervisor'})"
+        },
+        {
+            "source": "start",
+            "target": "Start"
+        },
+        {
+            "source": "Rejection - Other (Employee Not Specified)",
+            "target": "end"
+        },
+        {
+            "source": "({'Handling - payment handled', 'Rejection - Employee'}, {'End'})",
+            "target": "End"
+        },
+        {
+            "source": "({'Approval - Administration'}, {'Rejection - Budget Owner', 'Approval - Budget Owner'})",
+            "target": "Approval - Budget Owner"
+        },
+        {
+            "source": "({'Handling - declaration saved by employee', 'Handling - payment handled', 'Rejection - Supervisor'}, {'End'})",
+            "target": "End"
+        },
+        {
+            "source": "({'Approval - Director'}, {'Handling - declaration saved by employee', 'Request - submit payment request'})",
+            "target": "Request - submit payment request"
+        },
+        {
+            "source": "Rejection - Supervisor",
+            "target": "({'Rejection - Administration', 'Rejection - Director', 'Rejection - Supervisor', 'Rejection - Budget Owner', 'Rejection - Pre Approver'}, {'Rejection - Employee'})"
+        },
+        {
+            "source": "Approval - Pre Approver",
+            "target": "({'Approval - Budget Owner', 'Approval - Pre Approver'}, {'Approval - Director', 'Rejection - Supervisor'})"
+        },
+        {
+            "source": "Rejection - Employee",
+            "target": "({'Approval - Director', 'Start', 'Rejection - Employee'}, {'Handling - declaration saved by employee'})"
+        },
+        {
+            "source": "({'Approval - Supervisor'}, {'Handling - declaration saved by employee', 'Handling - payment handled', 'Rejection - Director'})",
+            "target": "Handling - declaration saved by employee"
+        },
+        {
+            "source": "({'Approval - Budget Owner', 'Approval - Pre Approver'}, {'Approval - Director', 'Rejection - Supervisor'})",
+            "target": "Rejection - Supervisor"
+        },
+        {
+            "source": "Approval - Supervisor",
+            "target": "({'Approval - Supervisor'}, {'End', 'Rejection - Director'})"
+        },
+        {
+            "source": "Start",
+            "target": "({'Approval - Supervisor', 'Start', 'Rejection - Employee'}, {'Handling - declaration saved by employee'})"
+        },
+        {
+            "source": "Rejection - Supervisor",
+            "target": "({'Handling - declaration saved by employee', 'Request - submit payment request', 'Rejection - Supervisor'}, {'End'})"
+        },
+        {
+            "source": "Approval - Supervisor",
+            "target": "({'Approval - Supervisor', 'Rejection - Supervisor'}, {'End'})"
+        },
+        {
+            "source": "({'Approval - Administration'}, {'Rejection - Budget Owner', 'Approval - Supervisor', 'Rejection - Supervisor'})",
+            "target": "Rejection - Supervisor"
+        },
+        {
+            "source": "End",
+            "target": "end"
+        },
+        {
+            "source": "Rejection - Employee",
+            "target": "({'Handling - payment handled', 'Rejection - Employee'}, {'End'})"
+        },
+        {
+            "source": "({'Approval - Administration'}, {'Rejection - Budget Owner', 'Approval - Budget Owner'})",
+            "target": "Rejection - Budget Owner"
+        },
+        {
+            "source": "({'Approval - Budget Owner'}, {'Request - submit payment request', 'Rejection - Supervisor'})",
+            "target": "Rejection - Supervisor"
+        },
+        {
+            "source": "({'Request - submit payment request', 'Rejection - Employee'}, {'End'})",
+            "target": "End"
+        },
+        {
+            "source": "({'Approval - Supervisor', 'Rejection - Employee'}, {'End'})",
+            "target": "End"
+        },
+        {
+            "source": "({'Approval - Pre Approver', 'Approval - Administration'}, {'Rejection - Supervisor'})",
+            "target": "Rejection - Supervisor"
+        },
+        {
+            "source": "Rejection - Supervisor",
+            "target": "({'Handling - declaration saved by employee', 'Handling - payment handled', 'Rejection - Supervisor'}, {'End'})"
+        },
+        {
+            "source": "({'Approval - Director'}, {'Handling - declaration saved by employee', 'Request - submit payment request'})",
+            "target": "Handling - declaration saved by employee"
+        },
+        {
+            "source": "({'Approval - Budget Owner', 'Approval - Pre Approver'}, {'Approval - Director', 'Rejection - Supervisor'})",
+            "target": "Approval - Director"
+        },
+        {
+            "source": "Start",
+            "target": "({'Approval - Director', 'Start', 'Rejection - Employee'}, {'Handling - declaration saved by employee'})"
+        },
+        {
+            "source": "Approval - Supervisor",
+            "target": "({'Approval - Supervisor'}, {'Handling - declaration saved by employee', 'Handling - payment handled', 'Rejection - Director'})"
+        }
+    ],
+    "initial_marking": [
+        "start"
+    ],
+    "final_marking": [
+        "end"
+    ]
+}

@@ -1,0 +1,149 @@
+{
+    "places": [
+        "start",
+        "({'submit request'}, {'!!!UnexpectedAction###'})",
+        "end",
+        "({'Repeat Request Rejection'}, {'Unforeseen Action Correction'})",
+        "({'!!!UnexpectedAction###'}, {'Approve Request'})",
+        "({'Incorrect ID Verification Loop'}, {'Close Case'})",
+        "({'Send Reminder'}, {'Reject Request'})",
+        "({'Follow Up Email', 'Unforeseen Action Correction'}, {'Send Reminder'})",
+        "({'Approve Request', 'Submit Request', 'Reject Request'}, {'Follow Up Email'})"
+    ],
+    "transitions": [
+        "submit request",
+        "Check ID",
+        "Unforeseen Action Correction",
+        "Initial Review",
+        "Send Reminder",
+        "!!!UnexpectedAction###",
+        "Finalize Decision",
+        "Repeat Request Rejection",
+        "Approve Request",
+        "Incorrect ID Verification Loop",
+        "Close Case",
+        "Follow Up Email",
+        "Reject Request",
+        "Submit Request",
+        "Verify Identity"
+    ],
+    "arcs": [
+        {
+            "source": "start",
+            "target": "Submit Request"
+        },
+        {
+            "source": "Send Reminder",
+            "target": "end"
+        },
+        {
+            "source": "({'Repeat Request Rejection'}, {'Unforeseen Action Correction'})",
+            "target": "Unforeseen Action Correction"
+        },
+        {
+            "source": "!!!UnexpectedAction###",
+            "target": "({'!!!UnexpectedAction###'}, {'Approve Request'})"
+        },
+        {
+            "source": "Follow Up Email",
+            "target": "({'Follow Up Email', 'Unforeseen Action Correction'}, {'Send Reminder'})"
+        },
+        {
+            "source": "Approve Request",
+            "target": "({'Approve Request', 'Submit Request', 'Reject Request'}, {'Follow Up Email'})"
+        },
+        {
+            "source": "start",
+            "target": "submit request"
+        },
+        {
+            "source": "Follow Up Email",
+            "target": "end"
+        },
+        {
+            "source": "Initial Review",
+            "target": "end"
+        },
+        {
+            "source": "({'Incorrect ID Verification Loop'}, {'Close Case'})",
+            "target": "Close Case"
+        },
+        {
+            "source": "Repeat Request Rejection",
+            "target": "({'Repeat Request Rejection'}, {'Unforeseen Action Correction'})"
+        },
+        {
+            "source": "({'Approve Request', 'Submit Request', 'Reject Request'}, {'Follow Up Email'})",
+            "target": "Follow Up Email"
+        },
+        {
+            "source": "start",
+            "target": "Initial Review"
+        },
+        {
+            "source": "Close Case",
+            "target": "end"
+        },
+        {
+            "source": "Submit Request",
+            "target": "end"
+        },
+        {
+            "source": "Incorrect ID Verification Loop",
+            "target": "({'Incorrect ID Verification Loop'}, {'Close Case'})"
+        },
+        {
+            "source": "({'submit request'}, {'!!!UnexpectedAction###'})",
+            "target": "!!!UnexpectedAction###"
+        },
+        {
+            "source": "({'Send Reminder'}, {'Reject Request'})",
+            "target": "Reject Request"
+        },
+        {
+            "source": "({'Follow Up Email', 'Unforeseen Action Correction'}, {'Send Reminder'})",
+            "target": "Send Reminder"
+        },
+        {
+            "source": "Reject Request",
+            "target": "({'Approve Request', 'Submit Request', 'Reject Request'}, {'Follow Up Email'})"
+        },
+        {
+            "source": "start",
+            "target": "Verify Identity"
+        },
+        {
+            "source": "Finalize Decision",
+            "target": "end"
+        },
+        {
+            "source": "submit request",
+            "target": "({'submit request'}, {'!!!UnexpectedAction###'})"
+        },
+        {
+            "source": "Send Reminder",
+            "target": "({'Send Reminder'}, {'Reject Request'})"
+        },
+        {
+            "source": "({'!!!UnexpectedAction###'}, {'Approve Request'})",
+            "target": "Approve Request"
+        },
+        {
+            "source": "Unforeseen Action Correction",
+            "target": "({'Follow Up Email', 'Unforeseen Action Correction'}, {'Send Reminder'})"
+        },
+        {
+            "source": "Submit Request",
+            "target": "({'Approve Request', 'Submit Request', 'Reject Request'}, {'Follow Up Email'})"
+        }
+    ],
+    "initial_marking": [
+        "start"
+    ],
+    "final_marking": [
+        "end",
+        "({'Send Reminder'}, {'Reject Request'})",
+        "({'Follow Up Email', 'Unforeseen Action Correction'}, {'Send Reminder'})",
+        "({'Approve Request', 'Submit Request', 'Reject Request'}, {'Follow Up Email'})"
+    ]
+}

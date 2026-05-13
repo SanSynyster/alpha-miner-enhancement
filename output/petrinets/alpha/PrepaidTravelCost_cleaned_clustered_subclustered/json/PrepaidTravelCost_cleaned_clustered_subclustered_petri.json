@@ -1,0 +1,295 @@
+{
+    "places": [
+        "start",
+        "({'Approval - Administration'}, {'Handling - payment handled', 'Approval - Other (suggested)', 'Handling - request for payment saved by employee'})",
+        "({'Approval - Administration'}, {'Request - submit payment request', 'Approval - Other (suggested)', 'Handling - request for payment saved by employee'})",
+        "({'Approval - Administration'}, {'Request - request for payment submit by employee', 'Handling - payment handled', 'Handling - request for payment saved by employee'})",
+        "({'Approval - Administration'}, {'Request - submit payment request', 'Rejection - Budget Owner', 'Handling - request for payment saved by employee'})",
+        "({'Approval - Other (suggested)'}, {'Rejection - Budget Owner'})",
+        "({'Start', 'Handling - payment handled'}, {'Submission - permit submit by employee'})",
+        "end",
+        "({'Handling - payment handled'}, {'Submission - permit submit by employee', 'End'})",
+        "({'Start'}, {'Request - request for payment submit by employee', 'Submission - permit submit by employee', 'Handling - request for payment saved by employee'})",
+        "({'Request - request for payment submit by employee', 'Submission - permit submit by employee'}, {'Rejection - Pre Approver'})",
+        "({'Request - request for payment submit by employee'}, {'Rejection - Pre Approver', 'Approval - Other (suggested)'})",
+        "({'Start', 'Approval - Administration'}, {'Request - request for payment submit by employee', 'Handling - request for payment saved by employee'})",
+        "({'Handling - payment handled', 'Rejection - Administration', 'Handling - request for payment saved by employee'}, {'End'})",
+        "({'Submission - permit submit by employee'}, {'Rejection - Pre Approver', 'Approval - Pre Approver', 'Approval - Administration', 'Rejection - Administration'})",
+        "({'Approval - Administration'}, {'Request - request for payment submit by employee', 'Request - submit payment request', 'Handling - request for payment saved by employee'})",
+        "({'Request - submit payment request', 'Rejection - Administration', 'Handling - request for payment saved by employee'}, {'End'})",
+        "({'Approval - Administration'}, {'Rejection - Budget Owner', 'Handling - payment handled', 'Handling - request for payment saved by employee'})"
+    ],
+    "transitions": [
+        "Rejection - Missing",
+        "Handling - payment handled",
+        "Approval - Budget Owner",
+        "Handling - request for payment saved by employee",
+        "Rejection - Administration",
+        "Start",
+        "Approval - Other (suggested)",
+        "Approval - Pre Approver",
+        "Request - submit payment request",
+        "End",
+        "Rejection - Pre Approver",
+        "Approval - Director",
+        "Approval - Administration",
+        "Rejection - Employee",
+        "Request - request for payment submit by employee",
+        "Approval - Supervisor",
+        "Rejection - Budget Owner",
+        "Submission - permit submit by employee",
+        "Rejection - Supervisor"
+    ],
+    "arcs": [
+        {
+            "source": "Rejection - Administration",
+            "target": "({'Request - submit payment request', 'Rejection - Administration', 'Handling - request for payment saved by employee'}, {'End'})"
+        },
+        {
+            "source": "({'Approval - Administration'}, {'Rejection - Budget Owner', 'Handling - payment handled', 'Handling - request for payment saved by employee'})",
+            "target": "Handling - payment handled"
+        },
+        {
+            "source": "Start",
+            "target": "({'Start'}, {'Request - request for payment submit by employee', 'Submission - permit submit by employee', 'Handling - request for payment saved by employee'})"
+        },
+        {
+            "source": "Start",
+            "target": "({'Start', 'Handling - payment handled'}, {'Submission - permit submit by employee'})"
+        },
+        {
+            "source": "Handling - payment handled",
+            "target": "({'Handling - payment handled'}, {'Submission - permit submit by employee', 'End'})"
+        },
+        {
+            "source": "({'Start', 'Approval - Administration'}, {'Request - request for payment submit by employee', 'Handling - request for payment saved by employee'})",
+            "target": "Handling - request for payment saved by employee"
+        },
+        {
+            "source": "Handling - request for payment saved by employee",
+            "target": "({'Handling - payment handled', 'Rejection - Administration', 'Handling - request for payment saved by employee'}, {'End'})"
+        },
+        {
+            "source": "({'Submission - permit submit by employee'}, {'Rejection - Pre Approver', 'Approval - Pre Approver', 'Approval - Administration', 'Rejection - Administration'})",
+            "target": "Approval - Administration"
+        },
+        {
+            "source": "({'Approval - Administration'}, {'Request - request for payment submit by employee', 'Handling - payment handled', 'Handling - request for payment saved by employee'})",
+            "target": "Request - request for payment submit by employee"
+        },
+        {
+            "source": "Approval - Administration",
+            "target": "({'Approval - Administration'}, {'Request - request for payment submit by employee', 'Request - submit payment request', 'Handling - request for payment saved by employee'})"
+        },
+        {
+            "source": "({'Approval - Administration'}, {'Handling - payment handled', 'Approval - Other (suggested)', 'Handling - request for payment saved by employee'})",
+            "target": "Handling - request for payment saved by employee"
+        },
+        {
+            "source": "({'Approval - Administration'}, {'Request - submit payment request', 'Approval - Other (suggested)', 'Handling - request for payment saved by employee'})",
+            "target": "Approval - Other (suggested)"
+        },
+        {
+            "source": "({'Approval - Administration'}, {'Request - submit payment request', 'Rejection - Budget Owner', 'Handling - request for payment saved by employee'})",
+            "target": "Request - submit payment request"
+        },
+        {
+            "source": "Request - submit payment request",
+            "target": "({'Request - submit payment request', 'Rejection - Administration', 'Handling - request for payment saved by employee'}, {'End'})"
+        },
+        {
+            "source": "({'Approval - Administration'}, {'Rejection - Budget Owner', 'Handling - payment handled', 'Handling - request for payment saved by employee'})",
+            "target": "Rejection - Budget Owner"
+        },
+        {
+            "source": "({'Request - request for payment submit by employee', 'Submission - permit submit by employee'}, {'Rejection - Pre Approver'})",
+            "target": "Rejection - Pre Approver"
+        },
+        {
+            "source": "End",
+            "target": "end"
+        },
+        {
+            "source": "({'Start'}, {'Request - request for payment submit by employee', 'Submission - permit submit by employee', 'Handling - request for payment saved by employee'})",
+            "target": "Handling - request for payment saved by employee"
+        },
+        {
+            "source": "({'Request - request for payment submit by employee'}, {'Rejection - Pre Approver', 'Approval - Other (suggested)'})",
+            "target": "Approval - Other (suggested)"
+        },
+        {
+            "source": "({'Start', 'Approval - Administration'}, {'Request - request for payment submit by employee', 'Handling - request for payment saved by employee'})",
+            "target": "Request - request for payment submit by employee"
+        },
+        {
+            "source": "Rejection - Administration",
+            "target": "({'Handling - payment handled', 'Rejection - Administration', 'Handling - request for payment saved by employee'}, {'End'})"
+        },
+        {
+            "source": "({'Submission - permit submit by employee'}, {'Rejection - Pre Approver', 'Approval - Pre Approver', 'Approval - Administration', 'Rejection - Administration'})",
+            "target": "Approval - Pre Approver"
+        },
+        {
+            "source": "Approval - Administration",
+            "target": "({'Approval - Administration'}, {'Request - request for payment submit by employee', 'Handling - payment handled', 'Handling - request for payment saved by employee'})"
+        },
+        {
+            "source": "({'Approval - Administration'}, {'Request - request for payment submit by employee', 'Request - submit payment request', 'Handling - request for payment saved by employee'})",
+            "target": "Handling - request for payment saved by employee"
+        },
+        {
+            "source": "({'Approval - Administration'}, {'Handling - payment handled', 'Approval - Other (suggested)', 'Handling - request for payment saved by employee'})",
+            "target": "Approval - Other (suggested)"
+        },
+        {
+            "source": "({'Approval - Administration'}, {'Request - submit payment request', 'Approval - Other (suggested)', 'Handling - request for payment saved by employee'})",
+            "target": "Request - submit payment request"
+        },
+        {
+            "source": "({'Approval - Administration'}, {'Request - request for payment submit by employee', 'Request - submit payment request', 'Handling - request for payment saved by employee'})",
+            "target": "Request - submit payment request"
+        },
+        {
+            "source": "({'Submission - permit submit by employee'}, {'Rejection - Pre Approver', 'Approval - Pre Approver', 'Approval - Administration', 'Rejection - Administration'})",
+            "target": "Rejection - Administration"
+        },
+        {
+            "source": "Approval - Administration",
+            "target": "({'Approval - Administration'}, {'Rejection - Budget Owner', 'Handling - payment handled', 'Handling - request for payment saved by employee'})"
+        },
+        {
+            "source": "({'Approval - Administration'}, {'Handling - payment handled', 'Approval - Other (suggested)', 'Handling - request for payment saved by employee'})",
+            "target": "Handling - payment handled"
+        },
+        {
+            "source": "({'Approval - Administration'}, {'Request - submit payment request', 'Rejection - Budget Owner', 'Handling - request for payment saved by employee'})",
+            "target": "Rejection - Budget Owner"
+        },
+        {
+            "source": "({'Request - submit payment request', 'Rejection - Administration', 'Handling - request for payment saved by employee'}, {'End'})",
+            "target": "End"
+        },
+        {
+            "source": "({'Approval - Administration'}, {'Request - request for payment submit by employee', 'Handling - payment handled', 'Handling - request for payment saved by employee'})",
+            "target": "Handling - payment handled"
+        },
+        {
+            "source": "({'Request - request for payment submit by employee'}, {'Rejection - Pre Approver', 'Approval - Other (suggested)'})",
+            "target": "Rejection - Pre Approver"
+        },
+        {
+            "source": "({'Approval - Other (suggested)'}, {'Rejection - Budget Owner'})",
+            "target": "Rejection - Budget Owner"
+        },
+        {
+            "source": "({'Start', 'Handling - payment handled'}, {'Submission - permit submit by employee'})",
+            "target": "Submission - permit submit by employee"
+        },
+        {
+            "source": "({'Handling - payment handled'}, {'Submission - permit submit by employee', 'End'})",
+            "target": "End"
+        },
+        {
+            "source": "({'Start'}, {'Request - request for payment submit by employee', 'Submission - permit submit by employee', 'Handling - request for payment saved by employee'})",
+            "target": "Submission - permit submit by employee"
+        },
+        {
+            "source": "Submission - permit submit by employee",
+            "target": "({'Request - request for payment submit by employee', 'Submission - permit submit by employee'}, {'Rejection - Pre Approver'})"
+        },
+        {
+            "source": "Approval - Administration",
+            "target": "({'Start', 'Approval - Administration'}, {'Request - request for payment submit by employee', 'Handling - request for payment saved by employee'})"
+        },
+        {
+            "source": "Handling - payment handled",
+            "target": "({'Handling - payment handled', 'Rejection - Administration', 'Handling - request for payment saved by employee'}, {'End'})"
+        },
+        {
+            "source": "({'Submission - permit submit by employee'}, {'Rejection - Pre Approver', 'Approval - Pre Approver', 'Approval - Administration', 'Rejection - Administration'})",
+            "target": "Rejection - Pre Approver"
+        },
+        {
+            "source": "({'Approval - Administration'}, {'Request - request for payment submit by employee', 'Handling - payment handled', 'Handling - request for payment saved by employee'})",
+            "target": "Handling - request for payment saved by employee"
+        },
+        {
+            "source": "({'Approval - Administration'}, {'Request - request for payment submit by employee', 'Request - submit payment request', 'Handling - request for payment saved by employee'})",
+            "target": "Request - request for payment submit by employee"
+        },
+        {
+            "source": "Approval - Administration",
+            "target": "({'Approval - Administration'}, {'Request - submit payment request', 'Approval - Other (suggested)', 'Handling - request for payment saved by employee'})"
+        },
+        {
+            "source": "({'Approval - Administration'}, {'Request - submit payment request', 'Rejection - Budget Owner', 'Handling - request for payment saved by employee'})",
+            "target": "Handling - request for payment saved by employee"
+        },
+        {
+            "source": "Approval - Administration",
+            "target": "({'Approval - Administration'}, {'Handling - payment handled', 'Approval - Other (suggested)', 'Handling - request for payment saved by employee'})"
+        },
+        {
+            "source": "Handling - request for payment saved by employee",
+            "target": "({'Request - submit payment request', 'Rejection - Administration', 'Handling - request for payment saved by employee'}, {'End'})"
+        },
+        {
+            "source": "Approval - Administration",
+            "target": "({'Approval - Administration'}, {'Request - submit payment request', 'Rejection - Budget Owner', 'Handling - request for payment saved by employee'})"
+        },
+        {
+            "source": "({'Approval - Administration'}, {'Rejection - Budget Owner', 'Handling - payment handled', 'Handling - request for payment saved by employee'})",
+            "target": "Handling - request for payment saved by employee"
+        },
+        {
+            "source": "Request - request for payment submit by employee",
+            "target": "({'Request - request for payment submit by employee'}, {'Rejection - Pre Approver', 'Approval - Other (suggested)'})"
+        },
+        {
+            "source": "({'Start'}, {'Request - request for payment submit by employee', 'Submission - permit submit by employee', 'Handling - request for payment saved by employee'})",
+            "target": "Request - request for payment submit by employee"
+        },
+        {
+            "source": "start",
+            "target": "Start"
+        },
+        {
+            "source": "Approval - Other (suggested)",
+            "target": "({'Approval - Other (suggested)'}, {'Rejection - Budget Owner'})"
+        },
+        {
+            "source": "Handling - payment handled",
+            "target": "({'Start', 'Handling - payment handled'}, {'Submission - permit submit by employee'})"
+        },
+        {
+            "source": "({'Handling - payment handled'}, {'Submission - permit submit by employee', 'End'})",
+            "target": "Submission - permit submit by employee"
+        },
+        {
+            "source": "Request - request for payment submit by employee",
+            "target": "({'Request - request for payment submit by employee', 'Submission - permit submit by employee'}, {'Rejection - Pre Approver'})"
+        },
+        {
+            "source": "Start",
+            "target": "({'Start', 'Approval - Administration'}, {'Request - request for payment submit by employee', 'Handling - request for payment saved by employee'})"
+        },
+        {
+            "source": "({'Handling - payment handled', 'Rejection - Administration', 'Handling - request for payment saved by employee'}, {'End'})",
+            "target": "End"
+        },
+        {
+            "source": "Submission - permit submit by employee",
+            "target": "({'Submission - permit submit by employee'}, {'Rejection - Pre Approver', 'Approval - Pre Approver', 'Approval - Administration', 'Rejection - Administration'})"
+        },
+        {
+            "source": "({'Approval - Administration'}, {'Request - submit payment request', 'Approval - Other (suggested)', 'Handling - request for payment saved by employee'})",
+            "target": "Handling - request for payment saved by employee"
+        }
+    ],
+    "initial_marking": [
+        "start"
+    ],
+    "final_marking": [
+        "end"
+    ]
+}

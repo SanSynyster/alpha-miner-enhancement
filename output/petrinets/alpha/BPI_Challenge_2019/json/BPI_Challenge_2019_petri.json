@@ -1,0 +1,453 @@
+{
+    "places": [
+        "start",
+        "({'Create Purchase Order Item', 'SRM: Held', 'SRM: Deleted'}, {'SRM: Complete'})",
+        "({'SRM: Change was Transmitted', 'Change Final Invoice Indicator', 'SRM: Held'}, {'SRM: Complete'})",
+        "({'SRM: Document Completed', 'Create Purchase Requisition Item'}, {'Create Purchase Order Item'})",
+        "({'SRM: Ordered'}, {'SRM: Deleted'})",
+        "({'SRM: Awaiting Approval'}, {'SRM: Ordered'})",
+        "({'SRM: Document Completed', 'Release Purchase Requisition'}, {'Create Purchase Order Item'})",
+        "({'Create Purchase Order Item', 'Reactivate Purchase Order Item'}, {'Receive Order Confirmation'})",
+        "end",
+        "({'SRM: Document Completed'}, {'SRM: Change was Transmitted'})",
+        "({'Create Purchase Requisition Item'}, {'Release Purchase Requisition'})",
+        "({'Create Purchase Order Item'}, {'Change payment term', 'SRM: Transaction Completed', 'Block Purchase Order Item', 'Receive Order Confirmation', 'Change Final Invoice Indicator'})",
+        "({'SRM: Complete'}, {'SRM: Awaiting Approval'})",
+        "({'SRM: Incomplete'}, {'SRM: Held'})",
+        "({'Create Purchase Order Item', 'SRM: Deleted'}, {'Change Final Invoice Indicator'})",
+        "({'Create Purchase Order Item'}, {'Change payment term', 'SRM: Transaction Completed', 'SRM: Complete', 'Block Purchase Order Item', 'Receive Order Confirmation'})",
+        "({'SRM: Awaiting Approval'}, {'SRM: Document Completed'})",
+        "({'Change Currency'}, {'Change payment term'})",
+        "({'SRM: Held', 'SRM: Change was Transmitted', 'SRM: Deleted'}, {'SRM: Complete'})"
+    ],
+    "transitions": [
+        "Vendor creates debit memo",
+        "Change Approval for Purchase Order",
+        "Release Purchase Order",
+        "SRM: Held",
+        "SRM: Deleted",
+        "SRM: Incomplete",
+        "Change Currency",
+        "Cancel Invoice Receipt",
+        "SRM: Document Completed",
+        "SRM: Created",
+        "Cancel Subsequent Invoice",
+        "Change Rejection Indicator",
+        "Vendor creates invoice",
+        "Record Service Entry Sheet",
+        "Change Final Invoice Indicator",
+        "SRM: Awaiting Approval",
+        "Block Purchase Order Item",
+        "Reactivate Purchase Order Item",
+        "Remove Payment Block",
+        "Set Payment Block",
+        "Change payment term",
+        "SRM: In Transfer to Execution Syst.",
+        "SRM: Ordered",
+        "Record Goods Receipt",
+        "Change Quantity",
+        "Clear Invoice",
+        "Receive Order Confirmation",
+        "SRM: Transaction Completed",
+        "SRM: Change was Transmitted",
+        "Record Invoice Receipt",
+        "Change Price",
+        "Change Storage Location",
+        "Create Purchase Requisition Item",
+        "Record Subsequent Invoice",
+        "Change Delivery Indicator",
+        "Delete Purchase Order Item",
+        "SRM: Transfer Failed (E.Sys.)",
+        "Release Purchase Requisition",
+        "Create Purchase Order Item",
+        "Update Order Confirmation",
+        "Cancel Goods Receipt",
+        "SRM: Complete"
+    ],
+    "arcs": [
+        {
+            "source": "Change Approval for Purchase Order",
+            "target": "end"
+        },
+        {
+            "source": "Change Price",
+            "target": "end"
+        },
+        {
+            "source": "({'SRM: Incomplete'}, {'SRM: Held'})",
+            "target": "SRM: Held"
+        },
+        {
+            "source": "({'SRM: Change was Transmitted', 'Change Final Invoice Indicator', 'SRM: Held'}, {'SRM: Complete'})",
+            "target": "SRM: Complete"
+        },
+        {
+            "source": "Update Order Confirmation",
+            "target": "end"
+        },
+        {
+            "source": "({'SRM: Document Completed', 'Create Purchase Requisition Item'}, {'Create Purchase Order Item'})",
+            "target": "Create Purchase Order Item"
+        },
+        {
+            "source": "({'Create Purchase Order Item'}, {'Change payment term', 'SRM: Transaction Completed', 'SRM: Complete', 'Block Purchase Order Item', 'Receive Order Confirmation'})",
+            "target": "Receive Order Confirmation"
+        },
+        {
+            "source": "({'SRM: Awaiting Approval'}, {'SRM: Ordered'})",
+            "target": "SRM: Ordered"
+        },
+        {
+            "source": "Create Purchase Order Item",
+            "target": "({'Create Purchase Order Item'}, {'Change payment term', 'SRM: Transaction Completed', 'SRM: Complete', 'Block Purchase Order Item', 'Receive Order Confirmation'})"
+        },
+        {
+            "source": "Reactivate Purchase Order Item",
+            "target": "({'Create Purchase Order Item', 'Reactivate Purchase Order Item'}, {'Receive Order Confirmation'})"
+        },
+        {
+            "source": "Delete Purchase Order Item",
+            "target": "end"
+        },
+        {
+            "source": "start",
+            "target": "Change Currency"
+        },
+        {
+            "source": "SRM: Transaction Completed",
+            "target": "end"
+        },
+        {
+            "source": "SRM: Awaiting Approval",
+            "target": "({'SRM: Awaiting Approval'}, {'SRM: Document Completed'})"
+        },
+        {
+            "source": "Create Purchase Order Item",
+            "target": "({'Create Purchase Order Item', 'SRM: Deleted'}, {'Change Final Invoice Indicator'})"
+        },
+        {
+            "source": "Set Payment Block",
+            "target": "end"
+        },
+        {
+            "source": "Create Purchase Order Item",
+            "target": "({'Create Purchase Order Item', 'SRM: Held', 'SRM: Deleted'}, {'SRM: Complete'})"
+        },
+        {
+            "source": "SRM: In Transfer to Execution Syst.",
+            "target": "end"
+        },
+        {
+            "source": "SRM: Transfer Failed (E.Sys.)",
+            "target": "end"
+        },
+        {
+            "source": "({'Create Purchase Order Item'}, {'Change payment term', 'SRM: Transaction Completed', 'Block Purchase Order Item', 'Receive Order Confirmation', 'Change Final Invoice Indicator'})",
+            "target": "Receive Order Confirmation"
+        },
+        {
+            "source": "Vendor creates debit memo",
+            "target": "end"
+        },
+        {
+            "source": "Record Invoice Receipt",
+            "target": "end"
+        },
+        {
+            "source": "SRM: Document Completed",
+            "target": "({'SRM: Document Completed'}, {'SRM: Change was Transmitted'})"
+        },
+        {
+            "source": "({'Create Purchase Order Item', 'Reactivate Purchase Order Item'}, {'Receive Order Confirmation'})",
+            "target": "Receive Order Confirmation"
+        },
+        {
+            "source": "start",
+            "target": "SRM: Created"
+        },
+        {
+            "source": "SRM: Deleted",
+            "target": "end"
+        },
+        {
+            "source": "Block Purchase Order Item",
+            "target": "end"
+        },
+        {
+            "source": "({'SRM: Awaiting Approval'}, {'SRM: Document Completed'})",
+            "target": "SRM: Document Completed"
+        },
+        {
+            "source": "({'Create Purchase Order Item'}, {'Change payment term', 'SRM: Transaction Completed', 'SRM: Complete', 'Block Purchase Order Item', 'Receive Order Confirmation'})",
+            "target": "Change payment term"
+        },
+        {
+            "source": "Create Purchase Order Item",
+            "target": "({'Create Purchase Order Item'}, {'Change payment term', 'SRM: Transaction Completed', 'Block Purchase Order Item', 'Receive Order Confirmation', 'Change Final Invoice Indicator'})"
+        },
+        {
+            "source": "SRM: Deleted",
+            "target": "({'Create Purchase Order Item', 'SRM: Deleted'}, {'Change Final Invoice Indicator'})"
+        },
+        {
+            "source": "Change Currency",
+            "target": "({'Change Currency'}, {'Change payment term'})"
+        },
+        {
+            "source": "SRM: Held",
+            "target": "({'Create Purchase Order Item', 'SRM: Held', 'SRM: Deleted'}, {'SRM: Complete'})"
+        },
+        {
+            "source": "Record Subsequent Invoice",
+            "target": "end"
+        },
+        {
+            "source": "Clear Invoice",
+            "target": "end"
+        },
+        {
+            "source": "SRM: Held",
+            "target": "({'SRM: Held', 'SRM: Change was Transmitted', 'SRM: Deleted'}, {'SRM: Complete'})"
+        },
+        {
+            "source": "({'Create Purchase Order Item'}, {'Change payment term', 'SRM: Transaction Completed', 'Block Purchase Order Item', 'Receive Order Confirmation', 'Change Final Invoice Indicator'})",
+            "target": "Change Final Invoice Indicator"
+        },
+        {
+            "source": "({'SRM: Document Completed'}, {'SRM: Change was Transmitted'})",
+            "target": "SRM: Change was Transmitted"
+        },
+        {
+            "source": "SRM: Document Completed",
+            "target": "({'SRM: Document Completed', 'Release Purchase Requisition'}, {'Create Purchase Order Item'})"
+        },
+        {
+            "source": "Cancel Subsequent Invoice",
+            "target": "end"
+        },
+        {
+            "source": "Remove Payment Block",
+            "target": "end"
+        },
+        {
+            "source": "SRM: Change was Transmitted",
+            "target": "({'SRM: Change was Transmitted', 'Change Final Invoice Indicator', 'SRM: Held'}, {'SRM: Complete'})"
+        },
+        {
+            "source": "start",
+            "target": "Change Approval for Purchase Order"
+        },
+        {
+            "source": "Change Quantity",
+            "target": "end"
+        },
+        {
+            "source": "Create Purchase Order Item",
+            "target": "end"
+        },
+        {
+            "source": "({'Create Purchase Order Item'}, {'Change payment term', 'SRM: Transaction Completed', 'SRM: Complete', 'Block Purchase Order Item', 'Receive Order Confirmation'})",
+            "target": "SRM: Transaction Completed"
+        },
+        {
+            "source": "Create Purchase Requisition Item",
+            "target": "({'Create Purchase Requisition Item'}, {'Release Purchase Requisition'})"
+        },
+        {
+            "source": "({'Create Purchase Order Item'}, {'Change payment term', 'SRM: Transaction Completed', 'Block Purchase Order Item', 'Receive Order Confirmation', 'Change Final Invoice Indicator'})",
+            "target": "Change payment term"
+        },
+        {
+            "source": "SRM: Deleted",
+            "target": "({'Create Purchase Order Item', 'SRM: Held', 'SRM: Deleted'}, {'SRM: Complete'})"
+        },
+        {
+            "source": "Change Delivery Indicator",
+            "target": "end"
+        },
+        {
+            "source": "start",
+            "target": "Vendor creates debit memo"
+        },
+        {
+            "source": "Change Final Invoice Indicator",
+            "target": "end"
+        },
+        {
+            "source": "SRM: Complete",
+            "target": "({'SRM: Complete'}, {'SRM: Awaiting Approval'})"
+        },
+        {
+            "source": "({'Change Currency'}, {'Change payment term'})",
+            "target": "Change payment term"
+        },
+        {
+            "source": "({'Create Purchase Order Item', 'SRM: Deleted'}, {'Change Final Invoice Indicator'})",
+            "target": "Change Final Invoice Indicator"
+        },
+        {
+            "source": "SRM: Change was Transmitted",
+            "target": "({'SRM: Held', 'SRM: Change was Transmitted', 'SRM: Deleted'}, {'SRM: Complete'})"
+        },
+        {
+            "source": "Release Purchase Requisition",
+            "target": "({'SRM: Document Completed', 'Release Purchase Requisition'}, {'Create Purchase Order Item'})"
+        },
+        {
+            "source": "Release Purchase Order",
+            "target": "end"
+        },
+        {
+            "source": "Change payment term",
+            "target": "end"
+        },
+        {
+            "source": "Change Final Invoice Indicator",
+            "target": "({'SRM: Change was Transmitted', 'Change Final Invoice Indicator', 'SRM: Held'}, {'SRM: Complete'})"
+        },
+        {
+            "source": "({'Create Purchase Requisition Item'}, {'Release Purchase Requisition'})",
+            "target": "Release Purchase Requisition"
+        },
+        {
+            "source": "SRM: Document Completed",
+            "target": "({'SRM: Document Completed', 'Create Purchase Requisition Item'}, {'Create Purchase Order Item'})"
+        },
+        {
+            "source": "({'Create Purchase Order Item'}, {'Change payment term', 'SRM: Transaction Completed', 'SRM: Complete', 'Block Purchase Order Item', 'Receive Order Confirmation'})",
+            "target": "SRM: Complete"
+        },
+        {
+            "source": "start",
+            "target": "Create Purchase Requisition Item"
+        },
+        {
+            "source": "Record Service Entry Sheet",
+            "target": "end"
+        },
+        {
+            "source": "SRM: Change was Transmitted",
+            "target": "end"
+        },
+        {
+            "source": "SRM: Ordered",
+            "target": "({'SRM: Ordered'}, {'SRM: Deleted'})"
+        },
+        {
+            "source": "({'Create Purchase Order Item'}, {'Change payment term', 'SRM: Transaction Completed', 'Block Purchase Order Item', 'Receive Order Confirmation', 'Change Final Invoice Indicator'})",
+            "target": "SRM: Transaction Completed"
+        },
+        {
+            "source": "({'SRM: Complete'}, {'SRM: Awaiting Approval'})",
+            "target": "SRM: Awaiting Approval"
+        },
+        {
+            "source": "({'Create Purchase Order Item', 'SRM: Held', 'SRM: Deleted'}, {'SRM: Complete'})",
+            "target": "SRM: Complete"
+        },
+        {
+            "source": "start",
+            "target": "Release Purchase Order"
+        },
+        {
+            "source": "Record Goods Receipt",
+            "target": "end"
+        },
+        {
+            "source": "Receive Order Confirmation",
+            "target": "end"
+        },
+        {
+            "source": "SRM: Deleted",
+            "target": "({'SRM: Held', 'SRM: Change was Transmitted', 'SRM: Deleted'}, {'SRM: Complete'})"
+        },
+        {
+            "source": "({'SRM: Document Completed', 'Release Purchase Requisition'}, {'Create Purchase Order Item'})",
+            "target": "Create Purchase Order Item"
+        },
+        {
+            "source": "Change Storage Location",
+            "target": "end"
+        },
+        {
+            "source": "Cancel Goods Receipt",
+            "target": "end"
+        },
+        {
+            "source": "SRM: Incomplete",
+            "target": "({'SRM: Incomplete'}, {'SRM: Held'})"
+        },
+        {
+            "source": "SRM: Held",
+            "target": "({'SRM: Change was Transmitted', 'Change Final Invoice Indicator', 'SRM: Held'}, {'SRM: Complete'})"
+        },
+        {
+            "source": "Create Purchase Requisition Item",
+            "target": "({'SRM: Document Completed', 'Create Purchase Requisition Item'}, {'Create Purchase Order Item'})"
+        },
+        {
+            "source": "start",
+            "target": "Vendor creates invoice"
+        },
+        {
+            "source": "Change Currency",
+            "target": "end"
+        },
+        {
+            "source": "Reactivate Purchase Order Item",
+            "target": "end"
+        },
+        {
+            "source": "({'SRM: Ordered'}, {'SRM: Deleted'})",
+            "target": "SRM: Deleted"
+        },
+        {
+            "source": "({'Create Purchase Order Item'}, {'Change payment term', 'SRM: Transaction Completed', 'SRM: Complete', 'Block Purchase Order Item', 'Receive Order Confirmation'})",
+            "target": "Block Purchase Order Item"
+        },
+        {
+            "source": "({'Create Purchase Order Item'}, {'Change payment term', 'SRM: Transaction Completed', 'Block Purchase Order Item', 'Receive Order Confirmation', 'Change Final Invoice Indicator'})",
+            "target": "Block Purchase Order Item"
+        },
+        {
+            "source": "SRM: Awaiting Approval",
+            "target": "({'SRM: Awaiting Approval'}, {'SRM: Ordered'})"
+        },
+        {
+            "source": "Create Purchase Order Item",
+            "target": "({'Create Purchase Order Item', 'Reactivate Purchase Order Item'}, {'Receive Order Confirmation'})"
+        },
+        {
+            "source": "Vendor creates invoice",
+            "target": "end"
+        },
+        {
+            "source": "start",
+            "target": "Create Purchase Order Item"
+        },
+        {
+            "source": "Cancel Invoice Receipt",
+            "target": "end"
+        },
+        {
+            "source": "({'SRM: Held', 'SRM: Change was Transmitted', 'SRM: Deleted'}, {'SRM: Complete'})",
+            "target": "SRM: Complete"
+        }
+    ],
+    "initial_marking": [
+        "start",
+        "({'SRM: Document Completed', 'Create Purchase Requisition Item'}, {'Create Purchase Order Item'})",
+        "({'SRM: Document Completed', 'Release Purchase Requisition'}, {'Create Purchase Order Item'})"
+    ],
+    "final_marking": [
+        "end",
+        "({'Create Purchase Order Item', 'SRM: Deleted'}, {'Change Final Invoice Indicator'})",
+        "({'Create Purchase Order Item', 'SRM: Held', 'SRM: Deleted'}, {'SRM: Complete'})",
+        "({'SRM: Held', 'SRM: Change was Transmitted', 'SRM: Deleted'}, {'SRM: Complete'})",
+        "({'Change Currency'}, {'Change payment term'})",
+        "({'SRM: Change was Transmitted', 'Change Final Invoice Indicator', 'SRM: Held'}, {'SRM: Complete'})",
+        "({'Create Purchase Order Item', 'Reactivate Purchase Order Item'}, {'Receive Order Confirmation'})",
+        "({'Create Purchase Order Item'}, {'Change payment term', 'SRM: Transaction Completed', 'SRM: Complete', 'Block Purchase Order Item', 'Receive Order Confirmation'})",
+        "({'Create Purchase Order Item'}, {'Change payment term', 'SRM: Transaction Completed', 'Block Purchase Order Item', 'Receive Order Confirmation', 'Change Final Invoice Indicator'})"
+    ]
+}

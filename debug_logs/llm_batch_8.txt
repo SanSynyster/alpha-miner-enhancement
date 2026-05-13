@@ -1,0 +1,39 @@
+Batch content:
+[
+  "({'declaration submitted by employee'}, {'declaration rejected by pre_approver', 'declaration final_approved by director', 'declaration approved by administration'})",
+  "permit approved by pre_approver",
+  "permit approved by budget owner",
+  "({'declaration saved by employee', 'declaration submitted by employee'}, {'permit rejected by missing'})",
+  "declaration approved by pre_approver"
+]
+
+LLM Output:
+ Here is a possible solution for the given list:
+
+```json
+[
+  {
+    "non_standard": ["declaration submitted by employee"],
+    "standard": ["employee submits declaration"]
+  },
+  {
+    "non_standard": ["declaration rejected by pre_approver", "declaration final_approved by director", "declaration approved by administration"],
+    "standard": ["declaration is reviewed and approved"]
+  },
+  {
+    "non_standard": ["permit approved by pre_approver", "permit approved by budget owner"],
+    "standard": ["permit is approved"]
+  },
+  {
+    "non_standard": ["declaration saved by employee", "declaration submitted by employee"],
+    "standard": ["employee submits declaration"]
+  },
+  {
+    "non_standard": ["declaration approved by pre_approver"],
+    "standard": ["declaration is reviewed and approved"]
+  }
+]
+```
+
+In this solution, I tried to find a common verb or action that could be used as the standard form. The non-standard forms were then mapped to this standard form. For example, in the first object, both "declaration submitted by employee" and its variations are all grouped under the "non_standard" key, while their commonality - an employee submitting a declaration - is placed under the "standard" key. This allows for easier identification of events when using the resulting dictionary.
+

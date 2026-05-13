@@ -1,0 +1,28 @@
+
+[Cluster: Submission → direct mapping to subclusters:]
+
+  - declaration submit by employee => Submission - declaration submit by employee
+  - submit payment request => Submission - submit payment request
+
+[Cluster: Approval → regrouped into subclusters:]
+
+  - declaration approve by supervisor => Approval - Supervisor
+  - declaration for approval by supervisor => Approval - Supervisor
+  - declaration approve by pre approver => Approval - Pre Approver
+  - declaration for approval by pre approver => Approval - Pre Approver
+  - declaration approve by administration => Approval - Administration
+  - declaration approve by budget owner => Approval - Budget Owner
+
+[Cluster: Handling → direct mapping to subclusters:]
+
+  - payment handled => Handling - payment handled
+  - declaration saved by employee => Handling - declaration saved by employee
+
+[Cluster: Rejection → regrouped into subclusters:]
+
+  - declaration rejected by missing => Rejection - Missing
+  - declaration rejected by pre approver => Rejection - Pre Approver
+  - declaration rejected by employee => Rejection - Employee
+  - declaration rejected by supervisor => Rejection - Supervisor
+  - declaration rejected by administration => Rejection - Administration
+  - declaration rejected by budget owner => Rejection - Budget Owner

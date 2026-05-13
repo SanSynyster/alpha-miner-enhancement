@@ -1,0 +1,447 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<pnml>
+  <net id="alpha_classic_net_1745114293.270779" type="http://www.pnml.org/version-2009/grammar/pnmlcoremodel">
+    <name>
+      <text>alpha_classic_net_1745114293.270779</text>
+    </name>
+    <page id="n0">
+      <place id="start">
+        <name>
+          <text>start</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+      </place>
+      <place id="({'SRM: Document Completed', 'Create Purchase Requisition Item'}, {'Create Purchase Order Item'})">
+        <name>
+          <text>({'SRM: Document Completed', 'Create Purchase Requisition Item'}, {'Create Purchase Order Item'})</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+      </place>
+      <place id="({'Release Purchase Requisition', 'SRM: Document Completed'}, {'Create Purchase Order Item'})">
+        <name>
+          <text>({'Release Purchase Requisition', 'SRM: Document Completed'}, {'Create Purchase Order Item'})</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+      </place>
+      <place id="({'SRM: Ordered'}, {'SRM: Deleted'})">
+        <name>
+          <text>({'SRM: Ordered'}, {'SRM: Deleted'})</text>
+        </name>
+      </place>
+      <place id="({'SRM: Deleted', 'Create Purchase Order Item'}, {'Change Final Invoice Indicator'})">
+        <name>
+          <text>({'SRM: Deleted', 'Create Purchase Order Item'}, {'Change Final Invoice Indicator'})</text>
+        </name>
+      </place>
+      <place id="({'Reactivate Purchase Order Item', 'Create Purchase Order Item'}, {'Receive Order Confirmation'})">
+        <name>
+          <text>({'Reactivate Purchase Order Item', 'Create Purchase Order Item'}, {'Receive Order Confirmation'})</text>
+        </name>
+      </place>
+      <place id="({'SRM: Deleted', 'SRM: Held', 'Create Purchase Order Item'}, {'SRM: Complete'})">
+        <name>
+          <text>({'SRM: Deleted', 'SRM: Held', 'Create Purchase Order Item'}, {'SRM: Complete'})</text>
+        </name>
+      </place>
+      <place id="({'SRM: Change was Transmitted', 'SRM: Held', 'Change Final Invoice Indicator'}, {'SRM: Complete'})">
+        <name>
+          <text>({'SRM: Change was Transmitted', 'SRM: Held', 'Change Final Invoice Indicator'}, {'SRM: Complete'})</text>
+        </name>
+      </place>
+      <place id="({'Create Purchase Order Item'}, {'Receive Order Confirmation', 'Block Purchase Order Item', 'Change Final Invoice Indicator', 'SRM: Transaction Completed', 'Change payment term'})">
+        <name>
+          <text>({'Create Purchase Order Item'}, {'Receive Order Confirmation', 'Block Purchase Order Item', 'Change Final Invoice Indicator', 'SRM: Transaction Completed', 'Change payment term'})</text>
+        </name>
+      </place>
+      <place id="end">
+        <name>
+          <text>end</text>
+        </name>
+      </place>
+      <place id="({'SRM: Document Completed'}, {'SRM: Change was Transmitted'})">
+        <name>
+          <text>({'SRM: Document Completed'}, {'SRM: Change was Transmitted'})</text>
+        </name>
+      </place>
+      <place id="({'SRM: Complete'}, {'SRM: Awaiting Approval'})">
+        <name>
+          <text>({'SRM: Complete'}, {'SRM: Awaiting Approval'})</text>
+        </name>
+      </place>
+      <place id="({'SRM: Incomplete'}, {'SRM: Held'})">
+        <name>
+          <text>({'SRM: Incomplete'}, {'SRM: Held'})</text>
+        </name>
+      </place>
+      <place id="({'SRM: Awaiting Approval'}, {'SRM: Ordered'})">
+        <name>
+          <text>({'SRM: Awaiting Approval'}, {'SRM: Ordered'})</text>
+        </name>
+      </place>
+      <place id="({'Create Purchase Order Item'}, {'SRM: Complete', 'Receive Order Confirmation', 'Block Purchase Order Item', 'SRM: Transaction Completed', 'Change payment term'})">
+        <name>
+          <text>({'Create Purchase Order Item'}, {'SRM: Complete', 'Receive Order Confirmation', 'Block Purchase Order Item', 'SRM: Transaction Completed', 'Change payment term'})</text>
+        </name>
+      </place>
+      <place id="({'SRM: Change was Transmitted', 'SRM: Deleted', 'SRM: Held'}, {'SRM: Complete'})">
+        <name>
+          <text>({'SRM: Change was Transmitted', 'SRM: Deleted', 'SRM: Held'}, {'SRM: Complete'})</text>
+        </name>
+      </place>
+      <place id="({'SRM: Awaiting Approval'}, {'SRM: Document Completed'})">
+        <name>
+          <text>({'SRM: Awaiting Approval'}, {'SRM: Document Completed'})</text>
+        </name>
+      </place>
+      <place id="({'Change Currency'}, {'Change payment term'})">
+        <name>
+          <text>({'Change Currency'}, {'Change payment term'})</text>
+        </name>
+      </place>
+      <place id="({'Create Purchase Requisition Item'}, {'Release Purchase Requisition'})">
+        <name>
+          <text>({'Create Purchase Requisition Item'}, {'Release Purchase Requisition'})</text>
+        </name>
+      </place>
+      <transition id="Cancel Subsequent Invoice">
+        <name>
+          <text>Cancel Subsequent Invoice</text>
+        </name>
+      </transition>
+      <transition id="SRM: Awaiting Approval">
+        <name>
+          <text>SRM: Awaiting Approval</text>
+        </name>
+      </transition>
+      <transition id="Change Currency">
+        <name>
+          <text>Change Currency</text>
+        </name>
+      </transition>
+      <transition id="Vendor creates invoice">
+        <name>
+          <text>Vendor creates invoice</text>
+        </name>
+      </transition>
+      <transition id="Change Delivery Indicator">
+        <name>
+          <text>Change Delivery Indicator</text>
+        </name>
+      </transition>
+      <transition id="Set Payment Block">
+        <name>
+          <text>Set Payment Block</text>
+        </name>
+      </transition>
+      <transition id="Change payment term">
+        <name>
+          <text>Change payment term</text>
+        </name>
+      </transition>
+      <transition id="Record Invoice Receipt">
+        <name>
+          <text>Record Invoice Receipt</text>
+        </name>
+      </transition>
+      <transition id="Update Order Confirmation">
+        <name>
+          <text>Update Order Confirmation</text>
+        </name>
+      </transition>
+      <transition id="SRM: Created">
+        <name>
+          <text>SRM: Created</text>
+        </name>
+      </transition>
+      <transition id="Cancel Invoice Receipt">
+        <name>
+          <text>Cancel Invoice Receipt</text>
+        </name>
+      </transition>
+      <transition id="Create Purchase Order Item">
+        <name>
+          <text>Create Purchase Order Item</text>
+        </name>
+      </transition>
+      <transition id="SRM: In Transfer to Execution Syst.">
+        <name>
+          <text>SRM: In Transfer to Execution Syst.</text>
+        </name>
+      </transition>
+      <transition id="Remove Payment Block">
+        <name>
+          <text>Remove Payment Block</text>
+        </name>
+      </transition>
+      <transition id="SRM: Deleted">
+        <name>
+          <text>SRM: Deleted</text>
+        </name>
+      </transition>
+      <transition id="Change Storage Location">
+        <name>
+          <text>Change Storage Location</text>
+        </name>
+      </transition>
+      <transition id="Record Goods Receipt">
+        <name>
+          <text>Record Goods Receipt</text>
+        </name>
+      </transition>
+      <transition id="SRM: Transfer Failed (E.Sys.)">
+        <name>
+          <text>SRM: Transfer Failed (E.Sys.)</text>
+        </name>
+      </transition>
+      <transition id="SRM: Incomplete">
+        <name>
+          <text>SRM: Incomplete</text>
+        </name>
+      </transition>
+      <transition id="Cancel Goods Receipt">
+        <name>
+          <text>Cancel Goods Receipt</text>
+        </name>
+      </transition>
+      <transition id="Record Service Entry Sheet">
+        <name>
+          <text>Record Service Entry Sheet</text>
+        </name>
+      </transition>
+      <transition id="Change Final Invoice Indicator">
+        <name>
+          <text>Change Final Invoice Indicator</text>
+        </name>
+      </transition>
+      <transition id="SRM: Document Completed">
+        <name>
+          <text>SRM: Document Completed</text>
+        </name>
+      </transition>
+      <transition id="SRM: Change was Transmitted">
+        <name>
+          <text>SRM: Change was Transmitted</text>
+        </name>
+      </transition>
+      <transition id="Change Rejection Indicator">
+        <name>
+          <text>Change Rejection Indicator</text>
+        </name>
+      </transition>
+      <transition id="Reactivate Purchase Order Item">
+        <name>
+          <text>Reactivate Purchase Order Item</text>
+        </name>
+      </transition>
+      <transition id="Release Purchase Requisition">
+        <name>
+          <text>Release Purchase Requisition</text>
+        </name>
+      </transition>
+      <transition id="Clear Invoice">
+        <name>
+          <text>Clear Invoice</text>
+        </name>
+      </transition>
+      <transition id="Record Subsequent Invoice">
+        <name>
+          <text>Record Subsequent Invoice</text>
+        </name>
+      </transition>
+      <transition id="Release Purchase Order">
+        <name>
+          <text>Release Purchase Order</text>
+        </name>
+      </transition>
+      <transition id="SRM: Ordered">
+        <name>
+          <text>SRM: Ordered</text>
+        </name>
+      </transition>
+      <transition id="Block Purchase Order Item">
+        <name>
+          <text>Block Purchase Order Item</text>
+        </name>
+      </transition>
+      <transition id="SRM: Complete">
+        <name>
+          <text>SRM: Complete</text>
+        </name>
+      </transition>
+      <transition id="Change Quantity">
+        <name>
+          <text>Change Quantity</text>
+        </name>
+      </transition>
+      <transition id="SRM: Held">
+        <name>
+          <text>SRM: Held</text>
+        </name>
+      </transition>
+      <transition id="SRM: Transaction Completed">
+        <name>
+          <text>SRM: Transaction Completed</text>
+        </name>
+      </transition>
+      <transition id="Delete Purchase Order Item">
+        <name>
+          <text>Delete Purchase Order Item</text>
+        </name>
+      </transition>
+      <transition id="Vendor creates debit memo">
+        <name>
+          <text>Vendor creates debit memo</text>
+        </name>
+      </transition>
+      <transition id="Receive Order Confirmation">
+        <name>
+          <text>Receive Order Confirmation</text>
+        </name>
+      </transition>
+      <transition id="Create Purchase Requisition Item">
+        <name>
+          <text>Create Purchase Requisition Item</text>
+        </name>
+      </transition>
+      <transition id="Change Approval for Purchase Order">
+        <name>
+          <text>Change Approval for Purchase Order</text>
+        </name>
+      </transition>
+      <transition id="Change Price">
+        <name>
+          <text>Change Price</text>
+        </name>
+      </transition>
+      <arc id="18040466448" source="start" target="Change Approval for Purchase Order"/>
+      <arc id="18135954960" source="Delete Purchase Order Item" target="end"/>
+      <arc id="18135968784" source="({'Create Purchase Order Item'}, {'SRM: Complete', 'Receive Order Confirmation', 'Block Purchase Order Item', 'SRM: Transaction Completed', 'Change payment term'})" target="Receive Order Confirmation"/>
+      <arc id="18135966768" source="({'SRM: Deleted', 'Create Purchase Order Item'}, {'Change Final Invoice Indicator'})" target="Change Final Invoice Indicator"/>
+      <arc id="18040465968" source="start" target="Create Purchase Requisition Item"/>
+      <arc id="18135954480" source="SRM: Deleted" target="end"/>
+      <arc id="18135956016" source="SRM: Complete" target="({'SRM: Complete'}, {'SRM: Awaiting Approval'})"/>
+      <arc id="18135968304" source="Create Purchase Order Item" target="({'SRM: Deleted', 'SRM: Held', 'Create Purchase Order Item'}, {'SRM: Complete'})"/>
+      <arc id="18135966288" source="Create Purchase Requisition Item" target="({'Create Purchase Requisition Item'}, {'Release Purchase Requisition'})"/>
+      <arc id="18040467024" source="Change Approval for Purchase Order" target="end"/>
+      <arc id="18135954000" source="Change Currency" target="end"/>
+      <arc id="18135955536" source="SRM: Transfer Failed (E.Sys.)" target="end"/>
+      <arc id="18135967824" source="SRM: Document Completed" target="({'Release Purchase Requisition', 'SRM: Document Completed'}, {'Create Purchase Order Item'})"/>
+      <arc id="18135969360" source="SRM: Held" target="({'SRM: Change was Transmitted', 'SRM: Held', 'Change Final Invoice Indicator'}, {'SRM: Complete'})"/>
+      <arc id="18135986768" source="({'Create Purchase Order Item'}, {'Receive Order Confirmation', 'Block Purchase Order Item', 'Change Final Invoice Indicator', 'SRM: Transaction Completed', 'Change payment term'})" target="Receive Order Confirmation"/>
+      <arc id="18135956592" source="SRM: Ordered" target="({'SRM: Ordered'}, {'SRM: Deleted'})"/>
+      <arc id="18135968880" source="({'Create Purchase Order Item'}, {'SRM: Complete', 'Receive Order Confirmation', 'Block Purchase Order Item', 'SRM: Transaction Completed', 'Change payment term'})" target="Block Purchase Order Item"/>
+      <arc id="18135965808" source="({'Change Currency'}, {'Change payment term'})" target="Change payment term"/>
+      <arc id="18135967344" source="SRM: Document Completed" target="({'SRM: Document Completed', 'Create Purchase Requisition Item'}, {'Create Purchase Order Item'})"/>
+      <arc id="18040466544" source="start" target="Vendor creates invoice"/>
+      <arc id="18135953520" source="Change Final Invoice Indicator" target="end"/>
+      <arc id="18135955056" source="Clear Invoice" target="end"/>
+      <arc id="18135986288" source="SRM: Deleted" target="({'SRM: Change was Transmitted', 'SRM: Deleted', 'SRM: Held'}, {'SRM: Complete'})"/>
+      <arc id="18040466064" source="start" target="Create Purchase Order Item"/>
+      <arc id="18135954576" source="Change Delivery Indicator" target="end"/>
+      <arc id="18135956112" source="({'SRM: Complete'}, {'SRM: Awaiting Approval'})" target="SRM: Awaiting Approval"/>
+      <arc id="18135968400" source="({'SRM: Deleted', 'SRM: Held', 'Create Purchase Order Item'}, {'SRM: Complete'})" target="SRM: Complete"/>
+      <arc id="18135966384" source="({'Create Purchase Requisition Item'}, {'Release Purchase Requisition'})" target="Release Purchase Requisition"/>
+      <arc id="18040467120" source="Change Price" target="end"/>
+      <arc id="18135954096" source="Change Quantity" target="end"/>
+      <arc id="18135955632" source="Record Invoice Receipt" target="end"/>
+      <arc id="18135967920" source="({'Release Purchase Requisition', 'SRM: Document Completed'}, {'Create Purchase Order Item'})" target="Create Purchase Order Item"/>
+      <arc id="18135957168" source="SRM: Incomplete" target="({'SRM: Incomplete'}, {'SRM: Held'})"/>
+      <arc id="18135969456" source="Change Final Invoice Indicator" target="({'SRM: Change was Transmitted', 'SRM: Held', 'Change Final Invoice Indicator'}, {'SRM: Complete'})"/>
+      <arc id="18135986864" source="({'Create Purchase Order Item'}, {'Receive Order Confirmation', 'Block Purchase Order Item', 'Change Final Invoice Indicator', 'SRM: Transaction Completed', 'Change payment term'})" target="Block Purchase Order Item"/>
+      <arc id="18135956688" source="({'SRM: Ordered'}, {'SRM: Deleted'})" target="SRM: Deleted"/>
+      <arc id="18135968976" source="({'Create Purchase Order Item'}, {'SRM: Complete', 'Receive Order Confirmation', 'Block Purchase Order Item', 'SRM: Transaction Completed', 'Change payment term'})" target="SRM: Transaction Completed"/>
+      <arc id="18135967440" source="Create Purchase Requisition Item" target="({'SRM: Document Completed', 'Create Purchase Requisition Item'}, {'Create Purchase Order Item'})"/>
+      <arc id="18135953616" source="Cancel Invoice Receipt" target="end"/>
+      <arc id="18040466640" source="start" target="Release Purchase Order"/>
+      <arc id="18135955152" source="Record Goods Receipt" target="end"/>
+      <arc id="18135986384" source="SRM: Held" target="({'SRM: Change was Transmitted', 'SRM: Deleted', 'SRM: Held'}, {'SRM: Complete'})"/>
+      <arc id="18135966960" source="Reactivate Purchase Order Item" target="({'Reactivate Purchase Order Item', 'Create Purchase Order Item'}, {'Receive Order Confirmation'})"/>
+      <arc id="18040466160" source="start" target="Change Currency"/>
+      <arc id="18135954672" source="SRM: Transaction Completed" target="end"/>
+      <arc id="18040467216" source="Record Service Entry Sheet" target="end"/>
+      <arc id="18135954192" source="Remove Payment Block" target="end"/>
+      <arc id="18135955728" source="Receive Order Confirmation" target="end"/>
+      <arc id="18135957264" source="({'SRM: Incomplete'}, {'SRM: Held'})" target="SRM: Held"/>
+      <arc id="18135969552" source="({'SRM: Change was Transmitted', 'SRM: Held', 'Change Final Invoice Indicator'}, {'SRM: Complete'})" target="SRM: Complete"/>
+      <arc id="18135986960" source="({'Create Purchase Order Item'}, {'Receive Order Confirmation', 'Block Purchase Order Item', 'Change Final Invoice Indicator', 'SRM: Transaction Completed', 'Change payment term'})" target="Change Final Invoice Indicator"/>
+      <arc id="18135967536" source="({'SRM: Document Completed', 'Create Purchase Requisition Item'}, {'Create Purchase Order Item'})" target="Create Purchase Order Item"/>
+      <arc id="18135953712" source="SRM: In Transfer to Execution Syst." target="end"/>
+      <arc id="18135955248" source="Change payment term" target="end"/>
+      <arc id="18135966000" source="SRM: Awaiting Approval" target="({'SRM: Awaiting Approval'}, {'SRM: Ordered'})"/>
+      <arc id="18135969072" source="({'Create Purchase Order Item'}, {'SRM: Complete', 'Receive Order Confirmation', 'Block Purchase Order Item', 'SRM: Transaction Completed', 'Change payment term'})" target="Change payment term"/>
+      <arc id="18135986480" source="({'SRM: Change was Transmitted', 'SRM: Deleted', 'SRM: Held'}, {'SRM: Complete'})" target="SRM: Complete"/>
+      <arc id="18135967056" source="Create Purchase Order Item" target="({'Reactivate Purchase Order Item', 'Create Purchase Order Item'}, {'Receive Order Confirmation'})"/>
+      <arc id="18040466256" source="start" target="Vendor creates debit memo"/>
+      <arc id="18135954768" source="Change Storage Location" target="end"/>
+      <arc id="18135956304" source="SRM: Awaiting Approval" target="({'SRM: Awaiting Approval'}, {'SRM: Document Completed'})"/>
+      <arc id="18135968592" source="Create Purchase Order Item" target="({'Create Purchase Order Item'}, {'SRM: Complete', 'Receive Order Confirmation', 'Block Purchase Order Item', 'SRM: Transaction Completed', 'Change payment term'})"/>
+      <arc id="18135968112" source="SRM: Deleted" target="({'SRM: Deleted', 'SRM: Held', 'Create Purchase Order Item'}, {'SRM: Complete'})"/>
+      <arc id="18135966576" source="SRM: Deleted" target="({'SRM: Deleted', 'Create Purchase Order Item'}, {'Change Final Invoice Indicator'})"/>
+      <arc id="18040467312" source="Cancel Subsequent Invoice" target="end"/>
+      <arc id="18135954288" source="Vendor creates invoice" target="end"/>
+      <arc id="18135955824" source="Release Purchase Order" target="end"/>
+      <arc id="18135987056" source="({'Create Purchase Order Item'}, {'Receive Order Confirmation', 'Block Purchase Order Item', 'Change Final Invoice Indicator', 'SRM: Transaction Completed', 'Change payment term'})" target="SRM: Transaction Completed"/>
+      <arc id="18040466832" source="Cancel Goods Receipt" target="end"/>
+      <arc id="18135953808" source="SRM: Change was Transmitted" target="end"/>
+      <arc id="18135955344" source="Vendor creates debit memo" target="end"/>
+      <arc id="18135956880" source="SRM: Document Completed" target="({'SRM: Document Completed'}, {'SRM: Change was Transmitted'})"/>
+      <arc id="18135966096" source="({'SRM: Awaiting Approval'}, {'SRM: Ordered'})" target="SRM: Ordered"/>
+      <arc id="18135967152" source="({'Reactivate Purchase Order Item', 'Create Purchase Order Item'}, {'Receive Order Confirmation'})" target="Receive Order Confirmation"/>
+      <arc id="18040466352" source="start" target="SRM: Created"/>
+      <arc id="18135954864" source="Set Payment Block" target="end"/>
+      <arc id="18135956400" source="({'SRM: Awaiting Approval'}, {'SRM: Document Completed'})" target="SRM: Document Completed"/>
+      <arc id="18135968688" source="({'Create Purchase Order Item'}, {'SRM: Complete', 'Receive Order Confirmation', 'Block Purchase Order Item', 'SRM: Transaction Completed', 'Change payment term'})" target="SRM: Complete"/>
+      <arc id="18135957456" source="Change Currency" target="({'Change Currency'}, {'Change payment term'})"/>
+      <arc id="18135966672" source="Create Purchase Order Item" target="({'SRM: Deleted', 'Create Purchase Order Item'}, {'Change Final Invoice Indicator'})"/>
+      <arc id="18040467408" source="Block Purchase Order Item" target="end"/>
+      <arc id="18135954384" source="Reactivate Purchase Order Item" target="end"/>
+      <arc id="18135968208" source="SRM: Held" target="({'SRM: Deleted', 'SRM: Held', 'Create Purchase Order Item'}, {'SRM: Complete'})"/>
+      <arc id="18135969744" source="SRM: Change was Transmitted" target="({'SRM: Change was Transmitted', 'SRM: Deleted', 'SRM: Held'}, {'SRM: Complete'})"/>
+      <arc id="18135987152" source="({'Create Purchase Order Item'}, {'Receive Order Confirmation', 'Block Purchase Order Item', 'Change Final Invoice Indicator', 'SRM: Transaction Completed', 'Change payment term'})" target="Change payment term"/>
+      <arc id="18135956976" source="({'SRM: Document Completed'}, {'SRM: Change was Transmitted'})" target="SRM: Change was Transmitted"/>
+      <arc id="18135967728" source="Release Purchase Requisition" target="({'Release Purchase Requisition', 'SRM: Document Completed'}, {'Create Purchase Order Item'})"/>
+      <arc id="18040466928" source="Update Order Confirmation" target="end"/>
+      <arc id="18135953904" source="Create Purchase Order Item" target="end"/>
+      <arc id="18135955440" source="Record Subsequent Invoice" target="end"/>
+      <arc id="18135969264" source="SRM: Change was Transmitted" target="({'SRM: Change was Transmitted', 'SRM: Held', 'Change Final Invoice Indicator'}, {'SRM: Complete'})"/>
+      <arc id="18135986672" source="Create Purchase Order Item" target="({'Create Purchase Order Item'}, {'Receive Order Confirmation', 'Block Purchase Order Item', 'Change Final Invoice Indicator', 'SRM: Transaction Completed', 'Change payment term'})"/>
+    </page>
+    <finalmarkings>
+      <marking>
+        <place idref="end">
+          <text>1</text>
+        </place>
+        <place idref="({'Change Currency'}, {'Change payment term'})">
+          <text>1</text>
+        </place>
+        <place idref="({'SRM: Deleted', 'SRM: Held', 'Create Purchase Order Item'}, {'SRM: Complete'})">
+          <text>1</text>
+        </place>
+        <place idref="({'Reactivate Purchase Order Item', 'Create Purchase Order Item'}, {'Receive Order Confirmation'})">
+          <text>1</text>
+        </place>
+        <place idref="({'Create Purchase Order Item'}, {'SRM: Complete', 'Receive Order Confirmation', 'Block Purchase Order Item', 'SRM: Transaction Completed', 'Change payment term'})">
+          <text>1</text>
+        </place>
+        <place idref="({'SRM: Deleted', 'Create Purchase Order Item'}, {'Change Final Invoice Indicator'})">
+          <text>1</text>
+        </place>
+        <place idref="({'Create Purchase Order Item'}, {'Receive Order Confirmation', 'Block Purchase Order Item', 'Change Final Invoice Indicator', 'SRM: Transaction Completed', 'Change payment term'})">
+          <text>1</text>
+        </place>
+        <place idref="({'SRM: Change was Transmitted', 'SRM: Deleted', 'SRM: Held'}, {'SRM: Complete'})">
+          <text>1</text>
+        </place>
+        <place idref="({'SRM: Change was Transmitted', 'SRM: Held', 'Change Final Invoice Indicator'}, {'SRM: Complete'})">
+          <text>1</text>
+        </place>
+      </marking>
+    </finalmarkings>
+  </net>
+</pnml>

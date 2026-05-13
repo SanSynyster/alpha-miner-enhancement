@@ -1,0 +1,457 @@
+{
+    "places": [
+        "p_6",
+        "p_30",
+        "p_38",
+        "p_15",
+        "p_24",
+        "p_27",
+        "sink",
+        "p_3",
+        "p_4",
+        "p_10",
+        "p_13",
+        "p_14",
+        "p_35",
+        "p_37",
+        "p_21",
+        "p_23",
+        "p_28",
+        "p_33",
+        "p_41",
+        "source",
+        "p_11",
+        "p_39",
+        "p_5",
+        "p_19",
+        "p_34",
+        "p_40",
+        "p_7",
+        "p_31",
+        "p_36",
+        "p_18",
+        "p_25",
+        "p_29"
+    ],
+    "transitions": [
+        "Finalize Decision",
+        "Close Case",
+        "submit request",
+        "skip_21",
+        "Repeat Request Rejection",
+        "skip_30",
+        "skip_38",
+        "skip_6",
+        "Initial Review",
+        "skip_29",
+        "tau_2",
+        "Verify Identity",
+        "!!!UnexpectedAction###",
+        "skip_22",
+        "Unforeseen Action Correction",
+        "Follow Up Email",
+        "Reject Request",
+        "Approve Request",
+        "tauSplit_31",
+        "skip_33",
+        "init_loop_34",
+        "tau_1",
+        "tauSplit_12",
+        "tauJoin_13",
+        "tauSplit_23",
+        "Send Reminder",
+        "skip_36",
+        "skip_9",
+        "init_loop_3",
+        "Check ID",
+        "Incorrect ID Verification Loop",
+        "skip_16",
+        "skip_25",
+        "init_loop_26",
+        "skip_37",
+        "skip_5",
+        "skip_10",
+        "skip_11",
+        "skip_18",
+        "init_loop_19",
+        "skip_28",
+        "tauJoin_32",
+        "Submit Request"
+    ],
+    "arcs": [
+        {
+            "source": "9355b350-459d-4fcd-8897-dc89d476b162",
+            "target": "p_7"
+        },
+        {
+            "source": "de8a7c32-2368-492d-8c60-9e9d1d029d41",
+            "target": "p_23"
+        },
+        {
+            "source": "skip_9",
+            "target": "p_10"
+        },
+        {
+            "source": "tauSplit_23",
+            "target": "p_28"
+        },
+        {
+            "source": "p_40",
+            "target": "12ec49a4-3ae2-4918-9624-add60bbbd3e7"
+        },
+        {
+            "source": "init_loop_3",
+            "target": "p_6"
+        },
+        {
+            "source": "p_10",
+            "target": "a76ae521-d9d8-465d-b68e-66c92dd34f06"
+        },
+        {
+            "source": "p_13",
+            "target": "474f4e8f-d5b7-4f05-907b-d195cf9fc8a9"
+        },
+        {
+            "source": "tauJoin_13",
+            "target": "p_4"
+        },
+        {
+            "source": "p_21",
+            "target": "bdc7c5fb-6684-42f3-9216-7d9a2feb77a8"
+        },
+        {
+            "source": "skip_25",
+            "target": "p_29"
+        },
+        {
+            "source": "p_39",
+            "target": "tauJoin_32"
+        },
+        {
+            "source": "p_41",
+            "target": "skip_36"
+        },
+        {
+            "source": "p_11",
+            "target": "skip_9"
+        },
+        {
+            "source": "skip_11",
+            "target": "p_14"
+        },
+        {
+            "source": "skip_18",
+            "target": "p_23"
+        },
+        {
+            "source": "p_15",
+            "target": "eeee89dc-3279-40b9-914a-dcf935378939"
+        },
+        {
+            "source": "p_25",
+            "target": "skip_22"
+        },
+        {
+            "source": "skip_29",
+            "target": "p_29"
+        },
+        {
+            "source": "skip_21",
+            "target": "p_24"
+        },
+        {
+            "source": "p_23",
+            "target": "tauSplit_23"
+        },
+        {
+            "source": "skip_16",
+            "target": "p_18"
+        },
+        {
+            "source": "p_7",
+            "target": "skip_6"
+        },
+        {
+            "source": "p_5",
+            "target": "222e9f50-7779-41b2-a3fc-b647d12988fc"
+        },
+        {
+            "source": "b0470084-9e45-428a-ba93-0426246301fd",
+            "target": "p_34"
+        },
+        {
+            "source": "skip_5",
+            "target": "p_6"
+        },
+        {
+            "source": "p_38",
+            "target": "init_loop_34"
+        },
+        {
+            "source": "skip_22",
+            "target": "p_23"
+        },
+        {
+            "source": "8b8a175f-f9d3-41d1-a9aa-d296559a13f3",
+            "target": "p_37"
+        },
+        {
+            "source": "p_18",
+            "target": "0ec3e030-6dd6-4bf8-a770-4ad2234b3c56"
+        },
+        {
+            "source": "p_30",
+            "target": "ac841dd7-ada5-4c4a-b0ad-6b422aacc490"
+        },
+        {
+            "source": "p_19",
+            "target": "skip_16"
+        },
+        {
+            "source": "tauSplit_31",
+            "target": "p_36"
+        },
+        {
+            "source": "p_19",
+            "target": "tauJoin_13"
+        },
+        {
+            "source": "skip_6",
+            "target": "p_5"
+        },
+        {
+            "source": "p_24",
+            "target": "1490436c-6e4e-4280-ad0f-cd20076b0057"
+        },
+        {
+            "source": "p_31",
+            "target": "skip_28"
+        },
+        {
+            "source": "12ec49a4-3ae2-4918-9624-add60bbbd3e7",
+            "target": "p_41"
+        },
+        {
+            "source": "a76ae521-d9d8-465d-b68e-66c92dd34f06",
+            "target": "p_11"
+        },
+        {
+            "source": "474f4e8f-d5b7-4f05-907b-d195cf9fc8a9",
+            "target": "p_4"
+        },
+        {
+            "source": "p_25",
+            "target": "skip_21"
+        },
+        {
+            "source": "bdc7c5fb-6684-42f3-9216-7d9a2feb77a8",
+            "target": "p_27"
+        },
+        {
+            "source": "222e9f50-7779-41b2-a3fc-b647d12988fc",
+            "target": "p_10"
+        },
+        {
+            "source": "init_loop_34",
+            "target": "p_40"
+        },
+        {
+            "source": "p_4",
+            "target": "tau_2"
+        },
+        {
+            "source": "p_5",
+            "target": "94e37a7c-9da2-48bc-9a6e-7a980ac74a70"
+        },
+        {
+            "source": "eeee89dc-3279-40b9-914a-dcf935378939",
+            "target": "p_14"
+        },
+        {
+            "source": "p_35",
+            "target": "skip_38"
+        },
+        {
+            "source": "p_33",
+            "target": "tauSplit_31"
+        },
+        {
+            "source": "p_38",
+            "target": "skip_33"
+        },
+        {
+            "source": "tau_1",
+            "target": "p_3"
+        },
+        {
+            "source": "p_3",
+            "target": "81603308-c7ae-4f50-97a3-4c22d4d7bb4d"
+        },
+        {
+            "source": "p_29",
+            "target": "tauJoin_13"
+        },
+        {
+            "source": "p_28",
+            "target": "init_loop_26"
+        },
+        {
+            "source": "p_6",
+            "target": "9355b350-459d-4fcd-8897-dc89d476b162"
+        },
+        {
+            "source": "p_27",
+            "target": "de8a7c32-2368-492d-8c60-9e9d1d029d41"
+        },
+        {
+            "source": "p_41",
+            "target": "skip_37"
+        },
+        {
+            "source": "tauSplit_12",
+            "target": "p_18"
+        },
+        {
+            "source": "p_7",
+            "target": "skip_5"
+        },
+        {
+            "source": "p_11",
+            "target": "skip_10"
+        },
+        {
+            "source": "p_21",
+            "target": "init_loop_19"
+        },
+        {
+            "source": "p_14",
+            "target": "tauSplit_12"
+        },
+        {
+            "source": "p_33",
+            "target": "skip_30"
+        },
+        {
+            "source": "tauSplit_31",
+            "target": "p_38"
+        },
+        {
+            "source": "skip_38",
+            "target": "p_34"
+        },
+        {
+            "source": "0ec3e030-6dd6-4bf8-a770-4ad2234b3c56",
+            "target": "p_19"
+        },
+        {
+            "source": "tauSplit_23",
+            "target": "p_33"
+        },
+        {
+            "source": "skip_33",
+            "target": "p_39"
+        },
+        {
+            "source": "ac841dd7-ada5-4c4a-b0ad-6b422aacc490",
+            "target": "p_31"
+        },
+        {
+            "source": "p_37",
+            "target": "tauJoin_32"
+        },
+        {
+            "source": "skip_28",
+            "target": "p_30"
+        },
+        {
+            "source": "p_34",
+            "target": "tauJoin_13"
+        },
+        {
+            "source": "tau_2",
+            "target": "sink"
+        },
+        {
+            "source": "tauSplit_12",
+            "target": "p_21"
+        },
+        {
+            "source": "1490436c-6e4e-4280-ad0f-cd20076b0057",
+            "target": "p_25"
+        },
+        {
+            "source": "init_loop_26",
+            "target": "p_30"
+        },
+        {
+            "source": "skip_37",
+            "target": "p_39"
+        },
+        {
+            "source": "skip_36",
+            "target": "p_40"
+        },
+        {
+            "source": "skip_10",
+            "target": "p_4"
+        },
+        {
+            "source": "init_loop_19",
+            "target": "p_24"
+        },
+        {
+            "source": "p_3",
+            "target": "init_loop_3"
+        },
+        {
+            "source": "94e37a7c-9da2-48bc-9a6e-7a980ac74a70",
+            "target": "p_13"
+        },
+        {
+            "source": "p_28",
+            "target": "skip_25"
+        },
+        {
+            "source": "skip_30",
+            "target": "p_34"
+        },
+        {
+            "source": "p_35",
+            "target": "b0470084-9e45-428a-ba93-0426246301fd"
+        },
+        {
+            "source": "p_3",
+            "target": "skip_11"
+        },
+        {
+            "source": "p_21",
+            "target": "skip_18"
+        },
+        {
+            "source": "tauJoin_32",
+            "target": "p_35"
+        },
+        {
+            "source": "source",
+            "target": "tau_1"
+        },
+        {
+            "source": "81603308-c7ae-4f50-97a3-4c22d4d7bb4d",
+            "target": "p_15"
+        },
+        {
+            "source": "p_36",
+            "target": "8b8a175f-f9d3-41d1-a9aa-d296559a13f3"
+        },
+        {
+            "source": "p_31",
+            "target": "skip_29"
+        }
+    ],
+    "initial_marking": [
+        "source"
+    ],
+    "final_marking": [
+        "sink"
+    ]
+}

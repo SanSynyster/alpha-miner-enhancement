@@ -1,0 +1,344 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<pnml>
+  <net id="alpha_classic_net_1745544173.137771" type="http://www.pnml.org/version-2009/grammar/pnmlcoremodel">
+    <name>
+      <text>alpha_classic_net_1745544173.137771</text>
+    </name>
+    <page id="n0">
+      <place id="({'Permit Approve By Pre Approver', 'Permit Approve By Budget Owner'}, {'Permit Approve By Supervisor'})">
+        <name>
+          <text>({'Permit Approve By Pre Approver', 'Permit Approve By Budget Owner'}, {'Permit Approve By Supervisor'})</text>
+        </name>
+      </place>
+      <place id="end">
+        <name>
+          <text>end</text>
+        </name>
+      </place>
+      <place id="({'Synthetic Start', 'Permit Approve By Budget Owner'}, {'Permit Approve By Supervisor'})">
+        <name>
+          <text>({'Synthetic Start', 'Permit Approve By Budget Owner'}, {'Permit Approve By Supervisor'})</text>
+        </name>
+      </place>
+      <place id="({'Synthetic Start'}, {'Permit Approve By Pre Approver', 'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee'})">
+        <name>
+          <text>({'Synthetic Start'}, {'Permit Approve By Pre Approver', 'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee'})</text>
+        </name>
+      </place>
+      <place id="({'Request For Payment Approve By Supervisor'}, {'Request For Payment Rejected By Missing', 'Permit Rejected By Missing'})">
+        <name>
+          <text>({'Request For Payment Approve By Supervisor'}, {'Request For Payment Rejected By Missing', 'Permit Rejected By Missing'})</text>
+        </name>
+      </place>
+      <place id="({'Request For Payment Approve By Supervisor'}, {'Request For Payment Rejected By Missing', 'Payment Handled'})">
+        <name>
+          <text>({'Request For Payment Approve By Supervisor'}, {'Request For Payment Rejected By Missing', 'Payment Handled'})</text>
+        </name>
+      </place>
+      <place id="({'Request For Payment Rejected By Employee', 'Request For Payment Rejected By Administration', 'Request For Payment Rejected By Missing', 'Request For Payment Saved By Employee', 'Payment Handled'}, {'Synthetic End'})">
+        <name>
+          <text>({'Request For Payment Rejected By Employee', 'Request For Payment Rejected By Administration', 'Request For Payment Rejected By Missing', 'Request For Payment Saved By Employee', 'Payment Handled'}, {'Synthetic End'})</text>
+        </name>
+      </place>
+      <place id="({'Request For Payment Rejected By Missing', 'Permit Rejected By Missing', 'Permit Approve By Director', 'Request For Payment Rejected By Administration'}, {'Synthetic End'})">
+        <name>
+          <text>({'Request For Payment Rejected By Missing', 'Permit Rejected By Missing', 'Permit Approve By Director', 'Request For Payment Rejected By Administration'}, {'Synthetic End'})</text>
+        </name>
+      </place>
+      <place id="({'Permit Approve By Budget Owner', 'Request For Payment Approve By Pre Approver'}, {'Request For Payment Approve By Supervisor'})">
+        <name>
+          <text>({'Permit Approve By Budget Owner', 'Request For Payment Approve By Pre Approver'}, {'Request For Payment Approve By Supervisor'})</text>
+        </name>
+      </place>
+      <place id="start">
+        <name>
+          <text>start</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+      </place>
+      <place id="({'Permit Approve By Supervisor'}, {'Request For Payment Rejected By Employee'})">
+        <name>
+          <text>({'Permit Approve By Supervisor'}, {'Request For Payment Rejected By Employee'})</text>
+        </name>
+      </place>
+      <place id="({'Request For Payment Approve By Budget Owner', 'Request For Payment Approve By Pre Approver'}, {'Request For Payment Approve By Supervisor'})">
+        <name>
+          <text>({'Request For Payment Approve By Budget Owner', 'Request For Payment Approve By Pre Approver'}, {'Request For Payment Approve By Supervisor'})</text>
+        </name>
+      </place>
+      <place id="({'Submit Payment Request'}, {'Request For Payment Rejected By Missing', 'Permit Approve By Budget Owner'})">
+        <name>
+          <text>({'Submit Payment Request'}, {'Request For Payment Rejected By Missing', 'Permit Approve By Budget Owner'})</text>
+        </name>
+      </place>
+      <place id="({'Request For Payment Saved By Employee', 'Submit Payment Request'}, {'Synthetic End', 'Permit Approve By Budget Owner'})">
+        <name>
+          <text>({'Request For Payment Saved By Employee', 'Submit Payment Request'}, {'Synthetic End', 'Permit Approve By Budget Owner'})</text>
+        </name>
+      </place>
+      <place id="({'Request For Payment Saved By Employee', 'Request For Payment Rejected By Administration', 'Request For Payment Rejected By Missing', 'Request For Payment Rejected By Employee', 'Permit Rejected By Missing'}, {'Synthetic End'})">
+        <name>
+          <text>({'Request For Payment Saved By Employee', 'Request For Payment Rejected By Administration', 'Request For Payment Rejected By Missing', 'Request For Payment Rejected By Employee', 'Permit Rejected By Missing'}, {'Synthetic End'})</text>
+        </name>
+      </place>
+      <place id="({'Permit Approve By Director'}, {'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee', 'Payment Handled'})">
+        <name>
+          <text>({'Permit Approve By Director'}, {'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee', 'Payment Handled'})</text>
+        </name>
+      </place>
+      <place id="({'Request For Payment Approve By Director', 'Request For Payment Approve By Budget Owner'}, {'Submit Payment Request'})">
+        <name>
+          <text>({'Request For Payment Approve By Director', 'Request For Payment Approve By Budget Owner'}, {'Submit Payment Request'})</text>
+        </name>
+      </place>
+      <place id="({'Request For Payment Approve By Director', 'Permit Approve By Budget Owner'}, {'Payment Handled'})">
+        <name>
+          <text>({'Request For Payment Approve By Director', 'Permit Approve By Budget Owner'}, {'Payment Handled'})</text>
+        </name>
+      </place>
+      <place id="({'Request For Payment Rejected By Missing', 'Permit Rejected By Missing', 'Permit Approve By Supervisor', 'Request For Payment Rejected By Administration'}, {'Synthetic End'})">
+        <name>
+          <text>({'Request For Payment Rejected By Missing', 'Permit Rejected By Missing', 'Permit Approve By Supervisor', 'Request For Payment Rejected By Administration'}, {'Synthetic End'})</text>
+        </name>
+      </place>
+      <place id="({'Request For Payment Approve By Supervisor'}, {'Request For Payment Approve By Director', 'Permit Rejected By Missing'})">
+        <name>
+          <text>({'Request For Payment Approve By Supervisor'}, {'Request For Payment Approve By Director', 'Permit Rejected By Missing'})</text>
+        </name>
+      </place>
+      <place id="({'Request For Payment Approve By Director', 'Permit Approve By Director'}, {'Payment Handled'})">
+        <name>
+          <text>({'Request For Payment Approve By Director', 'Permit Approve By Director'}, {'Payment Handled'})</text>
+        </name>
+      </place>
+      <place id="({'Payment Handled'}, {'Permit Rejected By Missing'})">
+        <name>
+          <text>({'Payment Handled'}, {'Permit Rejected By Missing'})</text>
+        </name>
+      </place>
+      <place id="({'Request For Payment Approve By Director'}, {'Request For Payment Rejected By Missing', 'Payment Handled'})">
+        <name>
+          <text>({'Request For Payment Approve By Director'}, {'Request For Payment Rejected By Missing', 'Payment Handled'})</text>
+        </name>
+      </place>
+      <place id="({'Request For Payment Saved By Employee', 'Request For Payment Rejected By Administration', 'Request For Payment Rejected By Employee', 'Permit Rejected By Missing', 'Submit Payment Request'}, {'Synthetic End'})">
+        <name>
+          <text>({'Request For Payment Saved By Employee', 'Request For Payment Rejected By Administration', 'Request For Payment Rejected By Employee', 'Permit Rejected By Missing', 'Submit Payment Request'}, {'Synthetic End'})</text>
+        </name>
+      </place>
+      <place id="({'Synthetic Start', 'Permit Approve By Director'}, {'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee'})">
+        <name>
+          <text>({'Synthetic Start', 'Permit Approve By Director'}, {'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee'})</text>
+        </name>
+      </place>
+      <place id="({'Permit Approve By Pre Approver', 'Permit Approve By Budget Owner'}, {'Permit Approve By Director'})">
+        <name>
+          <text>({'Permit Approve By Pre Approver', 'Permit Approve By Budget Owner'}, {'Permit Approve By Director'})</text>
+        </name>
+      </place>
+      <transition id="Request For Payment Approve By Administration">
+        <name>
+          <text>Request For Payment Approve By Administration</text>
+        </name>
+      </transition>
+      <transition id="Permit Approve By Budget Owner">
+        <name>
+          <text>Permit Approve By Budget Owner</text>
+        </name>
+      </transition>
+      <transition id="Request For Payment Saved By Employee">
+        <name>
+          <text>Request For Payment Saved By Employee</text>
+        </name>
+      </transition>
+      <transition id="Payment Handled">
+        <name>
+          <text>Payment Handled</text>
+        </name>
+      </transition>
+      <transition id="Synthetic Start">
+        <name>
+          <text>Synthetic Start</text>
+        </name>
+      </transition>
+      <transition id="Request For Payment Approve By Budget Owner">
+        <name>
+          <text>Request For Payment Approve By Budget Owner</text>
+        </name>
+      </transition>
+      <transition id="Submit Payment Request">
+        <name>
+          <text>Submit Payment Request</text>
+        </name>
+      </transition>
+      <transition id="Synthetic End">
+        <name>
+          <text>Synthetic End</text>
+        </name>
+      </transition>
+      <transition id="Request For Payment Rejected By Missing">
+        <name>
+          <text>Request For Payment Rejected By Missing</text>
+        </name>
+      </transition>
+      <transition id="Permit Approve By Pre Approver">
+        <name>
+          <text>Permit Approve By Pre Approver</text>
+        </name>
+      </transition>
+      <transition id="Permit Submit By Employee">
+        <name>
+          <text>Permit Submit By Employee</text>
+        </name>
+      </transition>
+      <transition id="Request For Payment Approve By Supervisor">
+        <name>
+          <text>Request For Payment Approve By Supervisor</text>
+        </name>
+      </transition>
+      <transition id="Request For Payment Approve By Pre Approver">
+        <name>
+          <text>Request For Payment Approve By Pre Approver</text>
+        </name>
+      </transition>
+      <transition id="Permit Approve By Director">
+        <name>
+          <text>Permit Approve By Director</text>
+        </name>
+      </transition>
+      <transition id="Request For Payment Submit By Employee">
+        <name>
+          <text>Request For Payment Submit By Employee</text>
+        </name>
+      </transition>
+      <transition id="Request For Payment Rejected By Administration">
+        <name>
+          <text>Request For Payment Rejected By Administration</text>
+        </name>
+      </transition>
+      <transition id="Request For Payment Approve By Director">
+        <name>
+          <text>Request For Payment Approve By Director</text>
+        </name>
+      </transition>
+      <transition id="Request For Payment Rejected By Employee">
+        <name>
+          <text>Request For Payment Rejected By Employee</text>
+        </name>
+      </transition>
+      <transition id="Permit Approve By Administration">
+        <name>
+          <text>Permit Approve By Administration</text>
+        </name>
+      </transition>
+      <transition id="Permit Rejected By Missing">
+        <name>
+          <text>Permit Rejected By Missing</text>
+        </name>
+      </transition>
+      <transition id="Permit Approve By Supervisor">
+        <name>
+          <text>Permit Approve By Supervisor</text>
+        </name>
+      </transition>
+      <arc id="6048548368" source="({'Request For Payment Approve By Director', 'Permit Approve By Director'}, {'Payment Handled'})" target="Payment Handled"/>
+      <arc id="6047579152" source="({'Permit Approve By Supervisor'}, {'Request For Payment Rejected By Employee'})" target="Request For Payment Rejected By Employee"/>
+      <arc id="6048523792" source="Request For Payment Approve By Supervisor" target="({'Request For Payment Approve By Supervisor'}, {'Request For Payment Rejected By Missing', 'Payment Handled'})"/>
+      <arc id="6048525328" source="Request For Payment Approve By Pre Approver" target="({'Permit Approve By Budget Owner', 'Request For Payment Approve By Pre Approver'}, {'Request For Payment Approve By Supervisor'})"/>
+      <arc id="6048547888" source="({'Request For Payment Approve By Supervisor'}, {'Request For Payment Approve By Director', 'Permit Rejected By Missing'})" target="Request For Payment Approve By Director"/>
+      <arc id="6047578672" source="start" target="Synthetic Start"/>
+      <arc id="6048523312" source="Request For Payment Saved By Employee" target="({'Request For Payment Saved By Employee', 'Submit Payment Request'}, {'Synthetic End', 'Permit Approve By Budget Owner'})"/>
+      <arc id="6048524848" source="Request For Payment Saved By Employee" target="({'Request For Payment Rejected By Employee', 'Request For Payment Rejected By Administration', 'Request For Payment Rejected By Missing', 'Request For Payment Saved By Employee', 'Payment Handled'}, {'Synthetic End'})"/>
+      <arc id="6048549424" source="Request For Payment Rejected By Administration" target="({'Request For Payment Saved By Employee', 'Request For Payment Rejected By Administration', 'Request For Payment Rejected By Employee', 'Permit Rejected By Missing', 'Submit Payment Request'}, {'Synthetic End'})"/>
+      <arc id="6048576560" source="Permit Rejected By Missing" target="({'Request For Payment Rejected By Missing', 'Permit Rejected By Missing', 'Permit Approve By Director', 'Request For Payment Rejected By Administration'}, {'Synthetic End'})"/>
+      <arc id="6048550480" source="Synthetic Start" target="({'Synthetic Start', 'Permit Approve By Director'}, {'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee'})"/>
+      <arc id="6048547408" source="Request For Payment Approve By Director" target="({'Request For Payment Approve By Director', 'Request For Payment Approve By Budget Owner'}, {'Submit Payment Request'})"/>
+      <arc id="6047579728" source="Permit Approve By Budget Owner" target="({'Permit Approve By Pre Approver', 'Permit Approve By Budget Owner'}, {'Permit Approve By Supervisor'})"/>
+      <arc id="6048524368" source="({'Request For Payment Approve By Supervisor'}, {'Request For Payment Rejected By Missing', 'Permit Rejected By Missing'})" target="Permit Rejected By Missing"/>
+      <arc id="6048525904" source="Request For Payment Rejected By Employee" target="({'Request For Payment Saved By Employee', 'Request For Payment Rejected By Administration', 'Request For Payment Rejected By Missing', 'Request For Payment Rejected By Employee', 'Permit Rejected By Missing'}, {'Synthetic End'})"/>
+      <arc id="6048548944" source="Request For Payment Approve By Director" target="({'Request For Payment Approve By Director'}, {'Request For Payment Rejected By Missing', 'Payment Handled'})"/>
+      <arc id="6048576080" source="Permit Approve By Pre Approver" target="({'Permit Approve By Pre Approver', 'Permit Approve By Budget Owner'}, {'Permit Approve By Director'})"/>
+      <arc id="6048525424" source="({'Permit Approve By Budget Owner', 'Request For Payment Approve By Pre Approver'}, {'Request For Payment Approve By Supervisor'})" target="Request For Payment Approve By Supervisor"/>
+      <arc id="6048550000" source="Synthetic Start" target="({'Synthetic Start'}, {'Permit Approve By Pre Approver', 'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee'})"/>
+      <arc id="6048546928" source="Permit Rejected By Missing" target="({'Request For Payment Rejected By Missing', 'Permit Rejected By Missing', 'Permit Approve By Supervisor', 'Request For Payment Rejected By Administration'}, {'Synthetic End'})"/>
+      <arc id="6048522352" source="({'Synthetic Start', 'Permit Approve By Budget Owner'}, {'Permit Approve By Supervisor'})" target="Permit Approve By Supervisor"/>
+      <arc id="6048523888" source="({'Request For Payment Approve By Supervisor'}, {'Request For Payment Rejected By Missing', 'Payment Handled'})" target="Request For Payment Rejected By Missing"/>
+      <arc id="6048575600" source="Permit Approve By Director" target="({'Permit Approve By Director'}, {'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee', 'Payment Handled'})"/>
+      <arc id="6048523408" source="Submit Payment Request" target="({'Request For Payment Saved By Employee', 'Submit Payment Request'}, {'Synthetic End', 'Permit Approve By Budget Owner'})"/>
+      <arc id="6048524944" source="Payment Handled" target="({'Request For Payment Rejected By Employee', 'Request For Payment Rejected By Administration', 'Request For Payment Rejected By Missing', 'Request For Payment Saved By Employee', 'Payment Handled'}, {'Synthetic End'})"/>
+      <arc id="6048549520" source="Request For Payment Rejected By Employee" target="({'Request For Payment Saved By Employee', 'Request For Payment Rejected By Administration', 'Request For Payment Rejected By Employee', 'Permit Rejected By Missing', 'Submit Payment Request'}, {'Synthetic End'})"/>
+      <arc id="6048547984" source="({'Request For Payment Approve By Supervisor'}, {'Request For Payment Approve By Director', 'Permit Rejected By Missing'})" target="Permit Rejected By Missing"/>
+      <arc id="6048576656" source="Permit Approve By Director" target="({'Request For Payment Rejected By Missing', 'Permit Rejected By Missing', 'Permit Approve By Director', 'Request For Payment Rejected By Administration'}, {'Synthetic End'})"/>
+      <arc id="6048547504" source="Request For Payment Approve By Budget Owner" target="({'Request For Payment Approve By Director', 'Request For Payment Approve By Budget Owner'}, {'Submit Payment Request'})"/>
+      <arc id="6048522928" source="Submit Payment Request" target="({'Submit Payment Request'}, {'Request For Payment Rejected By Missing', 'Permit Approve By Budget Owner'})"/>
+      <arc id="6047579824" source="({'Permit Approve By Pre Approver', 'Permit Approve By Budget Owner'}, {'Permit Approve By Supervisor'})" target="Permit Approve By Supervisor"/>
+      <arc id="6048549040" source="({'Request For Payment Approve By Director'}, {'Request For Payment Rejected By Missing', 'Payment Handled'})" target="Request For Payment Rejected By Missing"/>
+      <arc id="6048526000" source="Permit Rejected By Missing" target="({'Request For Payment Saved By Employee', 'Request For Payment Rejected By Administration', 'Request For Payment Rejected By Missing', 'Request For Payment Rejected By Employee', 'Permit Rejected By Missing'}, {'Synthetic End'})"/>
+      <arc id="6048550576" source="Permit Approve By Director" target="({'Synthetic Start', 'Permit Approve By Director'}, {'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee'})"/>
+      <arc id="6048576176" source="Permit Approve By Budget Owner" target="({'Permit Approve By Pre Approver', 'Permit Approve By Budget Owner'}, {'Permit Approve By Director'})"/>
+      <arc id="6048550096" source="({'Synthetic Start'}, {'Permit Approve By Pre Approver', 'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee'})" target="Permit Approve By Pre Approver"/>
+      <arc id="6048548560" source="Request For Payment Approve By Director" target="({'Request For Payment Approve By Director', 'Permit Approve By Budget Owner'}, {'Payment Handled'})"/>
+      <arc id="6047579344" source="Payment Handled" target="({'Payment Handled'}, {'Permit Rejected By Missing'})"/>
+      <arc id="6048523984" source="({'Request For Payment Approve By Supervisor'}, {'Request For Payment Rejected By Missing', 'Payment Handled'})" target="Payment Handled"/>
+      <arc id="6048547024" source="Permit Approve By Supervisor" target="({'Request For Payment Rejected By Missing', 'Permit Rejected By Missing', 'Permit Approve By Supervisor', 'Request For Payment Rejected By Administration'}, {'Synthetic End'})"/>
+      <arc id="6048575696" source="({'Permit Approve By Director'}, {'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee', 'Payment Handled'})" target="Request For Payment Saved By Employee"/>
+      <arc id="6048525040" source="({'Request For Payment Rejected By Employee', 'Request For Payment Rejected By Administration', 'Request For Payment Rejected By Missing', 'Request For Payment Saved By Employee', 'Payment Handled'}, {'Synthetic End'})" target="Synthetic End"/>
+      <arc id="6048549616" source="Permit Rejected By Missing" target="({'Request For Payment Saved By Employee', 'Request For Payment Rejected By Administration', 'Request For Payment Rejected By Employee', 'Permit Rejected By Missing', 'Submit Payment Request'}, {'Synthetic End'})"/>
+      <arc id="6047578864" source="Synthetic End" target="end"/>
+      <arc id="6048523504" source="({'Request For Payment Saved By Employee', 'Submit Payment Request'}, {'Synthetic End', 'Permit Approve By Budget Owner'})" target="Synthetic End"/>
+      <arc id="6048576752" source="Request For Payment Rejected By Administration" target="({'Request For Payment Rejected By Missing', 'Permit Rejected By Missing', 'Permit Approve By Director', 'Request For Payment Rejected By Administration'}, {'Synthetic End'})"/>
+      <arc id="6048523024" source="({'Submit Payment Request'}, {'Request For Payment Rejected By Missing', 'Permit Approve By Budget Owner'})" target="Request For Payment Rejected By Missing"/>
+      <arc id="6048524560" source="Request For Payment Rejected By Employee" target="({'Request For Payment Rejected By Employee', 'Request For Payment Rejected By Administration', 'Request For Payment Rejected By Missing', 'Request For Payment Saved By Employee', 'Payment Handled'}, {'Synthetic End'})"/>
+      <arc id="6048549136" source="({'Request For Payment Approve By Director'}, {'Request For Payment Rejected By Missing', 'Payment Handled'})" target="Payment Handled"/>
+      <arc id="6048526096" source="({'Request For Payment Saved By Employee', 'Request For Payment Rejected By Administration', 'Request For Payment Rejected By Missing', 'Request For Payment Rejected By Employee', 'Permit Rejected By Missing'}, {'Synthetic End'})" target="Synthetic End"/>
+      <arc id="6048550672" source="({'Synthetic Start', 'Permit Approve By Director'}, {'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee'})" target="Request For Payment Saved By Employee"/>
+      <arc id="6048547600" source="({'Request For Payment Approve By Director', 'Request For Payment Approve By Budget Owner'}, {'Submit Payment Request'})" target="Submit Payment Request"/>
+      <arc id="6048576272" source="({'Permit Approve By Pre Approver', 'Permit Approve By Budget Owner'}, {'Permit Approve By Director'})" target="Permit Approve By Director"/>
+      <arc id="6048548656" source="Permit Approve By Budget Owner" target="({'Request For Payment Approve By Director', 'Permit Approve By Budget Owner'}, {'Payment Handled'})"/>
+      <arc id="6048522544" source="Request For Payment Approve By Budget Owner" target="({'Request For Payment Approve By Budget Owner', 'Request For Payment Approve By Pre Approver'}, {'Request For Payment Approve By Supervisor'})"/>
+      <arc id="6047579440" source="({'Payment Handled'}, {'Permit Rejected By Missing'})" target="Permit Rejected By Missing"/>
+      <arc id="6048525616" source="Request For Payment Saved By Employee" target="({'Request For Payment Saved By Employee', 'Request For Payment Rejected By Administration', 'Request For Payment Rejected By Missing', 'Request For Payment Rejected By Employee', 'Permit Rejected By Missing'}, {'Synthetic End'})"/>
+      <arc id="6048550192" source="({'Synthetic Start'}, {'Permit Approve By Pre Approver', 'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee'})" target="Request For Payment Saved By Employee"/>
+      <arc id="6048547120" source="Request For Payment Rejected By Administration" target="({'Request For Payment Rejected By Missing', 'Permit Rejected By Missing', 'Permit Approve By Supervisor', 'Request For Payment Rejected By Administration'}, {'Synthetic End'})"/>
+      <arc id="6048575792" source="({'Permit Approve By Director'}, {'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee', 'Payment Handled'})" target="Request For Payment Rejected By Employee"/>
+      <arc id="6048548176" source="Request For Payment Approve By Director" target="({'Request For Payment Approve By Director', 'Permit Approve By Director'}, {'Payment Handled'})"/>
+      <arc id="6048523600" source="({'Request For Payment Saved By Employee', 'Submit Payment Request'}, {'Synthetic End', 'Permit Approve By Budget Owner'})" target="Permit Approve By Budget Owner"/>
+      <arc id="6048549712" source="Submit Payment Request" target="({'Request For Payment Saved By Employee', 'Request For Payment Rejected By Administration', 'Request For Payment Rejected By Employee', 'Permit Rejected By Missing', 'Submit Payment Request'}, {'Synthetic End'})"/>
+      <arc id="6048576848" source="({'Request For Payment Rejected By Missing', 'Permit Rejected By Missing', 'Permit Approve By Director', 'Request For Payment Rejected By Administration'}, {'Synthetic End'})" target="Synthetic End"/>
+      <arc id="6048550768" source="({'Synthetic Start', 'Permit Approve By Director'}, {'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee'})" target="Request For Payment Rejected By Employee"/>
+      <arc id="6048523120" source="({'Submit Payment Request'}, {'Request For Payment Rejected By Missing', 'Permit Approve By Budget Owner'})" target="Permit Approve By Budget Owner"/>
+      <arc id="6047580016" source="Synthetic Start" target="({'Synthetic Start', 'Permit Approve By Budget Owner'}, {'Permit Approve By Supervisor'})"/>
+      <arc id="6048524656" source="Request For Payment Rejected By Administration" target="({'Request For Payment Rejected By Employee', 'Request For Payment Rejected By Administration', 'Request For Payment Rejected By Missing', 'Request For Payment Saved By Employee', 'Payment Handled'}, {'Synthetic End'})"/>
+      <arc id="6048548752" source="({'Request For Payment Approve By Director', 'Permit Approve By Budget Owner'}, {'Payment Handled'})" target="Payment Handled"/>
+      <arc id="6048522640" source="Request For Payment Approve By Pre Approver" target="({'Request For Payment Approve By Budget Owner', 'Request For Payment Approve By Pre Approver'}, {'Request For Payment Approve By Supervisor'})"/>
+      <arc id="6048524176" source="Request For Payment Approve By Supervisor" target="({'Request For Payment Approve By Supervisor'}, {'Request For Payment Rejected By Missing', 'Permit Rejected By Missing'})"/>
+      <arc id="6048525712" source="Request For Payment Rejected By Administration" target="({'Request For Payment Saved By Employee', 'Request For Payment Rejected By Administration', 'Request For Payment Rejected By Missing', 'Request For Payment Rejected By Employee', 'Permit Rejected By Missing'}, {'Synthetic End'})"/>
+      <arc id="6048550288" source="({'Synthetic Start'}, {'Permit Approve By Pre Approver', 'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee'})" target="Request For Payment Rejected By Employee"/>
+      <arc id="6048547216" source="({'Request For Payment Rejected By Missing', 'Permit Rejected By Missing', 'Permit Approve By Supervisor', 'Request For Payment Rejected By Administration'}, {'Synthetic End'})" target="Synthetic End"/>
+      <arc id="6048575888" source="({'Permit Approve By Director'}, {'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee', 'Payment Handled'})" target="Payment Handled"/>
+      <arc id="6048548272" source="Permit Approve By Director" target="({'Request For Payment Approve By Director', 'Permit Approve By Director'}, {'Payment Handled'})"/>
+      <arc id="6047579056" source="Permit Approve By Supervisor" target="({'Permit Approve By Supervisor'}, {'Request For Payment Rejected By Employee'})"/>
+      <arc id="6048525232" source="Permit Approve By Budget Owner" target="({'Permit Approve By Budget Owner', 'Request For Payment Approve By Pre Approver'}, {'Request For Payment Approve By Supervisor'})"/>
+      <arc id="6048549808" source="({'Request For Payment Saved By Employee', 'Request For Payment Rejected By Administration', 'Request For Payment Rejected By Employee', 'Permit Rejected By Missing', 'Submit Payment Request'}, {'Synthetic End'})" target="Synthetic End"/>
+      <arc id="6048547792" source="Request For Payment Approve By Supervisor" target="({'Request For Payment Approve By Supervisor'}, {'Request For Payment Approve By Director', 'Permit Rejected By Missing'})"/>
+      <arc id="6047580112" source="Permit Approve By Budget Owner" target="({'Synthetic Start', 'Permit Approve By Budget Owner'}, {'Permit Approve By Supervisor'})"/>
+      <arc id="6048524752" source="Request For Payment Rejected By Missing" target="({'Request For Payment Rejected By Employee', 'Request For Payment Rejected By Administration', 'Request For Payment Rejected By Missing', 'Request For Payment Saved By Employee', 'Payment Handled'}, {'Synthetic End'})"/>
+      <arc id="6048526288" source="Request For Payment Rejected By Missing" target="({'Request For Payment Rejected By Missing', 'Permit Rejected By Missing', 'Permit Approve By Supervisor', 'Request For Payment Rejected By Administration'}, {'Synthetic End'})"/>
+      <arc id="6048549328" source="Request For Payment Saved By Employee" target="({'Request For Payment Saved By Employee', 'Request For Payment Rejected By Administration', 'Request For Payment Rejected By Employee', 'Permit Rejected By Missing', 'Submit Payment Request'}, {'Synthetic End'})"/>
+      <arc id="6048576464" source="Request For Payment Rejected By Missing" target="({'Request For Payment Rejected By Missing', 'Permit Rejected By Missing', 'Permit Approve By Director', 'Request For Payment Rejected By Administration'}, {'Synthetic End'})"/>
+      <arc id="6048525808" source="Request For Payment Rejected By Missing" target="({'Request For Payment Saved By Employee', 'Request For Payment Rejected By Administration', 'Request For Payment Rejected By Missing', 'Request For Payment Rejected By Employee', 'Permit Rejected By Missing'}, {'Synthetic End'})"/>
+      <arc id="6048522736" source="({'Request For Payment Approve By Budget Owner', 'Request For Payment Approve By Pre Approver'}, {'Request For Payment Approve By Supervisor'})" target="Request For Payment Approve By Supervisor"/>
+      <arc id="6047579632" source="Permit Approve By Pre Approver" target="({'Permit Approve By Pre Approver', 'Permit Approve By Budget Owner'}, {'Permit Approve By Supervisor'})"/>
+      <arc id="6048524272" source="({'Request For Payment Approve By Supervisor'}, {'Request For Payment Rejected By Missing', 'Permit Rejected By Missing'})" target="Request For Payment Rejected By Missing"/>
+    </page>
+    <finalmarkings>
+      <marking>
+        <place idref="end">
+          <text>1</text>
+        </place>
+      </marking>
+    </finalmarkings>
+  </net>
+</pnml>

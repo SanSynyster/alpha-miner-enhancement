@@ -1,0 +1,44 @@
+
+[Cluster: Submission → regrouped into subclusters:]
+
+  - permit submit by employee => Initial Submission by Employee
+  - submit payment request => Payment Request Initiation
+  - event A => Budget Allocation Verification
+  - event B => Budget Allocation Verification
+  - event C => Final Approval Stage
+  - payment disbursement => Payment Disbursement Execution
+
+[Cluster: Approval → regrouped into subclusters:]
+
+  - permit approve by supervisor => Supervisor Approval Stages
+  - request for payment approve by supervisor => Supervisor Approval Stages
+  - permit approve by pre approver => Pre-Approver Roles
+  - request for payment approve by pre approver => Pre-Approver Roles
+  - permit approve by director => Director Approval Stages
+  - request for payment approve by director => Director Approval Stages
+  - permit approve by administration => Administration Approvals
+  - request for payment approve by administration => Administration Approvals
+  - permit approve by budget owner => Budget Owner Approvals
+  - request for payment approve by budget owner => Budget Owner Approvals
+
+[Cluster: Request → regrouped into subclusters:]
+
+  ⚠️ No subclusters returned.
+
+[Cluster: Rejection → regrouped into subclusters:]
+
+  - request for payment rejected by pre approver => Initial Rejection by Pre-Approver
+  - permit rejected by pre approver => Initial Rejection by Pre-Approver
+  - request for payment rejected by employee => Intermediate Rejection by Employee
+  - permit rejected by employee => Intermediate Rejection by Employee
+  - request for payment rejected by supervisor => Advanced Rejection by Supervisor
+  - permit rejected by supervisor => Advanced Rejection by Supervisor
+  - request for payment rejected by administration => Highest-Level Rejection by Administration
+  - permit rejected by administration => Highest-Level Rejection by Administration
+  - request for payment rejected by budget owner => Final Rejection by Budget Owner
+  - permit rejected by budget owner => Final Rejection by Budget Owner
+
+[Cluster: Handling → regrouped into subclusters:]
+
+  - payment handled => Initial Payment Receipt
+  - request for payment saved by employee => Employee Record Keeping

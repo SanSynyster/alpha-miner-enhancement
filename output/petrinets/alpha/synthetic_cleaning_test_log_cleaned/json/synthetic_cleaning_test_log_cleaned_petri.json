@@ -1,0 +1,108 @@
+{
+    "places": [
+        "start",
+        "end",
+        "({'Reject Request'}, {'Notify Outcome', 'Archive'})",
+        "({'Synthetic Start', 'Reject Request'}, {'Archive'})",
+        "({'!!!Invalidevent###'}, {'Archive'})",
+        "({'Synthetic Start'}, {'Verify Identity', '!!!Invalidevent###'})",
+        "({'Synthetic Start'}, {'Verify Identity', 'Archive'})",
+        "({'Verify Identity'}, {'Start Review', 'Synthetic End'})"
+    ],
+    "transitions": [
+        "Approve Request",
+        "Synthetic Start",
+        "Archive",
+        "Notify Outcome",
+        "Reject Request",
+        "Verify Identity",
+        "Synthetic End",
+        "Start Review",
+        "Submit Request",
+        "!!!Invalidevent###"
+    ],
+    "arcs": [
+        {
+            "source": "({'!!!Invalidevent###'}, {'Archive'})",
+            "target": "Archive"
+        },
+        {
+            "source": "({'Reject Request'}, {'Notify Outcome', 'Archive'})",
+            "target": "Archive"
+        },
+        {
+            "source": "({'Synthetic Start', 'Reject Request'}, {'Archive'})",
+            "target": "Archive"
+        },
+        {
+            "source": "({'Synthetic Start'}, {'Verify Identity', '!!!Invalidevent###'})",
+            "target": "!!!Invalidevent###"
+        },
+        {
+            "source": "({'Synthetic Start'}, {'Verify Identity', 'Archive'})",
+            "target": "Archive"
+        },
+        {
+            "source": "start",
+            "target": "Synthetic Start"
+        },
+        {
+            "source": "!!!Invalidevent###",
+            "target": "({'!!!Invalidevent###'}, {'Archive'})"
+        },
+        {
+            "source": "({'Reject Request'}, {'Notify Outcome', 'Archive'})",
+            "target": "Notify Outcome"
+        },
+        {
+            "source": "Reject Request",
+            "target": "({'Synthetic Start', 'Reject Request'}, {'Archive'})"
+        },
+        {
+            "source": "({'Synthetic Start'}, {'Verify Identity', '!!!Invalidevent###'})",
+            "target": "Verify Identity"
+        },
+        {
+            "source": "({'Synthetic Start'}, {'Verify Identity', 'Archive'})",
+            "target": "Verify Identity"
+        },
+        {
+            "source": "({'Verify Identity'}, {'Start Review', 'Synthetic End'})",
+            "target": "Start Review"
+        },
+        {
+            "source": "Reject Request",
+            "target": "({'Reject Request'}, {'Notify Outcome', 'Archive'})"
+        },
+        {
+            "source": "Synthetic Start",
+            "target": "({'Synthetic Start', 'Reject Request'}, {'Archive'})"
+        },
+        {
+            "source": "Synthetic Start",
+            "target": "({'Synthetic Start'}, {'Verify Identity', '!!!Invalidevent###'})"
+        },
+        {
+            "source": "({'Verify Identity'}, {'Start Review', 'Synthetic End'})",
+            "target": "Synthetic End"
+        },
+        {
+            "source": "Synthetic Start",
+            "target": "({'Synthetic Start'}, {'Verify Identity', 'Archive'})"
+        },
+        {
+            "source": "Verify Identity",
+            "target": "({'Verify Identity'}, {'Start Review', 'Synthetic End'})"
+        },
+        {
+            "source": "Synthetic End",
+            "target": "end"
+        }
+    ],
+    "initial_marking": [
+        "start"
+    ],
+    "final_marking": [
+        "end"
+    ]
+}

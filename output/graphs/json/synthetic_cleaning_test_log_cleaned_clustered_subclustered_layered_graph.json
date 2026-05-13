@@ -1,0 +1,171 @@
+{
+  "nodes": [
+    {
+      "id": "Start",
+      "main_cluster": "Start"
+    },
+    {
+      "id": "Approval - Identity Verifier",
+      "main_cluster": "Handling"
+    },
+    {
+      "id": "Approval - Other Reviewer",
+      "main_cluster": "Handling"
+    },
+    {
+      "id": "Approval - Reviewer",
+      "main_cluster": "Handling"
+    },
+    {
+      "id": "Approval - approve request",
+      "main_cluster": "Approval"
+    },
+    {
+      "id": "End",
+      "main_cluster": "End"
+    },
+    {
+      "id": "Request - submit request",
+      "main_cluster": "Request"
+    },
+    {
+      "id": "Rejection - reject request",
+      "main_cluster": "Rejection"
+    }
+  ],
+  "edges": [
+    {
+      "source": "Start",
+      "target": "Approval - Reviewer",
+      "weight": 1,
+      "main_cluster_source": "Start",
+      "main_cluster_target": "Handling"
+    },
+    {
+      "source": "Start",
+      "target": "Request - submit request",
+      "weight": 1,
+      "main_cluster_source": "Start",
+      "main_cluster_target": "Request"
+    },
+    {
+      "source": "Start",
+      "target": "Approval - Identity Verifier",
+      "weight": 2,
+      "main_cluster_source": "Start",
+      "main_cluster_target": "Handling"
+    },
+    {
+      "source": "Start",
+      "target": "Approval - approve request",
+      "weight": 2,
+      "main_cluster_source": "Start",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Approval - Identity Verifier",
+      "target": "End",
+      "weight": 1,
+      "main_cluster_source": "Handling",
+      "main_cluster_target": "End"
+    },
+    {
+      "source": "Approval - Identity Verifier",
+      "target": "Approval - approve request",
+      "weight": 1,
+      "main_cluster_source": "Handling",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Approval - Identity Verifier",
+      "target": "Approval - Reviewer",
+      "weight": 1,
+      "main_cluster_source": "Handling",
+      "main_cluster_target": "Handling"
+    },
+    {
+      "source": "Approval - Identity Verifier",
+      "target": "Request - submit request",
+      "weight": 1,
+      "main_cluster_source": "Handling",
+      "main_cluster_target": "Request"
+    },
+    {
+      "source": "Approval - Other Reviewer",
+      "target": "Request - submit request",
+      "weight": 1,
+      "main_cluster_source": "Handling",
+      "main_cluster_target": "Request"
+    },
+    {
+      "source": "Approval - Reviewer",
+      "target": "Approval - approve request",
+      "weight": 2,
+      "main_cluster_source": "Handling",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Approval - approve request",
+      "target": "End",
+      "weight": 3,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "End"
+    },
+    {
+      "source": "Approval - approve request",
+      "target": "Approval - Identity Verifier",
+      "weight": 1,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Handling"
+    },
+    {
+      "source": "Approval - approve request",
+      "target": "Request - submit request",
+      "weight": 1,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Request"
+    },
+    {
+      "source": "Approval - approve request",
+      "target": "Rejection - reject request",
+      "weight": 2,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Request - submit request",
+      "target": "Approval - Identity Verifier",
+      "weight": 1,
+      "main_cluster_source": "Request",
+      "main_cluster_target": "Handling"
+    },
+    {
+      "source": "Request - submit request",
+      "target": "Approval - approve request",
+      "weight": 2,
+      "main_cluster_source": "Request",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Request - submit request",
+      "target": "End",
+      "weight": 2,
+      "main_cluster_source": "Request",
+      "main_cluster_target": "End"
+    },
+    {
+      "source": "Rejection - reject request",
+      "target": "Request - submit request",
+      "weight": 1,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Request"
+    },
+    {
+      "source": "Rejection - reject request",
+      "target": "Approval - Other Reviewer",
+      "weight": 1,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Handling"
+    }
+  ]
+}

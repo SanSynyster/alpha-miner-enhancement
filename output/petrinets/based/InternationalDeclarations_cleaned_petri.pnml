@@ -1,0 +1,557 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<pnml>
+  <net id="alpha_classic_net_1744857752.360607" type="http://www.pnml.org/version-2009/grammar/pnmlcoremodel">
+    <name>
+      <text>alpha_classic_net_1744857752.360607</text>
+    </name>
+    <page id="n0">
+      <place id="({'approve final declaration'}, {'request payment', 'reject declaration (missing information)', 'save declaration'})">
+        <name>
+          <text>({'approve final declaration'}, {'request payment', 'reject declaration (missing information)', 'save declaration'})</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+      </place>
+      <place id="({'approve final declaration', 'final approve declaration (director approval step)'}, {'request payment', 'reject declaration (missing information)'})">
+        <name>
+          <text>({'approve final declaration', 'final approve declaration (director approval step)'}, {'request payment', 'reject declaration (missing information)'})</text>
+        </name>
+      </place>
+      <place id="({'approve declaration (pre-approval step)'}, {'approve declaration (supervisor approval step)', 'reject declaration (supervisor approval step)'})">
+        <name>
+          <text>({'approve declaration (pre-approval step)'}, {'approve declaration (supervisor approval step)', 'reject declaration (supervisor approval step)'})</text>
+        </name>
+      </place>
+      <place id="end">
+        <name>
+          <text>end</text>
+        </name>
+      </place>
+      <place id="({'reject declaration (incomplete)'}, {'handle payment'})">
+        <name>
+          <text>({'reject declaration (incomplete)'}, {'handle payment'})</text>
+        </name>
+      </place>
+      <place id="({'approve permit'}, {'approve final declaration', 'final approve permit - director', 'reject permit - supervisor'})">
+        <name>
+          <text>({'approve permit'}, {'approve final declaration', 'final approve permit - director', 'reject permit - supervisor'})</text>
+        </name>
+      </place>
+      <place id="({'approve declaration (pre-approval step)'}, {'final approve declaration (director approval step)', 'reject declaration (supervisor approval step)'})">
+        <name>
+          <text>({'approve declaration (pre-approval step)'}, {'final approve declaration (director approval step)', 'reject declaration (supervisor approval step)'})</text>
+        </name>
+      </place>
+      <place id="({'submit declaration'}, {'approve declaration (supervisor approval step)', 'approve declaration (preliminary approval)', 'reject declaration (pre-approval step)', 'reject declaration (preliminary review)'})">
+        <name>
+          <text>({'submit declaration'}, {'approve declaration (supervisor approval step)', 'approve declaration (preliminary approval)', 'reject declaration (pre-approval step)', 'reject declaration (preliminary review)'})</text>
+        </name>
+      </place>
+      <place id="({'submit declaration'}, {'approve declaration (preliminary approval)', 'reject declaration (pre-approval step)', 'final approve declaration (director approval step)', 'reject declaration (preliminary review)'})">
+        <name>
+          <text>({'submit declaration'}, {'approve declaration (preliminary approval)', 'reject declaration (pre-approval step)', 'final approve declaration (director approval step)', 'reject declaration (preliminary review)'})</text>
+        </name>
+      </place>
+      <place id="({'reject declaration (missing information)', 'approve declaration (preliminary approval)', 'reject declaration (administration approval step)', 'approve declaration (pre-approval step)'}, {'start journey'})">
+        <name>
+          <text>({'reject declaration (missing information)', 'approve declaration (preliminary approval)', 'reject declaration (administration approval step)', 'approve declaration (pre-approval step)'}, {'start journey'})</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+      </place>
+      <place id="({'start journey', 'reject declaration - budget owner'}, {'end journey'})">
+        <name>
+          <text>({'start journey', 'reject declaration - budget owner'}, {'end journey'})</text>
+        </name>
+      </place>
+      <place id="({'approve final declaration', 'approve declaration (supervisor approval step)'}, {'request payment'})">
+        <name>
+          <text>({'approve final declaration', 'approve declaration (supervisor approval step)'}, {'request payment'})</text>
+        </name>
+      </place>
+      <place id="({'reject declaration (missing information)', 'final approve permit - director'}, {'submit declaration'})">
+        <name>
+          <text>({'reject declaration (missing information)', 'final approve permit - director'}, {'submit declaration'})</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+      </place>
+      <place id="({'final approve permit - director'}, {'submit declaration', 'save declaration'})">
+        <name>
+          <text>({'final approve permit - director'}, {'submit declaration', 'save declaration'})</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+      </place>
+      <place id="({'approve permit'}, {'approve final declaration', 'reject permit - supervisor', 'approve permit - supervisor'})">
+        <name>
+          <text>({'approve permit'}, {'approve final declaration', 'reject permit - supervisor', 'approve permit - supervisor'})</text>
+        </name>
+      </place>
+      <place id="({'approve declaration (preliminary approval)', 'approve permit'}, {'reject permit - supervisor', 'approve permit - supervisor'})">
+        <name>
+          <text>({'approve declaration (preliminary approval)', 'approve permit'}, {'reject permit - supervisor', 'approve permit - supervisor'})</text>
+        </name>
+      </place>
+      <place id="({'reject declaration (preliminary review)', 'reject permit - supervisor', 'reject declaration (reviewed by director)', 'reject declaration (administration approval step)', 'reject declaration (budget approval step)'}, {'reject permit - employee'})">
+        <name>
+          <text>({'reject declaration (preliminary review)', 'reject permit - supervisor', 'reject declaration (reviewed by director)', 'reject declaration (administration approval step)', 'reject declaration (budget approval step)'}, {'reject permit - employee'})</text>
+        </name>
+      </place>
+      <place id="({'start journey'}, {'reject declaration (pre-approval step)', 'reject declaration (supervisor approval step)'})">
+        <name>
+          <text>({'start journey'}, {'reject declaration (pre-approval step)', 'reject declaration (supervisor approval step)'})</text>
+        </name>
+      </place>
+      <place id="({'reject declaration (missing information)', 'reject declaration (pre-approval step)', 'final approve permit - director'}, {'reject declaration (incomplete)'})">
+        <name>
+          <text>({'reject declaration (missing information)', 'reject declaration (pre-approval step)', 'final approve permit - director'}, {'reject declaration (incomplete)'})</text>
+        </name>
+      </place>
+      <place id="({'approve declaration (pre-approval step)'}, {'start journey', 'approve declaration (supervisor approval step)'})">
+        <name>
+          <text>({'approve declaration (pre-approval step)'}, {'start journey', 'approve declaration (supervisor approval step)'})</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+      </place>
+      <place id="start">
+        <name>
+          <text>start</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+      </place>
+      <place id="({'approve final declaration', 'final approve permit - director', 'reject declaration - employee'}, {'save declaration'})">
+        <name>
+          <text>({'approve final declaration', 'final approve permit - director', 'reject declaration - employee'}, {'save declaration'})</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+      </place>
+      <place id="({'end journey'}, {'reject declaration (incomplete)', 'reject declaration (budget approval step)', 'approve declaration (supervisor approval step)'})">
+        <name>
+          <text>({'end journey'}, {'reject declaration (incomplete)', 'reject declaration (budget approval step)', 'approve declaration (supervisor approval step)'})</text>
+        </name>
+      </place>
+      <place id="({'submit declaration'}, {'approve declaration (pre-approval step)', 'approve declaration (preliminary approval)', 'reject declaration (pre-approval step)', 'reject declaration (preliminary review)'})">
+        <name>
+          <text>({'submit declaration'}, {'approve declaration (pre-approval step)', 'approve declaration (preliminary approval)', 'reject declaration (pre-approval step)', 'reject declaration (preliminary review)'})</text>
+        </name>
+      </place>
+      <place id="({'submit declaration'}, {'reject declaration (preliminary review)', 'reject declaration (pre-approval step)', 'approve declaration (pre-approval step)', 'approve permit - supervisor'})">
+        <name>
+          <text>({'submit declaration'}, {'reject declaration (preliminary review)', 'reject declaration (pre-approval step)', 'approve declaration (pre-approval step)', 'approve permit - supervisor'})</text>
+        </name>
+      </place>
+      <place id="({'submit declaration'}, {'reject declaration (preliminary review)', 'approve declaration (supervisor approval step)', 'reject declaration (pre-approval step)', 'approve permit - supervisor'})">
+        <name>
+          <text>({'submit declaration'}, {'reject declaration (preliminary review)', 'approve declaration (supervisor approval step)', 'reject declaration (pre-approval step)', 'approve permit - supervisor'})</text>
+        </name>
+      </place>
+      <place id="({'submit declaration'}, {'reject declaration (pre-approval step)', 'approve permit - supervisor', 'final approve declaration (director approval step)', 'reject declaration (preliminary review)'})">
+        <name>
+          <text>({'submit declaration'}, {'reject declaration (pre-approval step)', 'approve permit - supervisor', 'final approve declaration (director approval step)', 'reject declaration (preliminary review)'})</text>
+        </name>
+      </place>
+      <place id="({'reject declaration (pre-approval step)', 'reject declaration (missing information)', 'save declaration'}, {'reject declaration (incomplete)'})">
+        <name>
+          <text>({'reject declaration (pre-approval step)', 'reject declaration (missing information)', 'save declaration'}, {'reject declaration (incomplete)'})</text>
+        </name>
+      </place>
+      <place id="({'approve declaration (pre-approval step)'}, {'start journey', 'final approve declaration (director approval step)'})">
+        <name>
+          <text>({'approve declaration (pre-approval step)'}, {'start journey', 'final approve declaration (director approval step)'})</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+      </place>
+      <place id="({'submit declaration', 'approve permit'}, {'approve permit - supervisor'})">
+        <name>
+          <text>({'submit declaration', 'approve permit'}, {'approve permit - supervisor'})</text>
+        </name>
+      </place>
+      <place id="({'reject declaration (supervisor approval step)', 'reject declaration (final approval step)', 'reject declaration (pre-approval step)', 'reject declaration - budget owner', 'reject declaration - admin'}, {'reject declaration - employee'})">
+        <name>
+          <text>({'reject declaration (supervisor approval step)', 'reject declaration (final approval step)', 'reject declaration (pre-approval step)', 'reject declaration - budget owner', 'reject declaration - admin'}, {'reject declaration - employee'})</text>
+        </name>
+      </place>
+      <place id="({'approve permit - supervisor'}, {'reject declaration (reviewed by director)'})">
+        <name>
+          <text>({'approve permit - supervisor'}, {'reject declaration (reviewed by director)'})</text>
+        </name>
+      </place>
+      <place id="({'approve final declaration'}, {'reject declaration (missing information)', 'handle payment', 'save declaration'})">
+        <name>
+          <text>({'approve final declaration'}, {'reject declaration (missing information)', 'handle payment', 'save declaration'})</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+      </place>
+      <place id="({'reject declaration - budget owner', 'reject declaration (supervisor approval step)'}, {'end journey'})">
+        <name>
+          <text>({'reject declaration - budget owner', 'reject declaration (supervisor approval step)'}, {'end journey'})</text>
+        </name>
+      </place>
+      <place id="({'approve declaration (supervisor approval step)'}, {'request payment', 'reject declaration (final approval step)'})">
+        <name>
+          <text>({'approve declaration (supervisor approval step)'}, {'request payment', 'reject declaration (final approval step)'})</text>
+        </name>
+      </place>
+      <place id="({'approve declaration (preliminary approval)', 'approve permit'}, {'final approve permit - director', 'reject permit - supervisor'})">
+        <name>
+          <text>({'approve declaration (preliminary approval)', 'approve permit'}, {'final approve permit - director', 'reject permit - supervisor'})</text>
+        </name>
+      </place>
+      <transition id="reject declaration (pre-approval step)">
+        <name>
+          <text>reject declaration (pre-approval step)</text>
+        </name>
+      </transition>
+      <transition id="approve declaration (supervisor approval step)">
+        <name>
+          <text>approve declaration (supervisor approval step)</text>
+        </name>
+      </transition>
+      <transition id="reject declaration (supervisor approval step)">
+        <name>
+          <text>reject declaration (supervisor approval step)</text>
+        </name>
+      </transition>
+      <transition id="reject declaration (missing information)">
+        <name>
+          <text>reject declaration (missing information)</text>
+        </name>
+      </transition>
+      <transition id="approve declaration">
+        <name>
+          <text>approve declaration</text>
+        </name>
+      </transition>
+      <transition id="handle payment">
+        <name>
+          <text>handle payment</text>
+        </name>
+      </transition>
+      <transition id="final approve permit - director">
+        <name>
+          <text>final approve permit - director</text>
+        </name>
+      </transition>
+      <transition id="reject declaration (budget approval step)">
+        <name>
+          <text>reject declaration (budget approval step)</text>
+        </name>
+      </transition>
+      <transition id="submit declaration">
+        <name>
+          <text>submit declaration</text>
+        </name>
+      </transition>
+      <transition id="reject declaration - budget owner">
+        <name>
+          <text>reject declaration - budget owner</text>
+        </name>
+      </transition>
+      <transition id="approve permit">
+        <name>
+          <text>approve permit</text>
+        </name>
+      </transition>
+      <transition id="approve declaration (preliminary approval)">
+        <name>
+          <text>approve declaration (preliminary approval)</text>
+        </name>
+      </transition>
+      <transition id="reject permit - supervisor">
+        <name>
+          <text>reject permit - supervisor</text>
+        </name>
+      </transition>
+      <transition id="reject declaration (administration approval step)">
+        <name>
+          <text>reject declaration (administration approval step)</text>
+        </name>
+      </transition>
+      <transition id="approve permit - supervisor">
+        <name>
+          <text>approve permit - supervisor</text>
+        </name>
+      </transition>
+      <transition id="reject declaration (preliminary review)">
+        <name>
+          <text>reject declaration (preliminary review)</text>
+        </name>
+      </transition>
+      <transition id="reject declaration - admin">
+        <name>
+          <text>reject declaration - admin</text>
+        </name>
+      </transition>
+      <transition id="reject permit - employee">
+        <name>
+          <text>reject permit - employee</text>
+        </name>
+      </transition>
+      <transition id="reject declaration (final approval step)">
+        <name>
+          <text>reject declaration (final approval step)</text>
+        </name>
+      </transition>
+      <transition id="save declaration">
+        <name>
+          <text>save declaration</text>
+        </name>
+      </transition>
+      <transition id="approve declaration (pre-approval step)">
+        <name>
+          <text>approve declaration (pre-approval step)</text>
+        </name>
+      </transition>
+      <transition id="reject declaration (reviewed by director)">
+        <name>
+          <text>reject declaration (reviewed by director)</text>
+        </name>
+      </transition>
+      <transition id="send permit/declaration reminder">
+        <name>
+          <text>send permit/declaration reminder</text>
+        </name>
+      </transition>
+      <transition id="start journey">
+        <name>
+          <text>start journey</text>
+        </name>
+      </transition>
+      <transition id="request payment">
+        <name>
+          <text>request payment</text>
+        </name>
+      </transition>
+      <transition id="approve final declaration">
+        <name>
+          <text>approve final declaration</text>
+        </name>
+      </transition>
+      <transition id="end journey">
+        <name>
+          <text>end journey</text>
+        </name>
+      </transition>
+      <transition id="reject declaration (incomplete)">
+        <name>
+          <text>reject declaration (incomplete)</text>
+        </name>
+      </transition>
+      <transition id="final approve declaration (director approval step)">
+        <name>
+          <text>final approve declaration (director approval step)</text>
+        </name>
+      </transition>
+      <transition id="reject declaration - employee">
+        <name>
+          <text>reject declaration - employee</text>
+        </name>
+      </transition>
+      <arc id="6267625424" source="final approve permit - director" target="({'reject declaration (missing information)', 'reject declaration (pre-approval step)', 'final approve permit - director'}, {'reject declaration (incomplete)'})"/>
+      <arc id="6268638736" source="reject declaration (pre-approval step)" target="({'reject declaration (supervisor approval step)', 'reject declaration (final approval step)', 'reject declaration (pre-approval step)', 'reject declaration - budget owner', 'reject declaration - admin'}, {'reject declaration - employee'})"/>
+      <arc id="6268618256" source="start journey" target="({'start journey', 'reject declaration - budget owner'}, {'end journey'})"/>
+      <arc id="6268619792" source="approve permit" target="({'approve permit'}, {'approve final declaration', 'reject permit - supervisor', 'approve permit - supervisor'})"/>
+      <arc id="6268640272" source="({'approve final declaration'}, {'request payment', 'reject declaration (missing information)', 'save declaration'})" target="save declaration"/>
+      <arc id="6267606544" source="({'approve declaration (preliminary approval)', 'approve permit'}, {'final approve permit - director', 'reject permit - supervisor'})" target="final approve permit - director"/>
+      <arc id="6267608080" source="({'submit declaration'}, {'approve declaration (pre-approval step)', 'approve declaration (preliminary approval)', 'reject declaration (pre-approval step)', 'reject declaration (preliminary review)'})" target="approve declaration (pre-approval step)"/>
+      <arc id="6267622928" source="({'submit declaration'}, {'approve declaration (preliminary approval)', 'reject declaration (pre-approval step)', 'final approve declaration (director approval step)', 'reject declaration (preliminary review)'})" target="final approve declaration (director approval step)"/>
+      <arc id="6267624464" source="reject declaration (missing information)" target="({'reject declaration (pre-approval step)', 'reject declaration (missing information)', 'save declaration'}, {'reject declaration (incomplete)'})"/>
+      <arc id="6268617776" source="({'approve permit - supervisor'}, {'reject declaration (reviewed by director)'})" target="reject declaration (reviewed by director)"/>
+      <arc id="6268638256" source="({'approve final declaration', 'final approve declaration (director approval step)'}, {'request payment', 'reject declaration (missing information)'})" target="request payment"/>
+      <arc id="6268639792" source="({'approve declaration (pre-approval step)'}, {'final approve declaration (director approval step)', 'reject declaration (supervisor approval step)'})" target="reject declaration (supervisor approval step)"/>
+      <arc id="6267606064" source="({'approve declaration (supervisor approval step)'}, {'request payment', 'reject declaration (final approval step)'})" target="request payment"/>
+      <arc id="6267607600" source="reject declaration (administration approval step)" target="({'reject declaration (preliminary review)', 'reject permit - supervisor', 'reject declaration (reviewed by director)', 'reject declaration (administration approval step)', 'reject declaration (budget approval step)'}, {'reject permit - employee'})"/>
+      <arc id="6267622448" source="({'submit declaration'}, {'reject declaration (preliminary review)', 'approve declaration (supervisor approval step)', 'reject declaration (pre-approval step)', 'approve permit - supervisor'})" target="approve permit - supervisor"/>
+      <arc id="6267623984" source="reject declaration (administration approval step)" target="({'reject declaration (missing information)', 'approve declaration (preliminary approval)', 'reject declaration (administration approval step)', 'approve declaration (pre-approval step)'}, {'start journey'})"/>
+      <arc id="6268620368" source="({'approve permit'}, {'approve final declaration', 'final approve permit - director', 'reject permit - supervisor'})" target="approve final declaration"/>
+      <arc id="6268637776" source="({'approve declaration (preliminary approval)', 'approve permit'}, {'reject permit - supervisor', 'approve permit - supervisor'})" target="reject permit - supervisor"/>
+      <arc id="6267605584" source="reject declaration - budget owner" target="({'reject declaration - budget owner', 'reject declaration (supervisor approval step)'}, {'end journey'})"/>
+      <arc id="6268617296" source="save declaration" target="end"/>
+      <arc id="6264323664" source="start" target="submit declaration"/>
+      <arc id="6268618832" source="({'approve final declaration', 'approve declaration (supervisor approval step)'}, {'request payment'})" target="request payment"/>
+      <arc id="6268639312" source="({'approve declaration (pre-approval step)'}, {'approve declaration (supervisor approval step)', 'reject declaration (supervisor approval step)'})" target="approve declaration (supervisor approval step)"/>
+      <arc id="6267607120" source="({'end journey'}, {'reject declaration (incomplete)', 'reject declaration (budget approval step)', 'approve declaration (supervisor approval step)'})" target="approve declaration (supervisor approval step)"/>
+      <arc id="6267608656" source="({'submit declaration'}, {'approve declaration (supervisor approval step)', 'approve declaration (preliminary approval)', 'reject declaration (pre-approval step)', 'reject declaration (preliminary review)'})" target="approve declaration (supervisor approval step)"/>
+      <arc id="6267623504" source="({'submit declaration'}, {'reject declaration (pre-approval step)', 'approve permit - supervisor', 'final approve declaration (director approval step)', 'reject declaration (preliminary review)'})" target="final approve declaration (director approval step)"/>
+      <arc id="6268637296" source="approve permit" target="({'submit declaration', 'approve permit'}, {'approve permit - supervisor'})"/>
+      <arc id="6267605104" source="approve final declaration" target="({'approve final declaration', 'final approve permit - director', 'reject declaration - employee'}, {'save declaration'})"/>
+      <arc id="6268638832" source="reject declaration - budget owner" target="({'reject declaration (supervisor approval step)', 'reject declaration (final approval step)', 'reject declaration (pre-approval step)', 'reject declaration - budget owner', 'reject declaration - admin'}, {'reject declaration - employee'})"/>
+      <arc id="6268618352" source="reject declaration - budget owner" target="({'start journey', 'reject declaration - budget owner'}, {'end journey'})"/>
+      <arc id="6268616816" source="send permit/declaration reminder" target="end"/>
+      <arc id="6268619888" source="({'approve permit'}, {'approve final declaration', 'reject permit - supervisor', 'approve permit - supervisor'})" target="approve final declaration"/>
+      <arc id="6267606640" source="({'approve declaration (preliminary approval)', 'approve permit'}, {'final approve permit - director', 'reject permit - supervisor'})" target="reject permit - supervisor"/>
+      <arc id="6267608176" source="({'submit declaration'}, {'approve declaration (pre-approval step)', 'approve declaration (preliminary approval)', 'reject declaration (pre-approval step)', 'reject declaration (preliminary review)'})" target="approve declaration (preliminary approval)"/>
+      <arc id="6267621488" source="submit declaration" target="({'submit declaration'}, {'reject declaration (preliminary review)', 'reject declaration (pre-approval step)', 'approve declaration (pre-approval step)', 'approve permit - supervisor'})"/>
+      <arc id="6267623024" source="({'submit declaration'}, {'approve declaration (preliminary approval)', 'reject declaration (pre-approval step)', 'final approve declaration (director approval step)', 'reject declaration (preliminary review)'})" target="reject declaration (preliminary review)"/>
+      <arc id="6267625040" source="({'start journey'}, {'reject declaration (pre-approval step)', 'reject declaration (supervisor approval step)'})" target="reject declaration (supervisor approval step)"/>
+      <arc id="6268619408" source="final approve permit - director" target="({'final approve permit - director'}, {'submit declaration', 'save declaration'})"/>
+      <arc id="6268638352" source="({'approve final declaration', 'final approve declaration (director approval step)'}, {'request payment', 'reject declaration (missing information)'})" target="reject declaration (missing information)"/>
+      <arc id="6267606160" source="({'approve declaration (supervisor approval step)'}, {'request payment', 'reject declaration (final approval step)'})" target="reject declaration (final approval step)"/>
+      <arc id="6267607696" source="reject declaration (budget approval step)" target="({'reject declaration (preliminary review)', 'reject permit - supervisor', 'reject declaration (reviewed by director)', 'reject declaration (administration approval step)', 'reject declaration (budget approval step)'}, {'reject permit - employee'})"/>
+      <arc id="6267624080" source="approve declaration (pre-approval step)" target="({'reject declaration (missing information)', 'approve declaration (preliminary approval)', 'reject declaration (administration approval step)', 'approve declaration (pre-approval step)'}, {'start journey'})"/>
+      <arc id="6267624944" source="({'start journey'}, {'reject declaration (pre-approval step)', 'reject declaration (supervisor approval step)'})" target="reject declaration (pre-approval step)"/>
+      <arc id="6267605680" source="reject declaration (supervisor approval step)" target="({'reject declaration - budget owner', 'reject declaration (supervisor approval step)'}, {'end journey'})"/>
+      <arc id="6268617392" source="end journey" target="end"/>
+      <arc id="6264323760" source="start" target="save declaration"/>
+      <arc id="6268620464" source="({'approve permit'}, {'approve final declaration', 'final approve permit - director', 'reject permit - supervisor'})" target="final approve permit - director"/>
+      <arc id="6268637872" source="({'approve declaration (preliminary approval)', 'approve permit'}, {'reject permit - supervisor', 'approve permit - supervisor'})" target="approve permit - supervisor"/>
+      <arc id="6268639408" source="({'approve declaration (pre-approval step)'}, {'approve declaration (supervisor approval step)', 'reject declaration (supervisor approval step)'})" target="reject declaration (supervisor approval step)"/>
+      <arc id="6268640944" source="approve declaration (pre-approval step)" target="({'approve declaration (pre-approval step)'}, {'start journey', 'approve declaration (supervisor approval step)'})"/>
+      <arc id="6267608752" source="({'submit declaration'}, {'approve declaration (supervisor approval step)', 'approve declaration (preliminary approval)', 'reject declaration (pre-approval step)', 'reject declaration (preliminary review)'})" target="approve declaration (preliminary approval)"/>
+      <arc id="6267622064" source="submit declaration" target="({'submit declaration'}, {'reject declaration (preliminary review)', 'approve declaration (supervisor approval step)', 'reject declaration (pre-approval step)', 'approve permit - supervisor'})"/>
+      <arc id="6267623600" source="({'submit declaration'}, {'reject declaration (pre-approval step)', 'approve permit - supervisor', 'final approve declaration (director approval step)', 'reject declaration (preliminary review)'})" target="reject declaration (preliminary review)"/>
+      <arc id="6267642352" source="({'approve declaration (pre-approval step)'}, {'start journey', 'final approve declaration (director approval step)'})" target="final approve declaration (director approval step)"/>
+      <arc id="6268637392" source="({'submit declaration', 'approve permit'}, {'approve permit - supervisor'})" target="approve permit - supervisor"/>
+      <arc id="6267605200" source="final approve permit - director" target="({'approve final declaration', 'final approve permit - director', 'reject declaration - employee'}, {'save declaration'})"/>
+      <arc id="6268619984" source="({'approve permit'}, {'approve final declaration', 'reject permit - supervisor', 'approve permit - supervisor'})" target="reject permit - supervisor"/>
+      <arc id="6268638928" source="reject declaration - admin" target="({'reject declaration (supervisor approval step)', 'reject declaration (final approval step)', 'reject declaration (pre-approval step)', 'reject declaration - budget owner', 'reject declaration - admin'}, {'reject declaration - employee'})"/>
+      <arc id="6268640464" source="approve final declaration" target="({'approve final declaration'}, {'reject declaration (missing information)', 'handle payment', 'save declaration'})"/>
+      <arc id="6268616912" source="approve final declaration" target="end"/>
+      <arc id="6268618448" source="({'start journey', 'reject declaration - budget owner'}, {'end journey'})" target="end journey"/>
+      <arc id="6267608272" source="({'submit declaration'}, {'approve declaration (pre-approval step)', 'approve declaration (preliminary approval)', 'reject declaration (pre-approval step)', 'reject declaration (preliminary review)'})" target="reject declaration (pre-approval step)"/>
+      <arc id="6267621584" source="({'submit declaration'}, {'reject declaration (preliminary review)', 'reject declaration (pre-approval step)', 'approve declaration (pre-approval step)', 'approve permit - supervisor'})" target="reject declaration (preliminary review)"/>
+      <arc id="6267624656" source="({'reject declaration (pre-approval step)', 'reject declaration (missing information)', 'save declaration'}, {'reject declaration (incomplete)'})" target="reject declaration (incomplete)"/>
+      <arc id="6268639984" source="approve final declaration" target="({'approve final declaration'}, {'request payment', 'reject declaration (missing information)', 'save declaration'})"/>
+      <arc id="6268617968" source="reject declaration (incomplete)" target="({'reject declaration (incomplete)'}, {'handle payment'})"/>
+      <arc id="6268619504" source="({'final approve permit - director'}, {'submit declaration', 'save declaration'})" target="submit declaration"/>
+      <arc id="6267607792" source="({'reject declaration (preliminary review)', 'reject permit - supervisor', 'reject declaration (reviewed by director)', 'reject declaration (administration approval step)', 'reject declaration (budget approval step)'}, {'reject permit - employee'})" target="reject permit - employee"/>
+      <arc id="6267622640" source="submit declaration" target="({'submit declaration'}, {'approve declaration (preliminary approval)', 'reject declaration (pre-approval step)', 'final approve declaration (director approval step)', 'reject declaration (preliminary review)'})"/>
+      <arc id="6267624176" source="({'reject declaration (missing information)', 'approve declaration (preliminary approval)', 'reject declaration (administration approval step)', 'approve declaration (pre-approval step)'}, {'start journey'})" target="start journey"/>
+      <arc id="6267642160" source="approve declaration (pre-approval step)" target="({'approve declaration (pre-approval step)'}, {'start journey', 'final approve declaration (director approval step)'})"/>
+      <arc id="6268617488" source="request payment" target="end"/>
+      <arc id="6268619024" source="reject declaration (missing information)" target="({'reject declaration (missing information)', 'final approve permit - director'}, {'submit declaration'})"/>
+      <arc id="6268620560" source="({'approve permit'}, {'approve final declaration', 'final approve permit - director', 'reject permit - supervisor'})" target="reject permit - supervisor"/>
+      <arc id="6268641040" source="({'approve declaration (pre-approval step)'}, {'start journey', 'approve declaration (supervisor approval step)'})" target="start journey"/>
+      <arc id="6267605776" source="({'reject declaration - budget owner', 'reject declaration (supervisor approval step)'}, {'end journey'})" target="end journey"/>
+      <arc id="6267607312" source="reject declaration (preliminary review)" target="({'reject declaration (preliminary review)', 'reject permit - supervisor', 'reject declaration (reviewed by director)', 'reject declaration (administration approval step)', 'reject declaration (budget approval step)'}, {'reject permit - employee'})"/>
+      <arc id="6267608848" source="({'submit declaration'}, {'approve declaration (supervisor approval step)', 'approve declaration (preliminary approval)', 'reject declaration (pre-approval step)', 'reject declaration (preliminary review)'})" target="reject declaration (pre-approval step)"/>
+      <arc id="6267622160" source="({'submit declaration'}, {'reject declaration (preliminary review)', 'approve declaration (supervisor approval step)', 'reject declaration (pre-approval step)', 'approve permit - supervisor'})" target="reject declaration (preliminary review)"/>
+      <arc id="6267624560" source="save declaration" target="({'reject declaration (pre-approval step)', 'reject declaration (missing information)', 'save declaration'}, {'reject declaration (incomplete)'})"/>
+      <arc id="6267625232" source="reject declaration (missing information)" target="({'reject declaration (missing information)', 'reject declaration (pre-approval step)', 'final approve permit - director'}, {'reject declaration (incomplete)'})"/>
+      <arc id="6268639024" source="({'reject declaration (supervisor approval step)', 'reject declaration (final approval step)', 'reject declaration (pre-approval step)', 'reject declaration - budget owner', 'reject declaration - admin'}, {'reject declaration - employee'})" target="reject declaration - employee"/>
+      <arc id="6268617008" source="reject declaration (supervisor approval step)" target="end"/>
+      <arc id="6268620080" source="({'approve permit'}, {'approve final declaration', 'reject permit - supervisor', 'approve permit - supervisor'})" target="approve permit - supervisor"/>
+      <arc id="6268640560" source="({'approve final declaration'}, {'reject declaration (missing information)', 'handle payment', 'save declaration'})" target="reject declaration (missing information)"/>
+      <arc id="6267605296" source="reject declaration - employee" target="({'approve final declaration', 'final approve permit - director', 'reject declaration - employee'}, {'save declaration'})"/>
+      <arc id="6267606832" source="end journey" target="({'end journey'}, {'reject declaration (incomplete)', 'reject declaration (budget approval step)', 'approve declaration (supervisor approval step)'})"/>
+      <arc id="6267608368" source="({'submit declaration'}, {'approve declaration (pre-approval step)', 'approve declaration (preliminary approval)', 'reject declaration (pre-approval step)', 'reject declaration (preliminary review)'})" target="reject declaration (preliminary review)"/>
+      <arc id="6267621680" source="({'submit declaration'}, {'reject declaration (preliminary review)', 'reject declaration (pre-approval step)', 'approve declaration (pre-approval step)', 'approve permit - supervisor'})" target="reject declaration (pre-approval step)"/>
+      <arc id="6267623216" source="submit declaration" target="({'submit declaration'}, {'reject declaration (pre-approval step)', 'approve permit - supervisor', 'final approve declaration (director approval step)', 'reject declaration (preliminary review)'})"/>
+      <arc id="6267641968" source="({'reject declaration (missing information)', 'reject declaration (pre-approval step)', 'final approve permit - director'}, {'reject declaration (incomplete)'})" target="reject declaration (incomplete)"/>
+      <arc id="6267623408" source="({'submit declaration'}, {'reject declaration (pre-approval step)', 'approve permit - supervisor', 'final approve declaration (director approval step)', 'reject declaration (preliminary review)'})" target="approve permit - supervisor"/>
+      <arc id="6268638544" source="reject declaration (supervisor approval step)" target="({'reject declaration (supervisor approval step)', 'reject declaration (final approval step)', 'reject declaration (pre-approval step)', 'reject declaration - budget owner', 'reject declaration - admin'}, {'reject declaration - employee'})"/>
+      <arc id="6268618064" source="({'reject declaration (incomplete)'}, {'handle payment'})" target="handle payment"/>
+      <arc id="6268619600" source="({'final approve permit - director'}, {'submit declaration', 'save declaration'})" target="save declaration"/>
+      <arc id="6268640080" source="({'approve final declaration'}, {'request payment', 'reject declaration (missing information)', 'save declaration'})" target="request payment"/>
+      <arc id="6267606352" source="approve declaration (preliminary approval)" target="({'approve declaration (preliminary approval)', 'approve permit'}, {'final approve permit - director', 'reject permit - supervisor'})"/>
+      <arc id="6267622736" source="({'submit declaration'}, {'approve declaration (preliminary approval)', 'reject declaration (pre-approval step)', 'final approve declaration (director approval step)', 'reject declaration (preliminary review)'})" target="approve declaration (preliminary approval)"/>
+      <arc id="6268641136" source="({'approve declaration (pre-approval step)'}, {'start journey', 'approve declaration (supervisor approval step)'})" target="approve declaration (supervisor approval step)"/>
+      <arc id="6268638064" source="approve final declaration" target="({'approve final declaration', 'final approve declaration (director approval step)'}, {'request payment', 'reject declaration (missing information)'})"/>
+      <arc id="6264323952" source="reject declaration (incomplete)" target="end"/>
+      <arc id="6268619120" source="final approve permit - director" target="({'reject declaration (missing information)', 'final approve permit - director'}, {'submit declaration'})"/>
+      <arc id="6268639600" source="approve declaration (pre-approval step)" target="({'approve declaration (pre-approval step)'}, {'final approve declaration (director approval step)', 'reject declaration (supervisor approval step)'})"/>
+      <arc id="6267607408" source="reject permit - supervisor" target="({'reject declaration (preliminary review)', 'reject permit - supervisor', 'reject declaration (reviewed by director)', 'reject declaration (administration approval step)', 'reject declaration (budget approval step)'}, {'reject permit - employee'})"/>
+      <arc id="6267608944" source="({'submit declaration'}, {'approve declaration (supervisor approval step)', 'approve declaration (preliminary approval)', 'reject declaration (pre-approval step)', 'reject declaration (preliminary review)'})" target="reject declaration (preliminary review)"/>
+      <arc id="6267622256" source="({'submit declaration'}, {'reject declaration (preliminary review)', 'approve declaration (supervisor approval step)', 'reject declaration (pre-approval step)', 'approve permit - supervisor'})" target="approve declaration (supervisor approval step)"/>
+      <arc id="6267623792" source="reject declaration (missing information)" target="({'reject declaration (missing information)', 'approve declaration (preliminary approval)', 'reject declaration (administration approval step)', 'approve declaration (pre-approval step)'}, {'start journey'})"/>
+      <arc id="6267625328" source="reject declaration (pre-approval step)" target="({'reject declaration (missing information)', 'reject declaration (pre-approval step)', 'final approve permit - director'}, {'reject declaration (incomplete)'})"/>
+      <arc id="6268617104" source="reject declaration (missing information)" target="end"/>
+      <arc id="6268618640" source="approve final declaration" target="({'approve final declaration', 'approve declaration (supervisor approval step)'}, {'request payment'})"/>
+      <arc id="6268637584" source="approve declaration (preliminary approval)" target="({'approve declaration (preliminary approval)', 'approve permit'}, {'reject permit - supervisor', 'approve permit - supervisor'})"/>
+      <arc id="6268640656" source="({'approve final declaration'}, {'reject declaration (missing information)', 'handle payment', 'save declaration'})" target="handle payment"/>
+      <arc id="6267605392" source="({'approve final declaration', 'final approve permit - director', 'reject declaration - employee'}, {'save declaration'})" target="save declaration"/>
+      <arc id="6267606928" source="({'end journey'}, {'reject declaration (incomplete)', 'reject declaration (budget approval step)', 'approve declaration (supervisor approval step)'})" target="reject declaration (incomplete)"/>
+      <arc id="6267621776" source="({'submit declaration'}, {'reject declaration (preliminary review)', 'reject declaration (pre-approval step)', 'approve declaration (pre-approval step)', 'approve permit - supervisor'})" target="approve declaration (pre-approval step)"/>
+      <arc id="6267623312" source="({'submit declaration'}, {'reject declaration (pre-approval step)', 'approve permit - supervisor', 'final approve declaration (director approval step)', 'reject declaration (preliminary review)'})" target="reject declaration (pre-approval step)"/>
+      <arc id="6267624848" source="start journey" target="({'start journey'}, {'reject declaration (pre-approval step)', 'reject declaration (supervisor approval step)'})"/>
+      <arc id="6267642256" source="({'approve declaration (pre-approval step)'}, {'start journey', 'final approve declaration (director approval step)'})" target="start journey"/>
+      <arc id="6268638640" source="reject declaration (final approval step)" target="({'reject declaration (supervisor approval step)', 'reject declaration (final approval step)', 'reject declaration (pre-approval step)', 'reject declaration - budget owner', 'reject declaration - admin'}, {'reject declaration - employee'})"/>
+      <arc id="6268640176" source="({'approve final declaration'}, {'request payment', 'reject declaration (missing information)', 'save declaration'})" target="reject declaration (missing information)"/>
+      <arc id="6267606448" source="approve permit" target="({'approve declaration (preliminary approval)', 'approve permit'}, {'final approve permit - director', 'reject permit - supervisor'})"/>
+      <arc id="6267607984" source="submit declaration" target="({'submit declaration'}, {'approve declaration (pre-approval step)', 'approve declaration (preliminary approval)', 'reject declaration (pre-approval step)', 'reject declaration (preliminary review)'})"/>
+      <arc id="6267622832" source="({'submit declaration'}, {'approve declaration (preliminary approval)', 'reject declaration (pre-approval step)', 'final approve declaration (director approval step)', 'reject declaration (preliminary review)'})" target="reject declaration (pre-approval step)"/>
+      <arc id="6267624368" source="reject declaration (pre-approval step)" target="({'reject declaration (pre-approval step)', 'reject declaration (missing information)', 'save declaration'}, {'reject declaration (incomplete)'})"/>
+      <arc id="6268620752" source="submit declaration" target="({'submit declaration', 'approve permit'}, {'approve permit - supervisor'})"/>
+      <arc id="6268638160" source="final approve declaration (director approval step)" target="({'approve final declaration', 'final approve declaration (director approval step)'}, {'request payment', 'reject declaration (missing information)'})"/>
+      <arc id="6268617680" source="approve permit - supervisor" target="({'approve permit - supervisor'}, {'reject declaration (reviewed by director)'})"/>
+      <arc id="6264324048" source="reject declaration - employee" target="end"/>
+      <arc id="6268619216" source="({'reject declaration (missing information)', 'final approve permit - director'}, {'submit declaration'})" target="submit declaration"/>
+      <arc id="6268639696" source="({'approve declaration (pre-approval step)'}, {'final approve declaration (director approval step)', 'reject declaration (supervisor approval step)'})" target="final approve declaration (director approval step)"/>
+      <arc id="6267605968" source="approve declaration (supervisor approval step)" target="({'approve declaration (supervisor approval step)'}, {'request payment', 'reject declaration (final approval step)'})"/>
+      <arc id="6267607504" source="reject declaration (reviewed by director)" target="({'reject declaration (preliminary review)', 'reject permit - supervisor', 'reject declaration (reviewed by director)', 'reject declaration (administration approval step)', 'reject declaration (budget approval step)'}, {'reject permit - employee'})"/>
+      <arc id="6267622352" source="({'submit declaration'}, {'reject declaration (preliminary review)', 'approve declaration (supervisor approval step)', 'reject declaration (pre-approval step)', 'approve permit - supervisor'})" target="reject declaration (pre-approval step)"/>
+      <arc id="6267623888" source="approve declaration (preliminary approval)" target="({'reject declaration (missing information)', 'approve declaration (preliminary approval)', 'reject declaration (administration approval step)', 'approve declaration (pre-approval step)'}, {'start journey'})"/>
+      <arc id="6268620272" source="approve permit" target="({'approve permit'}, {'approve final declaration', 'final approve permit - director', 'reject permit - supervisor'})"/>
+      <arc id="6268640752" source="({'approve final declaration'}, {'reject declaration (missing information)', 'handle payment', 'save declaration'})" target="save declaration"/>
+      <arc id="6268639216" source="approve declaration (pre-approval step)" target="({'approve declaration (pre-approval step)'}, {'approve declaration (supervisor approval step)', 'reject declaration (supervisor approval step)'})"/>
+      <arc id="6268637680" source="approve permit" target="({'approve declaration (preliminary approval)', 'approve permit'}, {'reject permit - supervisor', 'approve permit - supervisor'})"/>
+      <arc id="6264323568" source="start" target="start journey"/>
+      <arc id="6268617200" source="handle payment" target="end"/>
+      <arc id="6268618736" source="approve declaration (supervisor approval step)" target="({'approve final declaration', 'approve declaration (supervisor approval step)'}, {'request payment'})"/>
+      <arc id="6267607024" source="({'end journey'}, {'reject declaration (incomplete)', 'reject declaration (budget approval step)', 'approve declaration (supervisor approval step)'})" target="reject declaration (budget approval step)"/>
+      <arc id="6267608560" source="submit declaration" target="({'submit declaration'}, {'approve declaration (supervisor approval step)', 'approve declaration (preliminary approval)', 'reject declaration (pre-approval step)', 'reject declaration (preliminary review)'})"/>
+      <arc id="6267621872" source="({'submit declaration'}, {'reject declaration (preliminary review)', 'reject declaration (pre-approval step)', 'approve declaration (pre-approval step)', 'approve permit - supervisor'})" target="approve permit - supervisor"/>
+    </page>
+    <finalmarkings>
+      <marking>
+        <place idref="({'reject declaration - budget owner', 'reject declaration (supervisor approval step)'}, {'end journey'})">
+          <text>1</text>
+        </place>
+        <place idref="end">
+          <text>1</text>
+        </place>
+        <place idref="({'reject declaration (supervisor approval step)', 'reject declaration (final approval step)', 'reject declaration (pre-approval step)', 'reject declaration - budget owner', 'reject declaration - admin'}, {'reject declaration - employee'})">
+          <text>1</text>
+        </place>
+        <place idref="({'reject declaration (pre-approval step)', 'reject declaration (missing information)', 'save declaration'}, {'reject declaration (incomplete)'})">
+          <text>1</text>
+        </place>
+        <place idref="({'reject declaration (missing information)', 'final approve permit - director'}, {'submit declaration'})">
+          <text>1</text>
+        </place>
+        <place idref="({'reject declaration (missing information)', 'reject declaration (pre-approval step)', 'final approve permit - director'}, {'reject declaration (incomplete)'})">
+          <text>1</text>
+        </place>
+        <place idref="({'reject declaration (missing information)', 'approve declaration (preliminary approval)', 'reject declaration (administration approval step)', 'approve declaration (pre-approval step)'}, {'start journey'})">
+          <text>1</text>
+        </place>
+        <place idref="({'approve final declaration', 'final approve permit - director', 'reject declaration - employee'}, {'save declaration'})">
+          <text>1</text>
+        </place>
+        <place idref="({'approve final declaration'}, {'reject declaration (missing information)', 'handle payment', 'save declaration'})">
+          <text>1</text>
+        </place>
+        <place idref="({'approve final declaration'}, {'request payment', 'reject declaration (missing information)', 'save declaration'})">
+          <text>1</text>
+        </place>
+        <place idref="({'approve final declaration', 'final approve declaration (director approval step)'}, {'request payment', 'reject declaration (missing information)'})">
+          <text>1</text>
+        </place>
+        <place idref="({'approve final declaration', 'approve declaration (supervisor approval step)'}, {'request payment'})">
+          <text>1</text>
+        </place>
+        <place idref="({'end journey'}, {'reject declaration (incomplete)', 'reject declaration (budget approval step)', 'approve declaration (supervisor approval step)'})">
+          <text>1</text>
+        </place>
+        <place idref="({'reject declaration (incomplete)'}, {'handle payment'})">
+          <text>1</text>
+        </place>
+      </marking>
+    </finalmarkings>
+  </net>
+</pnml>

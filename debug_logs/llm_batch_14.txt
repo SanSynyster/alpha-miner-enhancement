@@ -1,0 +1,40 @@
+Batch content:
+[
+  "({'declaration submitted by employee'}, {'permit rejected by missing', 'declaration final_approved by director'})",
+  "({'start trip', 'declaration rejected by budget owner'}, {'end trip'})",
+  "permit final_approved by director",
+  "({'declaration submitted by employee'}, {'declaration rejected by pre_approver', 'declaration final_approved by supervisor', 'declaration approved by supervisor'})",
+  "({'declaration approved by pre_approver'}, {'start trip', 'declaration final_approved by director'})"
+]
+
+LLM Output:
+ Here is a JSON dictionary mapping the non-standard or alternate forms to a standard form:
+
+```json
+{
+  // Mapping for the first list item
+  "declaration submitted by employee": "employee submits declaration",
+  "permit rejected by missing": "permit denied due to missing information",
+  "declaration final_approved by director": "director approves declaration",
+
+  // Mapping for the second list item
+  "start trip": "employee begins trip",
+  "declaration rejected by budget owner": "budget owner rejects declaration",
+  "end trip": "employee ends trip",
+
+  // Mapping for the third item (single entry)
+  "permit final_approved by director": "director approves permit",
+
+  // Mapping for the fourth list item
+  "declaration submitted by employee": "employee submits declaration",
+  "declaration rejected by pre_approver": "pre-approver rejects declaration",
+  "declaration final_approved by supervisor": "supervisor approves declaration",
+  "declaration approved by supervisor": "supervisor approves declaration" // Note that this is already a standard form, but it's included for completeness.
+
+  // Mapping for the fifth list item
+  "declaration approved by pre_approver": "pre-approver approves declaration"
+}
+```
+
+These mappings aim to provide a more consistent and easy-to-understand representation of the event names, while still maintaining the semantic meaning of each event.
+

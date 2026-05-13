@@ -1,0 +1,1034 @@
+{
+  "nodes": [
+    {
+      "id": "employee saves declaration",
+      "main_cluster": "Submission"
+    },
+    {
+      "id": "event start",
+      "main_cluster": "Start"
+    },
+    {
+      "id": "administration approves declaration",
+      "main_cluster": "Approval"
+    },
+    {
+      "id": "administration approves permit",
+      "main_cluster": "Approval"
+    },
+    {
+      "id": "budget owner approves declaration",
+      "main_cluster": "Approval"
+    },
+    {
+      "id": "budget owner approves permit",
+      "main_cluster": "Approval"
+    },
+    {
+      "id": "director approves declaration",
+      "main_cluster": "Approval"
+    },
+    {
+      "id": "director approves permit",
+      "main_cluster": "Approval"
+    },
+    {
+      "id": "pre-approver approves declaration",
+      "main_cluster": "Approval"
+    },
+    {
+      "id": "pre-approver approves permit",
+      "main_cluster": "Approval"
+    },
+    {
+      "id": "supervisor approves declaration",
+      "main_cluster": "Approval"
+    },
+    {
+      "id": "supervisor approves permit",
+      "main_cluster": "Approval"
+    },
+    {
+      "id": "ask for payment",
+      "main_cluster": "Request"
+    },
+    {
+      "id": "send a reminder",
+      "main_cluster": "Request"
+    },
+    {
+      "id": "event end",
+      "main_cluster": "End"
+    },
+    {
+      "id": "handle payment",
+      "main_cluster": "Handling"
+    },
+    {
+      "id": "administration rejects permit request",
+      "main_cluster": "Rejection"
+    },
+    {
+      "id": "budget owner rejects declaration",
+      "main_cluster": "Rejection"
+    },
+    {
+      "id": "budget owner rejects permit request",
+      "main_cluster": "Rejection"
+    },
+    {
+      "id": "director rejects declaration",
+      "main_cluster": "Rejection"
+    },
+    {
+      "id": "employee rejects declaration",
+      "main_cluster": "Rejection"
+    },
+    {
+      "id": "permit request missing rejection",
+      "main_cluster": "Rejection"
+    },
+    {
+      "id": "pre-approver rejects declaration",
+      "main_cluster": "Rejection"
+    },
+    {
+      "id": "pre-approver rejects permit request",
+      "main_cluster": "Rejection"
+    },
+    {
+      "id": "supervisor rejects declaration",
+      "main_cluster": "Rejection"
+    },
+    {
+      "id": "supervisor rejects permit request",
+      "main_cluster": "Rejection"
+    }
+  ],
+  "edges": [
+    {
+      "source": "employee saves declaration",
+      "target": "permit request missing rejection",
+      "weight": 3,
+      "main_cluster_source": "Submission",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "event start",
+      "target": "administration approves permit",
+      "weight": 4409,
+      "main_cluster_source": "Start",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "event start",
+      "target": "administration approves declaration",
+      "weight": 5020,
+      "main_cluster_source": "Start",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "event start",
+      "target": "supervisor approves permit",
+      "weight": 757,
+      "main_cluster_source": "Start",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "event start",
+      "target": "event end",
+      "weight": 1670,
+      "main_cluster_source": "Start",
+      "main_cluster_target": "End"
+    },
+    {
+      "source": "event start",
+      "target": "administration rejects permit request",
+      "weight": 79,
+      "main_cluster_source": "Start",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "event start",
+      "target": "budget owner approves permit",
+      "weight": 26,
+      "main_cluster_source": "Start",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "event start",
+      "target": "employee rejects declaration",
+      "weight": 10,
+      "main_cluster_source": "Start",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "event start",
+      "target": "supervisor approves declaration",
+      "weight": 799,
+      "main_cluster_source": "Start",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "event start",
+      "target": "pre-approver rejects declaration",
+      "weight": 84,
+      "main_cluster_source": "Start",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "event start",
+      "target": "pre-approver approves declaration",
+      "weight": 609,
+      "main_cluster_source": "Start",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "event start",
+      "target": "supervisor rejects declaration",
+      "weight": 14,
+      "main_cluster_source": "Start",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "event start",
+      "target": "send a reminder",
+      "weight": 13,
+      "main_cluster_source": "Start",
+      "main_cluster_target": "Request"
+    },
+    {
+      "source": "event start",
+      "target": "director approves permit",
+      "weight": 15,
+      "main_cluster_source": "Start",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "event start",
+      "target": "employee saves declaration",
+      "weight": 8,
+      "main_cluster_source": "Start",
+      "main_cluster_target": "Submission"
+    },
+    {
+      "source": "event start",
+      "target": "budget owner approves declaration",
+      "weight": 2,
+      "main_cluster_source": "Start",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "event start",
+      "target": "supervisor rejects permit request",
+      "weight": 15,
+      "main_cluster_source": "Start",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "event start",
+      "target": "pre-approver approves permit",
+      "weight": 485,
+      "main_cluster_source": "Start",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "event start",
+      "target": "pre-approver rejects permit request",
+      "weight": 22,
+      "main_cluster_source": "Start",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "event start",
+      "target": "permit request missing rejection",
+      "weight": 1,
+      "main_cluster_source": "Start",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "event start",
+      "target": "director approves declaration",
+      "weight": 2,
+      "main_cluster_source": "Start",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "event start",
+      "target": "ask for payment",
+      "weight": 2,
+      "main_cluster_source": "Start",
+      "main_cluster_target": "Request"
+    },
+    {
+      "source": "administration approves declaration",
+      "target": "supervisor approves declaration",
+      "weight": 3084,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "administration approves declaration",
+      "target": "budget owner approves declaration",
+      "weight": 1829,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "administration approves declaration",
+      "target": "budget owner rejects declaration",
+      "weight": 40,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "administration approves declaration",
+      "target": "supervisor rejects declaration",
+      "weight": 72,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "administration approves declaration",
+      "target": "event end",
+      "weight": 3,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "End"
+    },
+    {
+      "source": "administration approves declaration",
+      "target": "permit request missing rejection",
+      "weight": 1,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "administration approves permit",
+      "target": "supervisor approves permit",
+      "weight": 2737,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "administration approves permit",
+      "target": "event start",
+      "weight": 105,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Start"
+    },
+    {
+      "source": "administration approves permit",
+      "target": "event end",
+      "weight": 10,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "End"
+    },
+    {
+      "source": "administration approves permit",
+      "target": "budget owner approves permit",
+      "weight": 1575,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "administration approves permit",
+      "target": "budget owner rejects permit request",
+      "weight": 31,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "administration approves permit",
+      "target": "supervisor rejects permit request",
+      "weight": 46,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "administration approves permit",
+      "target": "send a reminder",
+      "weight": 6,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Request"
+    },
+    {
+      "source": "administration approves permit",
+      "target": "employee saves declaration",
+      "weight": 3,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Submission"
+    },
+    {
+      "source": "administration approves permit",
+      "target": "director approves permit",
+      "weight": 1,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "budget owner approves declaration",
+      "target": "supervisor approves declaration",
+      "weight": 1521,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "budget owner approves declaration",
+      "target": "ask for payment",
+      "weight": 287,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Request"
+    },
+    {
+      "source": "budget owner approves declaration",
+      "target": "supervisor rejects declaration",
+      "weight": 24,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "budget owner approves declaration",
+      "target": "employee rejects declaration",
+      "weight": 1,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "budget owner approves permit",
+      "target": "supervisor approves permit",
+      "weight": 1317,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "budget owner approves permit",
+      "target": "event start",
+      "weight": 262,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Start"
+    },
+    {
+      "source": "budget owner approves permit",
+      "target": "director approves permit",
+      "weight": 16,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "budget owner approves permit",
+      "target": "supervisor rejects permit request",
+      "weight": 13,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "budget owner approves permit",
+      "target": "event end",
+      "weight": 17,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "End"
+    },
+    {
+      "source": "budget owner approves permit",
+      "target": "send a reminder",
+      "weight": 10,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Request"
+    },
+    {
+      "source": "budget owner approves permit",
+      "target": "employee saves declaration",
+      "weight": 3,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Submission"
+    },
+    {
+      "source": "director approves declaration",
+      "target": "ask for payment",
+      "weight": 239,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Request"
+    },
+    {
+      "source": "director approves declaration",
+      "target": "event end",
+      "weight": 8,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "End"
+    },
+    {
+      "source": "director approves declaration",
+      "target": "supervisor approves declaration",
+      "weight": 4,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "director approves permit",
+      "target": "event start",
+      "weight": 471,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Start"
+    },
+    {
+      "source": "director approves permit",
+      "target": "event end",
+      "weight": 50,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "End"
+    },
+    {
+      "source": "director approves permit",
+      "target": "send a reminder",
+      "weight": 11,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Request"
+    },
+    {
+      "source": "director approves permit",
+      "target": "employee saves declaration",
+      "weight": 5,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Submission"
+    },
+    {
+      "source": "director approves permit",
+      "target": "supervisor approves permit",
+      "weight": 4,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "director approves permit",
+      "target": "permit request missing rejection",
+      "weight": 4,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "pre-approver approves declaration",
+      "target": "supervisor approves declaration",
+      "weight": 573,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "pre-approver approves declaration",
+      "target": "supervisor rejects declaration",
+      "weight": 14,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "pre-approver approves declaration",
+      "target": "employee rejects declaration",
+      "weight": 1,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "pre-approver approves declaration",
+      "target": "ask for payment",
+      "weight": 18,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Request"
+    },
+    {
+      "source": "pre-approver approves declaration",
+      "target": "director approves declaration",
+      "weight": 3,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "pre-approver approves declaration",
+      "target": "event end",
+      "weight": 3,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "End"
+    },
+    {
+      "source": "pre-approver approves permit",
+      "target": "supervisor approves permit",
+      "weight": 462,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "pre-approver approves permit",
+      "target": "event start",
+      "weight": 22,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Start"
+    },
+    {
+      "source": "pre-approver approves permit",
+      "target": "director approves permit",
+      "weight": 2,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "pre-approver approves permit",
+      "target": "supervisor rejects permit request",
+      "weight": 5,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "pre-approver approves permit",
+      "target": "event end",
+      "weight": 9,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "End"
+    },
+    {
+      "source": "supervisor approves declaration",
+      "target": "ask for payment",
+      "weight": 5536,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Request"
+    },
+    {
+      "source": "supervisor approves declaration",
+      "target": "director approves declaration",
+      "weight": 246,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "supervisor approves declaration",
+      "target": "event end",
+      "weight": 95,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "End"
+    },
+    {
+      "source": "supervisor approves declaration",
+      "target": "handle payment",
+      "weight": 8,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Handling"
+    },
+    {
+      "source": "supervisor approves declaration",
+      "target": "director rejects declaration",
+      "weight": 4,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "supervisor approves declaration",
+      "target": "permit request missing rejection",
+      "weight": 3,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "supervisor approves permit",
+      "target": "event start",
+      "weight": 4273,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Start"
+    },
+    {
+      "source": "supervisor approves permit",
+      "target": "event end",
+      "weight": 380,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "End"
+    },
+    {
+      "source": "supervisor approves permit",
+      "target": "director approves permit",
+      "weight": 503,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "supervisor approves permit",
+      "target": "send a reminder",
+      "weight": 168,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Request"
+    },
+    {
+      "source": "supervisor approves permit",
+      "target": "employee saves declaration",
+      "weight": 25,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Submission"
+    },
+    {
+      "source": "supervisor approves permit",
+      "target": "administration approves declaration",
+      "weight": 3,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "supervisor approves permit",
+      "target": "pre-approver approves declaration",
+      "weight": 1,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "supervisor approves permit",
+      "target": "permit request missing rejection",
+      "weight": 13,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "supervisor approves permit",
+      "target": "pre-approver approves permit",
+      "weight": 2,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "ask for payment",
+      "target": "handle payment",
+      "weight": 210,
+      "main_cluster_source": "Request",
+      "main_cluster_target": "Handling"
+    },
+    {
+      "source": "ask for payment",
+      "target": "event start",
+      "weight": 8,
+      "main_cluster_source": "Request",
+      "main_cluster_target": "Start"
+    },
+    {
+      "source": "ask for payment",
+      "target": "event end",
+      "weight": 17,
+      "main_cluster_source": "Request",
+      "main_cluster_target": "End"
+    },
+    {
+      "source": "ask for payment",
+      "target": "send a reminder",
+      "weight": 2,
+      "main_cluster_source": "Request",
+      "main_cluster_target": "Request"
+    },
+    {
+      "source": "ask for payment",
+      "target": "supervisor approves declaration",
+      "weight": 1,
+      "main_cluster_source": "Request",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "ask for payment",
+      "target": "permit request missing rejection",
+      "weight": 4,
+      "main_cluster_source": "Request",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "send a reminder",
+      "target": "event start",
+      "weight": 213,
+      "main_cluster_source": "Request",
+      "main_cluster_target": "Start"
+    },
+    {
+      "source": "send a reminder",
+      "target": "supervisor approves permit",
+      "weight": 6,
+      "main_cluster_source": "Request",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "send a reminder",
+      "target": "employee saves declaration",
+      "weight": 5,
+      "main_cluster_source": "Request",
+      "main_cluster_target": "Submission"
+    },
+    {
+      "source": "event end",
+      "target": "event start",
+      "weight": 706,
+      "main_cluster_source": "End",
+      "main_cluster_target": "Start"
+    },
+    {
+      "source": "event end",
+      "target": "employee rejects declaration",
+      "weight": 1519,
+      "main_cluster_source": "End",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "event end",
+      "target": "employee saves declaration",
+      "weight": 4,
+      "main_cluster_source": "End",
+      "main_cluster_target": "Submission"
+    },
+    {
+      "source": "event end",
+      "target": "budget owner approves permit",
+      "weight": 2,
+      "main_cluster_source": "End",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "event end",
+      "target": "supervisor approves permit",
+      "weight": 15,
+      "main_cluster_source": "End",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "event end",
+      "target": "ask for payment",
+      "weight": 2,
+      "main_cluster_source": "End",
+      "main_cluster_target": "Request"
+    },
+    {
+      "source": "event end",
+      "target": "administration approves permit",
+      "weight": 1,
+      "main_cluster_source": "End",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "event end",
+      "target": "send a reminder",
+      "weight": 15,
+      "main_cluster_source": "End",
+      "main_cluster_target": "Request"
+    },
+    {
+      "source": "event end",
+      "target": "supervisor rejects permit request",
+      "weight": 1,
+      "main_cluster_source": "End",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "event end",
+      "target": "director approves permit",
+      "weight": 1,
+      "main_cluster_source": "End",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "event end",
+      "target": "administration approves declaration",
+      "weight": 4,
+      "main_cluster_source": "End",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "event end",
+      "target": "budget owner approves declaration",
+      "weight": 2,
+      "main_cluster_source": "End",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "event end",
+      "target": "supervisor approves declaration",
+      "weight": 3,
+      "main_cluster_source": "End",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "event end",
+      "target": "pre-approver approves declaration",
+      "weight": 2,
+      "main_cluster_source": "End",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "event end",
+      "target": "permit request missing rejection",
+      "weight": 2,
+      "main_cluster_source": "End",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "event end",
+      "target": "pre-approver approves permit",
+      "weight": 1,
+      "main_cluster_source": "End",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "handle payment",
+      "target": "ask for payment",
+      "weight": 2,
+      "main_cluster_source": "Handling",
+      "main_cluster_target": "Request"
+    },
+    {
+      "source": "administration rejects permit request",
+      "target": "event start",
+      "weight": 80,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Start"
+    },
+    {
+      "source": "administration rejects permit request",
+      "target": "supervisor approves permit",
+      "weight": 1,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "budget owner rejects declaration",
+      "target": "employee rejects declaration",
+      "weight": 40,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "budget owner rejects permit request",
+      "target": "event start",
+      "weight": 31,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Start"
+    },
+    {
+      "source": "director rejects declaration",
+      "target": "employee rejects declaration",
+      "weight": 4,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "employee rejects declaration",
+      "target": "event start",
+      "weight": 1611,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Start"
+    },
+    {
+      "source": "employee rejects declaration",
+      "target": "event end",
+      "weight": 5,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "End"
+    },
+    {
+      "source": "employee rejects declaration",
+      "target": "employee saves declaration",
+      "weight": 1,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Submission"
+    },
+    {
+      "source": "employee rejects declaration",
+      "target": "administration approves declaration",
+      "weight": 2,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "permit request missing rejection",
+      "target": "supervisor approves declaration",
+      "weight": 1,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "permit request missing rejection",
+      "target": "event start",
+      "weight": 19,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Start"
+    },
+    {
+      "source": "permit request missing rejection",
+      "target": "ask for payment",
+      "weight": 1,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Request"
+    },
+    {
+      "source": "permit request missing rejection",
+      "target": "employee rejects declaration",
+      "weight": 1,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "pre-approver rejects declaration",
+      "target": "employee rejects declaration",
+      "weight": 83,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "pre-approver rejects declaration",
+      "target": "permit request missing rejection",
+      "weight": 1,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "pre-approver rejects permit request",
+      "target": "event start",
+      "weight": 21,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Start"
+    },
+    {
+      "source": "pre-approver rejects permit request",
+      "target": "pre-approver approves permit",
+      "weight": 1,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "pre-approver rejects permit request",
+      "target": "supervisor approves permit",
+      "weight": 1,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "supervisor rejects declaration",
+      "target": "employee rejects declaration",
+      "weight": 120,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "supervisor rejects declaration",
+      "target": "event start",
+      "weight": 3,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Start"
+    },
+    {
+      "source": "supervisor rejects permit request",
+      "target": "event start",
+      "weight": 77,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Start"
+    },
+    {
+      "source": "supervisor rejects permit request",
+      "target": "supervisor approves permit",
+      "weight": 2,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "supervisor rejects permit request",
+      "target": "event end",
+      "weight": 2,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "End"
+    }
+  ]
+}

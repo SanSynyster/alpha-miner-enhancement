@@ -1,0 +1,137 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<pnml>
+  <net id="alpha_classic_net_1747084672.6529658" type="http://www.pnml.org/version-2009/grammar/pnmlcoremodel">
+    <name>
+      <text>alpha_classic_net_1747084672.6529658</text>
+    </name>
+    <page id="n0">
+      <place id="({'Redoing Rejection Due to Invalid Event'}, {'Notify Outcome'})">
+        <name>
+          <text>({'Redoing Rejection Due to Invalid Event'}, {'Notify Outcome'})</text>
+        </name>
+      </place>
+      <place id="({'Identity Verification Confirmation Loop'}, {'Start Review'})">
+        <name>
+          <text>({'Identity Verification Confirmation Loop'}, {'Start Review'})</text>
+        </name>
+      </place>
+      <place id="end">
+        <name>
+          <text>end</text>
+        </name>
+      </place>
+      <place id="({'!!!Invalidevent###', 'Reject Request'}, {'Archive'})">
+        <name>
+          <text>({'!!!Invalidevent###', 'Reject Request'}, {'Archive'})</text>
+        </name>
+      </place>
+      <place id="({'Start Review', 'Verify Identity'}, {'Synthetic End'})">
+        <name>
+          <text>({'Start Review', 'Verify Identity'}, {'Synthetic End'})</text>
+        </name>
+      </place>
+      <place id="({'Synthetic Start'}, {'Retry of Archival Process After Review', 'Verify Identity', 'Identity Verification Confirmation Loop', '!!!Invalidevent###'})">
+        <name>
+          <text>({'Synthetic Start'}, {'Retry of Archival Process After Review', 'Verify Identity', 'Identity Verification Confirmation Loop', '!!!Invalidevent###'})</text>
+        </name>
+      </place>
+      <place id="start">
+        <name>
+          <text>start</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+      </place>
+      <transition id="Redoing Rejection Due to Invalid Event">
+        <name>
+          <text>Redoing Rejection Due to Invalid Event</text>
+        </name>
+      </transition>
+      <transition id="Notify Outcome">
+        <name>
+          <text>Notify Outcome</text>
+        </name>
+      </transition>
+      <transition id="Approve Request">
+        <name>
+          <text>Approve Request</text>
+        </name>
+      </transition>
+      <transition id="Reject Request">
+        <name>
+          <text>Reject Request</text>
+        </name>
+      </transition>
+      <transition id="!!!Invalidevent###">
+        <name>
+          <text>!!!Invalidevent###</text>
+        </name>
+      </transition>
+      <transition id="Verify Identity">
+        <name>
+          <text>Verify Identity</text>
+        </name>
+      </transition>
+      <transition id="Submit Request">
+        <name>
+          <text>Submit Request</text>
+        </name>
+      </transition>
+      <transition id="Archive">
+        <name>
+          <text>Archive</text>
+        </name>
+      </transition>
+      <transition id="Identity Verification Confirmation Loop">
+        <name>
+          <text>Identity Verification Confirmation Loop</text>
+        </name>
+      </transition>
+      <transition id="Retry of Archival Process After Review">
+        <name>
+          <text>Retry of Archival Process After Review</text>
+        </name>
+      </transition>
+      <transition id="Synthetic End">
+        <name>
+          <text>Synthetic End</text>
+        </name>
+      </transition>
+      <transition id="Start Review">
+        <name>
+          <text>Start Review</text>
+        </name>
+      </transition>
+      <transition id="Synthetic Start">
+        <name>
+          <text>Synthetic Start</text>
+        </name>
+      </transition>
+      <arc id="6084216864" source="start" target="Synthetic Start"/>
+      <arc id="6084217344" source="({'Redoing Rejection Due to Invalid Event'}, {'Notify Outcome'})" target="Notify Outcome"/>
+      <arc id="6084217056" source="Synthetic End" target="end"/>
+      <arc id="6084217248" source="Redoing Rejection Due to Invalid Event" target="({'Redoing Rejection Due to Invalid Event'}, {'Notify Outcome'})"/>
+      <arc id="6084217536" source="Identity Verification Confirmation Loop" target="({'Identity Verification Confirmation Loop'}, {'Start Review'})"/>
+      <arc id="6084217632" source="({'Identity Verification Confirmation Loop'}, {'Start Review'})" target="Start Review"/>
+      <arc id="6084217824" source="!!!Invalidevent###" target="({'!!!Invalidevent###', 'Reject Request'}, {'Archive'})"/>
+      <arc id="6084217920" source="Reject Request" target="({'!!!Invalidevent###', 'Reject Request'}, {'Archive'})"/>
+      <arc id="6084218016" source="({'!!!Invalidevent###', 'Reject Request'}, {'Archive'})" target="Archive"/>
+      <arc id="6084218208" source="Start Review" target="({'Start Review', 'Verify Identity'}, {'Synthetic End'})"/>
+      <arc id="6084321344" source="({'Synthetic Start'}, {'Retry of Archival Process After Review', 'Verify Identity', 'Identity Verification Confirmation Loop', '!!!Invalidevent###'})" target="Identity Verification Confirmation Loop"/>
+      <arc id="6084321440" source="({'Synthetic Start'}, {'Retry of Archival Process After Review', 'Verify Identity', 'Identity Verification Confirmation Loop', '!!!Invalidevent###'})" target="!!!Invalidevent###"/>
+      <arc id="6084218304" source="Verify Identity" target="({'Start Review', 'Verify Identity'}, {'Synthetic End'})"/>
+      <arc id="6084218400" source="({'Start Review', 'Verify Identity'}, {'Synthetic End'})" target="Synthetic End"/>
+      <arc id="6084218592" source="Synthetic Start" target="({'Synthetic Start'}, {'Retry of Archival Process After Review', 'Verify Identity', 'Identity Verification Confirmation Loop', '!!!Invalidevent###'})"/>
+      <arc id="6084218688" source="({'Synthetic Start'}, {'Retry of Archival Process After Review', 'Verify Identity', 'Identity Verification Confirmation Loop', '!!!Invalidevent###'})" target="Retry of Archival Process After Review"/>
+      <arc id="6084218784" source="({'Synthetic Start'}, {'Retry of Archival Process After Review', 'Verify Identity', 'Identity Verification Confirmation Loop', '!!!Invalidevent###'})" target="Verify Identity"/>
+    </page>
+    <finalmarkings>
+      <marking>
+        <place idref="end">
+          <text>1</text>
+        </place>
+      </marking>
+    </finalmarkings>
+  </net>
+</pnml>

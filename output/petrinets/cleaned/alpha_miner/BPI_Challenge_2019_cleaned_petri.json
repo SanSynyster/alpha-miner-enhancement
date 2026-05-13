@@ -1,0 +1,714 @@
+{
+    "places": [
+        "({'Srm: Deleted', 'Create Purchase Order Item'}, {'Synthetic End', 'Srm: Complete'})",
+        "({'Synthetic Start', 'Srm: Document Completed'}, {'Create Purchase Order Item'})",
+        "({'Create Purchase Requisition Item', 'Srm: Document Completed'}, {'Create Purchase Order Item'})",
+        "({'Srm: Awaiting Approval'}, {'Srm: Document Completed'})",
+        "({'Srm: Awaiting Approval'}, {'Srm: Ordered'})",
+        "({'Create Purchase Requisition Item'}, {'Purchase Events'})",
+        "({'Srm: Deleted', 'Create Purchase Order Item'}, {'Change Final Invoice Indicator'})",
+        "({'Change Final Invoice Indicator', 'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})",
+        "({'Reactivate Purchase Order Item', 'Change Final Invoice Indicator', 'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})",
+        "({'Change Final Invoice Indicator', 'Srm: Change Was Transmitted'}, {'Synthetic End', 'Srm: Complete'})",
+        "({'Change Final Invoice Indicator', 'Srm: Held', 'Srm: Change Was Transmitted'}, {'Srm: Complete'})",
+        "start",
+        "({'Srm: Ordered'}, {'Srm: Deleted'})",
+        "({'Reactivate Purchase Order Item', 'Create Purchase Order Item'}, {'Receive Order Confirmation'})",
+        "({'Create Purchase Order Item'}, {'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Complete', 'Change Payment Term', 'Block Purchase Order Item'})",
+        "({'Reactivate Purchase Order Item', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Srm: Deleted', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})",
+        "({'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Deleted', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})",
+        "({'Srm: Deleted', 'Srm: Change Was Transmitted'}, {'Synthetic End', 'Srm: Complete'})",
+        "({'Srm: Held', 'Srm: Deleted', 'Srm: Change Was Transmitted'}, {'Srm: Complete'})",
+        "({'Srm: Document Completed'}, {'Srm: Change Was Transmitted'})",
+        "({'Reactivate Purchase Order Item', 'Srm: Deleted', 'Set Payment Block', 'Srm: Transfer Failed (E.Sys.)', 'Create Purchase Order Item'}, {'Synthetic End'})",
+        "({'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Deleted', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})",
+        "({'Reactivate Purchase Order Item', 'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Srm: Deleted', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})",
+        "({'Srm: Held', 'Srm: Deleted', 'Create Purchase Order Item'}, {'Srm: Complete'})",
+        "({'Srm: Complete'}, {'Srm: Awaiting Approval'})",
+        "end",
+        "({'Srm: Incomplete'}, {'Srm: Held'})",
+        "({'Change Currency'}, {'Change Payment Term'})",
+        "({'Synthetic Start'}, {'Change Currency', 'Create Purchase Requisition Item'})",
+        "({'Synthetic Start'}, {'Change Currency', 'Purchase Events'})",
+        "({'Change Final Invoice Indicator', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})",
+        "({'Reactivate Purchase Order Item', 'Change Final Invoice Indicator', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})",
+        "({'Create Purchase Order Item'}, {'Change Final Invoice Indicator', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Change Payment Term', 'Block Purchase Order Item'})"
+    ],
+    "transitions": [
+        "Purchase Events",
+        "Change Storage Location",
+        "Cancel Invoice Receipt",
+        "Record Invoice Receipt",
+        "Vendor Creates Debit Memo",
+        "Srm: Transfer Failed (E.Sys.)",
+        "Change Delivery Indicator",
+        "Cancel Subsequent Invoice",
+        "Vendor Creates Invoice",
+        "Block Purchase Order Item",
+        "Srm: Document Completed",
+        "Change Final Invoice Indicator",
+        "Set Payment Block",
+        "Synthetic Start",
+        "Reactivate Purchase Order Item",
+        "Receive Order Confirmation",
+        "Change Rejection Indicator",
+        "Clear Invoice",
+        "Srm: Incomplete",
+        "Synthetic End",
+        "Cancel Goods Receipt",
+        "Remove Payment Block",
+        "Srm: Awaiting Approval",
+        "Create Purchase Order Item",
+        "Srm: Transaction Completed",
+        "Change Approval For Purchase Order",
+        "Srm: Change Was Transmitted",
+        "Change Payment Term",
+        "Record Goods Receipt",
+        "Srm: Deleted",
+        "Create Purchase Requisition Item",
+        "Delete Purchase Order Item",
+        "Srm: Held",
+        "Srm: Ordered",
+        "Record Subsequent Invoice",
+        "Change Currency",
+        "Srm: In Transfer To Execution Syst.",
+        "Record Service Entry Sheet",
+        "Change Price",
+        "Change Quantity",
+        "Srm: Complete",
+        "Update Order Confirmation",
+        "Srm: Created"
+    ],
+    "arcs": [
+        {
+            "source": "Change Payment Term",
+            "target": "({'Change Final Invoice Indicator', 'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"
+        },
+        {
+            "source": "({'Create Purchase Order Item'}, {'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Complete', 'Change Payment Term', 'Block Purchase Order Item'})",
+            "target": "Change Payment Term"
+        },
+        {
+            "source": "({'Synthetic Start'}, {'Change Currency', 'Purchase Events'})",
+            "target": "Purchase Events"
+        },
+        {
+            "source": "Srm: Ordered",
+            "target": "({'Srm: Ordered'}, {'Srm: Deleted'})"
+        },
+        {
+            "source": "Create Purchase Order Item",
+            "target": "({'Srm: Held', 'Srm: Deleted', 'Create Purchase Order Item'}, {'Srm: Complete'})"
+        },
+        {
+            "source": "Purchase Events",
+            "target": "({'Reactivate Purchase Order Item', 'Change Final Invoice Indicator', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"
+        },
+        {
+            "source": "({'Reactivate Purchase Order Item', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Srm: Deleted', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})",
+            "target": "Synthetic End"
+        },
+        {
+            "source": "Srm: Transfer Failed (E.Sys.)",
+            "target": "({'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Deleted', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Change Payment Term",
+            "target": "({'Reactivate Purchase Order Item', 'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Srm: Deleted', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"
+        },
+        {
+            "source": "({'Srm: Complete'}, {'Srm: Awaiting Approval'})",
+            "target": "Srm: Awaiting Approval"
+        },
+        {
+            "source": "({'Change Final Invoice Indicator', 'Srm: Change Was Transmitted'}, {'Synthetic End', 'Srm: Complete'})",
+            "target": "Srm: Complete"
+        },
+        {
+            "source": "({'Srm: Deleted', 'Create Purchase Order Item'}, {'Synthetic End', 'Srm: Complete'})",
+            "target": "Synthetic End"
+        },
+        {
+            "source": "({'Synthetic Start'}, {'Change Currency', 'Create Purchase Requisition Item'})",
+            "target": "Change Currency"
+        },
+        {
+            "source": "Srm: Change Was Transmitted",
+            "target": "({'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Deleted', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Srm: Transaction Completed",
+            "target": "({'Reactivate Purchase Order Item', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Srm: Deleted', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Purchase Events",
+            "target": "({'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Deleted', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Srm: Transfer Failed (E.Sys.)",
+            "target": "({'Reactivate Purchase Order Item', 'Change Final Invoice Indicator', 'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"
+        },
+        {
+            "source": "({'Srm: Deleted', 'Srm: Change Was Transmitted'}, {'Synthetic End', 'Srm: Complete'})",
+            "target": "Srm: Complete"
+        },
+        {
+            "source": "({'Srm: Held', 'Srm: Deleted', 'Srm: Change Was Transmitted'}, {'Srm: Complete'})",
+            "target": "Srm: Complete"
+        },
+        {
+            "source": "Srm: Transfer Failed (E.Sys.)",
+            "target": "({'Reactivate Purchase Order Item', 'Srm: Deleted', 'Set Payment Block', 'Srm: Transfer Failed (E.Sys.)', 'Create Purchase Order Item'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Srm: Incomplete",
+            "target": "({'Srm: Incomplete'}, {'Srm: Held'})"
+        },
+        {
+            "source": "Synthetic End",
+            "target": "end"
+        },
+        {
+            "source": "({'Create Purchase Requisition Item'}, {'Purchase Events'})",
+            "target": "Purchase Events"
+        },
+        {
+            "source": "Srm: Document Completed",
+            "target": "({'Create Purchase Requisition Item', 'Srm: Document Completed'}, {'Create Purchase Order Item'})"
+        },
+        {
+            "source": "Receive Order Confirmation",
+            "target": "({'Change Final Invoice Indicator', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Receive Order Confirmation",
+            "target": "({'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Deleted', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"
+        },
+        {
+            "source": "({'Reactivate Purchase Order Item', 'Change Final Invoice Indicator', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})",
+            "target": "Synthetic End"
+        },
+        {
+            "source": "({'Change Final Invoice Indicator', 'Srm: Held', 'Srm: Change Was Transmitted'}, {'Srm: Complete'})",
+            "target": "Srm: Complete"
+        },
+        {
+            "source": "({'Create Purchase Order Item'}, {'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Complete', 'Change Payment Term', 'Block Purchase Order Item'})",
+            "target": "Block Purchase Order Item"
+        },
+        {
+            "source": "({'Srm: Ordered'}, {'Srm: Deleted'})",
+            "target": "Srm: Deleted"
+        },
+        {
+            "source": "Synthetic Start",
+            "target": "({'Synthetic Start', 'Srm: Document Completed'}, {'Create Purchase Order Item'})"
+        },
+        {
+            "source": "({'Srm: Held', 'Srm: Deleted', 'Create Purchase Order Item'}, {'Srm: Complete'})",
+            "target": "Srm: Complete"
+        },
+        {
+            "source": "({'Change Final Invoice Indicator', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})",
+            "target": "Synthetic End"
+        },
+        {
+            "source": "Set Payment Block",
+            "target": "({'Reactivate Purchase Order Item', 'Change Final Invoice Indicator', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Purchase Events",
+            "target": "({'Change Final Invoice Indicator', 'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Block Purchase Order Item",
+            "target": "({'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Deleted', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Purchase Events",
+            "target": "({'Reactivate Purchase Order Item', 'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Srm: Deleted', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"
+        },
+        {
+            "source": "({'Create Purchase Order Item'}, {'Change Final Invoice Indicator', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Change Payment Term', 'Block Purchase Order Item'})",
+            "target": "Change Payment Term"
+        },
+        {
+            "source": "({'Srm: Deleted', 'Create Purchase Order Item'}, {'Synthetic End', 'Srm: Complete'})",
+            "target": "Srm: Complete"
+        },
+        {
+            "source": "({'Synthetic Start'}, {'Change Currency', 'Create Purchase Requisition Item'})",
+            "target": "Create Purchase Requisition Item"
+        },
+        {
+            "source": "Create Purchase Order Item",
+            "target": "({'Create Purchase Order Item'}, {'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Complete', 'Change Payment Term', 'Block Purchase Order Item'})"
+        },
+        {
+            "source": "({'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Deleted', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})",
+            "target": "Synthetic End"
+        },
+        {
+            "source": "Srm: Deleted",
+            "target": "({'Reactivate Purchase Order Item', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Srm: Deleted', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Set Payment Block",
+            "target": "({'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Deleted', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Srm: Change Was Transmitted",
+            "target": "({'Reactivate Purchase Order Item', 'Change Final Invoice Indicator', 'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Change Payment Term",
+            "target": "({'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Deleted', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"
+        },
+        {
+            "source": "({'Srm: Incomplete'}, {'Srm: Held'})",
+            "target": "Srm: Held"
+        },
+        {
+            "source": "Vendor Creates Invoice",
+            "target": "end"
+        },
+        {
+            "source": "({'Create Purchase Requisition Item', 'Srm: Document Completed'}, {'Create Purchase Order Item'})",
+            "target": "Create Purchase Order Item"
+        },
+        {
+            "source": "Create Purchase Order Item",
+            "target": "({'Reactivate Purchase Order Item', 'Srm: Deleted', 'Set Payment Block', 'Srm: Transfer Failed (E.Sys.)', 'Create Purchase Order Item'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Change Currency",
+            "target": "({'Change Final Invoice Indicator', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Srm: Deleted",
+            "target": "({'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Deleted', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"
+        },
+        {
+            "source": "({'Create Purchase Order Item'}, {'Change Final Invoice Indicator', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Change Payment Term', 'Block Purchase Order Item'})",
+            "target": "Block Purchase Order Item"
+        },
+        {
+            "source": "Srm: Change Was Transmitted",
+            "target": "({'Change Final Invoice Indicator', 'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Change Payment Term",
+            "target": "({'Reactivate Purchase Order Item', 'Change Final Invoice Indicator', 'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"
+        },
+        {
+            "source": "({'Reactivate Purchase Order Item', 'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Srm: Deleted', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})",
+            "target": "Synthetic End"
+        },
+        {
+            "source": "Change Currency",
+            "target": "({'Change Currency'}, {'Change Payment Term'})"
+        },
+        {
+            "source": "Srm: Document Completed",
+            "target": "({'Synthetic Start', 'Srm: Document Completed'}, {'Create Purchase Order Item'})"
+        },
+        {
+            "source": "Change Final Invoice Indicator",
+            "target": "({'Change Final Invoice Indicator', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Srm: Transaction Completed",
+            "target": "({'Reactivate Purchase Order Item', 'Change Final Invoice Indicator', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Create Purchase Order Item",
+            "target": "({'Create Purchase Order Item'}, {'Change Final Invoice Indicator', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Change Payment Term', 'Block Purchase Order Item'})"
+        },
+        {
+            "source": "Set Payment Block",
+            "target": "({'Change Final Invoice Indicator', 'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Srm: Change Was Transmitted",
+            "target": "({'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Deleted', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Set Payment Block",
+            "target": "({'Reactivate Purchase Order Item', 'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Srm: Deleted', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Srm: Transaction Completed",
+            "target": "({'Reactivate Purchase Order Item', 'Change Final Invoice Indicator', 'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"
+        },
+        {
+            "source": "({'Create Purchase Order Item'}, {'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Complete', 'Change Payment Term', 'Block Purchase Order Item'})",
+            "target": "Srm: Transaction Completed"
+        },
+        {
+            "source": "Srm: Awaiting Approval",
+            "target": "({'Srm: Awaiting Approval'}, {'Srm: Document Completed'})"
+        },
+        {
+            "source": "Srm: Deleted",
+            "target": "({'Srm: Deleted', 'Create Purchase Order Item'}, {'Change Final Invoice Indicator'})"
+        },
+        {
+            "source": "Change Currency",
+            "target": "({'Reactivate Purchase Order Item', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Srm: Deleted', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Srm: Transaction Completed",
+            "target": "({'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Deleted', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"
+        },
+        {
+            "source": "({'Reactivate Purchase Order Item', 'Change Final Invoice Indicator', 'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})",
+            "target": "Synthetic End"
+        },
+        {
+            "source": "Set Payment Block",
+            "target": "({'Reactivate Purchase Order Item', 'Change Final Invoice Indicator', 'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Vendor Creates Debit Memo",
+            "target": "end"
+        },
+        {
+            "source": "Change Final Invoice Indicator",
+            "target": "({'Change Final Invoice Indicator', 'Srm: Change Was Transmitted'}, {'Synthetic End', 'Srm: Complete'})"
+        },
+        {
+            "source": "Change Final Invoice Indicator",
+            "target": "({'Change Final Invoice Indicator', 'Srm: Held', 'Srm: Change Was Transmitted'}, {'Srm: Complete'})"
+        },
+        {
+            "source": "({'Reactivate Purchase Order Item', 'Srm: Deleted', 'Set Payment Block', 'Srm: Transfer Failed (E.Sys.)', 'Create Purchase Order Item'}, {'Synthetic End'})",
+            "target": "Synthetic End"
+        },
+        {
+            "source": "Reactivate Purchase Order Item",
+            "target": "({'Reactivate Purchase Order Item', 'Create Purchase Order Item'}, {'Receive Order Confirmation'})"
+        },
+        {
+            "source": "Srm: Transfer Failed (E.Sys.)",
+            "target": "({'Change Final Invoice Indicator', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Change Currency",
+            "target": "({'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Deleted', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Reactivate Purchase Order Item",
+            "target": "({'Reactivate Purchase Order Item', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Srm: Deleted', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"
+        },
+        {
+            "source": "({'Change Final Invoice Indicator', 'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})",
+            "target": "Synthetic End"
+        },
+        {
+            "source": "Purchase Events",
+            "target": "({'Reactivate Purchase Order Item', 'Change Final Invoice Indicator', 'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Block Purchase Order Item",
+            "target": "({'Change Final Invoice Indicator', 'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Reactivate Purchase Order Item",
+            "target": "({'Reactivate Purchase Order Item', 'Srm: Deleted', 'Set Payment Block', 'Srm: Transfer Failed (E.Sys.)', 'Create Purchase Order Item'}, {'Synthetic End'})"
+        },
+        {
+            "source": "({'Change Currency'}, {'Change Payment Term'})",
+            "target": "Change Payment Term"
+        },
+        {
+            "source": "Srm: Document Completed",
+            "target": "({'Srm: Document Completed'}, {'Srm: Change Was Transmitted'})"
+        },
+        {
+            "source": "({'Synthetic Start', 'Srm: Document Completed'}, {'Create Purchase Order Item'})",
+            "target": "Create Purchase Order Item"
+        },
+        {
+            "source": "Srm: Deleted",
+            "target": "({'Srm: Deleted', 'Srm: Change Was Transmitted'}, {'Synthetic End', 'Srm: Complete'})"
+        },
+        {
+            "source": "Purchase Events",
+            "target": "({'Change Final Invoice Indicator', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Srm: Held",
+            "target": "({'Srm: Held', 'Srm: Deleted', 'Srm: Change Was Transmitted'}, {'Srm: Complete'})"
+        },
+        {
+            "source": "Purchase Events",
+            "target": "({'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Deleted', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Change Currency",
+            "target": "({'Reactivate Purchase Order Item', 'Change Final Invoice Indicator', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"
+        },
+        {
+            "source": "({'Create Purchase Order Item'}, {'Change Final Invoice Indicator', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Change Payment Term', 'Block Purchase Order Item'})",
+            "target": "Change Final Invoice Indicator"
+        },
+        {
+            "source": "({'Create Purchase Order Item'}, {'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Complete', 'Change Payment Term', 'Block Purchase Order Item'})",
+            "target": "Receive Order Confirmation"
+        },
+        {
+            "source": "({'Srm: Awaiting Approval'}, {'Srm: Document Completed'})",
+            "target": "Srm: Document Completed"
+        },
+        {
+            "source": "Create Purchase Order Item",
+            "target": "({'Srm: Deleted', 'Create Purchase Order Item'}, {'Change Final Invoice Indicator'})"
+        },
+        {
+            "source": "Srm: Held",
+            "target": "({'Srm: Held', 'Srm: Deleted', 'Create Purchase Order Item'}, {'Srm: Complete'})"
+        },
+        {
+            "source": "Synthetic Start",
+            "target": "({'Synthetic Start'}, {'Change Currency', 'Purchase Events'})"
+        },
+        {
+            "source": "Reactivate Purchase Order Item",
+            "target": "({'Reactivate Purchase Order Item', 'Change Final Invoice Indicator', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Srm: Transfer Failed (E.Sys.)",
+            "target": "({'Reactivate Purchase Order Item', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Srm: Deleted', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Receive Order Confirmation",
+            "target": "({'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Deleted', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Change Final Invoice Indicator",
+            "target": "({'Reactivate Purchase Order Item', 'Change Final Invoice Indicator', 'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Srm: Held",
+            "target": "({'Change Final Invoice Indicator', 'Srm: Held', 'Srm: Change Was Transmitted'}, {'Srm: Complete'})"
+        },
+        {
+            "source": "Create Purchase Order Item",
+            "target": "({'Reactivate Purchase Order Item', 'Create Purchase Order Item'}, {'Receive Order Confirmation'})"
+        },
+        {
+            "source": "Srm: Awaiting Approval",
+            "target": "({'Srm: Awaiting Approval'}, {'Srm: Ordered'})"
+        },
+        {
+            "source": "Srm: Change Was Transmitted",
+            "target": "({'Change Final Invoice Indicator', 'Srm: Change Was Transmitted'}, {'Synthetic End', 'Srm: Complete'})"
+        },
+        {
+            "source": "Srm: Deleted",
+            "target": "({'Srm: Deleted', 'Create Purchase Order Item'}, {'Synthetic End', 'Srm: Complete'})"
+        },
+        {
+            "source": "Block Purchase Order Item",
+            "target": "({'Change Final Invoice Indicator', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Srm: Transfer Failed (E.Sys.)",
+            "target": "({'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Deleted', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Purchase Events",
+            "target": "({'Reactivate Purchase Order Item', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Srm: Deleted', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Change Final Invoice Indicator",
+            "target": "({'Change Final Invoice Indicator', 'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Reactivate Purchase Order Item",
+            "target": "({'Reactivate Purchase Order Item', 'Change Final Invoice Indicator', 'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Srm: Transaction Completed",
+            "target": "({'Change Final Invoice Indicator', 'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Srm: Change Was Transmitted",
+            "target": "({'Reactivate Purchase Order Item', 'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Srm: Deleted', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Srm: Deleted",
+            "target": "({'Reactivate Purchase Order Item', 'Srm: Deleted', 'Set Payment Block', 'Srm: Transfer Failed (E.Sys.)', 'Create Purchase Order Item'}, {'Synthetic End'})"
+        },
+        {
+            "source": "start",
+            "target": "Synthetic Start"
+        },
+        {
+            "source": "({'Srm: Document Completed'}, {'Srm: Change Was Transmitted'})",
+            "target": "Srm: Change Was Transmitted"
+        },
+        {
+            "source": "Srm: Change Was Transmitted",
+            "target": "({'Srm: Deleted', 'Srm: Change Was Transmitted'}, {'Synthetic End', 'Srm: Complete'})"
+        },
+        {
+            "source": "Srm: Deleted",
+            "target": "({'Srm: Held', 'Srm: Deleted', 'Srm: Change Was Transmitted'}, {'Srm: Complete'})"
+        },
+        {
+            "source": "Set Payment Block",
+            "target": "({'Change Final Invoice Indicator', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Set Payment Block",
+            "target": "({'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Deleted', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Srm: Transfer Failed (E.Sys.)",
+            "target": "({'Reactivate Purchase Order Item', 'Change Final Invoice Indicator', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"
+        },
+        {
+            "source": "({'Create Purchase Order Item'}, {'Change Final Invoice Indicator', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Change Payment Term', 'Block Purchase Order Item'})",
+            "target": "Srm: Transaction Completed"
+        },
+        {
+            "source": "Receive Order Confirmation",
+            "target": "({'Change Final Invoice Indicator', 'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Srm: Transfer Failed (E.Sys.)",
+            "target": "({'Reactivate Purchase Order Item', 'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Srm: Deleted', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"
+        },
+        {
+            "source": "({'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Deleted', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})",
+            "target": "Synthetic End"
+        },
+        {
+            "source": "({'Create Purchase Order Item'}, {'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Complete', 'Change Payment Term', 'Block Purchase Order Item'})",
+            "target": "Srm: Complete"
+        },
+        {
+            "source": "({'Srm: Deleted', 'Create Purchase Order Item'}, {'Change Final Invoice Indicator'})",
+            "target": "Change Final Invoice Indicator"
+        },
+        {
+            "source": "Srm: Deleted",
+            "target": "({'Srm: Held', 'Srm: Deleted', 'Create Purchase Order Item'}, {'Srm: Complete'})"
+        },
+        {
+            "source": "({'Synthetic Start'}, {'Change Currency', 'Purchase Events'})",
+            "target": "Change Currency"
+        },
+        {
+            "source": "Change Final Invoice Indicator",
+            "target": "({'Reactivate Purchase Order Item', 'Change Final Invoice Indicator', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Srm: Change Was Transmitted",
+            "target": "({'Reactivate Purchase Order Item', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Srm: Deleted', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Srm: Deleted",
+            "target": "({'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Deleted', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Reactivate Purchase Order Item",
+            "target": "({'Reactivate Purchase Order Item', 'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Srm: Deleted', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Srm: Deleted",
+            "target": "({'Reactivate Purchase Order Item', 'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Srm: Deleted', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Srm: Change Was Transmitted",
+            "target": "({'Change Final Invoice Indicator', 'Srm: Held', 'Srm: Change Was Transmitted'}, {'Srm: Complete'})"
+        },
+        {
+            "source": "({'Reactivate Purchase Order Item', 'Create Purchase Order Item'}, {'Receive Order Confirmation'})",
+            "target": "Receive Order Confirmation"
+        },
+        {
+            "source": "({'Srm: Awaiting Approval'}, {'Srm: Ordered'})",
+            "target": "Srm: Ordered"
+        },
+        {
+            "source": "Srm: Complete",
+            "target": "({'Srm: Complete'}, {'Srm: Awaiting Approval'})"
+        },
+        {
+            "source": "({'Change Final Invoice Indicator', 'Srm: Change Was Transmitted'}, {'Synthetic End', 'Srm: Complete'})",
+            "target": "Synthetic End"
+        },
+        {
+            "source": "Create Purchase Order Item",
+            "target": "({'Srm: Deleted', 'Create Purchase Order Item'}, {'Synthetic End', 'Srm: Complete'})"
+        },
+        {
+            "source": "Synthetic Start",
+            "target": "({'Synthetic Start'}, {'Change Currency', 'Create Purchase Requisition Item'})"
+        },
+        {
+            "source": "Srm: Change Was Transmitted",
+            "target": "({'Change Final Invoice Indicator', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Block Purchase Order Item",
+            "target": "({'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Deleted', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Set Payment Block",
+            "target": "({'Reactivate Purchase Order Item', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Srm: Deleted', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Srm: Transaction Completed",
+            "target": "({'Reactivate Purchase Order Item', 'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Srm: Deleted', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"
+        },
+        {
+            "source": "({'Srm: Deleted', 'Srm: Change Was Transmitted'}, {'Synthetic End', 'Srm: Complete'})",
+            "target": "Synthetic End"
+        },
+        {
+            "source": "Srm: Change Was Transmitted",
+            "target": "({'Srm: Held', 'Srm: Deleted', 'Srm: Change Was Transmitted'}, {'Srm: Complete'})"
+        },
+        {
+            "source": "Set Payment Block",
+            "target": "({'Reactivate Purchase Order Item', 'Srm: Deleted', 'Set Payment Block', 'Srm: Transfer Failed (E.Sys.)', 'Create Purchase Order Item'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Create Purchase Requisition Item",
+            "target": "({'Create Purchase Requisition Item'}, {'Purchase Events'})"
+        },
+        {
+            "source": "Create Purchase Requisition Item",
+            "target": "({'Create Purchase Requisition Item', 'Srm: Document Completed'}, {'Create Purchase Order Item'})"
+        },
+        {
+            "source": "Srm: Transaction Completed",
+            "target": "({'Change Final Invoice Indicator', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Srm: Transaction Completed",
+            "target": "({'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Deleted', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Srm: Change Was Transmitted",
+            "target": "({'Reactivate Purchase Order Item', 'Change Final Invoice Indicator', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Change Currency', 'Srm: Transfer Failed (E.Sys.)', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"
+        },
+        {
+            "source": "({'Create Purchase Order Item'}, {'Change Final Invoice Indicator', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Change Payment Term', 'Block Purchase Order Item'})",
+            "target": "Receive Order Confirmation"
+        },
+        {
+            "source": "Srm: Transfer Failed (E.Sys.)",
+            "target": "({'Change Final Invoice Indicator', 'Change Payment Term', 'Purchase Events', 'Set Payment Block', 'Srm: Transaction Completed', 'Receive Order Confirmation', 'Srm: Transfer Failed (E.Sys.)', 'Block Purchase Order Item', 'Srm: Change Was Transmitted'}, {'Synthetic End'})"
+        }
+    ],
+    "initial_marking": [
+        "start"
+    ],
+    "final_marking": [
+        "end"
+    ]
+}

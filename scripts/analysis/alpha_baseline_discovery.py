@@ -99,6 +99,8 @@ if __name__ == "__main__":
         sys.exit(1)
 
     xes_path = os.path.abspath(sys.argv[1])
+    if xes_path.endswith(".csv"):
+        xes_path = os.path.splitext(xes_path)[0] + ".xes"
     log_name = os.path.splitext(os.path.basename(xes_path))[0]
     os.makedirs("output/petrinets/alpha", exist_ok=True)
 
@@ -138,10 +140,12 @@ if __name__ == "__main__":
         os.makedirs(png_dir, exist_ok=True)
         os.makedirs(json_dir, exist_ok=True)
 
-        pnml_path = os.path.join(pnml_dir, f"{label}_petri.pnml")
+        pnml_path = sys.argv[2] if len(sys.argv) > 2 else os.path.join(pnml_dir, f"{label}_petri.pnml")
+        os.makedirs(os.path.dirname(pnml_path) or ".", exist_ok=True)
         pnml_exporter.apply(net, initial_marking, pnml_path, final_marking=final_marking)
         gviz = pn_visualizer.apply(net, initial_marking, final_marking)
-        png_path = os.path.join(png_dir, f"{label}_petri.png")
+        png_path = sys.argv[3] if len(sys.argv) > 3 else os.path.join(png_dir, f"{label}_petri.png")
+        os.makedirs(os.path.dirname(png_path) or ".", exist_ok=True)
         pn_visualizer.save(gviz, png_path)
 
         net_dict = {

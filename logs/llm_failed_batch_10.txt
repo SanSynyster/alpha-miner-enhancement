@@ -1,0 +1,35 @@
+ Here's a JSON dictionary mapping each retry loop pattern to a descriptive label based on the roles, rejections, and submissions you provided.
+
+```json
+{
+  // Pattern: ['Declaration Rejected By Administration', 'Declaration Submit By Employee', 'Declaration Rejected By Administration']
+  ["Declaration Rejected By Administration", "Declaration Submit By Employee", "Declaration Rejected By Administration"]: "Resubmission After Administrative Rejection",
+
+  // Pattern: ['Declaration Submit By Employee', 'Declaration Rejected By Administration', 'Declaration Submit By Employee']
+  ["Declaration Submit By Employee", "Declaration Rejected By Administration", "Declaration Submit By Employee"]: "Retry After First Administrative Rejection",
+
+  // Pattern: ['Declaration Rejected By Administration', 'Declaration Submit By Employee', 'Declaration Rejected By Administration']
+  ["Declaration Rejected By Administration", "Declaration Submit By Employee", "Declaration Rejected By Administration"]: "Second Resubmission After Administrative Rejection",
+
+  // Pattern: ['Declaration Submit By Employee', 'Declaration Rejected By Administration', 'Declaration Submit By Employee']
+  ["Declaration Submit By Employee", "Declaration Rejected By Administration", "Declaration Submit By Employee"]: "Second Attempt After First Administrative Rejection",
+
+  // Pattern: ['Declaration Rejected By Administration', 'Declaration Submit By Employee', 'Declaration Rejected By Administration']
+  ["Declaration Rejected By Administration", "Declaration Submit By Employee", "Declaration Rejected By Administration"]: "Third Resubmission After Administrative Rejection",
+
+  // Pattern: ['Declaration Submit By Employee', 'Declaration Rejected By Administration', 'Declaration Submit By Employee']
+  ["Declaration Submit By Employee", "Declaration Rejected By Administration", "Declaration Submit By Employee"]: "Third Attempt After Two Administrative Rejections",
+
+  // Pattern: ['Declaration Submit By Employee', 'Declaration Rejected By Administration', 'Declaration Submit By Employee']
+  ["Declaration Submit By Employee", "Declaration Rejected By Administration", "Declaration Submit By Employee"]: "Fourth Attempt After Three Administrative Rejections",
+
+  // Pattern: ['Declaration Submit By Employee', 'Declaration Rejected By Employee', 'Declaration Submit By Employee']
+  ["Declaration Submit By Employee", "Declaration Rejected By Employee", "Declaration Submit By Employee"]: "Resubmission After Peer Rejection",
+
+  // Pattern: ['Declaration Submit By Employee', 'Declaration Rejected By Administration', 'Declaration Submit By Employee']
+  ["Declaration Submit By Employee", "Declaration Rejected By Administration", "Declaration Submit By Employee"]: "Retry After Initial Administrative Rejection"
+}
+```
+
+In this JSON object, I have assigned descriptive labels to the given retry loop patterns that reflect the roles, rejections, and submissions. These labels provide a clear understanding of what happened in each pattern.
+

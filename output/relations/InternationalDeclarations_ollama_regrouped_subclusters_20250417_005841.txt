@@ -1,0 +1,67 @@
+
+[Cluster: Start → regrouped into subclusters:]
+
+  - start trip => Planning Phase
+  - request vehicle => Resource Allocation
+  - assign driver => Resource Allocation
+  - set pickup location => Route Planning
+  - set dropoff location => Route Planning
+  - confirm trip details => Confirmation Stage
+  - send trip confirmation => Confirmation Stage
+  - begin trip => Trip Initiation
+
+[Cluster: End → regrouped into subclusters:]
+
+  - end trip => Post-Trip Evaluation
+  - customer provides feedback => Customer Feedback Collection
+  - trip expenses settled => Financial Settlement
+  - refund initiated => Financial Settlement
+  - loyalty points awarded for trip => Loyalty Points Allocation
+  - service provider requested review => Service Review Requested
+
+[Cluster: Submission → regrouped into subclusters:]
+
+  - declaration submitted by employee => Initial Submission Phase
+  - permit submitted by employee => Internal Review and Validation
+  - internal team validates submission => Internal Review and Validation
+  - supervisor approves or denies the submission => Supervisor Approval Stage
+  - decision made based on supervisor approval and internal review => Final Decision Gate
+  - employee notified of decision => Notification to Employee
+
+[Cluster: Approval → regrouped into subclusters:]
+
+  - permit approved by pre_approver => Preliminary Approval Stage
+  - declaration approved by pre_approver => Preliminary Approval Stage
+  - declaration final_approved by supervisor => Supervisor Approval Stage
+  - permit approved by supervisor => Supervisor Approval Stage
+  - declaration approved by supervisor => Supervisor Approval Stage
+  - permit final_approved by director => Director Approval Stage
+  - declaration final_approved by director => Director Approval Stage
+  - permit approved by administration => Administration Approval Stage
+  - declaration approved by administration => Administration Approval Stage
+  - declaration approved by budget owner => Budget Owner Approval Stage
+
+[Cluster: Rejection → regrouped into subclusters:]
+
+  - declaration rejected by supervisor => Initial Rejection by Supervisor
+  - permit rejected by supervisor => Initial Rejection by Supervisor
+  - declaration rejected by employee => Initial Rejection by Employee
+  - permit rejected by employee => Initial Rejection by Employee
+  - declaration rejected by pre_approver => Initial Rejection by Pre-approver
+  - permit rejected by pre_approver => Initial Rejection by Pre-approver
+  - declaration rejected by director => Rejection at Mid-Level Management
+  - permit rejected by director => Rejection at Mid-Level Management
+  - declaration rejected by administration => Rejection by Administrative Roles
+  - permit rejected by administration => Rejection by Administrative Roles
+  - declaration rejected by budget owner => Rejection by Administrative Roles
+  - permit rejected by budget owner => Rejection by Administrative Roles
+
+[Cluster: Handling → regrouped into subclusters:]
+
+  - declaration saved by employee => Initial Data Entry
+  - payment handled => Payment Processing
+
+[Cluster: Request → regrouped into subclusters:]
+
+  - request payment => Initial Request
+  - send reminder => Payment Reminder Trigger

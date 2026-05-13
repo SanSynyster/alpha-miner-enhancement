@@ -1,0 +1,695 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<pnml>
+  <net id="alpha_classic_net_1744857748.086505" type="http://www.pnml.org/version-2009/grammar/pnmlcoremodel">
+    <name>
+      <text>alpha_classic_net_1744857748.086505</text>
+    </name>
+    <page id="n0">
+      <place id="start">
+        <name>
+          <text>start</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+      </place>
+      <place id="({'Declaration REJECTED by BUDGET OWNER', 'Start trip'}, {'End trip'})">
+        <name>
+          <text>({'Declaration REJECTED by BUDGET OWNER', 'Start trip'}, {'End trip'})</text>
+        </name>
+      </place>
+      <place id="end">
+        <name>
+          <text>end</text>
+        </name>
+      </place>
+      <place id="({'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration APPROVED by SUPERVISOR'}, {'Request Payment'})">
+        <name>
+          <text>({'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration APPROVED by SUPERVISOR'}, {'Request Payment'})</text>
+        </name>
+      </place>
+      <place id="({'Permit SUBMITTED by EMPLOYEE'}, {'Permit APPROVED by SUPERVISOR', 'Permit FINAL_APPROVED by SUPERVISOR', 'Permit REJECTED by PRE_APPROVER'})">
+        <name>
+          <text>({'Permit SUBMITTED by EMPLOYEE'}, {'Permit APPROVED by SUPERVISOR', 'Permit FINAL_APPROVED by SUPERVISOR', 'Permit REJECTED by PRE_APPROVER'})</text>
+        </name>
+      </place>
+      <place id="({'Declaration SUBMITTED by EMPLOYEE'}, {'Declaration APPROVED by PRE_APPROVER', 'Permit REJECTED by MISSING'})">
+        <name>
+          <text>({'Declaration SUBMITTED by EMPLOYEE'}, {'Declaration APPROVED by PRE_APPROVER', 'Permit REJECTED by MISSING'})</text>
+        </name>
+      </place>
+      <place id="({'Declaration SUBMITTED by EMPLOYEE'}, {'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration FINAL_APPROVED by DIRECTOR', 'Declaration REJECTED by PRE_APPROVER'})">
+        <name>
+          <text>({'Declaration SUBMITTED by EMPLOYEE'}, {'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration FINAL_APPROVED by DIRECTOR', 'Declaration REJECTED by PRE_APPROVER'})</text>
+        </name>
+      </place>
+      <place id="({'Permit SUBMITTED by EMPLOYEE'}, {'Permit REJECTED by PRE_APPROVER', 'Permit APPROVED by ADMINISTRATION', 'Permit APPROVED by PRE_APPROVER'})">
+        <name>
+          <text>({'Permit SUBMITTED by EMPLOYEE'}, {'Permit REJECTED by PRE_APPROVER', 'Permit APPROVED by ADMINISTRATION', 'Permit APPROVED by PRE_APPROVER'})</text>
+        </name>
+      </place>
+      <place id="({'Start trip'}, {'Declaration REJECTED by SUPERVISOR', 'Declaration REJECTED by PRE_APPROVER'})">
+        <name>
+          <text>({'Start trip'}, {'Declaration REJECTED by SUPERVISOR', 'Declaration REJECTED by PRE_APPROVER'})</text>
+        </name>
+      </place>
+      <place id="({'Declaration APPROVED by PRE_APPROVER'}, {'Start trip', 'Declaration FINAL_APPROVED by DIRECTOR'})">
+        <name>
+          <text>({'Declaration APPROVED by PRE_APPROVER'}, {'Start trip', 'Declaration FINAL_APPROVED by DIRECTOR'})</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+      </place>
+      <place id="({'Declaration APPROVED by ADMINISTRATION'}, {'Declaration REJECTED by BUDGET OWNER', 'Declaration REJECTED by SUPERVISOR', 'Permit REJECTED by MISSING', 'Declaration APPROVED by SUPERVISOR'})">
+        <name>
+          <text>({'Declaration APPROVED by ADMINISTRATION'}, {'Declaration REJECTED by BUDGET OWNER', 'Declaration REJECTED by SUPERVISOR', 'Permit REJECTED by MISSING', 'Declaration APPROVED by SUPERVISOR'})</text>
+        </name>
+      </place>
+      <place id="({'Permit APPROVED by BUDGET OWNER'}, {'Permit REJECTED by SUPERVISOR', 'Permit FINAL_APPROVED by SUPERVISOR', 'Permit FINAL_APPROVED by DIRECTOR'})">
+        <name>
+          <text>({'Permit APPROVED by BUDGET OWNER'}, {'Permit REJECTED by SUPERVISOR', 'Permit FINAL_APPROVED by SUPERVISOR', 'Permit FINAL_APPROVED by DIRECTOR'})</text>
+        </name>
+      </place>
+      <place id="({'Permit FINAL_APPROVED by SUPERVISOR', 'Permit FINAL_APPROVED by DIRECTOR', 'Declaration REJECTED by MISSING', 'Declaration REJECTED by PRE_APPROVER', 'Declaration APPROVED by ADMINISTRATION'}, {'Permit REJECTED by MISSING'})">
+        <name>
+          <text>({'Permit FINAL_APPROVED by SUPERVISOR', 'Permit FINAL_APPROVED by DIRECTOR', 'Declaration REJECTED by MISSING', 'Declaration REJECTED by PRE_APPROVER', 'Declaration APPROVED by ADMINISTRATION'}, {'Permit REJECTED by MISSING'})</text>
+        </name>
+      </place>
+      <place id="({'Permit FINAL_APPROVED by SUPERVISOR', 'Permit FINAL_APPROVED by DIRECTOR'}, {'Declaration SAVED by EMPLOYEE', 'Declaration SUBMITTED by EMPLOYEE'})">
+        <name>
+          <text>({'Permit FINAL_APPROVED by SUPERVISOR', 'Permit FINAL_APPROVED by DIRECTOR'}, {'Declaration SAVED by EMPLOYEE', 'Declaration SUBMITTED by EMPLOYEE'})</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+      </place>
+      <place id="({'Declaration SAVED by EMPLOYEE', 'Declaration SUBMITTED by EMPLOYEE'}, {'Permit REJECTED by MISSING'})">
+        <name>
+          <text>({'Declaration SAVED by EMPLOYEE', 'Declaration SUBMITTED by EMPLOYEE'}, {'Permit REJECTED by MISSING'})</text>
+        </name>
+      </place>
+      <place id="({'Declaration SUBMITTED by EMPLOYEE'}, {'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration APPROVED by SUPERVISOR', 'Declaration REJECTED by PRE_APPROVER'})">
+        <name>
+          <text>({'Declaration SUBMITTED by EMPLOYEE'}, {'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration APPROVED by SUPERVISOR', 'Declaration REJECTED by PRE_APPROVER'})</text>
+        </name>
+      </place>
+      <place id="({'Declaration SUBMITTED by EMPLOYEE'}, {'Permit REJECTED by MISSING', 'Declaration FINAL_APPROVED by DIRECTOR'})">
+        <name>
+          <text>({'Declaration SUBMITTED by EMPLOYEE'}, {'Permit REJECTED by MISSING', 'Declaration FINAL_APPROVED by DIRECTOR'})</text>
+        </name>
+      </place>
+      <place id="({'Declaration SUBMITTED by EMPLOYEE'}, {'Permit REJECTED by MISSING', 'Declaration APPROVED by SUPERVISOR'})">
+        <name>
+          <text>({'Declaration SUBMITTED by EMPLOYEE'}, {'Permit REJECTED by MISSING', 'Declaration APPROVED by SUPERVISOR'})</text>
+        </name>
+      </place>
+      <place id="({'Permit REJECTED by MISSING'}, {'Payment Handled', 'Permit SUBMITTED by EMPLOYEE'})">
+        <name>
+          <text>({'Permit REJECTED by MISSING'}, {'Payment Handled', 'Permit SUBMITTED by EMPLOYEE'})</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+      </place>
+      <place id="({'Permit APPROVED by BUDGET OWNER', 'Permit APPROVED by PRE_APPROVER'}, {'Permit REJECTED by SUPERVISOR', 'Permit APPROVED by SUPERVISOR'})">
+        <name>
+          <text>({'Permit APPROVED by BUDGET OWNER', 'Permit APPROVED by PRE_APPROVER'}, {'Permit REJECTED by SUPERVISOR', 'Permit APPROVED by SUPERVISOR'})</text>
+        </name>
+      </place>
+      <place id="({'Declaration REJECTED by BUDGET OWNER', 'Declaration REJECTED by SUPERVISOR'}, {'End trip'})">
+        <name>
+          <text>({'Declaration REJECTED by BUDGET OWNER', 'Declaration REJECTED by SUPERVISOR'}, {'End trip'})</text>
+        </name>
+      </place>
+      <place id="({'Permit APPROVED by ADMINISTRATION'}, {'Permit REJECTED by BUDGET OWNER', 'Permit APPROVED by BUDGET OWNER'})">
+        <name>
+          <text>({'Permit APPROVED by ADMINISTRATION'}, {'Permit REJECTED by BUDGET OWNER', 'Permit APPROVED by BUDGET OWNER'})</text>
+        </name>
+      </place>
+      <place id="({'Declaration APPROVED by ADMINISTRATION'}, {'Declaration REJECTED by BUDGET OWNER', 'Permit REJECTED by MISSING', 'Declaration APPROVED by BUDGET OWNER'})">
+        <name>
+          <text>({'Declaration APPROVED by ADMINISTRATION'}, {'Declaration REJECTED by BUDGET OWNER', 'Permit REJECTED by MISSING', 'Declaration APPROVED by BUDGET OWNER'})</text>
+        </name>
+      </place>
+      <place id="({'Permit APPROVED by PRE_APPROVER', 'Permit APPROVED by BUDGET OWNER'}, {'Permit REJECTED by SUPERVISOR', 'Permit FINAL_APPROVED by DIRECTOR'})">
+        <name>
+          <text>({'Permit APPROVED by PRE_APPROVER', 'Permit APPROVED by BUDGET OWNER'}, {'Permit REJECTED by SUPERVISOR', 'Permit FINAL_APPROVED by DIRECTOR'})</text>
+        </name>
+      </place>
+      <place id="({'Permit APPROVED by ADMINISTRATION'}, {'Permit REJECTED by SUPERVISOR', 'Permit APPROVED by SUPERVISOR', 'Permit REJECTED by BUDGET OWNER', 'Permit FINAL_APPROVED by SUPERVISOR'})">
+        <name>
+          <text>({'Permit APPROVED by ADMINISTRATION'}, {'Permit REJECTED by SUPERVISOR', 'Permit APPROVED by SUPERVISOR', 'Permit REJECTED by BUDGET OWNER', 'Permit FINAL_APPROVED by SUPERVISOR'})</text>
+        </name>
+      </place>
+      <place id="({'Permit REJECTED by SUPERVISOR', 'Permit REJECTED by BUDGET OWNER', 'Permit REJECTED by ADMINISTRATION', 'Permit REJECTED by PRE_APPROVER', 'Permit REJECTED by DIRECTOR'}, {'Permit REJECTED by EMPLOYEE'})">
+        <name>
+          <text>({'Permit REJECTED by SUPERVISOR', 'Permit REJECTED by BUDGET OWNER', 'Permit REJECTED by ADMINISTRATION', 'Permit REJECTED by PRE_APPROVER', 'Permit REJECTED by DIRECTOR'}, {'Permit REJECTED by EMPLOYEE'})</text>
+        </name>
+      </place>
+      <place id="({'Declaration REJECTED by MISSING', 'Permit FINAL_APPROVED by SUPERVISOR', 'Permit FINAL_APPROVED by DIRECTOR'}, {'Declaration SUBMITTED by EMPLOYEE'})">
+        <name>
+          <text>({'Declaration REJECTED by MISSING', 'Permit FINAL_APPROVED by SUPERVISOR', 'Permit FINAL_APPROVED by DIRECTOR'}, {'Declaration SUBMITTED by EMPLOYEE'})</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+      </place>
+      <place id="({'Declaration SUBMITTED by EMPLOYEE'}, {'Declaration APPROVED by PRE_APPROVER', 'Declaration REJECTED by PRE_APPROVER', 'Declaration APPROVED by ADMINISTRATION'})">
+        <name>
+          <text>({'Declaration SUBMITTED by EMPLOYEE'}, {'Declaration APPROVED by PRE_APPROVER', 'Declaration REJECTED by PRE_APPROVER', 'Declaration APPROVED by ADMINISTRATION'})</text>
+        </name>
+      </place>
+      <place id="({'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration FINAL_APPROVED by DIRECTOR'}, {'Declaration REJECTED by MISSING', 'Request Payment'})">
+        <name>
+          <text>({'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration FINAL_APPROVED by DIRECTOR'}, {'Declaration REJECTED by MISSING', 'Request Payment'})</text>
+        </name>
+      </place>
+      <place id="({'Declaration FINAL_APPROVED by SUPERVISOR'}, {'Declaration REJECTED by MISSING', 'Payment Handled'})">
+        <name>
+          <text>({'Declaration FINAL_APPROVED by SUPERVISOR'}, {'Declaration REJECTED by MISSING', 'Payment Handled'})</text>
+        </name>
+      </place>
+      <place id="({'Declaration APPROVED by PRE_APPROVER'}, {'Start trip', 'Declaration APPROVED by SUPERVISOR'})">
+        <name>
+          <text>({'Declaration APPROVED by PRE_APPROVER'}, {'Start trip', 'Declaration APPROVED by SUPERVISOR'})</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+      </place>
+      <place id="({'Declaration APPROVED by PRE_APPROVER', 'Declaration APPROVED by ADMINISTRATION'}, {'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration REJECTED by SUPERVISOR', 'Declaration APPROVED by SUPERVISOR'})">
+        <name>
+          <text>({'Declaration APPROVED by PRE_APPROVER', 'Declaration APPROVED by ADMINISTRATION'}, {'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration REJECTED by SUPERVISOR', 'Declaration APPROVED by SUPERVISOR'})</text>
+        </name>
+      </place>
+      <place id="({'Declaration APPROVED by PRE_APPROVER', 'Declaration APPROVED by BUDGET OWNER'}, {'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration REJECTED by SUPERVISOR', 'Declaration APPROVED by SUPERVISOR'})">
+        <name>
+          <text>({'Declaration APPROVED by PRE_APPROVER', 'Declaration APPROVED by BUDGET OWNER'}, {'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration REJECTED by SUPERVISOR', 'Declaration APPROVED by SUPERVISOR'})</text>
+        </name>
+      </place>
+      <place id="({'Declaration APPROVED by SUPERVISOR'}, {'Request Payment', 'Declaration REJECTED by DIRECTOR'})">
+        <name>
+          <text>({'Declaration APPROVED by SUPERVISOR'}, {'Request Payment', 'Declaration REJECTED by DIRECTOR'})</text>
+        </name>
+      </place>
+      <place id="({'Permit APPROVED by ADMINISTRATION', 'Permit APPROVED by PRE_APPROVER'}, {'Permit REJECTED by SUPERVISOR', 'Permit APPROVED by SUPERVISOR'})">
+        <name>
+          <text>({'Permit APPROVED by ADMINISTRATION', 'Permit APPROVED by PRE_APPROVER'}, {'Permit REJECTED by SUPERVISOR', 'Permit APPROVED by SUPERVISOR'})</text>
+        </name>
+      </place>
+      <place id="({'Declaration REJECTED by MISSING', 'Declaration SAVED by EMPLOYEE', 'Declaration APPROVED by ADMINISTRATION', 'Declaration REJECTED by PRE_APPROVER'}, {'Permit REJECTED by MISSING'})">
+        <name>
+          <text>({'Declaration REJECTED by MISSING', 'Declaration SAVED by EMPLOYEE', 'Declaration APPROVED by ADMINISTRATION', 'Declaration REJECTED by PRE_APPROVER'}, {'Permit REJECTED by MISSING'})</text>
+        </name>
+      </place>
+      <place id="({'End trip'}, {'Permit REJECTED by BUDGET OWNER', 'Permit REJECTED by MISSING', 'Declaration APPROVED by SUPERVISOR'})">
+        <name>
+          <text>({'End trip'}, {'Permit REJECTED by BUDGET OWNER', 'Permit REJECTED by MISSING', 'Declaration APPROVED by SUPERVISOR'})</text>
+        </name>
+      </place>
+      <place id="({'Permit FINAL_APPROVED by SUPERVISOR', 'Declaration REJECTED by EMPLOYEE', 'Permit FINAL_APPROVED by DIRECTOR'}, {'Declaration SAVED by EMPLOYEE'})">
+        <name>
+          <text>({'Permit FINAL_APPROVED by SUPERVISOR', 'Declaration REJECTED by EMPLOYEE', 'Permit FINAL_APPROVED by DIRECTOR'}, {'Declaration SAVED by EMPLOYEE'})</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+      </place>
+      <place id="({'Permit APPROVED by SUPERVISOR'}, {'Permit REJECTED by DIRECTOR'})">
+        <name>
+          <text>({'Permit APPROVED by SUPERVISOR'}, {'Permit REJECTED by DIRECTOR'})</text>
+        </name>
+      </place>
+      <place id="({'Permit SUBMITTED by EMPLOYEE', 'Permit APPROVED by BUDGET OWNER'}, {'Permit APPROVED by SUPERVISOR', 'Permit FINAL_APPROVED by SUPERVISOR'})">
+        <name>
+          <text>({'Permit SUBMITTED by EMPLOYEE', 'Permit APPROVED by BUDGET OWNER'}, {'Permit APPROVED by SUPERVISOR', 'Permit FINAL_APPROVED by SUPERVISOR'})</text>
+        </name>
+      </place>
+      <place id="({'Declaration SUBMITTED by EMPLOYEE'}, {'Declaration FINAL_APPROVED by DIRECTOR', 'Declaration APPROVED by ADMINISTRATION', 'Declaration REJECTED by PRE_APPROVER'})">
+        <name>
+          <text>({'Declaration SUBMITTED by EMPLOYEE'}, {'Declaration FINAL_APPROVED by DIRECTOR', 'Declaration APPROVED by ADMINISTRATION', 'Declaration REJECTED by PRE_APPROVER'})</text>
+        </name>
+      </place>
+      <place id="({'Permit FINAL_APPROVED by SUPERVISOR'}, {'Declaration APPROVED by PRE_APPROVER', 'Permit REJECTED by MISSING'})">
+        <name>
+          <text>({'Permit FINAL_APPROVED by SUPERVISOR'}, {'Declaration APPROVED by PRE_APPROVER', 'Permit REJECTED by MISSING'})</text>
+        </name>
+      </place>
+      <place id="({'Permit FINAL_APPROVED by SUPERVISOR'}, {'Declaration APPROVED by PRE_APPROVER', 'Declaration SAVED by EMPLOYEE'})">
+        <name>
+          <text>({'Permit FINAL_APPROVED by SUPERVISOR'}, {'Declaration APPROVED by PRE_APPROVER', 'Declaration SAVED by EMPLOYEE'})</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+      </place>
+      <place id="({'Declaration APPROVED by BUDGET OWNER', 'Declaration SUBMITTED by EMPLOYEE'}, {'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration APPROVED by SUPERVISOR'})">
+        <name>
+          <text>({'Declaration APPROVED by BUDGET OWNER', 'Declaration SUBMITTED by EMPLOYEE'}, {'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration APPROVED by SUPERVISOR'})</text>
+        </name>
+      </place>
+      <place id="({'Declaration APPROVED by PRE_APPROVER'}, {'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration REJECTED by SUPERVISOR', 'Declaration FINAL_APPROVED by DIRECTOR'})">
+        <name>
+          <text>({'Declaration APPROVED by PRE_APPROVER'}, {'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration REJECTED by SUPERVISOR', 'Declaration FINAL_APPROVED by DIRECTOR'})</text>
+        </name>
+      </place>
+      <place id="({'Declaration APPROVED by PRE_APPROVER', 'Permit REJECTED by ADMINISTRATION', 'Declaration REJECTED by MISSING', 'Permit APPROVED by PRE_APPROVER'}, {'Start trip'})">
+        <name>
+          <text>({'Declaration APPROVED by PRE_APPROVER', 'Permit REJECTED by ADMINISTRATION', 'Declaration REJECTED by MISSING', 'Permit APPROVED by PRE_APPROVER'}, {'Start trip'})</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+      </place>
+      <place id="({'Declaration REJECTED by BUDGET OWNER', 'Declaration REJECTED by ADMINISTRATION', 'Declaration REJECTED by SUPERVISOR', 'Declaration REJECTED by DIRECTOR', 'Declaration REJECTED by PRE_APPROVER'}, {'Declaration REJECTED by EMPLOYEE'})">
+        <name>
+          <text>({'Declaration REJECTED by BUDGET OWNER', 'Declaration REJECTED by ADMINISTRATION', 'Declaration REJECTED by SUPERVISOR', 'Declaration REJECTED by DIRECTOR', 'Declaration REJECTED by PRE_APPROVER'}, {'Declaration REJECTED by EMPLOYEE'})</text>
+        </name>
+      </place>
+      <place id="({'Permit APPROVED by BUDGET OWNER'}, {'Permit REJECTED by SUPERVISOR', 'Permit APPROVED by SUPERVISOR', 'Permit FINAL_APPROVED by SUPERVISOR'})">
+        <name>
+          <text>({'Permit APPROVED by BUDGET OWNER'}, {'Permit REJECTED by SUPERVISOR', 'Permit APPROVED by SUPERVISOR', 'Permit FINAL_APPROVED by SUPERVISOR'})</text>
+        </name>
+      </place>
+      <place id="({'Declaration APPROVED by ADMINISTRATION'}, {'Declaration REJECTED by BUDGET OWNER', 'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration REJECTED by SUPERVISOR', 'Declaration APPROVED by SUPERVISOR'})">
+        <name>
+          <text>({'Declaration APPROVED by ADMINISTRATION'}, {'Declaration REJECTED by BUDGET OWNER', 'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration REJECTED by SUPERVISOR', 'Declaration APPROVED by SUPERVISOR'})</text>
+        </name>
+      </place>
+      <transition id="Permit REJECTED by PRE_APPROVER">
+        <name>
+          <text>Permit REJECTED by PRE_APPROVER</text>
+        </name>
+      </transition>
+      <transition id="Permit FINAL_APPROVED by DIRECTOR">
+        <name>
+          <text>Permit FINAL_APPROVED by DIRECTOR</text>
+        </name>
+      </transition>
+      <transition id="Send Reminder">
+        <name>
+          <text>Send Reminder</text>
+        </name>
+      </transition>
+      <transition id="Declaration APPROVED by BUDGET OWNER">
+        <name>
+          <text>Declaration APPROVED by BUDGET OWNER</text>
+        </name>
+      </transition>
+      <transition id="Declaration REJECTED by EMPLOYEE">
+        <name>
+          <text>Declaration REJECTED by EMPLOYEE</text>
+        </name>
+      </transition>
+      <transition id="Declaration APPROVED by PRE_APPROVER">
+        <name>
+          <text>Declaration APPROVED by PRE_APPROVER</text>
+        </name>
+      </transition>
+      <transition id="Declaration APPROVED by ADMINISTRATION">
+        <name>
+          <text>Declaration APPROVED by ADMINISTRATION</text>
+        </name>
+      </transition>
+      <transition id="Start trip">
+        <name>
+          <text>Start trip</text>
+        </name>
+      </transition>
+      <transition id="Declaration REJECTED by DIRECTOR">
+        <name>
+          <text>Declaration REJECTED by DIRECTOR</text>
+        </name>
+      </transition>
+      <transition id="Request Payment">
+        <name>
+          <text>Request Payment</text>
+        </name>
+      </transition>
+      <transition id="Permit REJECTED by EMPLOYEE">
+        <name>
+          <text>Permit REJECTED by EMPLOYEE</text>
+        </name>
+      </transition>
+      <transition id="Permit REJECTED by BUDGET OWNER">
+        <name>
+          <text>Permit REJECTED by BUDGET OWNER</text>
+        </name>
+      </transition>
+      <transition id="Declaration SUBMITTED by EMPLOYEE">
+        <name>
+          <text>Declaration SUBMITTED by EMPLOYEE</text>
+        </name>
+      </transition>
+      <transition id="Permit REJECTED by ADMINISTRATION">
+        <name>
+          <text>Permit REJECTED by ADMINISTRATION</text>
+        </name>
+      </transition>
+      <transition id="Declaration SAVED by EMPLOYEE">
+        <name>
+          <text>Declaration SAVED by EMPLOYEE</text>
+        </name>
+      </transition>
+      <transition id="Permit APPROVED by PRE_APPROVER">
+        <name>
+          <text>Permit APPROVED by PRE_APPROVER</text>
+        </name>
+      </transition>
+      <transition id="Declaration REJECTED by PRE_APPROVER">
+        <name>
+          <text>Declaration REJECTED by PRE_APPROVER</text>
+        </name>
+      </transition>
+      <transition id="Declaration REJECTED by SUPERVISOR">
+        <name>
+          <text>Declaration REJECTED by SUPERVISOR</text>
+        </name>
+      </transition>
+      <transition id="Permit SUBMITTED by EMPLOYEE">
+        <name>
+          <text>Permit SUBMITTED by EMPLOYEE</text>
+        </name>
+      </transition>
+      <transition id="Permit APPROVED by ADMINISTRATION">
+        <name>
+          <text>Permit APPROVED by ADMINISTRATION</text>
+        </name>
+      </transition>
+      <transition id="Declaration FINAL_APPROVED by DIRECTOR">
+        <name>
+          <text>Declaration FINAL_APPROVED by DIRECTOR</text>
+        </name>
+      </transition>
+      <transition id="Declaration REJECTED by ADMINISTRATION">
+        <name>
+          <text>Declaration REJECTED by ADMINISTRATION</text>
+        </name>
+      </transition>
+      <transition id="Declaration FINAL_APPROVED by SUPERVISOR">
+        <name>
+          <text>Declaration FINAL_APPROVED by SUPERVISOR</text>
+        </name>
+      </transition>
+      <transition id="Permit REJECTED by DIRECTOR">
+        <name>
+          <text>Permit REJECTED by DIRECTOR</text>
+        </name>
+      </transition>
+      <transition id="Permit APPROVED by SUPERVISOR">
+        <name>
+          <text>Permit APPROVED by SUPERVISOR</text>
+        </name>
+      </transition>
+      <transition id="End trip">
+        <name>
+          <text>End trip</text>
+        </name>
+      </transition>
+      <transition id="Permit REJECTED by MISSING">
+        <name>
+          <text>Permit REJECTED by MISSING</text>
+        </name>
+      </transition>
+      <transition id="Permit REJECTED by SUPERVISOR">
+        <name>
+          <text>Permit REJECTED by SUPERVISOR</text>
+        </name>
+      </transition>
+      <transition id="Permit APPROVED by BUDGET OWNER">
+        <name>
+          <text>Permit APPROVED by BUDGET OWNER</text>
+        </name>
+      </transition>
+      <transition id="Permit FINAL_APPROVED by SUPERVISOR">
+        <name>
+          <text>Permit FINAL_APPROVED by SUPERVISOR</text>
+        </name>
+      </transition>
+      <transition id="Payment Handled">
+        <name>
+          <text>Payment Handled</text>
+        </name>
+      </transition>
+      <transition id="Declaration REJECTED by BUDGET OWNER">
+        <name>
+          <text>Declaration REJECTED by BUDGET OWNER</text>
+        </name>
+      </transition>
+      <transition id="Declaration APPROVED by SUPERVISOR">
+        <name>
+          <text>Declaration APPROVED by SUPERVISOR</text>
+        </name>
+      </transition>
+      <transition id="Declaration REJECTED by MISSING">
+        <name>
+          <text>Declaration REJECTED by MISSING</text>
+        </name>
+      </transition>
+      <arc id="6227819008" source="({'Permit SUBMITTED by EMPLOYEE', 'Permit APPROVED by BUDGET OWNER'}, {'Permit APPROVED by SUPERVISOR', 'Permit FINAL_APPROVED by SUPERVISOR'})" target="Permit APPROVED by SUPERVISOR"/>
+      <arc id="6227835392" source="Declaration FINAL_APPROVED by DIRECTOR" target="({'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration FINAL_APPROVED by DIRECTOR'}, {'Declaration REJECTED by MISSING', 'Request Payment'})"/>
+      <arc id="6227850240" source="({'Permit FINAL_APPROVED by SUPERVISOR'}, {'Declaration APPROVED by PRE_APPROVER', 'Declaration SAVED by EMPLOYEE'})" target="Declaration SAVED by EMPLOYEE"/>
+      <arc id="6227874816" source="Permit APPROVED by BUDGET OWNER" target="({'Permit APPROVED by BUDGET OWNER', 'Permit APPROVED by PRE_APPROVER'}, {'Permit REJECTED by SUPERVISOR', 'Permit APPROVED by SUPERVISOR'})"/>
+      <arc id="6227876352" source="Declaration REJECTED by PRE_APPROVER" target="({'Declaration REJECTED by MISSING', 'Declaration SAVED by EMPLOYEE', 'Declaration APPROVED by ADMINISTRATION', 'Declaration REJECTED by PRE_APPROVER'}, {'Permit REJECTED by MISSING'})"/>
+      <arc id="6227896832" source="({'Permit APPROVED by BUDGET OWNER'}, {'Permit REJECTED by SUPERVISOR', 'Permit FINAL_APPROVED by SUPERVISOR', 'Permit FINAL_APPROVED by DIRECTOR'})" target="Permit REJECTED by SUPERVISOR"/>
+      <arc id="6227915776" source="({'Permit APPROVED by ADMINISTRATION'}, {'Permit REJECTED by SUPERVISOR', 'Permit APPROVED by SUPERVISOR', 'Permit REJECTED by BUDGET OWNER', 'Permit FINAL_APPROVED by SUPERVISOR'})" target="Permit FINAL_APPROVED by SUPERVISOR"/>
+      <arc id="6227917312" source="({'End trip'}, {'Permit REJECTED by BUDGET OWNER', 'Permit REJECTED by MISSING', 'Declaration APPROVED by SUPERVISOR'})" target="Declaration APPROVED by SUPERVISOR"/>
+      <arc id="6227894528" source="({'Declaration REJECTED by BUDGET OWNER', 'Declaration REJECTED by SUPERVISOR'}, {'End trip'})" target="End trip"/>
+      <arc id="6227917120" source="({'End trip'}, {'Permit REJECTED by BUDGET OWNER', 'Permit REJECTED by MISSING', 'Declaration APPROVED by SUPERVISOR'})" target="Permit REJECTED by BUDGET OWNER"/>
+      <arc id="6227897888" source="({'Declaration APPROVED by ADMINISTRATION'}, {'Declaration REJECTED by BUDGET OWNER', 'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration REJECTED by SUPERVISOR', 'Declaration APPROVED by SUPERVISOR'})" target="Declaration FINAL_APPROVED by SUPERVISOR"/>
+      <arc id="6227915392" source="Permit APPROVED by ADMINISTRATION" target="({'Permit APPROVED by ADMINISTRATION'}, {'Permit REJECTED by SUPERVISOR', 'Permit APPROVED by SUPERVISOR', 'Permit REJECTED by BUDGET OWNER', 'Permit FINAL_APPROVED by SUPERVISOR'})"/>
+      <arc id="6227820064" source="({'Permit FINAL_APPROVED by SUPERVISOR', 'Permit FINAL_APPROVED by DIRECTOR'}, {'Declaration SAVED by EMPLOYEE', 'Declaration SUBMITTED by EMPLOYEE'})" target="Declaration SUBMITTED by EMPLOYEE"/>
+      <arc id="6223871520" source="start" target="Declaration SUBMITTED by EMPLOYEE"/>
+      <arc id="6227816992" source="Payment Handled" target="end"/>
+      <arc id="6227818528" source="({'Permit SUBMITTED by EMPLOYEE'}, {'Permit APPROVED by SUPERVISOR', 'Permit FINAL_APPROVED by SUPERVISOR', 'Permit REJECTED by PRE_APPROVER'})" target="Permit FINAL_APPROVED by SUPERVISOR"/>
+      <arc id="6227834912" source="Declaration FINAL_APPROVED by SUPERVISOR" target="({'Declaration FINAL_APPROVED by SUPERVISOR'}, {'Declaration REJECTED by MISSING', 'Payment Handled'})"/>
+      <arc id="6227849760" source="({'Permit FINAL_APPROVED by SUPERVISOR'}, {'Declaration APPROVED by PRE_APPROVER', 'Permit REJECTED by MISSING'})" target="Declaration APPROVED by PRE_APPROVER"/>
+      <arc id="6227851296" source="Declaration APPROVED by PRE_APPROVER" target="({'Declaration APPROVED by PRE_APPROVER', 'Declaration APPROVED by ADMINISTRATION'}, {'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration REJECTED by SUPERVISOR', 'Declaration APPROVED by SUPERVISOR'})"/>
+      <arc id="6227852832" source="Declaration APPROVED by PRE_APPROVER" target="({'Declaration APPROVED by PRE_APPROVER', 'Declaration APPROVED by BUDGET OWNER'}, {'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration REJECTED by SUPERVISOR', 'Declaration APPROVED by SUPERVISOR'})"/>
+      <arc id="6227874336" source="Permit APPROVED by ADMINISTRATION" target="({'Permit APPROVED by ADMINISTRATION', 'Permit APPROVED by PRE_APPROVER'}, {'Permit REJECTED by SUPERVISOR', 'Permit APPROVED by SUPERVISOR'})"/>
+      <arc id="6227875872" source="({'Declaration APPROVED by PRE_APPROVER'}, {'Start trip', 'Declaration FINAL_APPROVED by DIRECTOR'})" target="Declaration FINAL_APPROVED by DIRECTOR"/>
+      <arc id="6227894432" source="Declaration REJECTED by SUPERVISOR" target="({'Declaration REJECTED by BUDGET OWNER', 'Declaration REJECTED by SUPERVISOR'}, {'End trip'})"/>
+      <arc id="6227917024" source="End trip" target="({'End trip'}, {'Permit REJECTED by BUDGET OWNER', 'Permit REJECTED by MISSING', 'Declaration APPROVED by SUPERVISOR'})"/>
+      <arc id="6227897792" source="({'Declaration APPROVED by ADMINISTRATION'}, {'Declaration REJECTED by BUDGET OWNER', 'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration REJECTED by SUPERVISOR', 'Declaration APPROVED by SUPERVISOR'})" target="Declaration REJECTED by BUDGET OWNER"/>
+      <arc id="6227896064" source="({'Permit APPROVED by PRE_APPROVER', 'Permit APPROVED by BUDGET OWNER'}, {'Permit REJECTED by SUPERVISOR', 'Permit FINAL_APPROVED by DIRECTOR'})" target="Permit FINAL_APPROVED by DIRECTOR"/>
+      <arc id="6227835968" source="({'Declaration SUBMITTED by EMPLOYEE'}, {'Permit REJECTED by MISSING', 'Declaration APPROVED by SUPERVISOR'})" target="Declaration APPROVED by SUPERVISOR"/>
+      <arc id="6227849280" source="Permit REJECTED by MISSING" target="({'Permit REJECTED by MISSING'}, {'Payment Handled', 'Permit SUBMITTED by EMPLOYEE'})"/>
+      <arc id="6227816512" source="Permit REJECTED by MISSING" target="end"/>
+      <arc id="6227818048" source="Declaration APPROVED by SUPERVISOR" target="({'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration APPROVED by SUPERVISOR'}, {'Request Payment'})"/>
+      <arc id="6227819584" source="({'Declaration REJECTED by MISSING', 'Permit FINAL_APPROVED by SUPERVISOR', 'Permit FINAL_APPROVED by DIRECTOR'}, {'Declaration SUBMITTED by EMPLOYEE'})" target="Declaration SUBMITTED by EMPLOYEE"/>
+      <arc id="6227834432" source="Declaration SUBMITTED by EMPLOYEE" target="({'Declaration SUBMITTED by EMPLOYEE'}, {'Declaration FINAL_APPROVED by DIRECTOR', 'Declaration APPROVED by ADMINISTRATION', 'Declaration REJECTED by PRE_APPROVER'})"/>
+      <arc id="6227852352" source="Declaration APPROVED by PRE_APPROVER" target="({'Declaration APPROVED by PRE_APPROVER'}, {'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration REJECTED by SUPERVISOR', 'Declaration FINAL_APPROVED by DIRECTOR'})"/>
+      <arc id="6227875392" source="({'Start trip'}, {'Declaration REJECTED by SUPERVISOR', 'Declaration REJECTED by PRE_APPROVER'})" target="Declaration REJECTED by SUPERVISOR"/>
+      <arc id="6227876928" source="Declaration REJECTED by PRE_APPROVER" target="({'Permit FINAL_APPROVED by SUPERVISOR', 'Permit FINAL_APPROVED by DIRECTOR', 'Declaration REJECTED by MISSING', 'Declaration REJECTED by PRE_APPROVER', 'Declaration APPROVED by ADMINISTRATION'}, {'Permit REJECTED by MISSING'})"/>
+      <arc id="6227894336" source="Declaration REJECTED by BUDGET OWNER" target="({'Declaration REJECTED by BUDGET OWNER', 'Declaration REJECTED by SUPERVISOR'}, {'End trip'})"/>
+      <arc id="6227897696" source="Declaration APPROVED by ADMINISTRATION" target="({'Declaration APPROVED by ADMINISTRATION'}, {'Declaration REJECTED by BUDGET OWNER', 'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration REJECTED by SUPERVISOR', 'Declaration APPROVED by SUPERVISOR'})"/>
+      <arc id="6227915200" source="({'Permit REJECTED by SUPERVISOR', 'Permit REJECTED by BUDGET OWNER', 'Permit REJECTED by ADMINISTRATION', 'Permit REJECTED by PRE_APPROVER', 'Permit REJECTED by DIRECTOR'}, {'Permit REJECTED by EMPLOYEE'})" target="Permit REJECTED by EMPLOYEE"/>
+      <arc id="6227895968" source="({'Permit APPROVED by PRE_APPROVER', 'Permit APPROVED by BUDGET OWNER'}, {'Permit REJECTED by SUPERVISOR', 'Permit FINAL_APPROVED by DIRECTOR'})" target="Permit REJECTED by SUPERVISOR"/>
+      <arc id="6227833952" source="Declaration SUBMITTED by EMPLOYEE" target="({'Declaration SUBMITTED by EMPLOYEE'}, {'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration FINAL_APPROVED by DIRECTOR', 'Declaration REJECTED by PRE_APPROVER'})"/>
+      <arc id="6227835488" source="({'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration FINAL_APPROVED by DIRECTOR'}, {'Declaration REJECTED by MISSING', 'Request Payment'})" target="Declaration REJECTED by MISSING"/>
+      <arc id="6227817568" source="Declaration REJECTED by BUDGET OWNER" target="({'Declaration REJECTED by BUDGET OWNER', 'Start trip'}, {'End trip'})"/>
+      <arc id="6227819104" source="({'Permit SUBMITTED by EMPLOYEE', 'Permit APPROVED by BUDGET OWNER'}, {'Permit APPROVED by SUPERVISOR', 'Permit FINAL_APPROVED by SUPERVISOR'})" target="Permit FINAL_APPROVED by SUPERVISOR"/>
+      <arc id="6227851872" source="Permit SUBMITTED by EMPLOYEE" target="({'Permit SUBMITTED by EMPLOYEE'}, {'Permit REJECTED by PRE_APPROVER', 'Permit APPROVED by ADMINISTRATION', 'Permit APPROVED by PRE_APPROVER'})"/>
+      <arc id="6227874912" source="Permit APPROVED by PRE_APPROVER" target="({'Permit APPROVED by BUDGET OWNER', 'Permit APPROVED by PRE_APPROVER'}, {'Permit REJECTED by SUPERVISOR', 'Permit APPROVED by SUPERVISOR'})"/>
+      <arc id="6227876448" source="({'Declaration REJECTED by MISSING', 'Declaration SAVED by EMPLOYEE', 'Declaration APPROVED by ADMINISTRATION', 'Declaration REJECTED by PRE_APPROVER'}, {'Permit REJECTED by MISSING'})" target="Permit REJECTED by MISSING"/>
+      <arc id="6227895392" source="Permit APPROVED by ADMINISTRATION" target="({'Permit APPROVED by ADMINISTRATION'}, {'Permit REJECTED by BUDGET OWNER', 'Permit APPROVED by BUDGET OWNER'})"/>
+      <arc id="6227896928" source="({'Permit APPROVED by BUDGET OWNER'}, {'Permit REJECTED by SUPERVISOR', 'Permit FINAL_APPROVED by SUPERVISOR', 'Permit FINAL_APPROVED by DIRECTOR'})" target="Permit FINAL_APPROVED by SUPERVISOR"/>
+      <arc id="6227916832" source="({'Permit FINAL_APPROVED by SUPERVISOR', 'Declaration REJECTED by EMPLOYEE', 'Permit FINAL_APPROVED by DIRECTOR'}, {'Declaration SAVED by EMPLOYEE'})" target="Declaration SAVED by EMPLOYEE"/>
+      <arc id="6227915104" source="Permit REJECTED by DIRECTOR" target="({'Permit REJECTED by SUPERVISOR', 'Permit REJECTED by BUDGET OWNER', 'Permit REJECTED by ADMINISTRATION', 'Permit REJECTED by PRE_APPROVER', 'Permit REJECTED by DIRECTOR'}, {'Permit REJECTED by EMPLOYEE'})"/>
+      <arc id="6227895872" source="Permit APPROVED by BUDGET OWNER" target="({'Permit APPROVED by PRE_APPROVER', 'Permit APPROVED by BUDGET OWNER'}, {'Permit REJECTED by SUPERVISOR', 'Permit FINAL_APPROVED by DIRECTOR'})"/>
+      <arc id="6227916736" source="Permit FINAL_APPROVED by DIRECTOR" target="({'Permit FINAL_APPROVED by SUPERVISOR', 'Declaration REJECTED by EMPLOYEE', 'Permit FINAL_APPROVED by DIRECTOR'}, {'Declaration SAVED by EMPLOYEE'})"/>
+      <arc id="6227817088" source="Declaration REJECTED by MISSING" target="end"/>
+      <arc id="6227818624" source="({'Permit SUBMITTED by EMPLOYEE'}, {'Permit APPROVED by SUPERVISOR', 'Permit FINAL_APPROVED by SUPERVISOR', 'Permit REJECTED by PRE_APPROVER'})" target="Permit REJECTED by PRE_APPROVER"/>
+      <arc id="6227833472" source="Declaration SUBMITTED by EMPLOYEE" target="({'Declaration SUBMITTED by EMPLOYEE'}, {'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration APPROVED by SUPERVISOR', 'Declaration REJECTED by PRE_APPROVER'})"/>
+      <arc id="6227835008" source="({'Declaration FINAL_APPROVED by SUPERVISOR'}, {'Declaration REJECTED by MISSING', 'Payment Handled'})" target="Declaration REJECTED by MISSING"/>
+      <arc id="6227836544" source="Declaration SUBMITTED by EMPLOYEE" target="({'Declaration SUBMITTED by EMPLOYEE'}, {'Permit REJECTED by MISSING', 'Declaration FINAL_APPROVED by DIRECTOR'})"/>
+      <arc id="6227849856" source="({'Permit FINAL_APPROVED by SUPERVISOR'}, {'Declaration APPROVED by PRE_APPROVER', 'Permit REJECTED by MISSING'})" target="Permit REJECTED by MISSING"/>
+      <arc id="6227851392" source="Declaration APPROVED by ADMINISTRATION" target="({'Declaration APPROVED by PRE_APPROVER', 'Declaration APPROVED by ADMINISTRATION'}, {'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration REJECTED by SUPERVISOR', 'Declaration APPROVED by SUPERVISOR'})"/>
+      <arc id="6227852928" source="Declaration APPROVED by BUDGET OWNER" target="({'Declaration APPROVED by PRE_APPROVER', 'Declaration APPROVED by BUDGET OWNER'}, {'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration REJECTED by SUPERVISOR', 'Declaration APPROVED by SUPERVISOR'})"/>
+      <arc id="6227874432" source="Permit APPROVED by PRE_APPROVER" target="({'Permit APPROVED by ADMINISTRATION', 'Permit APPROVED by PRE_APPROVER'}, {'Permit REJECTED by SUPERVISOR', 'Permit APPROVED by SUPERVISOR'})"/>
+      <arc id="6227877504" source="Declaration REJECTED by MISSING" target="({'Declaration APPROVED by PRE_APPROVER', 'Permit REJECTED by ADMINISTRATION', 'Declaration REJECTED by MISSING', 'Permit APPROVED by PRE_APPROVER'}, {'Start trip'})"/>
+      <arc id="6227897504" source="({'Declaration APPROVED by ADMINISTRATION'}, {'Declaration REJECTED by BUDGET OWNER', 'Permit REJECTED by MISSING', 'Declaration APPROVED by BUDGET OWNER'})" target="Declaration APPROVED by BUDGET OWNER"/>
+      <arc id="6227915008" source="Permit REJECTED by PRE_APPROVER" target="({'Permit REJECTED by SUPERVISOR', 'Permit REJECTED by BUDGET OWNER', 'Permit REJECTED by ADMINISTRATION', 'Permit REJECTED by PRE_APPROVER', 'Permit REJECTED by DIRECTOR'}, {'Permit REJECTED by EMPLOYEE'})"/>
+      <arc id="6227916640" source="Declaration REJECTED by EMPLOYEE" target="({'Permit FINAL_APPROVED by SUPERVISOR', 'Declaration REJECTED by EMPLOYEE', 'Permit FINAL_APPROVED by DIRECTOR'}, {'Declaration SAVED by EMPLOYEE'})"/>
+      <arc id="6227849376" source="({'Permit REJECTED by MISSING'}, {'Payment Handled', 'Permit SUBMITTED by EMPLOYEE'})" target="Payment Handled"/>
+      <arc id="6227816608" source="End trip" target="end"/>
+      <arc id="6227818144" source="({'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration APPROVED by SUPERVISOR'}, {'Request Payment'})" target="Request Payment"/>
+      <arc id="6227832992" source="Declaration SUBMITTED by EMPLOYEE" target="({'Declaration SUBMITTED by EMPLOYEE'}, {'Declaration APPROVED by PRE_APPROVER', 'Declaration REJECTED by PRE_APPROVER', 'Declaration APPROVED by ADMINISTRATION'})"/>
+      <arc id="6227834528" source="({'Declaration SUBMITTED by EMPLOYEE'}, {'Declaration FINAL_APPROVED by DIRECTOR', 'Declaration APPROVED by ADMINISTRATION', 'Declaration REJECTED by PRE_APPROVER'})" target="Declaration FINAL_APPROVED by DIRECTOR"/>
+      <arc id="6227850912" source="Declaration APPROVED by PRE_APPROVER" target="({'Declaration APPROVED by PRE_APPROVER'}, {'Start trip', 'Declaration APPROVED by SUPERVISOR'})"/>
+      <arc id="6227852448" source="({'Declaration APPROVED by PRE_APPROVER'}, {'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration REJECTED by SUPERVISOR', 'Declaration FINAL_APPROVED by DIRECTOR'})" target="Declaration FINAL_APPROVED by SUPERVISOR"/>
+      <arc id="6227873952" source="Declaration APPROVED by SUPERVISOR" target="({'Declaration APPROVED by SUPERVISOR'}, {'Request Payment', 'Declaration REJECTED by DIRECTOR'})"/>
+      <arc id="6227875488" source="({'Start trip'}, {'Declaration REJECTED by SUPERVISOR', 'Declaration REJECTED by PRE_APPROVER'})" target="Declaration REJECTED by PRE_APPROVER"/>
+      <arc id="6227877024" source="Declaration APPROVED by ADMINISTRATION" target="({'Permit FINAL_APPROVED by SUPERVISOR', 'Permit FINAL_APPROVED by DIRECTOR', 'Declaration REJECTED by MISSING', 'Declaration REJECTED by PRE_APPROVER', 'Declaration APPROVED by ADMINISTRATION'}, {'Permit REJECTED by MISSING'})"/>
+      <arc id="6227897408" source="({'Declaration APPROVED by ADMINISTRATION'}, {'Declaration REJECTED by BUDGET OWNER', 'Permit REJECTED by MISSING', 'Declaration APPROVED by BUDGET OWNER'})" target="Permit REJECTED by MISSING"/>
+      <arc id="6227914912" source="Permit REJECTED by ADMINISTRATION" target="({'Permit REJECTED by SUPERVISOR', 'Permit REJECTED by BUDGET OWNER', 'Permit REJECTED by ADMINISTRATION', 'Permit REJECTED by PRE_APPROVER', 'Permit REJECTED by DIRECTOR'}, {'Permit REJECTED by EMPLOYEE'})"/>
+      <arc id="6227916544" source="Permit FINAL_APPROVED by SUPERVISOR" target="({'Permit FINAL_APPROVED by SUPERVISOR', 'Declaration REJECTED by EMPLOYEE', 'Permit FINAL_APPROVED by DIRECTOR'}, {'Declaration SAVED by EMPLOYEE'})"/>
+      <arc id="6227835584" source="({'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration FINAL_APPROVED by DIRECTOR'}, {'Declaration REJECTED by MISSING', 'Request Payment'})" target="Request Payment"/>
+      <arc id="6227817664" source="Start trip" target="({'Declaration REJECTED by BUDGET OWNER', 'Start trip'}, {'End trip'})"/>
+      <arc id="6227834048" source="({'Declaration SUBMITTED by EMPLOYEE'}, {'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration FINAL_APPROVED by DIRECTOR', 'Declaration REJECTED by PRE_APPROVER'})" target="Declaration FINAL_APPROVED by SUPERVISOR"/>
+      <arc id="6227850432" source="Declaration APPROVED by BUDGET OWNER" target="({'Declaration APPROVED by BUDGET OWNER', 'Declaration SUBMITTED by EMPLOYEE'}, {'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration APPROVED by SUPERVISOR'})"/>
+      <arc id="6227851968" source="({'Permit SUBMITTED by EMPLOYEE'}, {'Permit REJECTED by PRE_APPROVER', 'Permit APPROVED by ADMINISTRATION', 'Permit APPROVED by PRE_APPROVER'})" target="Permit REJECTED by PRE_APPROVER"/>
+      <arc id="6227875008" source="({'Permit APPROVED by BUDGET OWNER', 'Permit APPROVED by PRE_APPROVER'}, {'Permit REJECTED by SUPERVISOR', 'Permit APPROVED by SUPERVISOR'})" target="Permit REJECTED by SUPERVISOR"/>
+      <arc id="6227895488" source="({'Permit APPROVED by ADMINISTRATION'}, {'Permit REJECTED by BUDGET OWNER', 'Permit APPROVED by BUDGET OWNER'})" target="Permit REJECTED by BUDGET OWNER"/>
+      <arc id="6227897024" source="({'Permit APPROVED by BUDGET OWNER'}, {'Permit REJECTED by SUPERVISOR', 'Permit FINAL_APPROVED by SUPERVISOR', 'Permit FINAL_APPROVED by DIRECTOR'})" target="Permit FINAL_APPROVED by DIRECTOR"/>
+      <arc id="6227914816" source="Permit REJECTED by BUDGET OWNER" target="({'Permit REJECTED by SUPERVISOR', 'Permit REJECTED by BUDGET OWNER', 'Permit REJECTED by ADMINISTRATION', 'Permit REJECTED by PRE_APPROVER', 'Permit REJECTED by DIRECTOR'}, {'Permit REJECTED by EMPLOYEE'})"/>
+      <arc id="6227915968" source="Declaration APPROVED by ADMINISTRATION" target="({'Declaration APPROVED by ADMINISTRATION'}, {'Declaration REJECTED by BUDGET OWNER', 'Declaration REJECTED by SUPERVISOR', 'Permit REJECTED by MISSING', 'Declaration APPROVED by SUPERVISOR'})"/>
+      <arc id="6227835104" source="({'Declaration FINAL_APPROVED by SUPERVISOR'}, {'Declaration REJECTED by MISSING', 'Payment Handled'})" target="Payment Handled"/>
+      <arc id="6227836640" source="({'Declaration SUBMITTED by EMPLOYEE'}, {'Permit REJECTED by MISSING', 'Declaration FINAL_APPROVED by DIRECTOR'})" target="Permit REJECTED by MISSING"/>
+      <arc id="6223871712" source="Declaration SAVED by EMPLOYEE" target="end"/>
+      <arc id="6227820256" source="Declaration SUBMITTED by EMPLOYEE" target="({'Declaration SUBMITTED by EMPLOYEE'}, {'Declaration APPROVED by PRE_APPROVER', 'Permit REJECTED by MISSING'})"/>
+      <arc id="6227833568" source="({'Declaration SUBMITTED by EMPLOYEE'}, {'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration APPROVED by SUPERVISOR', 'Declaration REJECTED by PRE_APPROVER'})" target="Declaration FINAL_APPROVED by SUPERVISOR"/>
+      <arc id="6227851488" source="({'Declaration APPROVED by PRE_APPROVER', 'Declaration APPROVED by ADMINISTRATION'}, {'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration REJECTED by SUPERVISOR', 'Declaration APPROVED by SUPERVISOR'})" target="Declaration FINAL_APPROVED by SUPERVISOR"/>
+      <arc id="6227853024" source="({'Declaration APPROVED by PRE_APPROVER', 'Declaration APPROVED by BUDGET OWNER'}, {'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration REJECTED by SUPERVISOR', 'Declaration APPROVED by SUPERVISOR'})" target="Declaration FINAL_APPROVED by SUPERVISOR"/>
+      <arc id="6227874528" source="({'Permit APPROVED by ADMINISTRATION', 'Permit APPROVED by PRE_APPROVER'}, {'Permit REJECTED by SUPERVISOR', 'Permit APPROVED by SUPERVISOR'})" target="Permit REJECTED by SUPERVISOR"/>
+      <arc id="6227876064" source="Declaration REJECTED by MISSING" target="({'Declaration REJECTED by MISSING', 'Declaration SAVED by EMPLOYEE', 'Declaration APPROVED by ADMINISTRATION', 'Declaration REJECTED by PRE_APPROVER'}, {'Permit REJECTED by MISSING'})"/>
+      <arc id="6227877600" source="Permit APPROVED by PRE_APPROVER" target="({'Declaration APPROVED by PRE_APPROVER', 'Permit REJECTED by ADMINISTRATION', 'Declaration REJECTED by MISSING', 'Permit APPROVED by PRE_APPROVER'}, {'Start trip'})"/>
+      <arc id="6227916352" source="({'Declaration APPROVED by ADMINISTRATION'}, {'Declaration REJECTED by BUDGET OWNER', 'Declaration REJECTED by SUPERVISOR', 'Permit REJECTED by MISSING', 'Declaration APPROVED by SUPERVISOR'})" target="Declaration APPROVED by SUPERVISOR"/>
+      <arc id="6223871232" source="start" target="Permit SUBMITTED by EMPLOYEE"/>
+      <arc id="6227816704" source="Declaration REJECTED by EMPLOYEE" target="end"/>
+      <arc id="6227819776" source="Permit FINAL_APPROVED by SUPERVISOR" target="({'Permit FINAL_APPROVED by SUPERVISOR', 'Permit FINAL_APPROVED by DIRECTOR'}, {'Declaration SAVED by EMPLOYEE', 'Declaration SUBMITTED by EMPLOYEE'})"/>
+      <arc id="6227833088" source="({'Declaration SUBMITTED by EMPLOYEE'}, {'Declaration APPROVED by PRE_APPROVER', 'Declaration REJECTED by PRE_APPROVER', 'Declaration APPROVED by ADMINISTRATION'})" target="Declaration APPROVED by PRE_APPROVER"/>
+      <arc id="6227849472" source="({'Permit REJECTED by MISSING'}, {'Payment Handled', 'Permit SUBMITTED by EMPLOYEE'})" target="Permit SUBMITTED by EMPLOYEE"/>
+      <arc id="6227834624" source="({'Declaration SUBMITTED by EMPLOYEE'}, {'Declaration FINAL_APPROVED by DIRECTOR', 'Declaration APPROVED by ADMINISTRATION', 'Declaration REJECTED by PRE_APPROVER'})" target="Declaration APPROVED by ADMINISTRATION"/>
+      <arc id="6227836160" source="Declaration SAVED by EMPLOYEE" target="({'Declaration SAVED by EMPLOYEE', 'Declaration SUBMITTED by EMPLOYEE'}, {'Permit REJECTED by MISSING'})"/>
+      <arc id="6227851008" source="({'Declaration APPROVED by PRE_APPROVER'}, {'Start trip', 'Declaration APPROVED by SUPERVISOR'})" target="Start trip"/>
+      <arc id="6227852544" source="({'Declaration APPROVED by PRE_APPROVER'}, {'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration REJECTED by SUPERVISOR', 'Declaration FINAL_APPROVED by DIRECTOR'})" target="Declaration REJECTED by SUPERVISOR"/>
+      <arc id="6227874048" source="({'Declaration APPROVED by SUPERVISOR'}, {'Request Payment', 'Declaration REJECTED by DIRECTOR'})" target="Request Payment"/>
+      <arc id="6227876160" source="Declaration SAVED by EMPLOYEE" target="({'Declaration REJECTED by MISSING', 'Declaration SAVED by EMPLOYEE', 'Declaration APPROVED by ADMINISTRATION', 'Declaration REJECTED by PRE_APPROVER'}, {'Permit REJECTED by MISSING'})"/>
+      <arc id="6227916256" source="({'Declaration APPROVED by ADMINISTRATION'}, {'Declaration REJECTED by BUDGET OWNER', 'Declaration REJECTED by SUPERVISOR', 'Permit REJECTED by MISSING', 'Declaration APPROVED by SUPERVISOR'})" target="Permit REJECTED by MISSING"/>
+      <arc id="6227817760" source="({'Declaration REJECTED by BUDGET OWNER', 'Start trip'}, {'End trip'})" target="End trip"/>
+      <arc id="6227819296" source="Declaration REJECTED by MISSING" target="({'Declaration REJECTED by MISSING', 'Permit FINAL_APPROVED by SUPERVISOR', 'Permit FINAL_APPROVED by DIRECTOR'}, {'Declaration SUBMITTED by EMPLOYEE'})"/>
+      <arc id="6227834144" source="({'Declaration SUBMITTED by EMPLOYEE'}, {'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration FINAL_APPROVED by DIRECTOR', 'Declaration REJECTED by PRE_APPROVER'})" target="Declaration FINAL_APPROVED by DIRECTOR"/>
+      <arc id="6227850528" source="Declaration SUBMITTED by EMPLOYEE" target="({'Declaration APPROVED by BUDGET OWNER', 'Declaration SUBMITTED by EMPLOYEE'}, {'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration APPROVED by SUPERVISOR'})"/>
+      <arc id="6227852064" source="({'Permit SUBMITTED by EMPLOYEE'}, {'Permit REJECTED by PRE_APPROVER', 'Permit APPROVED by ADMINISTRATION', 'Permit APPROVED by PRE_APPROVER'})" target="Permit APPROVED by ADMINISTRATION"/>
+      <arc id="6227875104" source="({'Permit APPROVED by BUDGET OWNER', 'Permit APPROVED by PRE_APPROVER'}, {'Permit REJECTED by SUPERVISOR', 'Permit APPROVED by SUPERVISOR'})" target="Permit APPROVED by SUPERVISOR"/>
+      <arc id="6227876640" source="Permit FINAL_APPROVED by SUPERVISOR" target="({'Permit FINAL_APPROVED by SUPERVISOR', 'Permit FINAL_APPROVED by DIRECTOR', 'Declaration REJECTED by MISSING', 'Declaration REJECTED by PRE_APPROVER', 'Declaration APPROVED by ADMINISTRATION'}, {'Permit REJECTED by MISSING'})"/>
+      <arc id="6227895584" source="({'Permit APPROVED by ADMINISTRATION'}, {'Permit REJECTED by BUDGET OWNER', 'Permit APPROVED by BUDGET OWNER'})" target="Permit APPROVED by BUDGET OWNER"/>
+      <arc id="6227916064" source="({'Declaration APPROVED by ADMINISTRATION'}, {'Declaration REJECTED by BUDGET OWNER', 'Declaration REJECTED by SUPERVISOR', 'Permit REJECTED by MISSING', 'Declaration APPROVED by SUPERVISOR'})" target="Declaration REJECTED by BUDGET OWNER"/>
+      <arc id="6227877696" source="({'Declaration APPROVED by PRE_APPROVER', 'Permit REJECTED by ADMINISTRATION', 'Declaration REJECTED by MISSING', 'Permit APPROVED by PRE_APPROVER'}, {'Start trip'})" target="Start trip"/>
+      <arc id="6227895200" source="({'Declaration REJECTED by BUDGET OWNER', 'Declaration REJECTED by ADMINISTRATION', 'Declaration REJECTED by SUPERVISOR', 'Declaration REJECTED by DIRECTOR', 'Declaration REJECTED by PRE_APPROVER'}, {'Declaration REJECTED by EMPLOYEE'})" target="Declaration REJECTED by EMPLOYEE"/>
+      <arc id="6227820352" source="({'Declaration SUBMITTED by EMPLOYEE'}, {'Declaration APPROVED by PRE_APPROVER', 'Permit REJECTED by MISSING'})" target="Declaration APPROVED by PRE_APPROVER"/>
+      <arc id="6227836736" source="({'Declaration SUBMITTED by EMPLOYEE'}, {'Permit REJECTED by MISSING', 'Declaration FINAL_APPROVED by DIRECTOR'})" target="Declaration FINAL_APPROVED by DIRECTOR"/>
+      <arc id="6223871808" source="Declaration REJECTED by SUPERVISOR" target="end"/>
+      <arc id="6227817280" source="Permit APPROVED by SUPERVISOR" target="({'Permit APPROVED by SUPERVISOR'}, {'Permit REJECTED by DIRECTOR'})"/>
+      <arc id="6227818816" source="Permit SUBMITTED by EMPLOYEE" target="({'Permit SUBMITTED by EMPLOYEE', 'Permit APPROVED by BUDGET OWNER'}, {'Permit APPROVED by SUPERVISOR', 'Permit FINAL_APPROVED by SUPERVISOR'})"/>
+      <arc id="6227833664" source="({'Declaration SUBMITTED by EMPLOYEE'}, {'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration APPROVED by SUPERVISOR', 'Declaration REJECTED by PRE_APPROVER'})" target="Declaration APPROVED by SUPERVISOR"/>
+      <arc id="6227850048" source="Permit FINAL_APPROVED by SUPERVISOR" target="({'Permit FINAL_APPROVED by SUPERVISOR'}, {'Declaration APPROVED by PRE_APPROVER', 'Declaration SAVED by EMPLOYEE'})"/>
+      <arc id="6227851584" source="({'Declaration APPROVED by PRE_APPROVER', 'Declaration APPROVED by ADMINISTRATION'}, {'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration REJECTED by SUPERVISOR', 'Declaration APPROVED by SUPERVISOR'})" target="Declaration REJECTED by SUPERVISOR"/>
+      <arc id="6227853120" source="({'Declaration APPROVED by PRE_APPROVER', 'Declaration APPROVED by BUDGET OWNER'}, {'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration REJECTED by SUPERVISOR', 'Declaration APPROVED by SUPERVISOR'})" target="Declaration REJECTED by SUPERVISOR"/>
+      <arc id="6227874624" source="({'Permit APPROVED by ADMINISTRATION', 'Permit APPROVED by PRE_APPROVER'}, {'Permit REJECTED by SUPERVISOR', 'Permit APPROVED by SUPERVISOR'})" target="Permit APPROVED by SUPERVISOR"/>
+      <arc id="6227895104" source="Declaration REJECTED by PRE_APPROVER" target="({'Declaration REJECTED by BUDGET OWNER', 'Declaration REJECTED by ADMINISTRATION', 'Declaration REJECTED by SUPERVISOR', 'Declaration REJECTED by DIRECTOR', 'Declaration REJECTED by PRE_APPROVER'}, {'Declaration REJECTED by EMPLOYEE'})"/>
+      <arc id="6227834720" source="({'Declaration SUBMITTED by EMPLOYEE'}, {'Declaration FINAL_APPROVED by DIRECTOR', 'Declaration APPROVED by ADMINISTRATION', 'Declaration REJECTED by PRE_APPROVER'})" target="Declaration REJECTED by PRE_APPROVER"/>
+      <arc id="6227836256" source="Declaration SUBMITTED by EMPLOYEE" target="({'Declaration SAVED by EMPLOYEE', 'Declaration SUBMITTED by EMPLOYEE'}, {'Permit REJECTED by MISSING'})"/>
+      <arc id="6223871328" source="start" target="Start trip"/>
+      <arc id="6227816800" source="Send Reminder" target="end"/>
+      <arc id="6227818336" source="Permit SUBMITTED by EMPLOYEE" target="({'Permit SUBMITTED by EMPLOYEE'}, {'Permit APPROVED by SUPERVISOR', 'Permit FINAL_APPROVED by SUPERVISOR', 'Permit REJECTED by PRE_APPROVER'})"/>
+      <arc id="6227819872" source="Permit FINAL_APPROVED by DIRECTOR" target="({'Permit FINAL_APPROVED by SUPERVISOR', 'Permit FINAL_APPROVED by DIRECTOR'}, {'Declaration SAVED by EMPLOYEE', 'Declaration SUBMITTED by EMPLOYEE'})"/>
+      <arc id="6227833184" source="({'Declaration SUBMITTED by EMPLOYEE'}, {'Declaration APPROVED by PRE_APPROVER', 'Declaration REJECTED by PRE_APPROVER', 'Declaration APPROVED by ADMINISTRATION'})" target="Declaration REJECTED by PRE_APPROVER"/>
+      <arc id="6227851104" source="({'Declaration APPROVED by PRE_APPROVER'}, {'Start trip', 'Declaration APPROVED by SUPERVISOR'})" target="Declaration APPROVED by SUPERVISOR"/>
+      <arc id="6227852640" source="({'Declaration APPROVED by PRE_APPROVER'}, {'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration REJECTED by SUPERVISOR', 'Declaration FINAL_APPROVED by DIRECTOR'})" target="Declaration FINAL_APPROVED by DIRECTOR"/>
+      <arc id="6227874144" source="({'Declaration APPROVED by SUPERVISOR'}, {'Request Payment', 'Declaration REJECTED by DIRECTOR'})" target="Declaration REJECTED by DIRECTOR"/>
+      <arc id="6227896736" source="Permit APPROVED by BUDGET OWNER" target="({'Permit APPROVED by BUDGET OWNER'}, {'Permit REJECTED by SUPERVISOR', 'Permit FINAL_APPROVED by SUPERVISOR', 'Permit FINAL_APPROVED by DIRECTOR'})"/>
+      <arc id="6227895008" source="Declaration REJECTED by DIRECTOR" target="({'Declaration REJECTED by BUDGET OWNER', 'Declaration REJECTED by ADMINISTRATION', 'Declaration REJECTED by SUPERVISOR', 'Declaration REJECTED by DIRECTOR', 'Declaration REJECTED by PRE_APPROVER'}, {'Declaration REJECTED by EMPLOYEE'})"/>
+      <arc id="6227819392" source="Permit FINAL_APPROVED by SUPERVISOR" target="({'Declaration REJECTED by MISSING', 'Permit FINAL_APPROVED by SUPERVISOR', 'Permit FINAL_APPROVED by DIRECTOR'}, {'Declaration SUBMITTED by EMPLOYEE'})"/>
+      <arc id="6227834240" source="({'Declaration SUBMITTED by EMPLOYEE'}, {'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration FINAL_APPROVED by DIRECTOR', 'Declaration REJECTED by PRE_APPROVER'})" target="Declaration REJECTED by PRE_APPROVER"/>
+      <arc id="6227835776" source="Declaration SUBMITTED by EMPLOYEE" target="({'Declaration SUBMITTED by EMPLOYEE'}, {'Permit REJECTED by MISSING', 'Declaration APPROVED by SUPERVISOR'})"/>
+      <arc id="6227850624" source="({'Declaration APPROVED by BUDGET OWNER', 'Declaration SUBMITTED by EMPLOYEE'}, {'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration APPROVED by SUPERVISOR'})" target="Declaration FINAL_APPROVED by SUPERVISOR"/>
+      <arc id="6227852160" source="({'Permit SUBMITTED by EMPLOYEE'}, {'Permit REJECTED by PRE_APPROVER', 'Permit APPROVED by ADMINISTRATION', 'Permit APPROVED by PRE_APPROVER'})" target="Permit APPROVED by PRE_APPROVER"/>
+      <arc id="6227876736" source="Permit FINAL_APPROVED by DIRECTOR" target="({'Permit FINAL_APPROVED by SUPERVISOR', 'Permit FINAL_APPROVED by DIRECTOR', 'Declaration REJECTED by MISSING', 'Declaration REJECTED by PRE_APPROVER', 'Declaration APPROVED by ADMINISTRATION'}, {'Permit REJECTED by MISSING'})"/>
+      <arc id="6227897216" source="Declaration APPROVED by ADMINISTRATION" target="({'Declaration APPROVED by ADMINISTRATION'}, {'Declaration REJECTED by BUDGET OWNER', 'Permit REJECTED by MISSING', 'Declaration APPROVED by BUDGET OWNER'})"/>
+      <arc id="6227916160" source="({'Declaration APPROVED by ADMINISTRATION'}, {'Declaration REJECTED by BUDGET OWNER', 'Declaration REJECTED by SUPERVISOR', 'Permit REJECTED by MISSING', 'Declaration APPROVED by SUPERVISOR'})" target="Declaration REJECTED by SUPERVISOR"/>
+      <arc id="6227877408" source="Permit REJECTED by ADMINISTRATION" target="({'Declaration APPROVED by PRE_APPROVER', 'Permit REJECTED by ADMINISTRATION', 'Declaration REJECTED by MISSING', 'Permit APPROVED by PRE_APPROVER'}, {'Start trip'})"/>
+      <arc id="6227894912" source="Declaration REJECTED by SUPERVISOR" target="({'Declaration REJECTED by BUDGET OWNER', 'Declaration REJECTED by ADMINISTRATION', 'Declaration REJECTED by SUPERVISOR', 'Declaration REJECTED by DIRECTOR', 'Declaration REJECTED by PRE_APPROVER'}, {'Declaration REJECTED by EMPLOYEE'})"/>
+      <arc id="6227875680" source="Declaration APPROVED by PRE_APPROVER" target="({'Declaration APPROVED by PRE_APPROVER'}, {'Start trip', 'Declaration FINAL_APPROVED by DIRECTOR'})"/>
+      <arc id="6227898272" source="Permit REJECTED by SUPERVISOR" target="({'Permit REJECTED by SUPERVISOR', 'Permit REJECTED by BUDGET OWNER', 'Permit REJECTED by ADMINISTRATION', 'Permit REJECTED by PRE_APPROVER', 'Permit REJECTED by DIRECTOR'}, {'Permit REJECTED by EMPLOYEE'})"/>
+      <arc id="6227820448" source="({'Declaration SUBMITTED by EMPLOYEE'}, {'Declaration APPROVED by PRE_APPROVER', 'Permit REJECTED by MISSING'})" target="Permit REJECTED by MISSING"/>
+      <arc id="6223871904" source="Request Payment" target="end"/>
+      <arc id="6227817376" source="({'Permit APPROVED by SUPERVISOR'}, {'Permit REJECTED by DIRECTOR'})" target="Permit REJECTED by DIRECTOR"/>
+      <arc id="6227818912" source="Permit APPROVED by BUDGET OWNER" target="({'Permit SUBMITTED by EMPLOYEE', 'Permit APPROVED by BUDGET OWNER'}, {'Permit APPROVED by SUPERVISOR', 'Permit FINAL_APPROVED by SUPERVISOR'})"/>
+      <arc id="6227833760" source="({'Declaration SUBMITTED by EMPLOYEE'}, {'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration APPROVED by SUPERVISOR', 'Declaration REJECTED by PRE_APPROVER'})" target="Declaration REJECTED by PRE_APPROVER"/>
+      <arc id="6227835296" source="Declaration FINAL_APPROVED by SUPERVISOR" target="({'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration FINAL_APPROVED by DIRECTOR'}, {'Declaration REJECTED by MISSING', 'Request Payment'})"/>
+      <arc id="6227850144" source="({'Permit FINAL_APPROVED by SUPERVISOR'}, {'Declaration APPROVED by PRE_APPROVER', 'Declaration SAVED by EMPLOYEE'})" target="Declaration APPROVED by PRE_APPROVER"/>
+      <arc id="6227851680" source="({'Declaration APPROVED by PRE_APPROVER', 'Declaration APPROVED by ADMINISTRATION'}, {'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration REJECTED by SUPERVISOR', 'Declaration APPROVED by SUPERVISOR'})" target="Declaration APPROVED by SUPERVISOR"/>
+      <arc id="6227853216" source="({'Declaration APPROVED by PRE_APPROVER', 'Declaration APPROVED by BUDGET OWNER'}, {'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration REJECTED by SUPERVISOR', 'Declaration APPROVED by SUPERVISOR'})" target="Declaration APPROVED by SUPERVISOR"/>
+      <arc id="6227876256" source="Declaration APPROVED by ADMINISTRATION" target="({'Declaration REJECTED by MISSING', 'Declaration SAVED by EMPLOYEE', 'Declaration APPROVED by ADMINISTRATION', 'Declaration REJECTED by PRE_APPROVER'}, {'Permit REJECTED by MISSING'})"/>
+      <arc id="6227896544" source="({'Permit APPROVED by BUDGET OWNER'}, {'Permit REJECTED by SUPERVISOR', 'Permit APPROVED by SUPERVISOR', 'Permit FINAL_APPROVED by SUPERVISOR'})" target="Permit FINAL_APPROVED by SUPERVISOR"/>
+      <arc id="6227894816" source="Declaration REJECTED by ADMINISTRATION" target="({'Declaration REJECTED by BUDGET OWNER', 'Declaration REJECTED by ADMINISTRATION', 'Declaration REJECTED by SUPERVISOR', 'Declaration REJECTED by DIRECTOR', 'Declaration REJECTED by PRE_APPROVER'}, {'Declaration REJECTED by EMPLOYEE'})"/>
+      <arc id="6227915680" source="({'Permit APPROVED by ADMINISTRATION'}, {'Permit REJECTED by SUPERVISOR', 'Permit APPROVED by SUPERVISOR', 'Permit REJECTED by BUDGET OWNER', 'Permit FINAL_APPROVED by SUPERVISOR'})" target="Permit REJECTED by BUDGET OWNER"/>
+      <arc id="6227819968" source="({'Permit FINAL_APPROVED by SUPERVISOR', 'Permit FINAL_APPROVED by DIRECTOR'}, {'Declaration SAVED by EMPLOYEE', 'Declaration SUBMITTED by EMPLOYEE'})" target="Declaration SAVED by EMPLOYEE"/>
+      <arc id="6227836352" source="({'Declaration SAVED by EMPLOYEE', 'Declaration SUBMITTED by EMPLOYEE'}, {'Permit REJECTED by MISSING'})" target="Permit REJECTED by MISSING"/>
+      <arc id="6223871424" source="start" target="Declaration SAVED by EMPLOYEE"/>
+      <arc id="6227816896" source="Declaration FINAL_APPROVED by SUPERVISOR" target="end"/>
+      <arc id="6227818432" source="({'Permit SUBMITTED by EMPLOYEE'}, {'Permit APPROVED by SUPERVISOR', 'Permit FINAL_APPROVED by SUPERVISOR', 'Permit REJECTED by PRE_APPROVER'})" target="Permit APPROVED by SUPERVISOR"/>
+      <arc id="6227833280" source="({'Declaration SUBMITTED by EMPLOYEE'}, {'Declaration APPROVED by PRE_APPROVER', 'Declaration REJECTED by PRE_APPROVER', 'Declaration APPROVED by ADMINISTRATION'})" target="Declaration APPROVED by ADMINISTRATION"/>
+      <arc id="6227849664" source="Permit FINAL_APPROVED by SUPERVISOR" target="({'Permit FINAL_APPROVED by SUPERVISOR'}, {'Declaration APPROVED by PRE_APPROVER', 'Permit REJECTED by MISSING'})"/>
+      <arc id="6227875776" source="({'Declaration APPROVED by PRE_APPROVER'}, {'Start trip', 'Declaration FINAL_APPROVED by DIRECTOR'})" target="Start trip"/>
+      <arc id="6227877312" source="Declaration APPROVED by PRE_APPROVER" target="({'Declaration APPROVED by PRE_APPROVER', 'Permit REJECTED by ADMINISTRATION', 'Declaration REJECTED by MISSING', 'Permit APPROVED by PRE_APPROVER'}, {'Start trip'})"/>
+      <arc id="6227894720" source="Declaration REJECTED by BUDGET OWNER" target="({'Declaration REJECTED by BUDGET OWNER', 'Declaration REJECTED by ADMINISTRATION', 'Declaration REJECTED by SUPERVISOR', 'Declaration REJECTED by DIRECTOR', 'Declaration REJECTED by PRE_APPROVER'}, {'Declaration REJECTED by EMPLOYEE'})"/>
+      <arc id="6227896448" source="({'Permit APPROVED by BUDGET OWNER'}, {'Permit REJECTED by SUPERVISOR', 'Permit APPROVED by SUPERVISOR', 'Permit FINAL_APPROVED by SUPERVISOR'})" target="Permit APPROVED by SUPERVISOR"/>
+      <arc id="6227898080" source="({'Declaration APPROVED by ADMINISTRATION'}, {'Declaration REJECTED by BUDGET OWNER', 'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration REJECTED by SUPERVISOR', 'Declaration APPROVED by SUPERVISOR'})" target="Declaration APPROVED by SUPERVISOR"/>
+      <arc id="6227915584" source="({'Permit APPROVED by ADMINISTRATION'}, {'Permit REJECTED by SUPERVISOR', 'Permit APPROVED by SUPERVISOR', 'Permit REJECTED by BUDGET OWNER', 'Permit FINAL_APPROVED by SUPERVISOR'})" target="Permit APPROVED by SUPERVISOR"/>
+      <arc id="6227835872" source="({'Declaration SUBMITTED by EMPLOYEE'}, {'Permit REJECTED by MISSING', 'Declaration APPROVED by SUPERVISOR'})" target="Permit REJECTED by MISSING"/>
+      <arc id="6227817952" source="Declaration FINAL_APPROVED by SUPERVISOR" target="({'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration APPROVED by SUPERVISOR'}, {'Request Payment'})"/>
+      <arc id="6227819488" source="Permit FINAL_APPROVED by DIRECTOR" target="({'Declaration REJECTED by MISSING', 'Permit FINAL_APPROVED by SUPERVISOR', 'Permit FINAL_APPROVED by DIRECTOR'}, {'Declaration SUBMITTED by EMPLOYEE'})"/>
+      <arc id="6227850720" source="({'Declaration APPROVED by BUDGET OWNER', 'Declaration SUBMITTED by EMPLOYEE'}, {'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration APPROVED by SUPERVISOR'})" target="Declaration APPROVED by SUPERVISOR"/>
+      <arc id="6227875296" source="Start trip" target="({'Start trip'}, {'Declaration REJECTED by SUPERVISOR', 'Declaration REJECTED by PRE_APPROVER'})"/>
+      <arc id="6227876832" source="Declaration REJECTED by MISSING" target="({'Permit FINAL_APPROVED by SUPERVISOR', 'Permit FINAL_APPROVED by DIRECTOR', 'Declaration REJECTED by MISSING', 'Declaration REJECTED by PRE_APPROVER', 'Declaration APPROVED by ADMINISTRATION'}, {'Permit REJECTED by MISSING'})"/>
+      <arc id="6227895776" source="Permit APPROVED by PRE_APPROVER" target="({'Permit APPROVED by PRE_APPROVER', 'Permit APPROVED by BUDGET OWNER'}, {'Permit REJECTED by SUPERVISOR', 'Permit FINAL_APPROVED by DIRECTOR'})"/>
+      <arc id="6227896352" source="({'Permit APPROVED by BUDGET OWNER'}, {'Permit REJECTED by SUPERVISOR', 'Permit APPROVED by SUPERVISOR', 'Permit FINAL_APPROVED by SUPERVISOR'})" target="Permit REJECTED by SUPERVISOR"/>
+      <arc id="6227897312" source="({'Declaration APPROVED by ADMINISTRATION'}, {'Declaration REJECTED by BUDGET OWNER', 'Permit REJECTED by MISSING', 'Declaration APPROVED by BUDGET OWNER'})" target="Declaration REJECTED by BUDGET OWNER"/>
+      <arc id="6227877120" source="({'Permit FINAL_APPROVED by SUPERVISOR', 'Permit FINAL_APPROVED by DIRECTOR', 'Declaration REJECTED by MISSING', 'Declaration REJECTED by PRE_APPROVER', 'Declaration APPROVED by ADMINISTRATION'}, {'Permit REJECTED by MISSING'})" target="Permit REJECTED by MISSING"/>
+      <arc id="6227917216" source="({'End trip'}, {'Permit REJECTED by BUDGET OWNER', 'Permit REJECTED by MISSING', 'Declaration APPROVED by SUPERVISOR'})" target="Permit REJECTED by MISSING"/>
+      <arc id="6227897984" source="({'Declaration APPROVED by ADMINISTRATION'}, {'Declaration REJECTED by BUDGET OWNER', 'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration REJECTED by SUPERVISOR', 'Declaration APPROVED by SUPERVISOR'})" target="Declaration REJECTED by SUPERVISOR"/>
+      <arc id="6227915488" source="({'Permit APPROVED by ADMINISTRATION'}, {'Permit REJECTED by SUPERVISOR', 'Permit APPROVED by SUPERVISOR', 'Permit REJECTED by BUDGET OWNER', 'Permit FINAL_APPROVED by SUPERVISOR'})" target="Permit REJECTED by SUPERVISOR"/>
+      <arc id="6227896256" source="Permit APPROVED by BUDGET OWNER" target="({'Permit APPROVED by BUDGET OWNER'}, {'Permit REJECTED by SUPERVISOR', 'Permit APPROVED by SUPERVISOR', 'Permit FINAL_APPROVED by SUPERVISOR'})"/>
+    </page>
+    <finalmarkings>
+      <marking>
+        <place idref="end">
+          <text>1</text>
+        </place>
+        <place idref="({'Permit FINAL_APPROVED by SUPERVISOR', 'Declaration REJECTED by EMPLOYEE', 'Permit FINAL_APPROVED by DIRECTOR'}, {'Declaration SAVED by EMPLOYEE'})">
+          <text>1</text>
+        </place>
+        <place idref="({'Declaration SAVED by EMPLOYEE', 'Declaration SUBMITTED by EMPLOYEE'}, {'Permit REJECTED by MISSING'})">
+          <text>1</text>
+        </place>
+        <place idref="({'Declaration REJECTED by MISSING', 'Declaration SAVED by EMPLOYEE', 'Declaration APPROVED by ADMINISTRATION', 'Declaration REJECTED by PRE_APPROVER'}, {'Permit REJECTED by MISSING'})">
+          <text>1</text>
+        </place>
+        <place idref="({'Declaration REJECTED by BUDGET OWNER', 'Declaration REJECTED by SUPERVISOR'}, {'End trip'})">
+          <text>1</text>
+        </place>
+        <place idref="({'Declaration REJECTED by BUDGET OWNER', 'Declaration REJECTED by ADMINISTRATION', 'Declaration REJECTED by SUPERVISOR', 'Declaration REJECTED by DIRECTOR', 'Declaration REJECTED by PRE_APPROVER'}, {'Declaration REJECTED by EMPLOYEE'})">
+          <text>1</text>
+        </place>
+        <place idref="({'Declaration FINAL_APPROVED by SUPERVISOR'}, {'Declaration REJECTED by MISSING', 'Payment Handled'})">
+          <text>1</text>
+        </place>
+        <place idref="({'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration FINAL_APPROVED by DIRECTOR'}, {'Declaration REJECTED by MISSING', 'Request Payment'})">
+          <text>1</text>
+        </place>
+        <place idref="({'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration APPROVED by SUPERVISOR'}, {'Request Payment'})">
+          <text>1</text>
+        </place>
+        <place idref="({'End trip'}, {'Permit REJECTED by BUDGET OWNER', 'Permit REJECTED by MISSING', 'Declaration APPROVED by SUPERVISOR'})">
+          <text>1</text>
+        </place>
+        <place idref="({'Permit REJECTED by MISSING'}, {'Payment Handled', 'Permit SUBMITTED by EMPLOYEE'})">
+          <text>1</text>
+        </place>
+        <place idref="({'Declaration APPROVED by PRE_APPROVER', 'Permit REJECTED by ADMINISTRATION', 'Declaration REJECTED by MISSING', 'Permit APPROVED by PRE_APPROVER'}, {'Start trip'})">
+          <text>1</text>
+        </place>
+        <place idref="({'Declaration REJECTED by MISSING', 'Permit FINAL_APPROVED by SUPERVISOR', 'Permit FINAL_APPROVED by DIRECTOR'}, {'Declaration SUBMITTED by EMPLOYEE'})">
+          <text>1</text>
+        </place>
+        <place idref="({'Permit FINAL_APPROVED by SUPERVISOR', 'Permit FINAL_APPROVED by DIRECTOR', 'Declaration REJECTED by MISSING', 'Declaration REJECTED by PRE_APPROVER', 'Declaration APPROVED by ADMINISTRATION'}, {'Permit REJECTED by MISSING'})">
+          <text>1</text>
+        </place>
+      </marking>
+    </finalmarkings>
+  </net>
+</pnml>

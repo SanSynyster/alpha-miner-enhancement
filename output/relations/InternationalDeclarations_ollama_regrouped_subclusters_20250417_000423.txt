@@ -1,0 +1,41 @@
+
+[Cluster: Submission → regrouped into subclusters:]
+
+  - declaration submitted by employee => Employee Submissions
+  - permit submitted by employee => Permit Application Submissions
+
+[Cluster: Approval → regrouped into subclusters:]
+
+  - permit final_approved by supervisor => Supervisor Approvals
+  - declaration approved by supervisor => Supervisor Approvals
+  - permit final_approved by director => Director Approvals
+  - declaration final_approved by director => Director Approvals
+  - permit approved by pre_approver => Pre-Approver Approvals
+  - declaration approved by pre_approver => Pre-Approver Approvals
+  - permit approved by administration => Administration Approvals
+  - declaration approved by budget owner => Budget Owner Approvals
+
+[Cluster: Rejection → regrouped into subclusters:]
+
+  - declaration rejected by supervisor => Supervisor Rejections
+  - permit rejected by supervisor => Supervisor Rejections
+  - declaration rejected by employee => Employee Rejections
+  - permit rejected by employee => Employee Rejections
+  - declaration rejected by pre_approver => Pre-approver Rejections
+  - permit rejected by pre_approver => Pre-approver Rejections
+  - declaration rejected by director => Higher-level Rejections
+  - permit rejected by director => Higher-level Rejections
+  - declaration rejected by administration => Administration & Budget Owner Rejections
+  - permit rejected by administration => Administration & Budget Owner Rejections
+  - declaration rejected by budget owner => Administration & Budget Owner Rejections
+  - permit rejected by budget owner => Administration & Budget Owner Rejections
+
+[Cluster: Handling → regrouped into subclusters:]
+
+  - declaration saved by employee => Employee Actions
+  - payment handled => Payment Processing
+
+[Cluster: Request → regrouped into subclusters:]
+
+  - request payment => Payment Requests
+  - send reminder => Reminder Sends

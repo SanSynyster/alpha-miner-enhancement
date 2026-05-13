@@ -1,0 +1,239 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<pnml>
+  <net id="" type="http://www.pnml.org/version-2009/grammar/pnmlcoremodel">
+    <name>
+      <text></text>
+    </name>
+    <page id="n0">
+      <place id="source">
+        <name>
+          <text>source</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+      </place>
+      <place id="Approval - Identity Verifier">
+        <name>
+          <text>Approval - Identity Verifier</text>
+        </name>
+      </place>
+      <place id="Approval - Reviewer">
+        <name>
+          <text>Approval - Reviewer</text>
+        </name>
+      </place>
+      <place id="sink">
+        <name>
+          <text>sink</text>
+        </name>
+      </place>
+      <place id="End">
+        <name>
+          <text>End</text>
+        </name>
+      </place>
+      <place id="Rejection - reject request">
+        <name>
+          <text>Rejection - reject request</text>
+        </name>
+      </place>
+      <place id="Approval - Other Reviewer">
+        <name>
+          <text>Approval - Other Reviewer</text>
+        </name>
+      </place>
+      <place id="Approval - approve request">
+        <name>
+          <text>Approval - approve request</text>
+        </name>
+      </place>
+      <place id="Request - submit request">
+        <name>
+          <text>Request - submit request</text>
+        </name>
+      </place>
+      <place id="Start">
+        <name>
+          <text>Start</text>
+        </name>
+      </place>
+      <transition id="Approval - Other Reviewer_6">
+        <name>
+          <text>Approval - Other Reviewer</text>
+        </name>
+      </transition>
+      <transition id="Request - submit request_10">
+        <name>
+          <text>Request - submit request</text>
+        </name>
+      </transition>
+      <transition id="Request - submit request_14">
+        <name>
+          <text>Request - submit request</text>
+        </name>
+      </transition>
+      <transition id="Approval - approve request_20">
+        <name>
+          <text>Approval - approve request</text>
+        </name>
+      </transition>
+      <transition id="Approval - Reviewer_24">
+        <name>
+          <text>Approval - Reviewer</text>
+        </name>
+      </transition>
+      <transition id="Start_1">
+        <name>
+          <text>Start</text>
+        </name>
+      </transition>
+      <transition id="Approval - approve request_17">
+        <name>
+          <text>Approval - approve request</text>
+        </name>
+      </transition>
+      <transition id="Request - submit request_15">
+        <name>
+          <text>Request - submit request</text>
+        </name>
+      </transition>
+      <transition id="Approval - approve request_3">
+        <name>
+          <text>Approval - approve request</text>
+        </name>
+      </transition>
+      <transition id="Request - submit request_7">
+        <name>
+          <text>Request - submit request</text>
+        </name>
+      </transition>
+      <transition id="Approval - approve request_11">
+        <name>
+          <text>Approval - approve request</text>
+        </name>
+      </transition>
+      <transition id="Request - submit request_21">
+        <name>
+          <text>Request - submit request</text>
+        </name>
+      </transition>
+      <transition id="Approval - Identity Verifier_18">
+        <name>
+          <text>Approval - Identity Verifier</text>
+        </name>
+      </transition>
+      <transition id="End_12">
+        <name>
+          <text>End</text>
+        </name>
+      </transition>
+      <transition id="Request - submit request_16">
+        <name>
+          <text>Request - submit request</text>
+        </name>
+      </transition>
+      <transition id="Rejection - reject request_4">
+        <name>
+          <text>Rejection - reject request</text>
+        </name>
+      </transition>
+      <transition id="End_2">
+        <name>
+          <text>End_2</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="b0fa22c4-f871-4ea9-a289-17ff549aeede"/>
+      </transition>
+      <transition id="End_8">
+        <name>
+          <text>End</text>
+        </name>
+      </transition>
+      <transition id="Approval - Identity Verifier_22">
+        <name>
+          <text>Approval - Identity Verifier</text>
+        </name>
+      </transition>
+      <transition id="Approval - Reviewer_19">
+        <name>
+          <text>Approval - Reviewer</text>
+        </name>
+      </transition>
+      <transition id="Rejection - reject request_5">
+        <name>
+          <text>Rejection - reject request</text>
+        </name>
+      </transition>
+      <transition id="Approval - approve request_9">
+        <name>
+          <text>Approval - approve request</text>
+        </name>
+      </transition>
+      <transition id="Approval - Identity Verifier_13">
+        <name>
+          <text>Approval - Identity Verifier</text>
+        </name>
+      </transition>
+      <transition id="End_23">
+        <name>
+          <text>End</text>
+        </name>
+      </transition>
+      <arc id="5191665552" source="Approval - Identity Verifier_22" target="Approval - Identity Verifier"/>
+      <arc id="5191640592" source="Approval - Other Reviewer" target="Request - submit request_7"/>
+      <arc id="5191640976" source="End_8" target="End"/>
+      <arc id="5191639440" source="Start" target="Approval - approve request_3"/>
+      <arc id="5191639824" source="Rejection - reject request_4" target="Rejection - reject request"/>
+      <arc id="5191641744" source="Request - submit request" target="Approval - approve request_11"/>
+      <arc id="5191642128" source="End_12" target="End"/>
+      <arc id="5191642896" source="Request - submit request" target="Request - submit request_15"/>
+      <arc id="5191664016" source="Approval - Identity Verifier" target="Approval - approve request_17"/>
+      <arc id="5191664400" source="Approval - Identity Verifier_18" target="Approval - Identity Verifier"/>
+      <arc id="5191665168" source="Start" target="Request - submit request_21"/>
+      <arc id="5191640880" source="Request - submit request" target="End_8"/>
+      <arc id="5191639728" source="Approval - approve request" target="Rejection - reject request_4"/>
+      <arc id="5191640112" source="Rejection - reject request_5" target="Rejection - reject request"/>
+      <arc id="5191641264" source="Approval - approve request_9" target="Approval - approve request"/>
+      <arc id="5191642032" source="Approval - approve request" target="End_12"/>
+      <arc id="5191642416" source="Approval - Identity Verifier_13" target="Approval - Identity Verifier"/>
+      <arc id="5191664304" source="Approval - approve request" target="Approval - Identity Verifier_18"/>
+      <arc id="5191664688" source="Approval - Reviewer_19" target="Approval - Reviewer"/>
+      <arc id="5191665456" source="Request - submit request" target="Approval - Identity Verifier_22"/>
+      <arc id="5191665840" source="End_23" target="End"/>
+      <arc id="5191664976" source="Approval - approve request_20" target="Approval - approve request"/>
+      <arc id="5191664112" source="Approval - approve request_17" target="Approval - approve request"/>
+      <arc id="5191639248" source="End_2" target="sink"/>
+      <arc id="5191640016" source="Rejection - reject request" target="Rejection - reject request_5"/>
+      <arc id="5191641168" source="Approval - approve request" target="Approval - approve request_9"/>
+      <arc id="5191640400" source="Approval - Other Reviewer_6" target="Approval - Other Reviewer"/>
+      <arc id="5191641552" source="Request - submit request_10" target="Request - submit request"/>
+      <arc id="5191642320" source="Start" target="Approval - Identity Verifier_13"/>
+      <arc id="5191642704" source="Request - submit request_14" target="Request - submit request"/>
+      <arc id="5191663824" source="Request - submit request_16" target="Request - submit request"/>
+      <arc id="5191664592" source="Approval - Identity Verifier" target="Approval - Reviewer_19"/>
+      <arc id="5191664880" source="Approval - Reviewer" target="Approval - approve request_20"/>
+      <arc id="5191665744" source="Approval - Identity Verifier" target="End_23"/>
+      <arc id="5191666128" source="Approval - Reviewer_24" target="Approval - Reviewer"/>
+      <arc id="5191573216" source="source" target="Start_1"/>
+      <arc id="5191665264" source="Request - submit request_21" target="Request - submit request"/>
+      <arc id="5191640688" source="Request - submit request_7" target="Request - submit request"/>
+      <arc id="5191641456" source="Rejection - reject request" target="Request - submit request_10"/>
+      <arc id="5191573360" source="Start_1" target="Start"/>
+      <arc id="5191639152" source="End" target="End_2"/>
+      <arc id="5191639536" source="Approval - approve request_3" target="Approval - approve request"/>
+      <arc id="5191640304" source="Rejection - reject request" target="Approval - Other Reviewer_6"/>
+      <arc id="5191641840" source="Approval - approve request_11" target="Approval - approve request"/>
+      <arc id="5191642608" source="Approval - Identity Verifier" target="Request - submit request_14"/>
+      <arc id="5191642992" source="Request - submit request_15" target="Request - submit request"/>
+      <arc id="5191663728" source="Approval - approve request" target="Request - submit request_16"/>
+      <arc id="5191666032" source="Start" target="Approval - Reviewer_24"/>
+    </page>
+    <finalmarkings>
+      <marking>
+        <place idref="sink">
+          <text>1</text>
+        </place>
+      </marking>
+    </finalmarkings>
+  </net>
+</pnml>

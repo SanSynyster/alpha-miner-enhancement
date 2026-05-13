@@ -1,0 +1,117 @@
+{
+    "places": [
+        "start",
+        "({'Request - send reminder'}, {'Rejection - reject request'})",
+        "({'Approval - Other Reviewer'}, {'Request - send reminder'})",
+        "end",
+        "({'Request - submit request'}, {'Approval - approve request'})",
+        "({'Request - submit request', 'Rejection - reject request'}, {'Approval - Other Reviewer'})",
+        "({'Approval - approve request', 'Rejection - reject request'}, {'Approval - Other Reviewer'})"
+    ],
+    "transitions": [
+        "Approval - Identity Verifier",
+        "Approval - Decision Maker",
+        "Approval - Other Reviewer",
+        "Rejection - reject request",
+        "Request - submit request",
+        "Request - send reminder",
+        "Approval - approve request",
+        "Approval - Reviewer"
+    ],
+    "arcs": [
+        {
+            "source": "Approval - Reviewer",
+            "target": "end"
+        },
+        {
+            "source": "Request - send reminder",
+            "target": "({'Request - send reminder'}, {'Rejection - reject request'})"
+        },
+        {
+            "source": "Rejection - reject request",
+            "target": "({'Request - submit request', 'Rejection - reject request'}, {'Approval - Other Reviewer'})"
+        },
+        {
+            "source": "Rejection - reject request",
+            "target": "({'Approval - approve request', 'Rejection - reject request'}, {'Approval - Other Reviewer'})"
+        },
+        {
+            "source": "start",
+            "target": "Approval - Identity Verifier"
+        },
+        {
+            "source": "Approval - Decision Maker",
+            "target": "end"
+        },
+        {
+            "source": "Approval - Other Reviewer",
+            "target": "end"
+        },
+        {
+            "source": "Request - submit request",
+            "target": "({'Request - submit request', 'Rejection - reject request'}, {'Approval - Other Reviewer'})"
+        },
+        {
+            "source": "({'Approval - Other Reviewer'}, {'Request - send reminder'})",
+            "target": "Request - send reminder"
+        },
+        {
+            "source": "Approval - approve request",
+            "target": "({'Approval - approve request', 'Rejection - reject request'}, {'Approval - Other Reviewer'})"
+        },
+        {
+            "source": "Request - send reminder",
+            "target": "end"
+        },
+        {
+            "source": "start",
+            "target": "Approval - Reviewer"
+        },
+        {
+            "source": "Approval - Identity Verifier",
+            "target": "end"
+        },
+        {
+            "source": "Approval - Other Reviewer",
+            "target": "({'Approval - Other Reviewer'}, {'Request - send reminder'})"
+        },
+        {
+            "source": "({'Request - submit request'}, {'Approval - approve request'})",
+            "target": "Approval - approve request"
+        },
+        {
+            "source": "start",
+            "target": "Request - submit request"
+        },
+        {
+            "source": "Request - submit request",
+            "target": "end"
+        },
+        {
+            "source": "({'Request - send reminder'}, {'Rejection - reject request'})",
+            "target": "Rejection - reject request"
+        },
+        {
+            "source": "({'Request - submit request', 'Rejection - reject request'}, {'Approval - Other Reviewer'})",
+            "target": "Approval - Other Reviewer"
+        },
+        {
+            "source": "Request - submit request",
+            "target": "({'Request - submit request'}, {'Approval - approve request'})"
+        },
+        {
+            "source": "({'Approval - approve request', 'Rejection - reject request'}, {'Approval - Other Reviewer'})",
+            "target": "Approval - Other Reviewer"
+        }
+    ],
+    "initial_marking": [
+        "start"
+    ],
+    "final_marking": [
+        "end",
+        "({'Approval - Other Reviewer'}, {'Request - send reminder'})",
+        "({'Request - submit request', 'Rejection - reject request'}, {'Approval - Other Reviewer'})",
+        "({'Request - submit request'}, {'Approval - approve request'})",
+        "({'Request - send reminder'}, {'Rejection - reject request'})"
+    ]
+}

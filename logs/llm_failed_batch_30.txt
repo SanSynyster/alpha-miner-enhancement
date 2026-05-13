@@ -1,0 +1,20 @@
+ Here is a JSON dictionary mapping each exact 3-step pattern to a descriptive label based on the roles and actions provided in the example:
+
+```json
+{
+    "['Declaration Submit By Employee', 'Declaration Rejected By Administration', 'Declaration Submit By Employee']": "Resubmission After Administrative Rejection",
+    "['Declaration Rejected By Administration', 'Declaration Submit By Employee', 'Declaration Rejected By Administration']": "Double Resubmission After Administrative Rejection",
+    "['Declaration Submit By Employee', 'Declaration Rejected By Administration', 'Declaration Submit By Employee']": "Resubmission After Administrative Rejection",
+    "['Declaration Rejected By Administration', 'Declaration Submit By Employee', 'Declaration Rejected By Administration']": "Double Resubmission After Administrative Rejection",
+    "['Declaration Submit By Employee', 'Declaration Rejected By Administration', 'Declaration Submit By Employee']": "Resubmission After Administrative Rejection",
+    "['Declaration Submit By Employee', 'Declaration Rejected By Employee', 'Declaration Submit By Employee']": "Resubmission After Employee Feedback",
+    "['Declaration Submit By Employee', 'Declaration Rejected By Employee', 'Declaration Submit By Employee']": "Double Resubmission After Employee Feedback",
+    "['Declaration Submit By Employee', 'Declaration Rejected By Pre Approver', 'Declaration Submit By Employee']": "Resubmission After Pre-Approval Rejection"
+}
+```
+
+For the last two patterns in your example, I assumed that 'Employee' and 'Pre-Approver' are different roles. If they are the same role, the labels should be adjusted accordingly:
+
+- Pattern: ['Declaration Submit By Employee', 'Declaration Rejected By Employee', 'Declaration Submit By Employee'] -> "Resubmission After Own Feedback"
+- Pattern: ['Declaration Submit By Employee', 'Declaration Rejected By Employee', 'Declaration Submit By Employee'] -> "Double Resubmission After Own Feedback"
+

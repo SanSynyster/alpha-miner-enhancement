@@ -1,0 +1,80 @@
+
+[Cluster: Start → regrouped into subclusters:]
+
+  - start trip => User Intent Identification
+  - trip planning => Trip Initialization
+  - booking transportation => Trip Initialization
+  - reserving accommodation => Trip Initialization
+  - packing bag => Preparation Phase
+  - checking weather => Preparation Phase
+  - setting departure time => Preparation Phase
+  - leaving home => Departure Execution
+  - navigating to destination => Departure Execution
+  - boarding transport => Trip Start Signal
+  - check-in at accommodation => Trip Start Signal
+
+[Cluster: End → regrouped into subclusters:]
+
+  - event 1 - Rate trip experience => Customer Feedback Collection
+  - event 2 - Confirm payment for the trip => Payment Verification
+  - event 3 - Process refund request => Payment Verification
+  - event 4 - Write a review about the driver => Trip Review and Ratings
+  - event 5 - Leave feedback about the vehicle => Trip Review and Ratings
+  - event 6 - Calculate average rating for the driver => Rating Aggregation
+  - event 7 - Calculate average rating for the vehicle => Rating Aggregation
+  - event 8 - End trip => Service Completion
+
+[Cluster: Submission → regrouped into subclusters:]
+
+  - declaration submitted by employee => Initial Submission Stage
+  - permit submitted by employee => Internal Review Process
+  - internal review of submission => Internal Review Process
+  - approval request initiated => Approval Workflow Initiation
+  - assignment to approver => Approval Workflow Initiation
+  - final approval granted => Final Approval Stage
+  - submission marked as completed => Submission Closure
+
+[Cluster: Approval → regrouped into subclusters:]
+
+  - declaration approved by pre_approver => Initial Approval Stage
+  - permit approved by pre_approver => Initial Approval Stage
+  - declaration approved by supervisor => Preliminary Supervisor Review
+  - permit approved by supervisor => Preliminary Supervisor Review
+  - declaration final_approved by supervisor => Supervisor Final Approval Stage
+  - permit final_approved by supervisor => Supervisor Final Approval Stage
+  - permit final_approved by director => Director Approval Stage
+  - declaration final_approved by director => Director Approval Stage
+  - declaration approved by administration => Final Administration and Budget Owner Approval
+  - declaration approved by budget owner => Final Administration and Budget Owner Approval
+  - permit approved by administration => Final Administration and Budget Owner Approval
+
+[Cluster: Rejection → regrouped into subclusters:]
+
+  - declaration rejected by supervisor => User Rejections
+  - declaration rejected by employee => User Rejections
+  - permit rejected by supervisor => User Rejections
+  - permit rejected by employee => User Rejections
+  - declaration rejected by pre_approver => Pre-Approver Rejections
+  - permit rejected by pre_approver => Pre-Approver Rejections
+  - declaration rejected by missing => Missing Information Rejections
+  - permit rejected by missing => Missing Information Rejections
+  - declaration rejected by director => Higher Level Rejections
+  - declaration rejected by budget owner => Higher Level Rejections
+  - permit rejected by director => Higher Level Rejections
+  - permit rejected by budget owner => Higher Level Rejections
+  - declaration rejected by administration => Administrative Rejections
+  - permit rejected by administration => Administrative Rejections
+
+[Cluster: Handling → regrouped into subclusters:]
+
+  - declaration saved by employee => Initial Data Input
+  - payment handled => Payment Process Initiation
+
+[Cluster: Request → regrouped into subclusters:]
+
+  - request payment => Initial Request Submission
+  - send reminder => Payment Reminder Sequence
+  - event A => Budget Allocation Decision Point
+  - event B => Budget Allocation Decision Point
+  - event C => Final Approval Stage
+  - funds transfer => Funds Transfer Initiation

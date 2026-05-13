@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Processing</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background-color: #f8f9fa;
+    }
+    .spinner-border {
+      width: 3rem;
+      height: 3rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="text-center">
+    <div class="spinner-border text-primary" role="status">
+      <span class="visually-hidden">Loading...</span>
+    </div>
+    <h3 class="mt-4">⏳ Processing... Please wait</h3>
+    <p class="text-muted">This may take a few seconds depending on your log size.</p>
+  </div>
+
+  <form id="autoForm" action="{{ url_for('run_pipeline') }}" method="post"></form>
+  <script>
+    setTimeout(() => {
+      document.getElementById('autoForm').submit();
+    }, 500);
+  </script>
+</body>
+</html>

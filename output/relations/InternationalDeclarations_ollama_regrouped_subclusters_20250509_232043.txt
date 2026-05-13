@@ -1,0 +1,45 @@
+
+[Cluster: Submission → regrouped into subclusters:]
+
+  - permit submit by employee => Employee Submissions
+  - declaration submit by employee => Employee Submissions
+  - submit payment request => Payment Request Submission
+
+[Cluster: Approval → regrouped into subclusters:]
+
+  - permit approve by administration => Administration Approval
+  - declaration approve by administration => Administration Approval
+  - permit approve by supervisor => Supervisor Approval
+  - declaration approve by supervisor => Supervisor Approval
+  - permit approve by budget owner => Budget Owner Approval
+  - declaration approve by budget owner => Budget Owner Approval
+  - permit approve by director => Director Approval
+  - declaration approve by director => Director Approval
+  - permit approve by pre approver => Pre Approver Approval
+  - declaration approve by pre approver => Pre Approver Approval
+
+[Cluster: Handling → direct mapping to subclusters:]
+
+  - payment handled => Handling - payment handled
+  - declaration saved by employee => Handling - declaration saved by employee
+
+[Cluster: Rejection → regrouped into subclusters:]
+
+  - permit rejected by supervisor => Supervisor Rejection
+  - declaration rejected by supervisor => Supervisor Rejection
+  - declaration rejected by budget owner => Budget Owner Rejection
+  - permit rejected by budget owner => Budget Owner Rejection
+  - declaration rejected by employee => Employee Rejection
+  - permit rejected by employee => Employee Rejection
+  - permit rejected by administration => Administration Rejection
+  - declaration rejected by administration => Administration Rejection
+  - declaration rejected by missing => Other Rejection
+  - permit rejected by missing => Other Rejection
+  - declaration rejected by director => Other Rejection
+  - permit rejected by director => Other Rejection
+  - declaration rejected by pre approver => Other Rejection
+  - permit rejected by pre approver => Other Rejection
+
+[Cluster: Request → direct mapping to subclusters:]
+
+  - submit reminder => Request - submit reminder

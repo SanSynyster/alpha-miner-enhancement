@@ -1,0 +1,29 @@
+Batch content:
+[
+  "declaration final_approved by supervisor",
+  "declaration rejected by administration",
+  "declaration final_approved by director",
+  "permit approved by administration",
+  "({'permit approved by pre_approver', 'permit approved by budget owner'}, {'permit approved by supervisor', 'permit rejected by supervisor'})"
+]
+
+LLM Output:
+ Here is a possible solution:
+
+```json
+{
+  "declaration final_approved by supervisor": "declaration approved by manager",
+  "declaration rejected by administration": "declaration denied by department head",
+  "declaration final_approved by director": "declaration approved by executive",
+  "permit approved by administration": "permit approved by government agency",
+  {"permit approved by pre_approver": "permit approved for preliminary review", "permit approved by budget owner": "permit approved for budget review", "permit approved by supervisor": "permit rejected by supervisor"}
+}
+```
+
+In this example, I used the following reasoning:
+
+- "declaration final\_approved by supervisor" becomes "declaration approved by manager" since a supervisor is typically one level below an executive in a hierarchy and only the final step of approval would be considered.
+- "declaration rejected by administration" becomes "declaration denied by department head" as administration typically refers to the departments within an organization, and it is unlikely that the entire administration would reject a declaration. A department head could reject a declaration on behalf of the administration.
+- "permit approved by administration" remains unchanged since it may refer to a government agency or similar entity, not necessarily an internal department within an organization.
+- The permit entries use tuple notation to represent multiple synonyms for the same concept (i.e., approval or rejection by a supervisor). In this case, I chose to map each non-standard form to the more common "permit rejected by supervisor". Alternatively, you could map them to separate values if it makes more sense in your specific context.
+

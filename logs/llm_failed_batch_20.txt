@@ -1,0 +1,14 @@
+ Here is a JSON dictionary mapping each exact 3-step pattern to a descriptive label based on the given context:
+
+```json
+{
+  ["Declaration Submit By Employee", "Declaration Rejected By Administration", "Declaration Submit By Employee"]: "Resubmission After Administrative Rejection",
+  ["Declaration Rejected By Administration", "Declaration Submit By Employee", "Declaration Rejected By Administration"]: "Second Resubmission After Administrative Rejection",
+  ["Declaration Submit By Employee", "Declaration Rejected By Administration", "Declaration Submit By Employee"]: "Third Resubmission After Administrative Rejection",
+  ["Declaration Rejected By Administration", "Declaration Submit By Employee", "Declaration Rejected By Administration"]: "Fourth Resubmission After Administrative Rejection",
+  // Continue the pattern as needed, adjusting the label for each resubmission
+}
+```
+
+This approach allows for easy scalability, as you can add more cases by simply appending new entries to the dictionary. The labels are descriptive and natural, following your guidelines.
+

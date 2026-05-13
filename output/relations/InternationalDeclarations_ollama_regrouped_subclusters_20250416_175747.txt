@@ -1,0 +1,42 @@
+
+[Cluster: Submission → regrouped into subclusters:]
+
+  - declaration submitted by employee => Submitted by Employee - Initial Submissions
+  - permit submitted by employee => Submission Awaiting Review
+
+[Cluster: Approval → regrouped into subclusters:]
+
+  - permit final_approved by supervisor => Supervisor Approvals
+  - declaration approved by supervisor => Supervisor Approvals
+  - declaration final_approved by director => Director Approvals
+  - permit approved by pre_approver => Pre-Approver Approvals
+  - declaration approved by pre_approver => Pre-Approver Approvals
+  - permit final_approved by director => Director Approvals
+  - permit approved by administration => Administration Approvals
+  - declaration approved by administration => Administration Approvals
+  - declaration approved by budget owner => Budget Owner Approvals
+
+[Cluster: Rejection → regrouped into subclusters:]
+
+  - declaration rejected by employee => Employee Rejections
+  - permit rejected by employee => Employee Rejections
+  - declaration rejected by supervisor => Supervisor Rejections
+  - permit rejected by supervisor => Supervisor Rejections
+  - declaration rejected by pre_approver => Pre-Approver Rejections
+  - permit rejected by pre_approver => Pre-Approver Rejections
+  - declaration rejected by director => Higher Authority Rejections
+  - permit rejected by director => Higher Authority Rejections
+  - declaration rejected by administration => Administrative & Budgetary Rejections
+  - permit rejected by administration => Administrative & Budgetary Rejections
+  - declaration rejected by budget owner => Administrative & Budgetary Rejections
+  - permit rejected by budget owner => Administrative & Budgetary Rejections
+
+[Cluster: Handling → regrouped into subclusters:]
+
+  - declaration saved by employee => Employee Initiated Events
+  - payment handled => Payment Processing
+
+[Cluster: Request → regrouped into subclusters:]
+
+  - request payment => Payment Requests
+  - send reminder => Reminder Sends

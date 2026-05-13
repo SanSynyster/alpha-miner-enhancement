@@ -20,7 +20,13 @@ os.makedirs("logs", exist_ok=True)
 exclude_noise = "--exclude-noise" in sys.argv
 input_path = sys.argv[1]
 file_name = os.path.splitext(os.path.basename(input_path))[0]
-output_dir = "data/processed"
+if len(sys.argv) > 2 and not sys.argv[2].startswith("--"):
+    output_path = sys.argv[2]
+    output_dir = os.path.dirname(output_path) or "."
+else:
+    output_path = None
+    output_dir = "data/processed"
+os.makedirs(output_dir, exist_ok=True)
 
 # Load the XES event log
 log = pm4py.read_xes(input_path)
@@ -1278,8 +1284,12 @@ for col in main_columns:
 if missing_summary.sum() == 0:
     print("✅ No missing values detected in the key columns.")
 
-csv_path = os.path.join(output_dir, f"{file_name}_cleaned.csv")
-xes_path = os.path.join(output_dir, f"{file_name}_cleaned.xes")
+if output_path:
+    xes_path = output_path
+    csv_path = os.path.splitext(output_path)[0] + ".csv"
+else:
+    csv_path = os.path.join(output_dir, f"{file_name}_cleaned.csv")
+    xes_path = os.path.join(output_dir, f"{file_name}_cleaned.xes")
 
 df.to_csv(csv_path, index=False)
 from pm4py.objects.conversion.log import converter as log_converter

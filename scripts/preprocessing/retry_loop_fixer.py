@@ -140,9 +140,11 @@ def detect_retry_loops(df, case_col="case:concept:name", activity_col="concept:n
 def main():
     parser = argparse.ArgumentParser(description="Detect and fix retry loops")
     parser.add_argument("input_path", help="Path to the input CSV or XES file")
+    parser.add_argument("output_path", nargs="?", help="Optional output XES path")
     args = parser.parse_args()
 
     input_path = args.input_path
+    output_path = args.output_path
     print("📂 Loading input file...")
     print(f"📄 Input file: {input_path}")
 
@@ -251,9 +253,14 @@ def main():
     print(f"✅ Detected {len(retry_loops)} retry loop instances saved to {output_json}")
 
     print("📤 Saving fixed CSV and XES files...")
-    base, _ = os.path.splitext(input_path)
-    output_csv = base + "_fixed.csv"
-    output_xes = base + "_fixed.xes"
+    if output_path:
+        output_xes = output_path
+        output_csv = os.path.splitext(output_path)[0] + ".csv"
+        os.makedirs(os.path.dirname(output_xes) or ".", exist_ok=True)
+    else:
+        base, _ = os.path.splitext(input_path)
+        output_csv = base + "_fixed.csv"
+        output_xes = base + "_fixed.xes"
 
     log_df = dataframe_utils.convert_timestamp_columns_in_df(df)
     event_log = log_converter.apply(log_df)

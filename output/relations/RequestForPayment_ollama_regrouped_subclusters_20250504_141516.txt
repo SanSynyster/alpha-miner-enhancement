@@ -1,0 +1,45 @@
+
+[Cluster: Request → regrouped into subclusters:]
+
+  - request for payment submit by employee => Initial Submission
+  - payment details validation by finance team => Payment Verification
+  - request assigned to approver(s) => Approval Workflow Initiation
+  - approver(s) make decision on request => Decision Making
+  - execution of approved payment request => Final Execution
+
+[Cluster: Approval → regrouped into subclusters:]
+
+  - request for payment approve by pre approver => Preliminary Approval Stages
+  - request for payment approve by administration => Preliminary Approval Stages
+  - request for payment approve by supervisor => Supervisory Approval Stage
+  - request for payment for approval by supervisor => Supervisory Approval Stage
+  - request for payment approve by director => Managerial Approval Stage
+  - request for payment approve by budget owner => Budget-specific Approval Stage
+  - request for payment for approval by administration => Final Decision Gate
+
+[Cluster: Rejection → regrouped into subclusters:]
+
+  - request for payment rejected by pre approver => Initial Rejection by Pre Approver
+  - request for payment rejected by supervisor => Rejection by Supervisor
+  - request for payment rejected by employee => Rejection by Employee
+  - request for payment rejected by administration => Rejection by Administration
+  - request for payment rejected by budget owner => Rejection by Budget Owner
+  - request for payment rejected by missing => Rejection by Budget Owner
+
+[Cluster: Submission → regrouped into subclusters:]
+
+  - submit payment request => Initial Payment Request
+  - request for financial review => Financial Review
+  - receive financial review results => Financial Review
+  - internal approval request => Internal Approval
+  - approve internal payment request => Internal Approval
+  - deny internal payment request => Internal Approval
+  - request for external verification => External Verification
+  - receive external verification results => External Verification
+  - execute payment => Final Payment Execution
+  - confirm payment execution => Final Payment Execution
+
+[Cluster: Handling → regrouped into subclusters:]
+
+  - payment handled => Payment Processing Initiation
+  - request for payment saved by employee => Employee Record Keeping

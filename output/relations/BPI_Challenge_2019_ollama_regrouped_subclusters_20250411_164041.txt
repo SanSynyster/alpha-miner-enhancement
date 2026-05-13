@@ -1,0 +1,58 @@
+
+[Cluster: Handling → regrouped into subclusters:]
+
+  - vendor creates invoice => Invoice Management
+  - reverse invoice payment => Invoice Management
+  - void invoice => Invoice Management
+  - update price => Invoice Management
+  - update quantity => Invoice Management
+  - reverse subsequent invoice => Invoice Management
+  - record receipt => Goods Receipt and Returns
+  - void goods receipt => Goods Receipt and Returns
+  - record payment receipt => Payment Handling
+  - unblock payment => Payment Handling
+  - impose payment block => Order and Payment Blocks
+  - update delivery status => Payment Handling
+  - record subsequent payment => Payment Handling
+  - receive order acknowledgement => Payment Handling
+  - srm: initiated => SRM (Purchase Order) Operations
+  - srm: in progress => SRM (Purchase Order) Operations
+  - srm: being transferred to execution system => SRM (Purchase Order) Operations
+  - srm: finished => SRM (Purchase Order) Operations
+  - srm: document finalized => SRM (Purchase Order) Operations
+  - srm: deleted => SRM (Purchase Order) Operations
+  - srm: changed transmitted => SRM (Purchase Order) Operations
+  - update order status => SRM (Purchase Order) Operations
+  - remove purchase order line item => SRM (Purchase Order) Operations
+  - block purchase order line item => SRM (Purchase Order) Operations
+  - reactivate purchase order line item => SRM (Purchase Order) Operations
+  - update storage location => SRM (Purchase Order) Operations
+  - update currency => SRM (Purchase Order) Operations
+  - update payment terms => Order and Payment Blocks
+
+[Cluster: Submission → regrouped into subclusters:]
+
+  - create purchase order line item => Purchase Order Line Item Creation
+  - approve purchase order line item => Purchase Order Line Item Approval
+  - reject purchase order line item => Purchase Order Line Item Approval
+  - finalize purchase order => Purchase Order Finalization
+
+[Cluster: Approval → regrouped into subclusters:]
+
+  - approve purchase order => Purchase Order Approvals
+  - approve purchase order release => Purchase Order Approvals
+  - srm: waiting for approval => Pending Approvals
+  - approve purchase requisition release => Purchase Requisition Approvals
+
+[Cluster: Request → regrouped into subclusters:]
+
+  - create purchase request item => Purchase Request Item Creation
+  - approve purchase request => Purchase Request Approval
+  - modify purchase request item => Purchase Request Approval
+  - reject purchase request => Purchase Request Rejection
+  - submit purchase request => Purchase Request Submission
+
+[Cluster: Rejection → regrouped into subclusters:]
+
+  - srm: transfer failed (e.sys.) => System Errors During Transfer
+  - update rejection status => Automated System Rejections

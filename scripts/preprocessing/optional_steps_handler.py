@@ -44,6 +44,7 @@ def main():
         sys.exit(1)
 
     file_path = sys.argv[1]
+    output_path = sys.argv[2] if len(sys.argv) > 2 else None
     log = xes_importer.apply(file_path)
     df = log_converter.apply(log, variant=log_converter.Variants.TO_DATA_FRAME)
     traces = extract_traces(df)
@@ -92,11 +93,12 @@ def main():
 
     df = dataframe_utils.convert_timestamp_columns_in_df(df)
     updated_log = log_converter.apply(df, variant=log_converter.Variants.TO_EVENT_LOG)
-    output_path = file_path.replace(".xes", "_optional_removed.xes")
+    output_path = output_path or file_path.replace(".xes", "_optional_removed.xes")
+    os.makedirs(os.path.dirname(output_path) or ".", exist_ok=True)
     xes_exporter.apply(updated_log, output_path)
     print(f"🗃️ Updated log saved to: {output_path}")
     # Also export final DataFrame to CSV for auditing or LLM repair
-    csv_output_path = file_path.replace(".xes", "_optional_removed.csv")
+    csv_output_path = os.path.splitext(output_path)[0] + ".csv"
     df.to_csv(csv_output_path, index=False)
     print(f"📄 CSV version of updated log saved to: {csv_output_path}")
 

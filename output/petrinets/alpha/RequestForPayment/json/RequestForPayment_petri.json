@@ -1,0 +1,366 @@
+{
+    "places": [
+        "({'Request For Payment REJECTED by PRE_APPROVER', 'Request For Payment REJECTED by SUPERVISOR', 'Request For Payment REJECTED by ADMINISTRATION', 'Request For Payment REJECTED by BUDGET OWNER'}, {'Request For Payment REJECTED by EMPLOYEE'})",
+        "({'Request For Payment FINAL_APPROVED by SUPERVISOR'}, {'Payment Handled', 'Request For Payment REJECTED by MISSING'})",
+        "({'Request For Payment APPROVED by BUDGET OWNER', 'Request For Payment REJECTED by MISSING'}, {'Request For Payment SUBMITTED by EMPLOYEE'})",
+        "({'Request For Payment FINAL_APPROVED by DIRECTOR', 'Request For Payment FINAL_APPROVED by SUPERVISOR'}, {'Request Payment'})",
+        "({'Request For Payment FINAL_APPROVED by SUPERVISOR', 'Request For Payment APPROVED by SUPERVISOR'}, {'Request Payment'})",
+        "({'Request For Payment SUBMITTED by EMPLOYEE'}, {'Request For Payment REJECTED by PRE_APPROVER', 'Request For Payment APPROVED by PRE_APPROVER', 'Request For Payment APPROVED by ADMINISTRATION'})",
+        "start",
+        "({'Request For Payment APPROVED by PRE_APPROVER', 'Request For Payment APPROVED by BUDGET OWNER'}, {'Request For Payment REJECTED by SUPERVISOR', 'Request For Payment FINAL_APPROVED by SUPERVISOR'})",
+        "({'Request For Payment APPROVED by ADMINISTRATION'}, {'Request For Payment FOR_APPROVAL by SUPERVISOR', 'Request For Payment FINAL_APPROVED by SUPERVISOR', 'Request For Payment REJECTED by SUPERVISOR', 'Request For Payment APPROVED by SUPERVISOR', 'Request For Payment FINAL_APPROVED by BUDGET OWNER', 'Request For Payment REJECTED by BUDGET OWNER'})",
+        "end",
+        "({'Request For Payment SUBMITTED by EMPLOYEE'}, {'Request For Payment APPROVED by PRE_APPROVER', 'Request For Payment REJECTED by PRE_APPROVER', 'Request For Payment APPROVED by SUPERVISOR'})",
+        "({'Request For Payment APPROVED by BUDGET OWNER'}, {'Request For Payment REJECTED by SUPERVISOR', 'Request For Payment FINAL_APPROVED by SUPERVISOR', 'Request For Payment APPROVED by SUPERVISOR'})",
+        "({'Request Payment'}, {'Request For Payment REJECTED by MISSING'})",
+        "({'Request For Payment SUBMITTED by EMPLOYEE'}, {'Request For Payment REJECTED by PRE_APPROVER', 'Request For Payment FINAL_APPROVED by SUPERVISOR', 'Request For Payment APPROVED by SUPERVISOR'})",
+        "({'Request For Payment APPROVED by PRE_APPROVER'}, {'Request For Payment FINAL_APPROVED by DIRECTOR', 'Request For Payment REJECTED by SUPERVISOR', 'Request For Payment FINAL_APPROVED by SUPERVISOR'})",
+        "({'Request For Payment APPROVED by ADMINISTRATION'}, {'Request For Payment FOR_APPROVAL by SUPERVISOR', 'Request For Payment FINAL_APPROVED by BUDGET OWNER', 'Request For Payment REJECTED by BUDGET OWNER', 'Request For Payment APPROVED by BUDGET OWNER'})",
+        "({'Request For Payment APPROVED by PRE_APPROVER', 'Request For Payment APPROVED by ADMINISTRATION'}, {'Request For Payment REJECTED by SUPERVISOR', 'Request For Payment FINAL_APPROVED by SUPERVISOR'})",
+        "({'Request For Payment REJECTED by EMPLOYEE'}, {'Request For Payment SAVED by EMPLOYEE'})",
+        "({'Request For Payment FINAL_APPROVED by BUDGET OWNER', 'Request For Payment FINAL_APPROVED by SUPERVISOR'}, {'Payment Handled'})"
+    ],
+    "transitions": [
+        "Request For Payment FINAL_APPROVED by SUPERVISOR",
+        "Payment Handled",
+        "Request For Payment APPROVED by PRE_APPROVER",
+        "Request For Payment APPROVED by ADMINISTRATION",
+        "Request For Payment REJECTED by EMPLOYEE",
+        "Request For Payment FOR_APPROVAL by ADMINISTRATION",
+        "Request For Payment REJECTED by BUDGET OWNER",
+        "Request For Payment APPROVED by SUPERVISOR",
+        "Request Payment",
+        "Request For Payment REJECTED by SUPERVISOR",
+        "Request For Payment REJECTED by ADMINISTRATION",
+        "Request For Payment REJECTED by MISSING",
+        "Request For Payment APPROVED by BUDGET OWNER",
+        "Request For Payment SAVED by EMPLOYEE",
+        "Request For Payment SUBMITTED by EMPLOYEE",
+        "Request For Payment REJECTED by PRE_APPROVER",
+        "Request For Payment FINAL_APPROVED by DIRECTOR",
+        "Request For Payment FOR_APPROVAL by SUPERVISOR",
+        "Request For Payment FINAL_APPROVED by BUDGET OWNER"
+    ],
+    "arcs": [
+        {
+            "source": "({'Request For Payment APPROVED by ADMINISTRATION'}, {'Request For Payment FOR_APPROVAL by SUPERVISOR', 'Request For Payment FINAL_APPROVED by SUPERVISOR', 'Request For Payment REJECTED by SUPERVISOR', 'Request For Payment APPROVED by SUPERVISOR', 'Request For Payment FINAL_APPROVED by BUDGET OWNER', 'Request For Payment REJECTED by BUDGET OWNER'})",
+            "target": "Request For Payment APPROVED by SUPERVISOR"
+        },
+        {
+            "source": "({'Request For Payment APPROVED by PRE_APPROVER', 'Request For Payment APPROVED by ADMINISTRATION'}, {'Request For Payment REJECTED by SUPERVISOR', 'Request For Payment FINAL_APPROVED by SUPERVISOR'})",
+            "target": "Request For Payment FINAL_APPROVED by SUPERVISOR"
+        },
+        {
+            "source": "({'Request For Payment APPROVED by ADMINISTRATION'}, {'Request For Payment FOR_APPROVAL by SUPERVISOR', 'Request For Payment FINAL_APPROVED by BUDGET OWNER', 'Request For Payment REJECTED by BUDGET OWNER', 'Request For Payment APPROVED by BUDGET OWNER'})",
+            "target": "Request For Payment FOR_APPROVAL by SUPERVISOR"
+        },
+        {
+            "source": "Request For Payment APPROVED by BUDGET OWNER",
+            "target": "({'Request For Payment APPROVED by PRE_APPROVER', 'Request For Payment APPROVED by BUDGET OWNER'}, {'Request For Payment REJECTED by SUPERVISOR', 'Request For Payment FINAL_APPROVED by SUPERVISOR'})"
+        },
+        {
+            "source": "({'Request For Payment APPROVED by BUDGET OWNER'}, {'Request For Payment REJECTED by SUPERVISOR', 'Request For Payment FINAL_APPROVED by SUPERVISOR', 'Request For Payment APPROVED by SUPERVISOR'})",
+            "target": "Request For Payment APPROVED by SUPERVISOR"
+        },
+        {
+            "source": "Request For Payment FINAL_APPROVED by DIRECTOR",
+            "target": "end"
+        },
+        {
+            "source": "({'Request Payment'}, {'Request For Payment REJECTED by MISSING'})",
+            "target": "Request For Payment REJECTED by MISSING"
+        },
+        {
+            "source": "Request For Payment REJECTED by SUPERVISOR",
+            "target": "end"
+        },
+        {
+            "source": "Request For Payment REJECTED by MISSING",
+            "target": "end"
+        },
+        {
+            "source": "({'Request For Payment SUBMITTED by EMPLOYEE'}, {'Request For Payment REJECTED by PRE_APPROVER', 'Request For Payment FINAL_APPROVED by SUPERVISOR', 'Request For Payment APPROVED by SUPERVISOR'})",
+            "target": "Request For Payment REJECTED by PRE_APPROVER"
+        },
+        {
+            "source": "Request For Payment SUBMITTED by EMPLOYEE",
+            "target": "({'Request For Payment SUBMITTED by EMPLOYEE'}, {'Request For Payment APPROVED by PRE_APPROVER', 'Request For Payment REJECTED by PRE_APPROVER', 'Request For Payment APPROVED by SUPERVISOR'})"
+        },
+        {
+            "source": "({'Request For Payment SUBMITTED by EMPLOYEE'}, {'Request For Payment REJECTED by PRE_APPROVER', 'Request For Payment APPROVED by PRE_APPROVER', 'Request For Payment APPROVED by ADMINISTRATION'})",
+            "target": "Request For Payment APPROVED by ADMINISTRATION"
+        },
+        {
+            "source": "({'Request For Payment APPROVED by PRE_APPROVER', 'Request For Payment APPROVED by ADMINISTRATION'}, {'Request For Payment REJECTED by SUPERVISOR', 'Request For Payment FINAL_APPROVED by SUPERVISOR'})",
+            "target": "Request For Payment REJECTED by SUPERVISOR"
+        },
+        {
+            "source": "({'Request For Payment APPROVED by PRE_APPROVER'}, {'Request For Payment FINAL_APPROVED by DIRECTOR', 'Request For Payment REJECTED by SUPERVISOR', 'Request For Payment FINAL_APPROVED by SUPERVISOR'})",
+            "target": "Request For Payment FINAL_APPROVED by DIRECTOR"
+        },
+        {
+            "source": "Request For Payment APPROVED by PRE_APPROVER",
+            "target": "({'Request For Payment APPROVED by PRE_APPROVER', 'Request For Payment APPROVED by BUDGET OWNER'}, {'Request For Payment REJECTED by SUPERVISOR', 'Request For Payment FINAL_APPROVED by SUPERVISOR'})"
+        },
+        {
+            "source": "Request For Payment REJECTED by PRE_APPROVER",
+            "target": "({'Request For Payment REJECTED by PRE_APPROVER', 'Request For Payment REJECTED by SUPERVISOR', 'Request For Payment REJECTED by ADMINISTRATION', 'Request For Payment REJECTED by BUDGET OWNER'}, {'Request For Payment REJECTED by EMPLOYEE'})"
+        },
+        {
+            "source": "Request For Payment FINAL_APPROVED by BUDGET OWNER",
+            "target": "({'Request For Payment FINAL_APPROVED by BUDGET OWNER', 'Request For Payment FINAL_APPROVED by SUPERVISOR'}, {'Payment Handled'})"
+        },
+        {
+            "source": "({'Request For Payment APPROVED by ADMINISTRATION'}, {'Request For Payment FOR_APPROVAL by SUPERVISOR', 'Request For Payment FINAL_APPROVED by SUPERVISOR', 'Request For Payment REJECTED by SUPERVISOR', 'Request For Payment APPROVED by SUPERVISOR', 'Request For Payment FINAL_APPROVED by BUDGET OWNER', 'Request For Payment REJECTED by BUDGET OWNER'})",
+            "target": "Request For Payment REJECTED by SUPERVISOR"
+        },
+        {
+            "source": "({'Request For Payment REJECTED by PRE_APPROVER', 'Request For Payment REJECTED by SUPERVISOR', 'Request For Payment REJECTED by ADMINISTRATION', 'Request For Payment REJECTED by BUDGET OWNER'}, {'Request For Payment REJECTED by EMPLOYEE'})",
+            "target": "Request For Payment REJECTED by EMPLOYEE"
+        },
+        {
+            "source": "Request For Payment APPROVED by ADMINISTRATION",
+            "target": "({'Request For Payment APPROVED by ADMINISTRATION'}, {'Request For Payment FOR_APPROVAL by SUPERVISOR', 'Request For Payment FINAL_APPROVED by BUDGET OWNER', 'Request For Payment REJECTED by BUDGET OWNER', 'Request For Payment APPROVED by BUDGET OWNER'})"
+        },
+        {
+            "source": "Request For Payment APPROVED by ADMINISTRATION",
+            "target": "({'Request For Payment APPROVED by PRE_APPROVER', 'Request For Payment APPROVED by ADMINISTRATION'}, {'Request For Payment REJECTED by SUPERVISOR', 'Request For Payment FINAL_APPROVED by SUPERVISOR'})"
+        },
+        {
+            "source": "Request For Payment REJECTED by SUPERVISOR",
+            "target": "({'Request For Payment REJECTED by PRE_APPROVER', 'Request For Payment REJECTED by SUPERVISOR', 'Request For Payment REJECTED by ADMINISTRATION', 'Request For Payment REJECTED by BUDGET OWNER'}, {'Request For Payment REJECTED by EMPLOYEE'})"
+        },
+        {
+            "source": "({'Request For Payment APPROVED by BUDGET OWNER'}, {'Request For Payment REJECTED by SUPERVISOR', 'Request For Payment FINAL_APPROVED by SUPERVISOR', 'Request For Payment APPROVED by SUPERVISOR'})",
+            "target": "Request For Payment FINAL_APPROVED by SUPERVISOR"
+        },
+        {
+            "source": "({'Request For Payment APPROVED by ADMINISTRATION'}, {'Request For Payment FOR_APPROVAL by SUPERVISOR', 'Request For Payment FINAL_APPROVED by BUDGET OWNER', 'Request For Payment REJECTED by BUDGET OWNER', 'Request For Payment APPROVED by BUDGET OWNER'})",
+            "target": "Request For Payment APPROVED by BUDGET OWNER"
+        },
+        {
+            "source": "({'Request For Payment REJECTED by EMPLOYEE'}, {'Request For Payment SAVED by EMPLOYEE'})",
+            "target": "Request For Payment SAVED by EMPLOYEE"
+        },
+        {
+            "source": "({'Request For Payment FINAL_APPROVED by SUPERVISOR'}, {'Payment Handled', 'Request For Payment REJECTED by MISSING'})",
+            "target": "Request For Payment REJECTED by MISSING"
+        },
+        {
+            "source": "Request For Payment REJECTED by ADMINISTRATION",
+            "target": "end"
+        },
+        {
+            "source": "Payment Handled",
+            "target": "end"
+        },
+        {
+            "source": "Request Payment",
+            "target": "({'Request Payment'}, {'Request For Payment REJECTED by MISSING'})"
+        },
+        {
+            "source": "({'Request For Payment APPROVED by BUDGET OWNER', 'Request For Payment REJECTED by MISSING'}, {'Request For Payment SUBMITTED by EMPLOYEE'})",
+            "target": "Request For Payment SUBMITTED by EMPLOYEE"
+        },
+        {
+            "source": "({'Request For Payment FINAL_APPROVED by DIRECTOR', 'Request For Payment FINAL_APPROVED by SUPERVISOR'}, {'Request Payment'})",
+            "target": "Request Payment"
+        },
+        {
+            "source": "Request For Payment SUBMITTED by EMPLOYEE",
+            "target": "({'Request For Payment SUBMITTED by EMPLOYEE'}, {'Request For Payment REJECTED by PRE_APPROVER', 'Request For Payment FINAL_APPROVED by SUPERVISOR', 'Request For Payment APPROVED by SUPERVISOR'})"
+        },
+        {
+            "source": "({'Request For Payment SUBMITTED by EMPLOYEE'}, {'Request For Payment APPROVED by PRE_APPROVER', 'Request For Payment REJECTED by PRE_APPROVER', 'Request For Payment APPROVED by SUPERVISOR'})",
+            "target": "Request For Payment APPROVED by SUPERVISOR"
+        },
+        {
+            "source": "({'Request For Payment SUBMITTED by EMPLOYEE'}, {'Request For Payment REJECTED by PRE_APPROVER', 'Request For Payment APPROVED by PRE_APPROVER', 'Request For Payment APPROVED by ADMINISTRATION'})",
+            "target": "Request For Payment APPROVED by PRE_APPROVER"
+        },
+        {
+            "source": "Request For Payment APPROVED by PRE_APPROVER",
+            "target": "({'Request For Payment APPROVED by PRE_APPROVER'}, {'Request For Payment FINAL_APPROVED by DIRECTOR', 'Request For Payment REJECTED by SUPERVISOR', 'Request For Payment FINAL_APPROVED by SUPERVISOR'})"
+        },
+        {
+            "source": "({'Request For Payment SUBMITTED by EMPLOYEE'}, {'Request For Payment REJECTED by PRE_APPROVER', 'Request For Payment APPROVED by PRE_APPROVER', 'Request For Payment APPROVED by ADMINISTRATION'})",
+            "target": "Request For Payment REJECTED by PRE_APPROVER"
+        },
+        {
+            "source": "({'Request For Payment APPROVED by ADMINISTRATION'}, {'Request For Payment FOR_APPROVAL by SUPERVISOR', 'Request For Payment FINAL_APPROVED by SUPERVISOR', 'Request For Payment REJECTED by SUPERVISOR', 'Request For Payment APPROVED by SUPERVISOR', 'Request For Payment FINAL_APPROVED by BUDGET OWNER', 'Request For Payment REJECTED by BUDGET OWNER'})",
+            "target": "Request For Payment FINAL_APPROVED by SUPERVISOR"
+        },
+        {
+            "source": "Request For Payment REJECTED by BUDGET OWNER",
+            "target": "({'Request For Payment REJECTED by PRE_APPROVER', 'Request For Payment REJECTED by SUPERVISOR', 'Request For Payment REJECTED by ADMINISTRATION', 'Request For Payment REJECTED by BUDGET OWNER'}, {'Request For Payment REJECTED by EMPLOYEE'})"
+        },
+        {
+            "source": "Request For Payment APPROVED by PRE_APPROVER",
+            "target": "({'Request For Payment APPROVED by PRE_APPROVER', 'Request For Payment APPROVED by ADMINISTRATION'}, {'Request For Payment REJECTED by SUPERVISOR', 'Request For Payment FINAL_APPROVED by SUPERVISOR'})"
+        },
+        {
+            "source": "({'Request For Payment APPROVED by ADMINISTRATION'}, {'Request For Payment FOR_APPROVAL by SUPERVISOR', 'Request For Payment FINAL_APPROVED by SUPERVISOR', 'Request For Payment REJECTED by SUPERVISOR', 'Request For Payment APPROVED by SUPERVISOR', 'Request For Payment FINAL_APPROVED by BUDGET OWNER', 'Request For Payment REJECTED by BUDGET OWNER'})",
+            "target": "Request For Payment REJECTED by BUDGET OWNER"
+        },
+        {
+            "source": "({'Request For Payment APPROVED by BUDGET OWNER'}, {'Request For Payment REJECTED by SUPERVISOR', 'Request For Payment FINAL_APPROVED by SUPERVISOR', 'Request For Payment APPROVED by SUPERVISOR'})",
+            "target": "Request For Payment REJECTED by SUPERVISOR"
+        },
+        {
+            "source": "({'Request For Payment SUBMITTED by EMPLOYEE'}, {'Request For Payment APPROVED by PRE_APPROVER', 'Request For Payment REJECTED by PRE_APPROVER', 'Request For Payment APPROVED by SUPERVISOR'})",
+            "target": "Request For Payment APPROVED by PRE_APPROVER"
+        },
+        {
+            "source": "({'Request For Payment APPROVED by ADMINISTRATION'}, {'Request For Payment FOR_APPROVAL by SUPERVISOR', 'Request For Payment FINAL_APPROVED by BUDGET OWNER', 'Request For Payment REJECTED by BUDGET OWNER', 'Request For Payment APPROVED by BUDGET OWNER'})",
+            "target": "Request For Payment REJECTED by BUDGET OWNER"
+        },
+        {
+            "source": "({'Request For Payment APPROVED by PRE_APPROVER', 'Request For Payment APPROVED by BUDGET OWNER'}, {'Request For Payment REJECTED by SUPERVISOR', 'Request For Payment FINAL_APPROVED by SUPERVISOR'})",
+            "target": "Request For Payment FINAL_APPROVED by SUPERVISOR"
+        },
+        {
+            "source": "({'Request For Payment FINAL_APPROVED by SUPERVISOR'}, {'Payment Handled', 'Request For Payment REJECTED by MISSING'})",
+            "target": "Payment Handled"
+        },
+        {
+            "source": "Request For Payment SAVED by EMPLOYEE",
+            "target": "end"
+        },
+        {
+            "source": "start",
+            "target": "Request For Payment SAVED by EMPLOYEE"
+        },
+        {
+            "source": "Request For Payment FINAL_APPROVED by SUPERVISOR",
+            "target": "end"
+        },
+        {
+            "source": "Request For Payment REJECTED by EMPLOYEE",
+            "target": "({'Request For Payment REJECTED by EMPLOYEE'}, {'Request For Payment SAVED by EMPLOYEE'})"
+        },
+        {
+            "source": "Request For Payment REJECTED by MISSING",
+            "target": "({'Request For Payment APPROVED by BUDGET OWNER', 'Request For Payment REJECTED by MISSING'}, {'Request For Payment SUBMITTED by EMPLOYEE'})"
+        },
+        {
+            "source": "Request For Payment FINAL_APPROVED by SUPERVISOR",
+            "target": "({'Request For Payment FINAL_APPROVED by DIRECTOR', 'Request For Payment FINAL_APPROVED by SUPERVISOR'}, {'Request Payment'})"
+        },
+        {
+            "source": "Request For Payment APPROVED by SUPERVISOR",
+            "target": "({'Request For Payment FINAL_APPROVED by SUPERVISOR', 'Request For Payment APPROVED by SUPERVISOR'}, {'Request Payment'})"
+        },
+        {
+            "source": "({'Request For Payment SUBMITTED by EMPLOYEE'}, {'Request For Payment REJECTED by PRE_APPROVER', 'Request For Payment FINAL_APPROVED by SUPERVISOR', 'Request For Payment APPROVED by SUPERVISOR'})",
+            "target": "Request For Payment APPROVED by SUPERVISOR"
+        },
+        {
+            "source": "({'Request For Payment SUBMITTED by EMPLOYEE'}, {'Request For Payment APPROVED by PRE_APPROVER', 'Request For Payment REJECTED by PRE_APPROVER', 'Request For Payment APPROVED by SUPERVISOR'})",
+            "target": "Request For Payment REJECTED by PRE_APPROVER"
+        },
+        {
+            "source": "Request For Payment SUBMITTED by EMPLOYEE",
+            "target": "({'Request For Payment SUBMITTED by EMPLOYEE'}, {'Request For Payment REJECTED by PRE_APPROVER', 'Request For Payment APPROVED by PRE_APPROVER', 'Request For Payment APPROVED by ADMINISTRATION'})"
+        },
+        {
+            "source": "Request For Payment REJECTED by ADMINISTRATION",
+            "target": "({'Request For Payment REJECTED by PRE_APPROVER', 'Request For Payment REJECTED by SUPERVISOR', 'Request For Payment REJECTED by ADMINISTRATION', 'Request For Payment REJECTED by BUDGET OWNER'}, {'Request For Payment REJECTED by EMPLOYEE'})"
+        },
+        {
+            "source": "({'Request For Payment APPROVED by ADMINISTRATION'}, {'Request For Payment FOR_APPROVAL by SUPERVISOR', 'Request For Payment FINAL_APPROVED by SUPERVISOR', 'Request For Payment REJECTED by SUPERVISOR', 'Request For Payment APPROVED by SUPERVISOR', 'Request For Payment FINAL_APPROVED by BUDGET OWNER', 'Request For Payment REJECTED by BUDGET OWNER'})",
+            "target": "Request For Payment FOR_APPROVAL by SUPERVISOR"
+        },
+        {
+            "source": "({'Request For Payment FINAL_APPROVED by BUDGET OWNER', 'Request For Payment FINAL_APPROVED by SUPERVISOR'}, {'Payment Handled'})",
+            "target": "Payment Handled"
+        },
+        {
+            "source": "({'Request For Payment APPROVED by PRE_APPROVER'}, {'Request For Payment FINAL_APPROVED by DIRECTOR', 'Request For Payment REJECTED by SUPERVISOR', 'Request For Payment FINAL_APPROVED by SUPERVISOR'})",
+            "target": "Request For Payment FINAL_APPROVED by SUPERVISOR"
+        },
+        {
+            "source": "({'Request For Payment APPROVED by ADMINISTRATION'}, {'Request For Payment FOR_APPROVAL by SUPERVISOR', 'Request For Payment FINAL_APPROVED by SUPERVISOR', 'Request For Payment REJECTED by SUPERVISOR', 'Request For Payment APPROVED by SUPERVISOR', 'Request For Payment FINAL_APPROVED by BUDGET OWNER', 'Request For Payment REJECTED by BUDGET OWNER'})",
+            "target": "Request For Payment FINAL_APPROVED by BUDGET OWNER"
+        },
+        {
+            "source": "Request For Payment APPROVED by BUDGET OWNER",
+            "target": "({'Request For Payment APPROVED by BUDGET OWNER'}, {'Request For Payment REJECTED by SUPERVISOR', 'Request For Payment FINAL_APPROVED by SUPERVISOR', 'Request For Payment APPROVED by SUPERVISOR'})"
+        },
+        {
+            "source": "({'Request For Payment APPROVED by ADMINISTRATION'}, {'Request For Payment FOR_APPROVAL by SUPERVISOR', 'Request For Payment FINAL_APPROVED by BUDGET OWNER', 'Request For Payment REJECTED by BUDGET OWNER', 'Request For Payment APPROVED by BUDGET OWNER'})",
+            "target": "Request For Payment FINAL_APPROVED by BUDGET OWNER"
+        },
+        {
+            "source": "({'Request For Payment APPROVED by PRE_APPROVER', 'Request For Payment APPROVED by BUDGET OWNER'}, {'Request For Payment REJECTED by SUPERVISOR', 'Request For Payment FINAL_APPROVED by SUPERVISOR'})",
+            "target": "Request For Payment REJECTED by SUPERVISOR"
+        },
+        {
+            "source": "Request For Payment FINAL_APPROVED by SUPERVISOR",
+            "target": "({'Request For Payment FINAL_APPROVED by SUPERVISOR'}, {'Payment Handled', 'Request For Payment REJECTED by MISSING'})"
+        },
+        {
+            "source": "Request For Payment FOR_APPROVAL by SUPERVISOR",
+            "target": "end"
+        },
+        {
+            "source": "start",
+            "target": "Request For Payment SUBMITTED by EMPLOYEE"
+        },
+        {
+            "source": "Request Payment",
+            "target": "end"
+        },
+        {
+            "source": "Request For Payment REJECTED by EMPLOYEE",
+            "target": "end"
+        },
+        {
+            "source": "Request For Payment APPROVED by BUDGET OWNER",
+            "target": "({'Request For Payment APPROVED by BUDGET OWNER', 'Request For Payment REJECTED by MISSING'}, {'Request For Payment SUBMITTED by EMPLOYEE'})"
+        },
+        {
+            "source": "Request For Payment FINAL_APPROVED by DIRECTOR",
+            "target": "({'Request For Payment FINAL_APPROVED by DIRECTOR', 'Request For Payment FINAL_APPROVED by SUPERVISOR'}, {'Request Payment'})"
+        },
+        {
+            "source": "Request For Payment FINAL_APPROVED by SUPERVISOR",
+            "target": "({'Request For Payment FINAL_APPROVED by SUPERVISOR', 'Request For Payment APPROVED by SUPERVISOR'}, {'Request Payment'})"
+        },
+        {
+            "source": "({'Request For Payment FINAL_APPROVED by SUPERVISOR', 'Request For Payment APPROVED by SUPERVISOR'}, {'Request Payment'})",
+            "target": "Request Payment"
+        },
+        {
+            "source": "({'Request For Payment SUBMITTED by EMPLOYEE'}, {'Request For Payment REJECTED by PRE_APPROVER', 'Request For Payment FINAL_APPROVED by SUPERVISOR', 'Request For Payment APPROVED by SUPERVISOR'})",
+            "target": "Request For Payment FINAL_APPROVED by SUPERVISOR"
+        },
+        {
+            "source": "Request For Payment FINAL_APPROVED by SUPERVISOR",
+            "target": "({'Request For Payment FINAL_APPROVED by BUDGET OWNER', 'Request For Payment FINAL_APPROVED by SUPERVISOR'}, {'Payment Handled'})"
+        },
+        {
+            "source": "Request For Payment APPROVED by ADMINISTRATION",
+            "target": "({'Request For Payment APPROVED by ADMINISTRATION'}, {'Request For Payment FOR_APPROVAL by SUPERVISOR', 'Request For Payment FINAL_APPROVED by SUPERVISOR', 'Request For Payment REJECTED by SUPERVISOR', 'Request For Payment APPROVED by SUPERVISOR', 'Request For Payment FINAL_APPROVED by BUDGET OWNER', 'Request For Payment REJECTED by BUDGET OWNER'})"
+        },
+        {
+            "source": "({'Request For Payment APPROVED by PRE_APPROVER'}, {'Request For Payment FINAL_APPROVED by DIRECTOR', 'Request For Payment REJECTED by SUPERVISOR', 'Request For Payment FINAL_APPROVED by SUPERVISOR'})",
+            "target": "Request For Payment REJECTED by SUPERVISOR"
+        }
+    ],
+    "initial_marking": [
+        "({'Request For Payment REJECTED by EMPLOYEE'}, {'Request For Payment SAVED by EMPLOYEE'})",
+        "start",
+        "({'Request For Payment APPROVED by BUDGET OWNER', 'Request For Payment REJECTED by MISSING'}, {'Request For Payment SUBMITTED by EMPLOYEE'})"
+    ],
+    "final_marking": [
+        "end",
+        "({'Request For Payment FINAL_APPROVED by DIRECTOR', 'Request For Payment FINAL_APPROVED by SUPERVISOR'}, {'Request Payment'})",
+        "({'Request For Payment FINAL_APPROVED by SUPERVISOR'}, {'Payment Handled', 'Request For Payment REJECTED by MISSING'})",
+        "({'Request For Payment FINAL_APPROVED by SUPERVISOR', 'Request For Payment APPROVED by SUPERVISOR'}, {'Request Payment'})",
+        "({'Request For Payment FINAL_APPROVED by BUDGET OWNER', 'Request For Payment FINAL_APPROVED by SUPERVISOR'}, {'Payment Handled'})",
+        "({'Request For Payment REJECTED by EMPLOYEE'}, {'Request For Payment SAVED by EMPLOYEE'})",
+        "({'Request Payment'}, {'Request For Payment REJECTED by MISSING'})",
+        "({'Request For Payment REJECTED by PRE_APPROVER', 'Request For Payment REJECTED by SUPERVISOR', 'Request For Payment REJECTED by ADMINISTRATION', 'Request For Payment REJECTED by BUDGET OWNER'}, {'Request For Payment REJECTED by EMPLOYEE'})",
+        "({'Request For Payment APPROVED by BUDGET OWNER', 'Request For Payment REJECTED by MISSING'}, {'Request For Payment SUBMITTED by EMPLOYEE'})"
+    ]
+}

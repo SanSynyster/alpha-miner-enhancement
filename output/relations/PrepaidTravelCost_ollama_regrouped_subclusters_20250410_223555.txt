@@ -1,0 +1,42 @@
+
+[Cluster: Submission → regrouped into subclusters:]
+
+  - permit submitted by employee => Employee Submissions
+  - request for payment submitted by employee => Payment Requests - Employee Initiated
+
+[Cluster: Handling → regrouped into subclusters:]
+
+  - permit final_approved by supervisor => Supervisor Approvals
+  - request for payment final_approved by supervisor => Supervisor Approvals
+  - permit final_approved by director => High-Level Approvals
+  - request for payment approved by pre_approver => Pre-Approvals
+  - payment handled => Payment Handling
+
+[Cluster: Rejection → regrouped into subclusters:]
+
+  - request for payment rejected by missing => Rejections due to Lack of Required Information
+  - permit rejected by missing => Rejections due to Lack of Required Information
+  - request for payment rejected by pre_approver => Pre-Approver Rejections
+  - permit rejected by pre_approver => Pre-Approver Rejections
+  - request for payment rejected by employee => Employee Rejections
+  - permit rejected by employee => Employee Rejections
+  - request for payment rejected by supervisor => Supervisor Rejections
+  - permit rejected by supervisor => Supervisor Rejections
+  - request for payment rejected by administration => High-Level Approvals Rejections
+  - permit rejected by administration => High-Level Approvals Rejections
+  - request for payment rejected by budget owner => High-Level Approvals Rejections
+
+[Cluster: Approval → regrouped into subclusters:]
+
+  - permit approved by supervisor => Approval - Supervisor Approvals
+  - request for payment approved by supervisor => Approval - Supervisor Approvals
+  - permit approved by pre_approver => Pre-Approver Approvals
+  - permit approved by administration => Other Approvals
+  - request for payment approved by administration => Administration Approvals
+  - permit approved by budget owner => Other Approvals
+  - request for payment approved by budget owner => Budget Owner Approvals
+
+[Cluster: Request → regrouped into subclusters:]
+
+  - request payment => Payment Requests Initiated
+  - request for payment saved by employee => Saved Payment Requests

@@ -1,0 +1,26 @@
+Batch content:
+[
+  "declaration approved by administration",
+  "end",
+  "({'end trip'}, {'permit rejected by missing', 'declaration approved by supervisor', 'permit rejected by budget owner'})",
+  "({'declaration approved by pre_approver'}, {'start trip', 'declaration final_approved by director'})",
+  "permit approved by pre_approver"
+]
+
+LLM Output:
+ Here is the JSON dictionary mapping non-standard or alternate forms to a standard form based on your provided examples:
+
+```json
+{
+  "declaration approved by administration": "declaration approved by manager",
+  "end": "", // No need to map as it seems to be just an end point and not part of the event itself
+  ["permit rejected by missing", "permit rejected by budget owner"]: "permit denied",
+  ["permits rejected by supervisor", "start trip", "declaration final_approved by director"]: [
+    "permission denied by supervisor",
+    "journey started",
+    "declaration approved by director"
+  ]
+  // Note that 'declaration approved by pre_approver' is not in the list provided, but it can be added if there's a corresponding standard form.
+}
+```
+

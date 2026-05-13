@@ -1,0 +1,43 @@
+
+[Cluster: Submission → regrouped into subclusters:]
+
+  - permit submit by employee => Employee Permit Submit (Approval)
+  - declaration submit by employee => Employee Declaration Submit (Rejection)
+  - submit payment request => Payment Request Submit (Rejection)
+
+[Cluster: Approval → regrouped into subclusters:]
+
+  - permit approve by supervisor => Supervisory Approval
+  - declaration approve by supervisor => Supervisory Approval
+  - permit approve by administration => Administrative Approval
+  - declaration approve by administration => Administrative Approval
+  - permit approve by budget owner => Budget Owner Approval
+  - declaration approve by budget owner => Budget Owner Approval
+  - permit approve by director => Director Approval
+  - declaration approve by director => Director Approval
+  - permit approve by pre approver => Pre-Approver Approval
+  - declaration approve by pre approver => Pre-Approver Approval
+
+[Cluster: Handling → direct mapping to subclusters:]
+
+  - payment handled => Handling - payment handled
+  - declaration saved by employee => Handling - declaration saved by employee
+
+[Cluster: Rejection → regrouped into subclusters:]
+
+  - declaration rejected by administration => Administration Rejections
+  - permit rejected by administration => Administration Rejections
+  - declaration rejected by employee => Employee Rejections
+  - permit rejected by employee => Employee Rejections
+  - declaration rejected by budget owner => Budget Owner Rejections
+  - permit rejected by budget owner => Budget Owner Rejections
+  - declaration rejected by supervisor => Supervisor Rejections
+  - permit rejected by supervisor => Supervisor Rejections
+  - declaration rejected by director => Director Rejections
+  - permit rejected by director => Director Rejections
+  - declaration rejected by pre approver => Pre Approver Rejections
+  - permit rejected by pre approver => Pre Approver Rejections
+
+[Cluster: Request → direct mapping to subclusters:]
+
+  - submit reminder => Request - submit reminder

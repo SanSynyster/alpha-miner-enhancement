@@ -1,0 +1,128 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<pnml>
+  <net id="alpha_classic_net_1746839178.1535501" type="http://www.pnml.org/version-2009/grammar/pnmlcoremodel">
+    <name>
+      <text>alpha_classic_net_1746839178.1535501</text>
+    </name>
+    <page id="n0">
+      <place id="start">
+        <name>
+          <text>start</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+      </place>
+      <place id="({'Request - send reminder'}, {'Rejection - reject request'})">
+        <name>
+          <text>({'Request - send reminder'}, {'Rejection - reject request'})</text>
+        </name>
+      </place>
+      <place id="({'Approval - Other Reviewer'}, {'Request - send reminder'})">
+        <name>
+          <text>({'Approval - Other Reviewer'}, {'Request - send reminder'})</text>
+        </name>
+      </place>
+      <place id="end">
+        <name>
+          <text>end</text>
+        </name>
+      </place>
+      <place id="({'Request - submit request'}, {'Approval - approve request'})">
+        <name>
+          <text>({'Request - submit request'}, {'Approval - approve request'})</text>
+        </name>
+      </place>
+      <place id="({'Request - submit request', 'Rejection - reject request'}, {'Approval - Other Reviewer'})">
+        <name>
+          <text>({'Request - submit request', 'Rejection - reject request'}, {'Approval - Other Reviewer'})</text>
+        </name>
+      </place>
+      <place id="({'Approval - approve request', 'Rejection - reject request'}, {'Approval - Other Reviewer'})">
+        <name>
+          <text>({'Approval - approve request', 'Rejection - reject request'}, {'Approval - Other Reviewer'})</text>
+        </name>
+      </place>
+      <transition id="Approval - Identity Verifier">
+        <name>
+          <text>Approval - Identity Verifier</text>
+        </name>
+      </transition>
+      <transition id="Approval - Decision Maker">
+        <name>
+          <text>Approval - Decision Maker</text>
+        </name>
+      </transition>
+      <transition id="Approval - Other Reviewer">
+        <name>
+          <text>Approval - Other Reviewer</text>
+        </name>
+      </transition>
+      <transition id="Rejection - reject request">
+        <name>
+          <text>Rejection - reject request</text>
+        </name>
+      </transition>
+      <transition id="Request - submit request">
+        <name>
+          <text>Request - submit request</text>
+        </name>
+      </transition>
+      <transition id="Request - send reminder">
+        <name>
+          <text>Request - send reminder</text>
+        </name>
+      </transition>
+      <transition id="Approval - approve request">
+        <name>
+          <text>Approval - approve request</text>
+        </name>
+      </transition>
+      <transition id="Approval - Reviewer">
+        <name>
+          <text>Approval - Reviewer</text>
+        </name>
+      </transition>
+      <arc id="4997714176" source="Approval - Reviewer" target="end"/>
+      <arc id="4997714944" source="Request - send reminder" target="({'Request - send reminder'}, {'Rejection - reject request'})"/>
+      <arc id="4997715328" source="Rejection - reject request" target="({'Request - submit request', 'Rejection - reject request'}, {'Approval - Other Reviewer'})"/>
+      <arc id="4997715712" source="Rejection - reject request" target="({'Approval - approve request', 'Rejection - reject request'}, {'Approval - Other Reviewer'})"/>
+      <arc id="4997680672" source="start" target="Approval - Identity Verifier"/>
+      <arc id="4997681056" source="Approval - Decision Maker" target="end"/>
+      <arc id="4997714080" source="Approval - Other Reviewer" target="end"/>
+      <arc id="4997715232" source="Request - submit request" target="({'Request - submit request', 'Rejection - reject request'}, {'Approval - Other Reviewer'})"/>
+      <arc id="4997714464" source="({'Approval - Other Reviewer'}, {'Request - send reminder'})" target="Request - send reminder"/>
+      <arc id="4997715616" source="Approval - approve request" target="({'Approval - approve request', 'Rejection - reject request'}, {'Approval - Other Reviewer'})"/>
+      <arc id="4997680960" source="Request - send reminder" target="end"/>
+      <arc id="4997680576" source="start" target="Approval - Reviewer"/>
+      <arc id="4997713984" source="Approval - Identity Verifier" target="end"/>
+      <arc id="4997714368" source="Approval - Other Reviewer" target="({'Approval - Other Reviewer'}, {'Request - send reminder'})"/>
+      <arc id="4997714752" source="({'Request - submit request'}, {'Approval - approve request'})" target="Approval - approve request"/>
+      <arc id="4997680480" source="start" target="Request - submit request"/>
+      <arc id="4997680864" source="Request - submit request" target="end"/>
+      <arc id="4997715040" source="({'Request - send reminder'}, {'Rejection - reject request'})" target="Rejection - reject request"/>
+      <arc id="4997715424" source="({'Request - submit request', 'Rejection - reject request'}, {'Approval - Other Reviewer'})" target="Approval - Other Reviewer"/>
+      <arc id="4997714656" source="Request - submit request" target="({'Request - submit request'}, {'Approval - approve request'})"/>
+      <arc id="4997715808" source="({'Approval - approve request', 'Rejection - reject request'}, {'Approval - Other Reviewer'})" target="Approval - Other Reviewer"/>
+    </page>
+    <finalmarkings>
+      <marking>
+        <place idref="end">
+          <text>1</text>
+        </place>
+        <place idref="({'Approval - Other Reviewer'}, {'Request - send reminder'})">
+          <text>1</text>
+        </place>
+        <place idref="({'Request - submit request', 'Rejection - reject request'}, {'Approval - Other Reviewer'})">
+          <text>1</text>
+        </place>
+        <place idref="({'Request - submit request'}, {'Approval - approve request'})">
+          <text>1</text>
+        </place>
+        <place idref="({'Request - send reminder'}, {'Rejection - reject request'})">
+          <text>1</text>
+        </place>
+      </marking>
+    </finalmarkings>
+  </net>
+</pnml>

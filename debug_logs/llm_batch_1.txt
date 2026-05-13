@@ -1,0 +1,29 @@
+Batch content:
+[
+  "declaration rejected by supervisor",
+  "({'declaration submitted by employee'}, {'permit rejected by missing', 'declaration approved by pre_approver'})",
+  "({'declaration final_approved by supervisor', 'declaration approved by supervisor'}, {'request payment'})",
+  "({'permit approved by pre_approver', 'permit approved by administration'}, {'permit approved by supervisor', 'permit rejected by supervisor'})",
+  "end"
+]
+
+LLM Output:
+ Here is a possible solution for the provided list:
+
+```json
+{
+  "declaration rejected by supervisor": "declaration rejected",
+  "declaration submitted by employee": "declaration submitted",
+  "permit rejected by missing": "permit rejected",
+  "declaration approved by pre_approver": "declaration approved",
+  "declaration final_approved by supervisor": "declaration approved",
+  "request payment": "make payment request",
+  "permit approved by pre_approver": "permit approved",
+  "permit approved by administration": "permit approved",
+  "permit approved by supervisor": "permit approved",
+  "permit rejected by supervisor": "permit rejected"
+}
+```
+
+In this example, I grouped the entries that refer to the same concept but are worded differently using a list. For instance, both "declaration final_approved by supervisor" and "declaration approved by supervisor" should be mapped to "declaration approved". The standard form for the events is given in the first position of each group while the alternative forms are provided as elements within the list. Also, I added a new key "make payment request" for the event that was not explicitly defined in the original data but seemed related to the concept of "request payment".
+

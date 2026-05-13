@@ -1,0 +1,69 @@
+
+[Cluster: Start → regrouped into subclusters:]
+
+  - synthetic start => User Onboarding
+  - user provides personal data => Data Gathering Initiation
+  - system requests data access => Data Gathering Initiation
+  - user sets up account preferences => Account Configuration
+  - system configures account settings => Account Configuration
+  - system assesses user risk level => Risk Assessment
+  - user completes identity verification => Risk Assessment
+  - user selects initial product => Initial Product Selection
+  - system recommends products => Initial Product Selection
+
+[Cluster: Submission → regrouped into subclusters:]
+
+  - permit submit by employee => Initial Request Submission
+  - submit payment request => Payment Request Submission
+
+[Cluster: Approval → regrouped into subclusters:]
+
+  - permit approve by supervisor => Supervisor Approval
+  - request for payment approve by supervisor => Supervisor Approval
+  - permit approve by pre approver => Pre Approver Approval
+  - request for payment approve by pre approver => Pre Approver Approval
+  - permit approve by director => Director Approval
+  - request for payment approve by director => Director Approval
+  - permit approve by administration => Administration Approval
+  - request for payment approve by administration => Administration Approval
+  - request for payment approve by budget owner => Budget Owner Approval
+  - permit approve by budget owner => Budget Owner Approval
+
+[Cluster: Request → regrouped into subclusters:]
+
+  - request for payment submit by employee => Employee Payment Request Initiation
+  - payment approval request by HR => Payment Request Review by HR
+  - approval of payment request by finance department => Payment Approval by Finance
+  - disbursement of approved payment => Payment Processing
+  - verification of received payment by employee => Payment Receipt Verification
+
+[Cluster: Rejection → regrouped into subclusters:]
+
+  - request for payment rejected by pre approver => Initial Rejection by Pre-Approver
+  - permit rejected by pre approver => Initial Rejection by Pre-Approver
+  - request for payment rejected by employee => Rejection by Employees
+  - permit rejected by employee => Rejection by Employees
+  - permit rejected by supervisor => Supervisory Rejection
+  - request for payment rejected by supervisor => Supervisory Rejection
+  - request for payment rejected by administration => Administrative Rejection
+  - permit rejected by administration => Administrative Rejection
+  - request for payment rejected by budget owner => Final Rejection by Budget Owner
+  - permit rejected by budget owner => Final Rejection by Budget Owner
+
+[Cluster: End → regrouped into subclusters:]
+
+  - event 1 => Customer Feedback Collection
+  - event 2 => Customer Feedback Collection
+  - event 3 => Customer Feedback Collection
+  - event 4 => Product Return Confirmation
+  - event 5 => Product Return Confirmation
+  - event 6 => Subscription Cancellation Acknowledgement
+  - event 7 => Subscription Cancellation Acknowledgement
+  - event 8 => Dispute Resolution Verdict
+  - event 9 => Dispute Resolution Verdict
+  - synthetic end => Synthetic End Processing
+
+[Cluster: Handling → regrouped into subclusters:]
+
+  - payment handled => Initial Payment Processing
+  - request for payment saved by employee => Payment Request Storage

@@ -1,0 +1,313 @@
+{
+    "places": [
+        "start",
+        "({'Request Payment', 'Declaration FOR_APPROVAL by PRE_APPROVER', 'Declaration FOR_APPROVAL by SUPERVISOR'}, {'Declaration REJECTED by MISSING'})",
+        "({'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration FOR_APPROVAL by PRE_APPROVER', 'Declaration FOR_APPROVAL by SUPERVISOR'}, {'Declaration REJECTED by MISSING'})",
+        "({'Declaration APPROVED by ADMINISTRATION'}, {'Declaration REJECTED by BUDGET OWNER', 'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration REJECTED by SUPERVISOR'})",
+        "({'Declaration FINAL_APPROVED by SUPERVISOR'}, {'Payment Handled', 'Declaration REJECTED by MISSING'})",
+        "({'Declaration SUBMITTED by EMPLOYEE', 'Declaration APPROVED by BUDGET OWNER'}, {'Declaration FINAL_APPROVED by SUPERVISOR'})",
+        "({'Request Payment'}, {'Declaration REJECTED by MISSING', 'Payment Handled'})",
+        "end",
+        "({'Declaration REJECTED by BUDGET OWNER', 'Declaration REJECTED by MISSING'}, {'Declaration SUBMITTED by EMPLOYEE'})",
+        "({'Declaration REJECTED by SUPERVISOR'}, {'Request Payment', 'Declaration REJECTED by EMPLOYEE'})",
+        "({'Declaration APPROVED by ADMINISTRATION'}, {'Declaration REJECTED by BUDGET OWNER', 'Declaration APPROVED by BUDGET OWNER'})",
+        "({'Declaration APPROVED by PRE_APPROVER', 'Declaration APPROVED by BUDGET OWNER'}, {'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration REJECTED by SUPERVISOR'})",
+        "({'Declaration APPROVED by PRE_APPROVER', 'Declaration APPROVED by ADMINISTRATION'}, {'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration REJECTED by SUPERVISOR'})",
+        "({'Declaration SUBMITTED by EMPLOYEE'}, {'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration FOR_APPROVAL by PRE_APPROVER', 'Declaration FOR_APPROVAL by SUPERVISOR'})",
+        "({'Declaration REJECTED by PRE_APPROVER', 'Declaration REJECTED by ADMINISTRATION', 'Declaration REJECTED by BUDGET OWNER', 'Declaration REJECTED by SUPERVISOR', 'Payment Handled'}, {'Declaration REJECTED by EMPLOYEE'})",
+        "({'Declaration SUBMITTED by EMPLOYEE'}, {'Declaration APPROVED by ADMINISTRATION', 'Declaration APPROVED by PRE_APPROVER', 'Declaration FOR_APPROVAL by PRE_APPROVER', 'Declaration FOR_APPROVAL by SUPERVISOR'})",
+        "({'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration REJECTED by SUPERVISOR', 'Declaration SAVED by EMPLOYEE'}, {'Request Payment'})"
+    ],
+    "transitions": [
+        "Declaration FOR_APPROVAL by SUPERVISOR",
+        "Declaration APPROVED by PRE_APPROVER",
+        "Declaration FINAL_APPROVED by SUPERVISOR",
+        "Payment Handled",
+        "Declaration SUBMITTED by EMPLOYEE",
+        "Declaration APPROVED by BUDGET OWNER",
+        "Declaration REJECTED by PRE_APPROVER",
+        "Declaration REJECTED by ADMINISTRATION",
+        "Declaration FOR_APPROVAL by PRE_APPROVER",
+        "Request Payment",
+        "Declaration REJECTED by SUPERVISOR",
+        "Declaration REJECTED by BUDGET OWNER",
+        "Declaration SAVED by EMPLOYEE",
+        "Declaration REJECTED by EMPLOYEE",
+        "Declaration REJECTED by MISSING",
+        "Declaration APPROVED by ADMINISTRATION",
+        "Declaration FOR_APPROVAL by ADMINISTRATION"
+    ],
+    "arcs": [
+        {
+            "source": "({'Declaration SUBMITTED by EMPLOYEE'}, {'Declaration APPROVED by ADMINISTRATION', 'Declaration APPROVED by PRE_APPROVER', 'Declaration FOR_APPROVAL by PRE_APPROVER', 'Declaration FOR_APPROVAL by SUPERVISOR'})",
+            "target": "Declaration APPROVED by ADMINISTRATION"
+        },
+        {
+            "source": "Declaration REJECTED by BUDGET OWNER",
+            "target": "({'Declaration REJECTED by PRE_APPROVER', 'Declaration REJECTED by ADMINISTRATION', 'Declaration REJECTED by BUDGET OWNER', 'Declaration REJECTED by SUPERVISOR', 'Payment Handled'}, {'Declaration REJECTED by EMPLOYEE'})"
+        },
+        {
+            "source": "({'Declaration FINAL_APPROVED by SUPERVISOR'}, {'Payment Handled', 'Declaration REJECTED by MISSING'})",
+            "target": "Declaration REJECTED by MISSING"
+        },
+        {
+            "source": "({'Declaration SUBMITTED by EMPLOYEE', 'Declaration APPROVED by BUDGET OWNER'}, {'Declaration FINAL_APPROVED by SUPERVISOR'})",
+            "target": "Declaration FINAL_APPROVED by SUPERVISOR"
+        },
+        {
+            "source": "start",
+            "target": "Declaration SUBMITTED by EMPLOYEE"
+        },
+        {
+            "source": "Declaration REJECTED by MISSING",
+            "target": "end"
+        },
+        {
+            "source": "Declaration SAVED by EMPLOYEE",
+            "target": "end"
+        },
+        {
+            "source": "({'Request Payment'}, {'Declaration REJECTED by MISSING', 'Payment Handled'})",
+            "target": "Payment Handled"
+        },
+        {
+            "source": "({'Declaration REJECTED by BUDGET OWNER', 'Declaration REJECTED by MISSING'}, {'Declaration SUBMITTED by EMPLOYEE'})",
+            "target": "Declaration SUBMITTED by EMPLOYEE"
+        },
+        {
+            "source": "({'Declaration REJECTED by SUPERVISOR'}, {'Request Payment', 'Declaration REJECTED by EMPLOYEE'})",
+            "target": "Declaration REJECTED by EMPLOYEE"
+        },
+        {
+            "source": "({'Declaration APPROVED by ADMINISTRATION'}, {'Declaration REJECTED by BUDGET OWNER', 'Declaration APPROVED by BUDGET OWNER'})",
+            "target": "Declaration APPROVED by BUDGET OWNER"
+        },
+        {
+            "source": "({'Declaration APPROVED by PRE_APPROVER', 'Declaration APPROVED by ADMINISTRATION'}, {'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration REJECTED by SUPERVISOR'})",
+            "target": "Declaration REJECTED by SUPERVISOR"
+        },
+        {
+            "source": "({'Declaration SUBMITTED by EMPLOYEE'}, {'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration FOR_APPROVAL by PRE_APPROVER', 'Declaration FOR_APPROVAL by SUPERVISOR'})",
+            "target": "Declaration FINAL_APPROVED by SUPERVISOR"
+        },
+        {
+            "source": "({'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration FOR_APPROVAL by PRE_APPROVER', 'Declaration FOR_APPROVAL by SUPERVISOR'}, {'Declaration REJECTED by MISSING'})",
+            "target": "Declaration REJECTED by MISSING"
+        },
+        {
+            "source": "({'Declaration APPROVED by ADMINISTRATION'}, {'Declaration REJECTED by BUDGET OWNER', 'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration REJECTED by SUPERVISOR'})",
+            "target": "Declaration REJECTED by BUDGET OWNER"
+        },
+        {
+            "source": "Declaration SUBMITTED by EMPLOYEE",
+            "target": "({'Declaration SUBMITTED by EMPLOYEE'}, {'Declaration APPROVED by ADMINISTRATION', 'Declaration APPROVED by PRE_APPROVER', 'Declaration FOR_APPROVAL by PRE_APPROVER', 'Declaration FOR_APPROVAL by SUPERVISOR'})"
+        },
+        {
+            "source": "Declaration REJECTED by ADMINISTRATION",
+            "target": "({'Declaration REJECTED by PRE_APPROVER', 'Declaration REJECTED by ADMINISTRATION', 'Declaration REJECTED by BUDGET OWNER', 'Declaration REJECTED by SUPERVISOR', 'Payment Handled'}, {'Declaration REJECTED by EMPLOYEE'})"
+        },
+        {
+            "source": "Declaration SAVED by EMPLOYEE",
+            "target": "({'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration REJECTED by SUPERVISOR', 'Declaration SAVED by EMPLOYEE'}, {'Request Payment'})"
+        },
+        {
+            "source": "({'Declaration SUBMITTED by EMPLOYEE'}, {'Declaration APPROVED by ADMINISTRATION', 'Declaration APPROVED by PRE_APPROVER', 'Declaration FOR_APPROVAL by PRE_APPROVER', 'Declaration FOR_APPROVAL by SUPERVISOR'})",
+            "target": "Declaration FOR_APPROVAL by SUPERVISOR"
+        },
+        {
+            "source": "({'Declaration REJECTED by PRE_APPROVER', 'Declaration REJECTED by ADMINISTRATION', 'Declaration REJECTED by BUDGET OWNER', 'Declaration REJECTED by SUPERVISOR', 'Payment Handled'}, {'Declaration REJECTED by EMPLOYEE'})",
+            "target": "Declaration REJECTED by EMPLOYEE"
+        },
+        {
+            "source": "Declaration SUBMITTED by EMPLOYEE",
+            "target": "({'Declaration SUBMITTED by EMPLOYEE'}, {'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration FOR_APPROVAL by PRE_APPROVER', 'Declaration FOR_APPROVAL by SUPERVISOR'})"
+        },
+        {
+            "source": "({'Declaration FINAL_APPROVED by SUPERVISOR'}, {'Payment Handled', 'Declaration REJECTED by MISSING'})",
+            "target": "Payment Handled"
+        },
+        {
+            "source": "Declaration REJECTED by MISSING",
+            "target": "({'Declaration REJECTED by BUDGET OWNER', 'Declaration REJECTED by MISSING'}, {'Declaration SUBMITTED by EMPLOYEE'})"
+        },
+        {
+            "source": "Declaration REJECTED by EMPLOYEE",
+            "target": "end"
+        },
+        {
+            "source": "Declaration REJECTED by SUPERVISOR",
+            "target": "end"
+        },
+        {
+            "source": "Declaration APPROVED by BUDGET OWNER",
+            "target": "({'Declaration SUBMITTED by EMPLOYEE', 'Declaration APPROVED by BUDGET OWNER'}, {'Declaration FINAL_APPROVED by SUPERVISOR'})"
+        },
+        {
+            "source": "({'Request Payment'}, {'Declaration REJECTED by MISSING', 'Payment Handled'})",
+            "target": "Declaration REJECTED by MISSING"
+        },
+        {
+            "source": "({'Declaration REJECTED by SUPERVISOR'}, {'Request Payment', 'Declaration REJECTED by EMPLOYEE'})",
+            "target": "Request Payment"
+        },
+        {
+            "source": "({'Declaration APPROVED by ADMINISTRATION'}, {'Declaration REJECTED by BUDGET OWNER', 'Declaration APPROVED by BUDGET OWNER'})",
+            "target": "Declaration REJECTED by BUDGET OWNER"
+        },
+        {
+            "source": "({'Declaration APPROVED by PRE_APPROVER', 'Declaration APPROVED by BUDGET OWNER'}, {'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration REJECTED by SUPERVISOR'})",
+            "target": "Declaration REJECTED by SUPERVISOR"
+        },
+        {
+            "source": "({'Declaration APPROVED by PRE_APPROVER', 'Declaration APPROVED by ADMINISTRATION'}, {'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration REJECTED by SUPERVISOR'})",
+            "target": "Declaration FINAL_APPROVED by SUPERVISOR"
+        },
+        {
+            "source": "Declaration FOR_APPROVAL by SUPERVISOR",
+            "target": "({'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration FOR_APPROVAL by PRE_APPROVER', 'Declaration FOR_APPROVAL by SUPERVISOR'}, {'Declaration REJECTED by MISSING'})"
+        },
+        {
+            "source": "Declaration APPROVED by ADMINISTRATION",
+            "target": "({'Declaration APPROVED by ADMINISTRATION'}, {'Declaration REJECTED by BUDGET OWNER', 'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration REJECTED by SUPERVISOR'})"
+        },
+        {
+            "source": "Declaration REJECTED by PRE_APPROVER",
+            "target": "({'Declaration REJECTED by PRE_APPROVER', 'Declaration REJECTED by ADMINISTRATION', 'Declaration REJECTED by BUDGET OWNER', 'Declaration REJECTED by SUPERVISOR', 'Payment Handled'}, {'Declaration REJECTED by EMPLOYEE'})"
+        },
+        {
+            "source": "Declaration REJECTED by SUPERVISOR",
+            "target": "({'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration REJECTED by SUPERVISOR', 'Declaration SAVED by EMPLOYEE'}, {'Request Payment'})"
+        },
+        {
+            "source": "({'Declaration SUBMITTED by EMPLOYEE'}, {'Declaration APPROVED by ADMINISTRATION', 'Declaration APPROVED by PRE_APPROVER', 'Declaration FOR_APPROVAL by PRE_APPROVER', 'Declaration FOR_APPROVAL by SUPERVISOR'})",
+            "target": "Declaration FOR_APPROVAL by PRE_APPROVER"
+        },
+        {
+            "source": "Payment Handled",
+            "target": "({'Declaration REJECTED by PRE_APPROVER', 'Declaration REJECTED by ADMINISTRATION', 'Declaration REJECTED by BUDGET OWNER', 'Declaration REJECTED by SUPERVISOR', 'Payment Handled'}, {'Declaration REJECTED by EMPLOYEE'})"
+        },
+        {
+            "source": "({'Request Payment', 'Declaration FOR_APPROVAL by PRE_APPROVER', 'Declaration FOR_APPROVAL by SUPERVISOR'}, {'Declaration REJECTED by MISSING'})",
+            "target": "Declaration REJECTED by MISSING"
+        },
+        {
+            "source": "Request Payment",
+            "target": "({'Request Payment', 'Declaration FOR_APPROVAL by PRE_APPROVER', 'Declaration FOR_APPROVAL by SUPERVISOR'}, {'Declaration REJECTED by MISSING'})"
+        },
+        {
+            "source": "Declaration REJECTED by BUDGET OWNER",
+            "target": "({'Declaration REJECTED by BUDGET OWNER', 'Declaration REJECTED by MISSING'}, {'Declaration SUBMITTED by EMPLOYEE'})"
+        },
+        {
+            "source": "Declaration REJECTED by ADMINISTRATION",
+            "target": "end"
+        },
+        {
+            "source": "Declaration SUBMITTED by EMPLOYEE",
+            "target": "({'Declaration SUBMITTED by EMPLOYEE', 'Declaration APPROVED by BUDGET OWNER'}, {'Declaration FINAL_APPROVED by SUPERVISOR'})"
+        },
+        {
+            "source": "Request Payment",
+            "target": "({'Request Payment'}, {'Declaration REJECTED by MISSING', 'Payment Handled'})"
+        },
+        {
+            "source": "Declaration FINAL_APPROVED by SUPERVISOR",
+            "target": "({'Declaration FINAL_APPROVED by SUPERVISOR'}, {'Payment Handled', 'Declaration REJECTED by MISSING'})"
+        },
+        {
+            "source": "Declaration REJECTED by SUPERVISOR",
+            "target": "({'Declaration REJECTED by SUPERVISOR'}, {'Request Payment', 'Declaration REJECTED by EMPLOYEE'})"
+        },
+        {
+            "source": "Declaration APPROVED by ADMINISTRATION",
+            "target": "({'Declaration APPROVED by ADMINISTRATION'}, {'Declaration REJECTED by BUDGET OWNER', 'Declaration APPROVED by BUDGET OWNER'})"
+        },
+        {
+            "source": "Declaration APPROVED by PRE_APPROVER",
+            "target": "({'Declaration APPROVED by PRE_APPROVER', 'Declaration APPROVED by BUDGET OWNER'}, {'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration REJECTED by SUPERVISOR'})"
+        },
+        {
+            "source": "({'Declaration APPROVED by PRE_APPROVER', 'Declaration APPROVED by BUDGET OWNER'}, {'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration REJECTED by SUPERVISOR'})",
+            "target": "Declaration FINAL_APPROVED by SUPERVISOR"
+        },
+        {
+            "source": "Declaration APPROVED by ADMINISTRATION",
+            "target": "({'Declaration APPROVED by PRE_APPROVER', 'Declaration APPROVED by ADMINISTRATION'}, {'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration REJECTED by SUPERVISOR'})"
+        },
+        {
+            "source": "Declaration FOR_APPROVAL by PRE_APPROVER",
+            "target": "({'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration FOR_APPROVAL by PRE_APPROVER', 'Declaration FOR_APPROVAL by SUPERVISOR'}, {'Declaration REJECTED by MISSING'})"
+        },
+        {
+            "source": "({'Declaration APPROVED by ADMINISTRATION'}, {'Declaration REJECTED by BUDGET OWNER', 'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration REJECTED by SUPERVISOR'})",
+            "target": "Declaration REJECTED by SUPERVISOR"
+        },
+        {
+            "source": "Declaration FINAL_APPROVED by SUPERVISOR",
+            "target": "({'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration REJECTED by SUPERVISOR', 'Declaration SAVED by EMPLOYEE'}, {'Request Payment'})"
+        },
+        {
+            "source": "Declaration REJECTED by SUPERVISOR",
+            "target": "({'Declaration REJECTED by PRE_APPROVER', 'Declaration REJECTED by ADMINISTRATION', 'Declaration REJECTED by BUDGET OWNER', 'Declaration REJECTED by SUPERVISOR', 'Payment Handled'}, {'Declaration REJECTED by EMPLOYEE'})"
+        },
+        {
+            "source": "Declaration FOR_APPROVAL by PRE_APPROVER",
+            "target": "({'Request Payment', 'Declaration FOR_APPROVAL by PRE_APPROVER', 'Declaration FOR_APPROVAL by SUPERVISOR'}, {'Declaration REJECTED by MISSING'})"
+        },
+        {
+            "source": "start",
+            "target": "Declaration SAVED by EMPLOYEE"
+        },
+        {
+            "source": "Payment Handled",
+            "target": "end"
+        },
+        {
+            "source": "Declaration APPROVED by BUDGET OWNER",
+            "target": "({'Declaration APPROVED by PRE_APPROVER', 'Declaration APPROVED by BUDGET OWNER'}, {'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration REJECTED by SUPERVISOR'})"
+        },
+        {
+            "source": "Declaration APPROVED by PRE_APPROVER",
+            "target": "({'Declaration APPROVED by PRE_APPROVER', 'Declaration APPROVED by ADMINISTRATION'}, {'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration REJECTED by SUPERVISOR'})"
+        },
+        {
+            "source": "({'Declaration SUBMITTED by EMPLOYEE'}, {'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration FOR_APPROVAL by PRE_APPROVER', 'Declaration FOR_APPROVAL by SUPERVISOR'})",
+            "target": "Declaration FOR_APPROVAL by SUPERVISOR"
+        },
+        {
+            "source": "({'Declaration SUBMITTED by EMPLOYEE'}, {'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration FOR_APPROVAL by PRE_APPROVER', 'Declaration FOR_APPROVAL by SUPERVISOR'})",
+            "target": "Declaration FOR_APPROVAL by PRE_APPROVER"
+        },
+        {
+            "source": "({'Declaration SUBMITTED by EMPLOYEE'}, {'Declaration APPROVED by ADMINISTRATION', 'Declaration APPROVED by PRE_APPROVER', 'Declaration FOR_APPROVAL by PRE_APPROVER', 'Declaration FOR_APPROVAL by SUPERVISOR'})",
+            "target": "Declaration APPROVED by PRE_APPROVER"
+        },
+        {
+            "source": "Declaration FINAL_APPROVED by SUPERVISOR",
+            "target": "({'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration FOR_APPROVAL by PRE_APPROVER', 'Declaration FOR_APPROVAL by SUPERVISOR'}, {'Declaration REJECTED by MISSING'})"
+        },
+        {
+            "source": "({'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration REJECTED by SUPERVISOR', 'Declaration SAVED by EMPLOYEE'}, {'Request Payment'})",
+            "target": "Request Payment"
+        },
+        {
+            "source": "Declaration FOR_APPROVAL by SUPERVISOR",
+            "target": "({'Request Payment', 'Declaration FOR_APPROVAL by PRE_APPROVER', 'Declaration FOR_APPROVAL by SUPERVISOR'}, {'Declaration REJECTED by MISSING'})"
+        },
+        {
+            "source": "({'Declaration APPROVED by ADMINISTRATION'}, {'Declaration REJECTED by BUDGET OWNER', 'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration REJECTED by SUPERVISOR'})",
+            "target": "Declaration FINAL_APPROVED by SUPERVISOR"
+        }
+    ],
+    "initial_marking": [
+        "start",
+        "({'Declaration REJECTED by BUDGET OWNER', 'Declaration REJECTED by MISSING'}, {'Declaration SUBMITTED by EMPLOYEE'})"
+    ],
+    "final_marking": [
+        "({'Declaration REJECTED by PRE_APPROVER', 'Declaration REJECTED by ADMINISTRATION', 'Declaration REJECTED by BUDGET OWNER', 'Declaration REJECTED by SUPERVISOR', 'Payment Handled'}, {'Declaration REJECTED by EMPLOYEE'})",
+        "end",
+        "({'Declaration FINAL_APPROVED by SUPERVISOR', 'Declaration REJECTED by SUPERVISOR', 'Declaration SAVED by EMPLOYEE'}, {'Request Payment'})",
+        "({'Declaration REJECTED by SUPERVISOR'}, {'Request Payment', 'Declaration REJECTED by EMPLOYEE'})",
+        "({'Declaration REJECTED by BUDGET OWNER', 'Declaration REJECTED by MISSING'}, {'Declaration SUBMITTED by EMPLOYEE'})"
+    ]
+}

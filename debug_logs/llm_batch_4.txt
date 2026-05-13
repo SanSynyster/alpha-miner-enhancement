@@ -1,0 +1,27 @@
+Batch content:
+[
+  "({'declaration approved by administration'}, {'declaration final_approved by supervisor', 'declaration rejected by budget owner', 'declaration rejected by supervisor', 'declaration approved by supervisor'})",
+  "declaration approved by supervisor",
+  "permit rejected by budget owner",
+  "({'declaration rejected by pre_approver', 'declaration saved by employee', 'declaration rejected by missing', 'declaration approved by administration'}, {'permit rejected by missing'})",
+  "({'declaration final_approved by supervisor'}, {'payment handled', 'declaration rejected by missing'})"
+]
+
+LLM Output:
+ Here is the JSON dictionary mapping non-standard or alternate forms to a standard form based on the provided list:
+
+```json
+{
+  "declaration approved by administration": "declaration approved",
+  "declaration final_approved by supervisor": "declaration approved",
+  "declaration rejected by budget owner": "declaration rejected",
+  "declaration rejected by supervisor": "declaration rejected",
+  "permit rejected by budget owner": "permit rejected",
+  "declaration rejected by pre_approver": "declaration rejected",
+  "declaration saved by employee": "declaration rejected",
+  "declaration rejected by missing": "declaration rejected",
+  "payment handled": "declaration approved"
+}
+```
+In this case, it's assumed that all events refer to a declaration or permit process. If there are multiple processes involved, more context would be needed to accurately map the forms.
+

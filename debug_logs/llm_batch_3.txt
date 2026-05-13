@@ -1,0 +1,30 @@
+Batch content:
+[
+  "permit rejected by director",
+  "payment handled",
+  "permit rejected by employee",
+  "({'declaration saved by employee', 'declaration submitted by employee'}, {'permit rejected by missing'})",
+  "({'declaration rejected by supervisor', 'declaration rejected by pre_approver', 'declaration rejected by director', 'declaration rejected by administration', 'declaration rejected by budget owner'}, {'declaration rejected by employee'})"
+]
+
+LLM Output:
+ Here is a possible mapping based on the given examples and assuming that "permit" can be considered as a synonym of "declaration":
+
+```JSON
+{
+  "permit rejected by director": "declaration rejected by management",
+  "payment handled": "payment processed",
+  "permit rejected by employee": "declaration rejected by employee",
+  {"declaration saved by employee", "declaration submitted by employee"}: "declaration awaiting review",
+  {
+    "declaration rejected by supervisor",
+    "declaration rejected by pre_approver",
+    "declaration rejected by director",
+    "declaration rejected by administration",
+    "declaration rejected by budget owner"
+  }: "declaration rejected by employee hierarchy"
+}
+```
+
+In this solution, I tried to make the standard forms as clear and comprehensive as possible while still maintaining a reasonable level of similarity with non-standard forms. The use of arrays in some cases reflects the possibility that there might be multiple actors or stages within an "employee hierarchy".
+

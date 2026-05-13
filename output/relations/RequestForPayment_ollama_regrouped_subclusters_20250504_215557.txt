@@ -1,0 +1,41 @@
+
+[Cluster: Request → regrouped into subclusters:]
+
+  - request for payment submit by employee => Initial Request Submission
+  - payment review by manager => Payment Review and Verification
+  - payment verification by accounts department => Payment Review and Verification
+  - approval request sent to supervisor => Approval Workflow Initiation
+  - final approval of payment => Final Approval Stage
+  - payment processed and disbursed => Payment Execution
+
+[Cluster: Approval → regrouped into subclusters:]
+
+  - request for payment approve by pre approver => Initial Approval Stage
+  - request for payment approve by supervisor => Supervisor Approval Stage
+  - request for payment approve by director => Director Approval Stage
+  - request for payment approve by budget owner => Budget Owner Approval Stage
+  - request for payment for approval by administration => Payment Forwarding Stage
+  - request for payment for approval by supervisor => Payment Forwarding Stage
+
+[Cluster: Rejection → regrouped into subclusters:]
+
+  - request for payment rejected by user => User Rejections
+  - request for payment rejected by employee => User Rejections
+  - request for payment rejected by supervisor => Supervisor Rejections
+  - request for payment rejected by pre approver => Pre Approver Rejections
+  - request for payment rejected by administration => Administration Rejections
+  - request for payment rejected by missing => System Rejection - Insufficient Data
+
+[Cluster: Submission → regrouped into subclusters:]
+
+  - submit payment request => Submission - Initial Request Submission
+  - review payment request => Payment Review & Validation
+  - validate payment details => Payment Review & Validation
+  - initiate fund transfer for payment => Funds Transfer Initiation
+  - confirm successful payment => Payment Confirmation
+  - follow-up on unsuccessful payments => Billing Follow-up (if necessary)
+
+[Cluster: Handling → regrouped into subclusters:]
+
+  - payment handled => Payment Execution
+  - request for payment saved by employee => Employee Actions on Requests

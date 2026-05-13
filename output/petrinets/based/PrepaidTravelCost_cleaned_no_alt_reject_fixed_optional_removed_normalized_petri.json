@@ -1,0 +1,964 @@
+{
+    "places": [
+        "({'Request For Payment Approve By Administration'}, {'Request For Payment Rejected By Employee', 'Request For Payment Approve By Budget Owner', 'Request For Payment Saved By Employee'})",
+        "({'Permit Approve By Administration', 'Request For Payment Approve By Supervisor'}, {'Payment Handled'})",
+        "({'Permit Approve By Director', 'Synthetic Start', 'Employee Budget Owner Payment Resubmission Loop', 'Employee Payment Resubmission Loop'}, {'Request For Payment Approve By Administration'})",
+        "({'Request For Payment Approve By Supervisor'}, {'Permit Rejected By Missing', 'Request For Payment Approve By Director'})",
+        "({'Request For Payment Approve By Budget Owner', 'Permit Approve By Administration', 'Request For Payment Approve By Director'}, {'Submit Payment Request'})",
+        "({'Permit Approve By Director', 'Permit Approve By Administration', 'Request For Payment Approve By Director'}, {'Payment Handled'})",
+        "({'Permit Approve By Supervisor'}, {'Request For Payment Rejected By Employee', 'Employee Pre-Approver Payment Resubmission Loop'})",
+        "({'Synthetic Start'}, {'Permit Approve By Pre Approver', 'Employee Payment Administration Loop', 'Permit Approve By Administration', 'Request For Payment Rejected By Employee', 'Permit Administration Resubmission Loop', 'Administration Permit Approval Loop', 'Employee-Supervisor Permit Retry', 'Employee Pre-Approver Permit Submission Loop (No clear retry pattern)'})",
+        "({'Synthetic Start'}, {'Permit Approve By Pre Approver', 'Employee Payment Administration Loop', 'Employee Permit Submission Loop (No clear retry pattern)', 'Request For Payment Approve By Administration', 'Administration Permit Approval Loop', 'Employee-Supervisor Permit Retry', 'Permit Administration Resubmission Loop', 'Employee Pre-Approver Permit Submission Loop (No clear retry pattern)'})",
+        "({'Request For Payment Rejected By Administration', 'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee', 'Pre-Approver Employee Payment Re-Approval Loop', 'Submit Payment Request', 'Supervisor Permit Retry', 'Pre-Approver Permit Retry', 'Administration Payment Re-Approval Loop', 'Permit Rejected By Missing'}, {'Synthetic End'})",
+        "({'Permit Approve By Administration'}, {'Request For Payment Approve By Administration', 'Submit Payment Request'})",
+        "({'Request For Payment Rejected By Administration', 'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee', 'Pre-Approver Employee Payment Re-Approval Loop', 'Supervisor Permit Retry', 'Pre-Approver Permit Retry', 'Administration Payment Re-Approval Loop', 'Request For Payment Rejected By Missing', 'Permit Rejected By Missing'}, {'Synthetic End'})",
+        "({'Payment Handled'}, {'Supervisor Permit Retry', 'Administration Payment Re-Approval Loop', 'Pre-Approver Permit Retry', 'Pre-Approver Employee Payment Re-Approval Loop', 'Permit Rejected By Missing'})",
+        "({'Permit Approve By Administration'}, {'Request For Payment Saved By Employee', 'Employee Budget Owner Payment Resubmission Loop', 'Submit Payment Request', 'Employee Payment Resubmission Loop'})",
+        "({'Request For Payment Saved By Employee', 'Submit Payment Request'}, {'Permit Approve By Budget Owner', 'Synthetic End'})",
+        "({'Request For Payment Rejected By Administration', 'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee', 'Request For Payment Rejected By Missing', 'Payment Handled'}, {'Synthetic End'})",
+        "({'Employee Permit Submission Loop (No clear retry pattern)'}, {'Permit Approve By Administration'})",
+        "({'Request For Payment Approve By Administration', 'Employee Payment Administration Loop'}, {'Request For Payment Approve By Budget Owner'})",
+        "({'Permit Approve By Administration', 'Permit Administration Resubmission Loop'}, {'Permit Approve By Budget Owner'})",
+        "({'Request For Payment Approve By Administration'}, {'Request For Payment Rejected By Employee', 'Request For Payment Saved By Employee', 'Request For Payment Approve By Supervisor'})",
+        "({'Submit Payment Request'}, {'Permit Approve By Budget Owner', 'Request For Payment Rejected By Missing'})",
+        "({'Request For Payment Approve By Supervisor'}, {'Payment Handled', 'Request For Payment Rejected By Missing'})",
+        "({'Request For Payment Approve By Supervisor'}, {'Request For Payment Rejected By Missing', 'Permit Rejected By Missing'})",
+        "({'Request For Payment Approve By Budget Owner', 'Request For Payment Approve By Pre Approver', 'Employee Pre-Approver Payment Resubmission Loop'}, {'Request For Payment Approve By Supervisor'})",
+        "({'Permit Approve By Director', 'Permit Approve By Budget Owner', 'Request For Payment Approve By Director'}, {'Payment Handled'})",
+        "({'Request For Payment Rejected By Administration', 'Pre-Approver Employee Payment Re-Approval Loop', 'Supervisor Permit Retry', 'Pre-Approver Permit Retry', 'Permit Approve By Director', 'Administration Payment Re-Approval Loop', 'Request For Payment Rejected By Missing', 'Permit Rejected By Missing'}, {'Synthetic End'})",
+        "({'Permit Approve By Director'}, {'Request For Payment Rejected By Employee', 'Request For Payment Saved By Employee', 'Payment Handled'})",
+        "({'Request For Payment Saved By Employee', 'Submit Payment Request', 'Permit Administration Resubmission Loop'}, {'Permit Approve By Budget Owner'})",
+        "({'Permit Approve By Supervisor'}, {'Synthetic End', 'Employee Pre-Approver Payment Resubmission Loop'})",
+        "({'Permit Approve By Administration'}, {'Employee Payment Resubmission Loop', 'Employee Budget Owner Payment Resubmission Loop', 'Permit Approve By Budget Owner'})",
+        "({'Employee Pre-Approver Permit Submission Loop (No clear retry pattern)'}, {'Permit Approve By Director'})",
+        "({'Request For Payment Approve By Administration', 'Request For Payment Approve By Pre Approver', 'Employee Pre-Approver Payment Resubmission Loop'}, {'Request For Payment Approve By Supervisor'})",
+        "({'Permit Approve By Director', 'Permit Approve By Administration'}, {'Payment Handled', 'Request For Payment Approve By Administration'})",
+        "({'Administration Permit Approval Loop', 'Permit Approve By Pre Approver', 'Permit Approve By Budget Owner'}, {'Permit Approve By Supervisor'})",
+        "({'Permit Approve By Budget Owner', 'Request For Payment Approve By Pre Approver', 'Employee Pre-Approver Payment Resubmission Loop'}, {'Request For Payment Approve By Supervisor'})",
+        "({'Synthetic Start'}, {'Permit Approve By Pre Approver', 'Employee Payment Administration Loop', 'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee', 'Permit Administration Resubmission Loop', 'Employee Permit Submission Loop (No clear retry pattern)', 'Administration Permit Approval Loop', 'Employee-Supervisor Permit Retry', 'Employee Pre-Approver Permit Submission Loop (No clear retry pattern)'})",
+        "({'Permit Approve By Supervisor', 'Request For Payment Rejected By Administration', 'Pre-Approver Employee Payment Re-Approval Loop', 'Supervisor Permit Retry', 'Pre-Approver Permit Retry', 'Administration Payment Re-Approval Loop', 'Request For Payment Rejected By Missing', 'Permit Rejected By Missing'}, {'Synthetic End'})",
+        "start",
+        "end",
+        "({'Synthetic Start', 'Permit Approve By Budget Owner'}, {'Permit Approve By Supervisor'})",
+        "({'Permit Approve By Director'}, {'Request For Payment Approve By Administration', 'Synthetic End'})",
+        "({'Permit Approve By Administration'}, {'Employee Payment Resubmission Loop', 'Permit Approve By Supervisor', 'Employee Budget Owner Payment Resubmission Loop'})",
+        "({'Request For Payment Approve By Director'}, {'Payment Handled', 'Request For Payment Rejected By Missing'})",
+        "({'Permit Approve By Director', 'Synthetic Start'}, {'Request For Payment Rejected By Employee', 'Request For Payment Saved By Employee'})",
+        "({'Administration Permit Approval Loop', 'Permit Approve By Pre Approver', 'Permit Approve By Administration'}, {'Permit Approve By Supervisor'})",
+        "({'Permit Approve By Director', 'Permit Approve By Administration'}, {'Request For Payment Saved By Employee', 'Payment Handled'})",
+        "({'Permit Approve By Administration'}, {'Request For Payment Saved By Employee', 'Employee Budget Owner Payment Resubmission Loop', 'Payment Handled', 'Employee Payment Resubmission Loop'})",
+        "({'Synthetic Start'}, {'Employee-Supervisor Permit Retry', 'Employee Payment Administration Loop', 'Permit Administration Resubmission Loop', 'Employee Pre-Approver Permit Submission Loop (No clear retry pattern)', 'Permit Approve By Supervisor', 'Employee Permit Submission Loop (No clear retry pattern)'})"
+    ],
+    "transitions": [
+        "Permit Approve By Supervisor",
+        "Permit Approve By Administration",
+        "Request For Payment Approve By Administration",
+        "Pre-Approver Permit Retry",
+        "Request For Payment Rejected By Administration",
+        "Permit Administration Resubmission Loop",
+        "Request For Payment Rejected By Missing",
+        "Request For Payment Approve By Pre Approver",
+        "Permit Approve By Budget Owner",
+        "Permit Approve By Director",
+        "Permit Rejected By Missing",
+        "Request For Payment Approve By Supervisor",
+        "Request For Payment Approve By Director",
+        "Employee Payment Administration Loop",
+        "Submit Payment Request",
+        "Synthetic Start",
+        "Supervisor Permit Retry",
+        "Administration Permit Approval Loop",
+        "Employee Payment Resubmission Loop",
+        "Request For Payment Approve By Budget Owner",
+        "Synthetic End",
+        "Permit Submit By Employee",
+        "Administration Payment Re-Approval Loop",
+        "Pre-Approver Employee Payment Re-Approval Loop",
+        "Employee-Supervisor Permit Retry",
+        "Request For Payment Saved By Employee",
+        "Request For Payment Submit By Employee",
+        "Employee Pre-Approver Permit Submission Loop (No clear retry pattern)",
+        "Request For Payment Rejected By Employee",
+        "Employee Permit Submission Loop (No clear retry pattern)",
+        "Payment Handled",
+        "Employee Budget Owner Payment Resubmission Loop",
+        "Employee Pre-Approver Payment Resubmission Loop",
+        "Permit Approve By Pre Approver"
+    ],
+    "arcs": [
+        {
+            "source": "({'Synthetic Start'}, {'Permit Approve By Pre Approver', 'Employee Payment Administration Loop', 'Permit Approve By Administration', 'Request For Payment Rejected By Employee', 'Permit Administration Resubmission Loop', 'Administration Permit Approval Loop', 'Employee-Supervisor Permit Retry', 'Employee Pre-Approver Permit Submission Loop (No clear retry pattern)'})",
+            "target": "Employee Pre-Approver Permit Submission Loop (No clear retry pattern)"
+        },
+        {
+            "source": "({'Synthetic Start'}, {'Permit Approve By Pre Approver', 'Employee Payment Administration Loop', 'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee', 'Permit Administration Resubmission Loop', 'Employee Permit Submission Loop (No clear retry pattern)', 'Administration Permit Approval Loop', 'Employee-Supervisor Permit Retry', 'Employee Pre-Approver Permit Submission Loop (No clear retry pattern)'})",
+            "target": "Employee Payment Administration Loop"
+        },
+        {
+            "source": "Permit Approve By Supervisor",
+            "target": "({'Permit Approve By Supervisor', 'Request For Payment Rejected By Administration', 'Pre-Approver Employee Payment Re-Approval Loop', 'Supervisor Permit Retry', 'Pre-Approver Permit Retry', 'Administration Payment Re-Approval Loop', 'Request For Payment Rejected By Missing', 'Permit Rejected By Missing'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Supervisor Permit Retry",
+            "target": "({'Request For Payment Rejected By Administration', 'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee', 'Pre-Approver Employee Payment Re-Approval Loop', 'Supervisor Permit Retry', 'Pre-Approver Permit Retry', 'Administration Payment Re-Approval Loop', 'Request For Payment Rejected By Missing', 'Permit Rejected By Missing'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Request For Payment Approve By Supervisor",
+            "target": "({'Request For Payment Approve By Supervisor'}, {'Request For Payment Rejected By Missing', 'Permit Rejected By Missing'})"
+        },
+        {
+            "source": "start",
+            "target": "Synthetic Start"
+        },
+        {
+            "source": "({'Permit Approve By Administration'}, {'Employee Payment Resubmission Loop', 'Employee Budget Owner Payment Resubmission Loop', 'Permit Approve By Budget Owner'})",
+            "target": "Employee Payment Resubmission Loop"
+        },
+        {
+            "source": "Request For Payment Approve By Budget Owner",
+            "target": "({'Request For Payment Approve By Budget Owner', 'Request For Payment Approve By Pre Approver', 'Employee Pre-Approver Payment Resubmission Loop'}, {'Request For Payment Approve By Supervisor'})"
+        },
+        {
+            "source": "({'Request For Payment Approve By Director'}, {'Payment Handled', 'Request For Payment Rejected By Missing'})",
+            "target": "Request For Payment Rejected By Missing"
+        },
+        {
+            "source": "Permit Approve By Administration",
+            "target": "({'Permit Approve By Administration'}, {'Request For Payment Approve By Administration', 'Submit Payment Request'})"
+        },
+        {
+            "source": "Permit Approve By Director",
+            "target": "({'Permit Approve By Director'}, {'Request For Payment Rejected By Employee', 'Request For Payment Saved By Employee', 'Payment Handled'})"
+        },
+        {
+            "source": "({'Synthetic Start'}, {'Permit Approve By Pre Approver', 'Employee Payment Administration Loop', 'Employee Permit Submission Loop (No clear retry pattern)', 'Request For Payment Approve By Administration', 'Administration Permit Approval Loop', 'Employee-Supervisor Permit Retry', 'Permit Administration Resubmission Loop', 'Employee Pre-Approver Permit Submission Loop (No clear retry pattern)'})",
+            "target": "Permit Administration Resubmission Loop"
+        },
+        {
+            "source": "({'Synthetic Start'}, {'Employee-Supervisor Permit Retry', 'Employee Payment Administration Loop', 'Permit Administration Resubmission Loop', 'Employee Pre-Approver Permit Submission Loop (No clear retry pattern)', 'Permit Approve By Supervisor', 'Employee Permit Submission Loop (No clear retry pattern)'})",
+            "target": "Employee Payment Administration Loop"
+        },
+        {
+            "source": "({'Synthetic Start'}, {'Permit Approve By Pre Approver', 'Employee Payment Administration Loop', 'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee', 'Permit Administration Resubmission Loop', 'Employee Permit Submission Loop (No clear retry pattern)', 'Administration Permit Approval Loop', 'Employee-Supervisor Permit Retry', 'Employee Pre-Approver Permit Submission Loop (No clear retry pattern)'})",
+            "target": "Permit Administration Resubmission Loop"
+        },
+        {
+            "source": "Submit Payment Request",
+            "target": "({'Request For Payment Rejected By Administration', 'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee', 'Pre-Approver Employee Payment Re-Approval Loop', 'Submit Payment Request', 'Supervisor Permit Retry', 'Pre-Approver Permit Retry', 'Administration Payment Re-Approval Loop', 'Permit Rejected By Missing'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Administration Payment Re-Approval Loop",
+            "target": "({'Request For Payment Rejected By Administration', 'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee', 'Pre-Approver Employee Payment Re-Approval Loop', 'Submit Payment Request', 'Supervisor Permit Retry', 'Pre-Approver Permit Retry', 'Administration Payment Re-Approval Loop', 'Permit Rejected By Missing'}, {'Synthetic End'})"
+        },
+        {
+            "source": "({'Synthetic Start'}, {'Permit Approve By Pre Approver', 'Employee Payment Administration Loop', 'Permit Approve By Administration', 'Request For Payment Rejected By Employee', 'Permit Administration Resubmission Loop', 'Administration Permit Approval Loop', 'Employee-Supervisor Permit Retry', 'Employee Pre-Approver Permit Submission Loop (No clear retry pattern)'})",
+            "target": "Employee-Supervisor Permit Retry"
+        },
+        {
+            "source": "Pre-Approver Employee Payment Re-Approval Loop",
+            "target": "({'Request For Payment Rejected By Administration', 'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee', 'Pre-Approver Employee Payment Re-Approval Loop', 'Supervisor Permit Retry', 'Pre-Approver Permit Retry', 'Administration Payment Re-Approval Loop', 'Request For Payment Rejected By Missing', 'Permit Rejected By Missing'}, {'Synthetic End'})"
+        },
+        {
+            "source": "({'Payment Handled'}, {'Supervisor Permit Retry', 'Administration Payment Re-Approval Loop', 'Pre-Approver Permit Retry', 'Pre-Approver Employee Payment Re-Approval Loop', 'Permit Rejected By Missing'})",
+            "target": "Pre-Approver Permit Retry"
+        },
+        {
+            "source": "({'Permit Approve By Administration'}, {'Employee Payment Resubmission Loop', 'Permit Approve By Supervisor', 'Employee Budget Owner Payment Resubmission Loop'})",
+            "target": "Employee Payment Resubmission Loop"
+        },
+        {
+            "source": "Request For Payment Approve By Administration",
+            "target": "({'Request For Payment Approve By Administration', 'Request For Payment Approve By Pre Approver', 'Employee Pre-Approver Payment Resubmission Loop'}, {'Request For Payment Approve By Supervisor'})"
+        },
+        {
+            "source": "Request For Payment Approve By Director",
+            "target": "({'Request For Payment Approve By Budget Owner', 'Permit Approve By Administration', 'Request For Payment Approve By Director'}, {'Submit Payment Request'})"
+        },
+        {
+            "source": "Permit Approve By Budget Owner",
+            "target": "({'Permit Approve By Budget Owner', 'Request For Payment Approve By Pre Approver', 'Employee Pre-Approver Payment Resubmission Loop'}, {'Request For Payment Approve By Supervisor'})"
+        },
+        {
+            "source": "({'Permit Approve By Administration'}, {'Request For Payment Saved By Employee', 'Employee Budget Owner Payment Resubmission Loop', 'Payment Handled', 'Employee Payment Resubmission Loop'})",
+            "target": "Request For Payment Saved By Employee"
+        },
+        {
+            "source": "({'Synthetic Start'}, {'Permit Approve By Pre Approver', 'Employee Payment Administration Loop', 'Employee Permit Submission Loop (No clear retry pattern)', 'Request For Payment Approve By Administration', 'Administration Permit Approval Loop', 'Employee-Supervisor Permit Retry', 'Permit Administration Resubmission Loop', 'Employee Pre-Approver Permit Submission Loop (No clear retry pattern)'})",
+            "target": "Employee Payment Administration Loop"
+        },
+        {
+            "source": "({'Synthetic Start'}, {'Permit Approve By Pre Approver', 'Employee Payment Administration Loop', 'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee', 'Permit Administration Resubmission Loop', 'Employee Permit Submission Loop (No clear retry pattern)', 'Administration Permit Approval Loop', 'Employee-Supervisor Permit Retry', 'Employee Pre-Approver Permit Submission Loop (No clear retry pattern)'})",
+            "target": "Request For Payment Rejected By Employee"
+        },
+        {
+            "source": "({'Synthetic Start'}, {'Permit Approve By Pre Approver', 'Employee Payment Administration Loop', 'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee', 'Permit Administration Resubmission Loop', 'Employee Permit Submission Loop (No clear retry pattern)', 'Administration Permit Approval Loop', 'Employee-Supervisor Permit Retry', 'Employee Pre-Approver Permit Submission Loop (No clear retry pattern)'})",
+            "target": "Employee-Supervisor Permit Retry"
+        },
+        {
+            "source": "Pre-Approver Permit Retry",
+            "target": "({'Permit Approve By Supervisor', 'Request For Payment Rejected By Administration', 'Pre-Approver Employee Payment Re-Approval Loop', 'Supervisor Permit Retry', 'Pre-Approver Permit Retry', 'Administration Payment Re-Approval Loop', 'Request For Payment Rejected By Missing', 'Permit Rejected By Missing'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Pre-Approver Permit Retry",
+            "target": "({'Request For Payment Rejected By Administration', 'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee', 'Pre-Approver Employee Payment Re-Approval Loop', 'Submit Payment Request', 'Supervisor Permit Retry', 'Pre-Approver Permit Retry', 'Administration Payment Re-Approval Loop', 'Permit Rejected By Missing'}, {'Synthetic End'})"
+        },
+        {
+            "source": "({'Payment Handled'}, {'Supervisor Permit Retry', 'Administration Payment Re-Approval Loop', 'Pre-Approver Permit Retry', 'Pre-Approver Employee Payment Re-Approval Loop', 'Permit Rejected By Missing'})",
+            "target": "Pre-Approver Employee Payment Re-Approval Loop"
+        },
+        {
+            "source": "({'Synthetic Start'}, {'Permit Approve By Pre Approver', 'Employee Payment Administration Loop', 'Permit Approve By Administration', 'Request For Payment Rejected By Employee', 'Permit Administration Resubmission Loop', 'Administration Permit Approval Loop', 'Employee-Supervisor Permit Retry', 'Employee Pre-Approver Permit Submission Loop (No clear retry pattern)'})",
+            "target": "Administration Permit Approval Loop"
+        },
+        {
+            "source": "({'Request For Payment Rejected By Administration', 'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee', 'Pre-Approver Employee Payment Re-Approval Loop', 'Supervisor Permit Retry', 'Pre-Approver Permit Retry', 'Administration Payment Re-Approval Loop', 'Request For Payment Rejected By Missing', 'Permit Rejected By Missing'}, {'Synthetic End'})",
+            "target": "Synthetic End"
+        },
+        {
+            "source": "({'Permit Approve By Administration'}, {'Request For Payment Approve By Administration', 'Submit Payment Request'})",
+            "target": "Submit Payment Request"
+        },
+        {
+            "source": "Request For Payment Rejected By Employee",
+            "target": "({'Request For Payment Rejected By Administration', 'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee', 'Pre-Approver Employee Payment Re-Approval Loop', 'Supervisor Permit Retry', 'Pre-Approver Permit Retry', 'Administration Payment Re-Approval Loop', 'Request For Payment Rejected By Missing', 'Permit Rejected By Missing'}, {'Synthetic End'})"
+        },
+        {
+            "source": "({'Payment Handled'}, {'Supervisor Permit Retry', 'Administration Payment Re-Approval Loop', 'Pre-Approver Permit Retry', 'Pre-Approver Employee Payment Re-Approval Loop', 'Permit Rejected By Missing'})",
+            "target": "Administration Payment Re-Approval Loop"
+        },
+        {
+            "source": "({'Submit Payment Request'}, {'Permit Approve By Budget Owner', 'Request For Payment Rejected By Missing'})",
+            "target": "Request For Payment Rejected By Missing"
+        },
+        {
+            "source": "Request For Payment Approve By Supervisor",
+            "target": "({'Permit Approve By Administration', 'Request For Payment Approve By Supervisor'}, {'Payment Handled'})"
+        },
+        {
+            "source": "({'Request For Payment Approve By Administration', 'Employee Payment Administration Loop'}, {'Request For Payment Approve By Budget Owner'})",
+            "target": "Request For Payment Approve By Budget Owner"
+        },
+        {
+            "source": "Permit Approve By Director",
+            "target": "({'Permit Approve By Director'}, {'Request For Payment Approve By Administration', 'Synthetic End'})"
+        },
+        {
+            "source": "Request For Payment Rejected By Employee",
+            "target": "({'Request For Payment Rejected By Administration', 'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee', 'Request For Payment Rejected By Missing', 'Payment Handled'}, {'Synthetic End'})"
+        },
+        {
+            "source": "({'Request For Payment Approve By Supervisor'}, {'Permit Rejected By Missing', 'Request For Payment Approve By Director'})",
+            "target": "Permit Rejected By Missing"
+        },
+        {
+            "source": "Administration Permit Approval Loop",
+            "target": "({'Administration Permit Approval Loop', 'Permit Approve By Pre Approver', 'Permit Approve By Administration'}, {'Permit Approve By Supervisor'})"
+        },
+        {
+            "source": "Permit Approve By Director",
+            "target": "({'Permit Approve By Director', 'Permit Approve By Administration'}, {'Request For Payment Saved By Employee', 'Payment Handled'})"
+        },
+        {
+            "source": "({'Permit Approve By Administration'}, {'Request For Payment Saved By Employee', 'Employee Budget Owner Payment Resubmission Loop', 'Submit Payment Request', 'Employee Payment Resubmission Loop'})",
+            "target": "Employee Budget Owner Payment Resubmission Loop"
+        },
+        {
+            "source": "({'Permit Approve By Supervisor'}, {'Request For Payment Rejected By Employee', 'Employee Pre-Approver Payment Resubmission Loop'})",
+            "target": "Request For Payment Rejected By Employee"
+        },
+        {
+            "source": "({'Synthetic Start'}, {'Permit Approve By Pre Approver', 'Employee Payment Administration Loop', 'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee', 'Permit Administration Resubmission Loop', 'Employee Permit Submission Loop (No clear retry pattern)', 'Administration Permit Approval Loop', 'Employee-Supervisor Permit Retry', 'Employee Pre-Approver Permit Submission Loop (No clear retry pattern)'})",
+            "target": "Request For Payment Saved By Employee"
+        },
+        {
+            "source": "Supervisor Permit Retry",
+            "target": "({'Request For Payment Rejected By Administration', 'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee', 'Pre-Approver Employee Payment Re-Approval Loop', 'Submit Payment Request', 'Supervisor Permit Retry', 'Pre-Approver Permit Retry', 'Administration Payment Re-Approval Loop', 'Permit Rejected By Missing'}, {'Synthetic End'})"
+        },
+        {
+            "source": "({'Synthetic Start'}, {'Permit Approve By Pre Approver', 'Employee Payment Administration Loop', 'Permit Approve By Administration', 'Request For Payment Rejected By Employee', 'Permit Administration Resubmission Loop', 'Administration Permit Approval Loop', 'Employee-Supervisor Permit Retry', 'Employee Pre-Approver Permit Submission Loop (No clear retry pattern)'})",
+            "target": "Permit Administration Resubmission Loop"
+        },
+        {
+            "source": "Permit Rejected By Missing",
+            "target": "({'Request For Payment Rejected By Administration', 'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee', 'Pre-Approver Employee Payment Re-Approval Loop', 'Supervisor Permit Retry', 'Pre-Approver Permit Retry', 'Administration Payment Re-Approval Loop', 'Request For Payment Rejected By Missing', 'Permit Rejected By Missing'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Request For Payment Saved By Employee",
+            "target": "({'Request For Payment Rejected By Administration', 'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee', 'Pre-Approver Employee Payment Re-Approval Loop', 'Supervisor Permit Retry', 'Pre-Approver Permit Retry', 'Administration Payment Re-Approval Loop', 'Request For Payment Rejected By Missing', 'Permit Rejected By Missing'}, {'Synthetic End'})"
+        },
+        {
+            "source": "({'Payment Handled'}, {'Supervisor Permit Retry', 'Administration Payment Re-Approval Loop', 'Pre-Approver Permit Retry', 'Pre-Approver Employee Payment Re-Approval Loop', 'Permit Rejected By Missing'})",
+            "target": "Supervisor Permit Retry"
+        },
+        {
+            "source": "Request For Payment Approve By Pre Approver",
+            "target": "({'Request For Payment Approve By Budget Owner', 'Request For Payment Approve By Pre Approver', 'Employee Pre-Approver Payment Resubmission Loop'}, {'Request For Payment Approve By Supervisor'})"
+        },
+        {
+            "source": "({'Request For Payment Saved By Employee', 'Submit Payment Request'}, {'Permit Approve By Budget Owner', 'Synthetic End'})",
+            "target": "Synthetic End"
+        },
+        {
+            "source": "Employee Budget Owner Payment Resubmission Loop",
+            "target": "({'Permit Approve By Director', 'Synthetic Start', 'Employee Budget Owner Payment Resubmission Loop', 'Employee Payment Resubmission Loop'}, {'Request For Payment Approve By Administration'})"
+        },
+        {
+            "source": "({'Request For Payment Approve By Supervisor'}, {'Request For Payment Rejected By Missing', 'Permit Rejected By Missing'})",
+            "target": "Request For Payment Rejected By Missing"
+        },
+        {
+            "source": "Permit Approve By Budget Owner",
+            "target": "({'Synthetic Start', 'Permit Approve By Budget Owner'}, {'Permit Approve By Supervisor'})"
+        },
+        {
+            "source": "Request For Payment Approve By Administration",
+            "target": "({'Request For Payment Approve By Administration'}, {'Request For Payment Rejected By Employee', 'Request For Payment Approve By Budget Owner', 'Request For Payment Saved By Employee'})"
+        },
+        {
+            "source": "({'Permit Approve By Administration'}, {'Employee Payment Resubmission Loop', 'Employee Budget Owner Payment Resubmission Loop', 'Permit Approve By Budget Owner'})",
+            "target": "Employee Budget Owner Payment Resubmission Loop"
+        },
+        {
+            "source": "Permit Approve By Director",
+            "target": "({'Permit Approve By Director', 'Permit Approve By Administration', 'Request For Payment Approve By Director'}, {'Payment Handled'})"
+        },
+        {
+            "source": "Administration Permit Approval Loop",
+            "target": "({'Administration Permit Approval Loop', 'Permit Approve By Pre Approver', 'Permit Approve By Budget Owner'}, {'Permit Approve By Supervisor'})"
+        },
+        {
+            "source": "({'Permit Approve By Administration'}, {'Request For Payment Approve By Administration', 'Submit Payment Request'})",
+            "target": "Request For Payment Approve By Administration"
+        },
+        {
+            "source": "({'Permit Approve By Director'}, {'Request For Payment Rejected By Employee', 'Request For Payment Saved By Employee', 'Payment Handled'})",
+            "target": "Request For Payment Saved By Employee"
+        },
+        {
+            "source": "Request For Payment Rejected By Missing",
+            "target": "({'Request For Payment Rejected By Administration', 'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee', 'Pre-Approver Employee Payment Re-Approval Loop', 'Supervisor Permit Retry', 'Pre-Approver Permit Retry', 'Administration Payment Re-Approval Loop', 'Request For Payment Rejected By Missing', 'Permit Rejected By Missing'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Request For Payment Rejected By Administration",
+            "target": "({'Request For Payment Rejected By Administration', 'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee', 'Pre-Approver Employee Payment Re-Approval Loop', 'Supervisor Permit Retry', 'Pre-Approver Permit Retry', 'Administration Payment Re-Approval Loop', 'Request For Payment Rejected By Missing', 'Permit Rejected By Missing'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Payment Handled",
+            "target": "({'Payment Handled'}, {'Supervisor Permit Retry', 'Administration Payment Re-Approval Loop', 'Pre-Approver Permit Retry', 'Pre-Approver Employee Payment Re-Approval Loop', 'Permit Rejected By Missing'})"
+        },
+        {
+            "source": "({'Synthetic Start'}, {'Permit Approve By Pre Approver', 'Employee Payment Administration Loop', 'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee', 'Permit Administration Resubmission Loop', 'Employee Permit Submission Loop (No clear retry pattern)', 'Administration Permit Approval Loop', 'Employee-Supervisor Permit Retry', 'Employee Pre-Approver Permit Submission Loop (No clear retry pattern)'})",
+            "target": "Permit Approve By Pre Approver"
+        },
+        {
+            "source": "Pre-Approver Employee Payment Re-Approval Loop",
+            "target": "({'Request For Payment Rejected By Administration', 'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee', 'Pre-Approver Employee Payment Re-Approval Loop', 'Submit Payment Request', 'Supervisor Permit Retry', 'Pre-Approver Permit Retry', 'Administration Payment Re-Approval Loop', 'Permit Rejected By Missing'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Request For Payment Approve By Administration",
+            "target": "({'Request For Payment Approve By Administration'}, {'Request For Payment Rejected By Employee', 'Request For Payment Saved By Employee', 'Request For Payment Approve By Supervisor'})"
+        },
+        {
+            "source": "({'Permit Approve By Administration'}, {'Employee Payment Resubmission Loop', 'Permit Approve By Supervisor', 'Employee Budget Owner Payment Resubmission Loop'})",
+            "target": "Permit Approve By Supervisor"
+        },
+        {
+            "source": "Request For Payment Approve By Pre Approver",
+            "target": "({'Request For Payment Approve By Administration', 'Request For Payment Approve By Pre Approver', 'Employee Pre-Approver Payment Resubmission Loop'}, {'Request For Payment Approve By Supervisor'})"
+        },
+        {
+            "source": "Request For Payment Approve By Supervisor",
+            "target": "({'Request For Payment Approve By Supervisor'}, {'Payment Handled', 'Request For Payment Rejected By Missing'})"
+        },
+        {
+            "source": "({'Request For Payment Approve By Budget Owner', 'Permit Approve By Administration', 'Request For Payment Approve By Director'}, {'Submit Payment Request'})",
+            "target": "Submit Payment Request"
+        },
+        {
+            "source": "Permit Approve By Director",
+            "target": "({'Permit Approve By Director', 'Permit Approve By Budget Owner', 'Request For Payment Approve By Director'}, {'Payment Handled'})"
+        },
+        {
+            "source": "Request For Payment Approve By Pre Approver",
+            "target": "({'Permit Approve By Budget Owner', 'Request For Payment Approve By Pre Approver', 'Employee Pre-Approver Payment Resubmission Loop'}, {'Request For Payment Approve By Supervisor'})"
+        },
+        {
+            "source": "({'Permit Approve By Administration'}, {'Request For Payment Saved By Employee', 'Employee Budget Owner Payment Resubmission Loop', 'Payment Handled', 'Employee Payment Resubmission Loop'})",
+            "target": "Employee Budget Owner Payment Resubmission Loop"
+        },
+        {
+            "source": "({'Permit Approve By Director'}, {'Request For Payment Rejected By Employee', 'Request For Payment Saved By Employee', 'Payment Handled'})",
+            "target": "Request For Payment Rejected By Employee"
+        },
+        {
+            "source": "({'Synthetic Start'}, {'Permit Approve By Pre Approver', 'Employee Payment Administration Loop', 'Permit Approve By Administration', 'Request For Payment Rejected By Employee', 'Permit Administration Resubmission Loop', 'Administration Permit Approval Loop', 'Employee-Supervisor Permit Retry', 'Employee Pre-Approver Permit Submission Loop (No clear retry pattern)'})",
+            "target": "Permit Approve By Administration"
+        },
+        {
+            "source": "Administration Payment Re-Approval Loop",
+            "target": "({'Request For Payment Rejected By Administration', 'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee', 'Pre-Approver Employee Payment Re-Approval Loop', 'Supervisor Permit Retry', 'Pre-Approver Permit Retry', 'Administration Payment Re-Approval Loop', 'Request For Payment Rejected By Missing', 'Permit Rejected By Missing'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Request For Payment Rejected By Employee",
+            "target": "({'Request For Payment Rejected By Administration', 'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee', 'Pre-Approver Employee Payment Re-Approval Loop', 'Submit Payment Request', 'Supervisor Permit Retry', 'Pre-Approver Permit Retry', 'Administration Payment Re-Approval Loop', 'Permit Rejected By Missing'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Employee Pre-Approver Permit Submission Loop (No clear retry pattern)",
+            "target": "({'Employee Pre-Approver Permit Submission Loop (No clear retry pattern)'}, {'Permit Approve By Director'})"
+        },
+        {
+            "source": "({'Permit Approve By Director'}, {'Request For Payment Approve By Administration', 'Synthetic End'})",
+            "target": "Request For Payment Approve By Administration"
+        },
+        {
+            "source": "Request For Payment Saved By Employee",
+            "target": "({'Request For Payment Saved By Employee', 'Submit Payment Request', 'Permit Administration Resubmission Loop'}, {'Permit Approve By Budget Owner'})"
+        },
+        {
+            "source": "Request For Payment Rejected By Missing",
+            "target": "({'Request For Payment Rejected By Administration', 'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee', 'Request For Payment Rejected By Missing', 'Payment Handled'}, {'Synthetic End'})"
+        },
+        {
+            "source": "({'Permit Approve By Administration', 'Request For Payment Approve By Supervisor'}, {'Payment Handled'})",
+            "target": "Payment Handled"
+        },
+        {
+            "source": "({'Request For Payment Approve By Supervisor'}, {'Permit Rejected By Missing', 'Request For Payment Approve By Director'})",
+            "target": "Request For Payment Approve By Director"
+        },
+        {
+            "source": "Permit Approve By Director",
+            "target": "({'Permit Approve By Director', 'Permit Approve By Administration'}, {'Payment Handled', 'Request For Payment Approve By Administration'})"
+        },
+        {
+            "source": "Permit Approve By Pre Approver",
+            "target": "({'Administration Permit Approval Loop', 'Permit Approve By Pre Approver', 'Permit Approve By Administration'}, {'Permit Approve By Supervisor'})"
+        },
+        {
+            "source": "Permit Approve By Administration",
+            "target": "({'Permit Approve By Director', 'Permit Approve By Administration'}, {'Request For Payment Saved By Employee', 'Payment Handled'})"
+        },
+        {
+            "source": "({'Permit Approve By Administration'}, {'Request For Payment Saved By Employee', 'Employee Budget Owner Payment Resubmission Loop', 'Submit Payment Request', 'Employee Payment Resubmission Loop'})",
+            "target": "Submit Payment Request"
+        },
+        {
+            "source": "({'Synthetic Start'}, {'Permit Approve By Pre Approver', 'Employee Payment Administration Loop', 'Permit Approve By Administration', 'Request For Payment Rejected By Employee', 'Permit Administration Resubmission Loop', 'Administration Permit Approval Loop', 'Employee-Supervisor Permit Retry', 'Employee Pre-Approver Permit Submission Loop (No clear retry pattern)'})",
+            "target": "Employee Payment Administration Loop"
+        },
+        {
+            "source": "Pre-Approver Permit Retry",
+            "target": "({'Request For Payment Rejected By Administration', 'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee', 'Pre-Approver Employee Payment Re-Approval Loop', 'Supervisor Permit Retry', 'Pre-Approver Permit Retry', 'Administration Payment Re-Approval Loop', 'Request For Payment Rejected By Missing', 'Permit Rejected By Missing'}, {'Synthetic End'})"
+        },
+        {
+            "source": "({'Synthetic Start'}, {'Employee-Supervisor Permit Retry', 'Employee Payment Administration Loop', 'Permit Administration Resubmission Loop', 'Employee Pre-Approver Permit Submission Loop (No clear retry pattern)', 'Permit Approve By Supervisor', 'Employee Permit Submission Loop (No clear retry pattern)'})",
+            "target": "Employee Permit Submission Loop (No clear retry pattern)"
+        },
+        {
+            "source": "({'Request For Payment Rejected By Administration', 'Pre-Approver Employee Payment Re-Approval Loop', 'Supervisor Permit Retry', 'Pre-Approver Permit Retry', 'Permit Approve By Director', 'Administration Payment Re-Approval Loop', 'Request For Payment Rejected By Missing', 'Permit Rejected By Missing'}, {'Synthetic End'})",
+            "target": "Synthetic End"
+        },
+        {
+            "source": "Request For Payment Saved By Employee",
+            "target": "({'Request For Payment Rejected By Administration', 'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee', 'Pre-Approver Employee Payment Re-Approval Loop', 'Submit Payment Request', 'Supervisor Permit Retry', 'Pre-Approver Permit Retry', 'Administration Payment Re-Approval Loop', 'Permit Rejected By Missing'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Employee Payment Resubmission Loop",
+            "target": "({'Permit Approve By Director', 'Synthetic Start', 'Employee Budget Owner Payment Resubmission Loop', 'Employee Payment Resubmission Loop'}, {'Request For Payment Approve By Administration'})"
+        },
+        {
+            "source": "({'Request For Payment Approve By Supervisor'}, {'Request For Payment Rejected By Missing', 'Permit Rejected By Missing'})",
+            "target": "Permit Rejected By Missing"
+        },
+        {
+            "source": "Synthetic End",
+            "target": "end"
+        },
+        {
+            "source": "({'Synthetic Start', 'Permit Approve By Budget Owner'}, {'Permit Approve By Supervisor'})",
+            "target": "Permit Approve By Supervisor"
+        },
+        {
+            "source": "({'Request For Payment Approve By Administration'}, {'Request For Payment Rejected By Employee', 'Request For Payment Approve By Budget Owner', 'Request For Payment Saved By Employee'})",
+            "target": "Request For Payment Rejected By Employee"
+        },
+        {
+            "source": "({'Permit Approve By Administration'}, {'Employee Payment Resubmission Loop', 'Employee Budget Owner Payment Resubmission Loop', 'Permit Approve By Budget Owner'})",
+            "target": "Permit Approve By Budget Owner"
+        },
+        {
+            "source": "Employee Pre-Approver Payment Resubmission Loop",
+            "target": "({'Request For Payment Approve By Budget Owner', 'Request For Payment Approve By Pre Approver', 'Employee Pre-Approver Payment Resubmission Loop'}, {'Request For Payment Approve By Supervisor'})"
+        },
+        {
+            "source": "Permit Approve By Director",
+            "target": "({'Permit Approve By Director', 'Synthetic Start'}, {'Request For Payment Rejected By Employee', 'Request For Payment Saved By Employee'})"
+        },
+        {
+            "source": "Permit Approve By Administration",
+            "target": "({'Permit Approve By Director', 'Permit Approve By Administration', 'Request For Payment Approve By Director'}, {'Payment Handled'})"
+        },
+        {
+            "source": "Permit Approve By Pre Approver",
+            "target": "({'Administration Permit Approval Loop', 'Permit Approve By Pre Approver', 'Permit Approve By Budget Owner'}, {'Permit Approve By Supervisor'})"
+        },
+        {
+            "source": "({'Synthetic Start'}, {'Employee-Supervisor Permit Retry', 'Employee Payment Administration Loop', 'Permit Administration Resubmission Loop', 'Employee Pre-Approver Permit Submission Loop (No clear retry pattern)', 'Permit Approve By Supervisor', 'Employee Permit Submission Loop (No clear retry pattern)'})",
+            "target": "Permit Approve By Supervisor"
+        },
+        {
+            "source": "Permit Rejected By Missing",
+            "target": "({'Request For Payment Rejected By Administration', 'Pre-Approver Employee Payment Re-Approval Loop', 'Supervisor Permit Retry', 'Pre-Approver Permit Retry', 'Permit Approve By Director', 'Administration Payment Re-Approval Loop', 'Request For Payment Rejected By Missing', 'Permit Rejected By Missing'}, {'Synthetic End'})"
+        },
+        {
+            "source": "({'Synthetic Start'}, {'Permit Approve By Pre Approver', 'Employee Payment Administration Loop', 'Employee Permit Submission Loop (No clear retry pattern)', 'Request For Payment Approve By Administration', 'Administration Permit Approval Loop', 'Employee-Supervisor Permit Retry', 'Permit Administration Resubmission Loop', 'Employee Pre-Approver Permit Submission Loop (No clear retry pattern)'})",
+            "target": "Employee Pre-Approver Permit Submission Loop (No clear retry pattern)"
+        },
+        {
+            "source": "Request For Payment Rejected By Administration",
+            "target": "({'Request For Payment Rejected By Administration', 'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee', 'Pre-Approver Employee Payment Re-Approval Loop', 'Submit Payment Request', 'Supervisor Permit Retry', 'Pre-Approver Permit Retry', 'Administration Payment Re-Approval Loop', 'Permit Rejected By Missing'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Employee Pre-Approver Payment Resubmission Loop",
+            "target": "({'Request For Payment Approve By Administration', 'Request For Payment Approve By Pre Approver', 'Employee Pre-Approver Payment Resubmission Loop'}, {'Request For Payment Approve By Supervisor'})"
+        },
+        {
+            "source": "({'Request For Payment Approve By Supervisor'}, {'Payment Handled', 'Request For Payment Rejected By Missing'})",
+            "target": "Payment Handled"
+        },
+        {
+            "source": "({'Request For Payment Approve By Administration'}, {'Request For Payment Rejected By Employee', 'Request For Payment Saved By Employee', 'Request For Payment Approve By Supervisor'})",
+            "target": "Request For Payment Rejected By Employee"
+        },
+        {
+            "source": "({'Permit Approve By Administration'}, {'Employee Payment Resubmission Loop', 'Permit Approve By Supervisor', 'Employee Budget Owner Payment Resubmission Loop'})",
+            "target": "Employee Budget Owner Payment Resubmission Loop"
+        },
+        {
+            "source": "Permit Approve By Budget Owner",
+            "target": "({'Permit Approve By Director', 'Permit Approve By Budget Owner', 'Request For Payment Approve By Director'}, {'Payment Handled'})"
+        },
+        {
+            "source": "Employee Pre-Approver Payment Resubmission Loop",
+            "target": "({'Permit Approve By Budget Owner', 'Request For Payment Approve By Pre Approver', 'Employee Pre-Approver Payment Resubmission Loop'}, {'Request For Payment Approve By Supervisor'})"
+        },
+        {
+            "source": "({'Permit Approve By Administration'}, {'Request For Payment Saved By Employee', 'Employee Budget Owner Payment Resubmission Loop', 'Payment Handled', 'Employee Payment Resubmission Loop'})",
+            "target": "Payment Handled"
+        },
+        {
+            "source": "({'Synthetic Start'}, {'Permit Approve By Pre Approver', 'Employee Payment Administration Loop', 'Employee Permit Submission Loop (No clear retry pattern)', 'Request For Payment Approve By Administration', 'Administration Permit Approval Loop', 'Employee-Supervisor Permit Retry', 'Permit Administration Resubmission Loop', 'Employee Pre-Approver Permit Submission Loop (No clear retry pattern)'})",
+            "target": "Request For Payment Approve By Administration"
+        },
+        {
+            "source": "({'Synthetic Start'}, {'Employee-Supervisor Permit Retry', 'Employee Payment Administration Loop', 'Permit Administration Resubmission Loop', 'Employee Pre-Approver Permit Submission Loop (No clear retry pattern)', 'Permit Approve By Supervisor', 'Employee Permit Submission Loop (No clear retry pattern)'})",
+            "target": "Employee Pre-Approver Permit Submission Loop (No clear retry pattern)"
+        },
+        {
+            "source": "Request For Payment Rejected By Missing",
+            "target": "({'Permit Approve By Supervisor', 'Request For Payment Rejected By Administration', 'Pre-Approver Employee Payment Re-Approval Loop', 'Supervisor Permit Retry', 'Pre-Approver Permit Retry', 'Administration Payment Re-Approval Loop', 'Request For Payment Rejected By Missing', 'Permit Rejected By Missing'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Request For Payment Rejected By Missing",
+            "target": "({'Request For Payment Rejected By Administration', 'Pre-Approver Employee Payment Re-Approval Loop', 'Supervisor Permit Retry', 'Pre-Approver Permit Retry', 'Permit Approve By Director', 'Administration Payment Re-Approval Loop', 'Request For Payment Rejected By Missing', 'Permit Rejected By Missing'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Permit Approve By Administration",
+            "target": "({'Permit Approve By Administration', 'Permit Administration Resubmission Loop'}, {'Permit Approve By Budget Owner'})"
+        },
+        {
+            "source": "({'Employee Pre-Approver Permit Submission Loop (No clear retry pattern)'}, {'Permit Approve By Director'})",
+            "target": "Permit Approve By Director"
+        },
+        {
+            "source": "({'Permit Approve By Director'}, {'Request For Payment Approve By Administration', 'Synthetic End'})",
+            "target": "Synthetic End"
+        },
+        {
+            "source": "Payment Handled",
+            "target": "({'Request For Payment Rejected By Administration', 'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee', 'Request For Payment Rejected By Missing', 'Payment Handled'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Request For Payment Saved By Employee",
+            "target": "({'Request For Payment Saved By Employee', 'Submit Payment Request'}, {'Permit Approve By Budget Owner', 'Synthetic End'})"
+        },
+        {
+            "source": "Submit Payment Request",
+            "target": "({'Request For Payment Saved By Employee', 'Submit Payment Request', 'Permit Administration Resubmission Loop'}, {'Permit Approve By Budget Owner'})"
+        },
+        {
+            "source": "Permit Approve By Administration",
+            "target": "({'Permit Approve By Director', 'Permit Approve By Administration'}, {'Payment Handled', 'Request For Payment Approve By Administration'})"
+        },
+        {
+            "source": "Permit Approve By Administration",
+            "target": "({'Administration Permit Approval Loop', 'Permit Approve By Pre Approver', 'Permit Approve By Administration'}, {'Permit Approve By Supervisor'})"
+        },
+        {
+            "source": "({'Permit Approve By Director', 'Permit Approve By Administration'}, {'Request For Payment Saved By Employee', 'Payment Handled'})",
+            "target": "Request For Payment Saved By Employee"
+        },
+        {
+            "source": "({'Permit Approve By Administration'}, {'Request For Payment Saved By Employee', 'Employee Budget Owner Payment Resubmission Loop', 'Submit Payment Request', 'Employee Payment Resubmission Loop'})",
+            "target": "Employee Payment Resubmission Loop"
+        },
+        {
+            "source": "({'Synthetic Start'}, {'Employee-Supervisor Permit Retry', 'Employee Payment Administration Loop', 'Permit Administration Resubmission Loop', 'Employee Pre-Approver Permit Submission Loop (No clear retry pattern)', 'Permit Approve By Supervisor', 'Employee Permit Submission Loop (No clear retry pattern)'})",
+            "target": "Permit Administration Resubmission Loop"
+        },
+        {
+            "source": "Administration Payment Re-Approval Loop",
+            "target": "({'Request For Payment Rejected By Administration', 'Pre-Approver Employee Payment Re-Approval Loop', 'Supervisor Permit Retry', 'Pre-Approver Permit Retry', 'Permit Approve By Director', 'Administration Payment Re-Approval Loop', 'Request For Payment Rejected By Missing', 'Permit Rejected By Missing'}, {'Synthetic End'})"
+        },
+        {
+            "source": "({'Permit Approve By Director', 'Synthetic Start', 'Employee Budget Owner Payment Resubmission Loop', 'Employee Payment Resubmission Loop'}, {'Request For Payment Approve By Administration'})",
+            "target": "Request For Payment Approve By Administration"
+        },
+        {
+            "source": "({'Request For Payment Approve By Administration'}, {'Request For Payment Rejected By Employee', 'Request For Payment Approve By Budget Owner', 'Request For Payment Saved By Employee'})",
+            "target": "Request For Payment Approve By Budget Owner"
+        },
+        {
+            "source": "Permit Approve By Supervisor",
+            "target": "({'Permit Approve By Supervisor'}, {'Synthetic End', 'Employee Pre-Approver Payment Resubmission Loop'})"
+        },
+        {
+            "source": "({'Request For Payment Approve By Budget Owner', 'Request For Payment Approve By Pre Approver', 'Employee Pre-Approver Payment Resubmission Loop'}, {'Request For Payment Approve By Supervisor'})",
+            "target": "Request For Payment Approve By Supervisor"
+        },
+        {
+            "source": "Synthetic Start",
+            "target": "({'Permit Approve By Director', 'Synthetic Start'}, {'Request For Payment Rejected By Employee', 'Request For Payment Saved By Employee'})"
+        },
+        {
+            "source": "Request For Payment Approve By Director",
+            "target": "({'Permit Approve By Director', 'Permit Approve By Administration', 'Request For Payment Approve By Director'}, {'Payment Handled'})"
+        },
+        {
+            "source": "Permit Approve By Budget Owner",
+            "target": "({'Administration Permit Approval Loop', 'Permit Approve By Pre Approver', 'Permit Approve By Budget Owner'}, {'Permit Approve By Supervisor'})"
+        },
+        {
+            "source": "({'Permit Approve By Director'}, {'Request For Payment Rejected By Employee', 'Request For Payment Saved By Employee', 'Payment Handled'})",
+            "target": "Payment Handled"
+        },
+        {
+            "source": "({'Synthetic Start'}, {'Permit Approve By Pre Approver', 'Employee Payment Administration Loop', 'Permit Approve By Administration', 'Request For Payment Rejected By Employee', 'Permit Administration Resubmission Loop', 'Administration Permit Approval Loop', 'Employee-Supervisor Permit Retry', 'Employee Pre-Approver Permit Submission Loop (No clear retry pattern)'})",
+            "target": "Request For Payment Rejected By Employee"
+        },
+        {
+            "source": "Synthetic Start",
+            "target": "({'Synthetic Start'}, {'Permit Approve By Pre Approver', 'Employee Payment Administration Loop', 'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee', 'Permit Administration Resubmission Loop', 'Employee Permit Submission Loop (No clear retry pattern)', 'Administration Permit Approval Loop', 'Employee-Supervisor Permit Retry', 'Employee Pre-Approver Permit Submission Loop (No clear retry pattern)'})"
+        },
+        {
+            "source": "Permit Approve By Director",
+            "target": "({'Request For Payment Rejected By Administration', 'Pre-Approver Employee Payment Re-Approval Loop', 'Supervisor Permit Retry', 'Pre-Approver Permit Retry', 'Permit Approve By Director', 'Administration Payment Re-Approval Loop', 'Request For Payment Rejected By Missing', 'Permit Rejected By Missing'}, {'Synthetic End'})"
+        },
+        {
+            "source": "({'Payment Handled'}, {'Supervisor Permit Retry', 'Administration Payment Re-Approval Loop', 'Pre-Approver Permit Retry', 'Pre-Approver Employee Payment Re-Approval Loop', 'Permit Rejected By Missing'})",
+            "target": "Permit Rejected By Missing"
+        },
+        {
+            "source": "({'Request For Payment Approve By Supervisor'}, {'Payment Handled', 'Request For Payment Rejected By Missing'})",
+            "target": "Request For Payment Rejected By Missing"
+        },
+        {
+            "source": "({'Request For Payment Approve By Administration'}, {'Request For Payment Rejected By Employee', 'Request For Payment Saved By Employee', 'Request For Payment Approve By Supervisor'})",
+            "target": "Request For Payment Saved By Employee"
+        },
+        {
+            "source": "({'Request For Payment Approve By Administration', 'Request For Payment Approve By Pre Approver', 'Employee Pre-Approver Payment Resubmission Loop'}, {'Request For Payment Approve By Supervisor'})",
+            "target": "Request For Payment Approve By Supervisor"
+        },
+        {
+            "source": "Request For Payment Approve By Director",
+            "target": "({'Request For Payment Approve By Director'}, {'Payment Handled', 'Request For Payment Rejected By Missing'})"
+        },
+        {
+            "source": "Request For Payment Approve By Director",
+            "target": "({'Permit Approve By Director', 'Permit Approve By Budget Owner', 'Request For Payment Approve By Director'}, {'Payment Handled'})"
+        },
+        {
+            "source": "({'Permit Approve By Budget Owner', 'Request For Payment Approve By Pre Approver', 'Employee Pre-Approver Payment Resubmission Loop'}, {'Request For Payment Approve By Supervisor'})",
+            "target": "Request For Payment Approve By Supervisor"
+        },
+        {
+            "source": "({'Permit Approve By Administration'}, {'Request For Payment Saved By Employee', 'Employee Budget Owner Payment Resubmission Loop', 'Payment Handled', 'Employee Payment Resubmission Loop'})",
+            "target": "Employee Payment Resubmission Loop"
+        },
+        {
+            "source": "({'Synthetic Start'}, {'Permit Approve By Pre Approver', 'Employee Payment Administration Loop', 'Employee Permit Submission Loop (No clear retry pattern)', 'Request For Payment Approve By Administration', 'Administration Permit Approval Loop', 'Employee-Supervisor Permit Retry', 'Permit Administration Resubmission Loop', 'Employee Pre-Approver Permit Submission Loop (No clear retry pattern)'})",
+            "target": "Administration Permit Approval Loop"
+        },
+        {
+            "source": "Synthetic Start",
+            "target": "({'Synthetic Start'}, {'Employee-Supervisor Permit Retry', 'Employee Payment Administration Loop', 'Permit Administration Resubmission Loop', 'Employee Pre-Approver Permit Submission Loop (No clear retry pattern)', 'Permit Approve By Supervisor', 'Employee Permit Submission Loop (No clear retry pattern)'})"
+        },
+        {
+            "source": "Permit Rejected By Missing",
+            "target": "({'Permit Approve By Supervisor', 'Request For Payment Rejected By Administration', 'Pre-Approver Employee Payment Re-Approval Loop', 'Supervisor Permit Retry', 'Pre-Approver Permit Retry', 'Administration Payment Re-Approval Loop', 'Request For Payment Rejected By Missing', 'Permit Rejected By Missing'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Supervisor Permit Retry",
+            "target": "({'Request For Payment Rejected By Administration', 'Pre-Approver Employee Payment Re-Approval Loop', 'Supervisor Permit Retry', 'Pre-Approver Permit Retry', 'Permit Approve By Director', 'Administration Payment Re-Approval Loop', 'Request For Payment Rejected By Missing', 'Permit Rejected By Missing'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Permit Approve By Director",
+            "target": "({'Permit Approve By Director', 'Synthetic Start', 'Employee Budget Owner Payment Resubmission Loop', 'Employee Payment Resubmission Loop'}, {'Request For Payment Approve By Administration'})"
+        },
+        {
+            "source": "Permit Administration Resubmission Loop",
+            "target": "({'Request For Payment Saved By Employee', 'Submit Payment Request', 'Permit Administration Resubmission Loop'}, {'Permit Approve By Budget Owner'})"
+        },
+        {
+            "source": "Permit Administration Resubmission Loop",
+            "target": "({'Permit Approve By Administration', 'Permit Administration Resubmission Loop'}, {'Permit Approve By Budget Owner'})"
+        },
+        {
+            "source": "Submit Payment Request",
+            "target": "({'Request For Payment Saved By Employee', 'Submit Payment Request'}, {'Permit Approve By Budget Owner', 'Synthetic End'})"
+        },
+        {
+            "source": "({'Request For Payment Rejected By Administration', 'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee', 'Request For Payment Rejected By Missing', 'Payment Handled'}, {'Synthetic End'})",
+            "target": "Synthetic End"
+        },
+        {
+            "source": "Request For Payment Approve By Budget Owner",
+            "target": "({'Request For Payment Approve By Budget Owner', 'Permit Approve By Administration', 'Request For Payment Approve By Director'}, {'Submit Payment Request'})"
+        },
+        {
+            "source": "({'Permit Approve By Director', 'Permit Approve By Administration'}, {'Payment Handled', 'Request For Payment Approve By Administration'})",
+            "target": "Payment Handled"
+        },
+        {
+            "source": "({'Administration Permit Approval Loop', 'Permit Approve By Pre Approver', 'Permit Approve By Administration'}, {'Permit Approve By Supervisor'})",
+            "target": "Permit Approve By Supervisor"
+        },
+        {
+            "source": "({'Permit Approve By Director', 'Permit Approve By Administration'}, {'Request For Payment Saved By Employee', 'Payment Handled'})",
+            "target": "Payment Handled"
+        },
+        {
+            "source": "Synthetic Start",
+            "target": "({'Synthetic Start'}, {'Permit Approve By Pre Approver', 'Employee Payment Administration Loop', 'Permit Approve By Administration', 'Request For Payment Rejected By Employee', 'Permit Administration Resubmission Loop', 'Administration Permit Approval Loop', 'Employee-Supervisor Permit Retry', 'Employee Pre-Approver Permit Submission Loop (No clear retry pattern)'})"
+        },
+        {
+            "source": "({'Synthetic Start'}, {'Permit Approve By Pre Approver', 'Employee Payment Administration Loop', 'Employee Permit Submission Loop (No clear retry pattern)', 'Request For Payment Approve By Administration', 'Administration Permit Approval Loop', 'Employee-Supervisor Permit Retry', 'Permit Administration Resubmission Loop', 'Employee Pre-Approver Permit Submission Loop (No clear retry pattern)'})",
+            "target": "Employee Permit Submission Loop (No clear retry pattern)"
+        },
+        {
+            "source": "Administration Payment Re-Approval Loop",
+            "target": "({'Permit Approve By Supervisor', 'Request For Payment Rejected By Administration', 'Pre-Approver Employee Payment Re-Approval Loop', 'Supervisor Permit Retry', 'Pre-Approver Permit Retry', 'Administration Payment Re-Approval Loop', 'Request For Payment Rejected By Missing', 'Permit Rejected By Missing'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Pre-Approver Employee Payment Re-Approval Loop",
+            "target": "({'Request For Payment Rejected By Administration', 'Pre-Approver Employee Payment Re-Approval Loop', 'Supervisor Permit Retry', 'Pre-Approver Permit Retry', 'Permit Approve By Director', 'Administration Payment Re-Approval Loop', 'Request For Payment Rejected By Missing', 'Permit Rejected By Missing'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Request For Payment Rejected By Administration",
+            "target": "({'Request For Payment Rejected By Administration', 'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee', 'Request For Payment Rejected By Missing', 'Payment Handled'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Employee Permit Submission Loop (No clear retry pattern)",
+            "target": "({'Employee Permit Submission Loop (No clear retry pattern)'}, {'Permit Approve By Administration'})"
+        },
+        {
+            "source": "Request For Payment Approve By Administration",
+            "target": "({'Request For Payment Approve By Administration', 'Employee Payment Administration Loop'}, {'Request For Payment Approve By Budget Owner'})"
+        },
+        {
+            "source": "({'Request For Payment Approve By Administration'}, {'Request For Payment Rejected By Employee', 'Request For Payment Approve By Budget Owner', 'Request For Payment Saved By Employee'})",
+            "target": "Request For Payment Saved By Employee"
+        },
+        {
+            "source": "Submit Payment Request",
+            "target": "({'Submit Payment Request'}, {'Permit Approve By Budget Owner', 'Request For Payment Rejected By Missing'})"
+        },
+        {
+            "source": "({'Permit Approve By Supervisor'}, {'Synthetic End', 'Employee Pre-Approver Payment Resubmission Loop'})",
+            "target": "Synthetic End"
+        },
+        {
+            "source": "({'Permit Approve By Director', 'Synthetic Start'}, {'Request For Payment Rejected By Employee', 'Request For Payment Saved By Employee'})",
+            "target": "Request For Payment Rejected By Employee"
+        },
+        {
+            "source": "({'Permit Approve By Director', 'Permit Approve By Administration', 'Request For Payment Approve By Director'}, {'Payment Handled'})",
+            "target": "Payment Handled"
+        },
+        {
+            "source": "({'Administration Permit Approval Loop', 'Permit Approve By Pre Approver', 'Permit Approve By Budget Owner'}, {'Permit Approve By Supervisor'})",
+            "target": "Permit Approve By Supervisor"
+        },
+        {
+            "source": "Permit Approve By Administration",
+            "target": "({'Permit Approve By Administration'}, {'Request For Payment Saved By Employee', 'Employee Budget Owner Payment Resubmission Loop', 'Submit Payment Request', 'Employee Payment Resubmission Loop'})"
+        },
+        {
+            "source": "({'Synthetic Start'}, {'Permit Approve By Pre Approver', 'Employee Payment Administration Loop', 'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee', 'Permit Administration Resubmission Loop', 'Employee Permit Submission Loop (No clear retry pattern)', 'Administration Permit Approval Loop', 'Employee-Supervisor Permit Retry', 'Employee Pre-Approver Permit Submission Loop (No clear retry pattern)'})",
+            "target": "Employee Pre-Approver Permit Submission Loop (No clear retry pattern)"
+        },
+        {
+            "source": "Request For Payment Rejected By Administration",
+            "target": "({'Request For Payment Rejected By Administration', 'Pre-Approver Employee Payment Re-Approval Loop', 'Supervisor Permit Retry', 'Pre-Approver Permit Retry', 'Permit Approve By Director', 'Administration Payment Re-Approval Loop', 'Request For Payment Rejected By Missing', 'Permit Rejected By Missing'}, {'Synthetic End'})"
+        },
+        {
+            "source": "({'Synthetic Start'}, {'Permit Approve By Pre Approver', 'Employee Payment Administration Loop', 'Employee Permit Submission Loop (No clear retry pattern)', 'Request For Payment Approve By Administration', 'Administration Permit Approval Loop', 'Employee-Supervisor Permit Retry', 'Permit Administration Resubmission Loop', 'Employee Pre-Approver Permit Submission Loop (No clear retry pattern)'})",
+            "target": "Permit Approve By Pre Approver"
+        },
+        {
+            "source": "({'Request For Payment Approve By Administration'}, {'Request For Payment Rejected By Employee', 'Request For Payment Saved By Employee', 'Request For Payment Approve By Supervisor'})",
+            "target": "Request For Payment Approve By Supervisor"
+        },
+        {
+            "source": "Permit Approve By Administration",
+            "target": "({'Permit Approve By Administration'}, {'Employee Payment Resubmission Loop', 'Employee Budget Owner Payment Resubmission Loop', 'Permit Approve By Budget Owner'})"
+        },
+        {
+            "source": "({'Request For Payment Approve By Director'}, {'Payment Handled', 'Request For Payment Rejected By Missing'})",
+            "target": "Payment Handled"
+        },
+        {
+            "source": "({'Permit Approve By Director', 'Permit Approve By Budget Owner', 'Request For Payment Approve By Director'}, {'Payment Handled'})",
+            "target": "Payment Handled"
+        },
+        {
+            "source": "({'Synthetic Start'}, {'Permit Approve By Pre Approver', 'Employee Payment Administration Loop', 'Employee Permit Submission Loop (No clear retry pattern)', 'Request For Payment Approve By Administration', 'Administration Permit Approval Loop', 'Employee-Supervisor Permit Retry', 'Permit Administration Resubmission Loop', 'Employee Pre-Approver Permit Submission Loop (No clear retry pattern)'})",
+            "target": "Employee-Supervisor Permit Retry"
+        },
+        {
+            "source": "({'Synthetic Start'}, {'Employee-Supervisor Permit Retry', 'Employee Payment Administration Loop', 'Permit Administration Resubmission Loop', 'Employee Pre-Approver Permit Submission Loop (No clear retry pattern)', 'Permit Approve By Supervisor', 'Employee Permit Submission Loop (No clear retry pattern)'})",
+            "target": "Employee-Supervisor Permit Retry"
+        },
+        {
+            "source": "Supervisor Permit Retry",
+            "target": "({'Permit Approve By Supervisor', 'Request For Payment Rejected By Administration', 'Pre-Approver Employee Payment Re-Approval Loop', 'Supervisor Permit Retry', 'Pre-Approver Permit Retry', 'Administration Payment Re-Approval Loop', 'Request For Payment Rejected By Missing', 'Permit Rejected By Missing'}, {'Synthetic End'})"
+        },
+        {
+            "source": "({'Permit Approve By Supervisor', 'Request For Payment Rejected By Administration', 'Pre-Approver Employee Payment Re-Approval Loop', 'Supervisor Permit Retry', 'Pre-Approver Permit Retry', 'Administration Payment Re-Approval Loop', 'Request For Payment Rejected By Missing', 'Permit Rejected By Missing'}, {'Synthetic End'})",
+            "target": "Synthetic End"
+        },
+        {
+            "source": "Pre-Approver Permit Retry",
+            "target": "({'Request For Payment Rejected By Administration', 'Pre-Approver Employee Payment Re-Approval Loop', 'Supervisor Permit Retry', 'Pre-Approver Permit Retry', 'Permit Approve By Director', 'Administration Payment Re-Approval Loop', 'Request For Payment Rejected By Missing', 'Permit Rejected By Missing'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Synthetic Start",
+            "target": "({'Synthetic Start'}, {'Permit Approve By Pre Approver', 'Employee Payment Administration Loop', 'Employee Permit Submission Loop (No clear retry pattern)', 'Request For Payment Approve By Administration', 'Administration Permit Approval Loop', 'Employee-Supervisor Permit Retry', 'Permit Administration Resubmission Loop', 'Employee Pre-Approver Permit Submission Loop (No clear retry pattern)'})"
+        },
+        {
+            "source": "Pre-Approver Employee Payment Re-Approval Loop",
+            "target": "({'Permit Approve By Supervisor', 'Request For Payment Rejected By Administration', 'Pre-Approver Employee Payment Re-Approval Loop', 'Supervisor Permit Retry', 'Pre-Approver Permit Retry', 'Administration Payment Re-Approval Loop', 'Request For Payment Rejected By Missing', 'Permit Rejected By Missing'}, {'Synthetic End'})"
+        },
+        {
+            "source": "({'Request For Payment Saved By Employee', 'Submit Payment Request'}, {'Permit Approve By Budget Owner', 'Synthetic End'})",
+            "target": "Permit Approve By Budget Owner"
+        },
+        {
+            "source": "({'Request For Payment Saved By Employee', 'Submit Payment Request', 'Permit Administration Resubmission Loop'}, {'Permit Approve By Budget Owner'})",
+            "target": "Permit Approve By Budget Owner"
+        },
+        {
+            "source": "({'Permit Approve By Administration', 'Permit Administration Resubmission Loop'}, {'Permit Approve By Budget Owner'})",
+            "target": "Permit Approve By Budget Owner"
+        },
+        {
+            "source": "Synthetic Start",
+            "target": "({'Synthetic Start', 'Permit Approve By Budget Owner'}, {'Permit Approve By Supervisor'})"
+        },
+        {
+            "source": "Permit Approve By Administration",
+            "target": "({'Permit Approve By Administration'}, {'Employee Payment Resubmission Loop', 'Permit Approve By Supervisor', 'Employee Budget Owner Payment Resubmission Loop'})"
+        },
+        {
+            "source": "Synthetic Start",
+            "target": "({'Permit Approve By Director', 'Synthetic Start', 'Employee Budget Owner Payment Resubmission Loop', 'Employee Payment Resubmission Loop'}, {'Request For Payment Approve By Administration'})"
+        },
+        {
+            "source": "Permit Approve By Administration",
+            "target": "({'Request For Payment Approve By Budget Owner', 'Permit Approve By Administration', 'Request For Payment Approve By Director'}, {'Submit Payment Request'})"
+        },
+        {
+            "source": "({'Permit Approve By Director', 'Permit Approve By Administration'}, {'Payment Handled', 'Request For Payment Approve By Administration'})",
+            "target": "Request For Payment Approve By Administration"
+        },
+        {
+            "source": "Permit Approve By Administration",
+            "target": "({'Permit Approve By Administration'}, {'Request For Payment Saved By Employee', 'Employee Budget Owner Payment Resubmission Loop', 'Payment Handled', 'Employee Payment Resubmission Loop'})"
+        },
+        {
+            "source": "({'Synthetic Start'}, {'Permit Approve By Pre Approver', 'Employee Payment Administration Loop', 'Permit Approve By Administration', 'Request For Payment Rejected By Employee', 'Permit Administration Resubmission Loop', 'Administration Permit Approval Loop', 'Employee-Supervisor Permit Retry', 'Employee Pre-Approver Permit Submission Loop (No clear retry pattern)'})",
+            "target": "Permit Approve By Pre Approver"
+        },
+        {
+            "source": "Permit Rejected By Missing",
+            "target": "({'Request For Payment Rejected By Administration', 'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee', 'Pre-Approver Employee Payment Re-Approval Loop', 'Submit Payment Request', 'Supervisor Permit Retry', 'Pre-Approver Permit Retry', 'Administration Payment Re-Approval Loop', 'Permit Rejected By Missing'}, {'Synthetic End'})"
+        },
+        {
+            "source": "({'Synthetic Start'}, {'Permit Approve By Pre Approver', 'Employee Payment Administration Loop', 'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee', 'Permit Administration Resubmission Loop', 'Employee Permit Submission Loop (No clear retry pattern)', 'Administration Permit Approval Loop', 'Employee-Supervisor Permit Retry', 'Employee Pre-Approver Permit Submission Loop (No clear retry pattern)'})",
+            "target": "Administration Permit Approval Loop"
+        },
+        {
+            "source": "({'Request For Payment Rejected By Administration', 'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee', 'Pre-Approver Employee Payment Re-Approval Loop', 'Submit Payment Request', 'Supervisor Permit Retry', 'Pre-Approver Permit Retry', 'Administration Payment Re-Approval Loop', 'Permit Rejected By Missing'}, {'Synthetic End'})",
+            "target": "Synthetic End"
+        },
+        {
+            "source": "({'Permit Approve By Supervisor'}, {'Request For Payment Rejected By Employee', 'Employee Pre-Approver Payment Resubmission Loop'})",
+            "target": "Employee Pre-Approver Payment Resubmission Loop"
+        },
+        {
+            "source": "Request For Payment Rejected By Administration",
+            "target": "({'Permit Approve By Supervisor', 'Request For Payment Rejected By Administration', 'Pre-Approver Employee Payment Re-Approval Loop', 'Supervisor Permit Retry', 'Pre-Approver Permit Retry', 'Administration Payment Re-Approval Loop', 'Request For Payment Rejected By Missing', 'Permit Rejected By Missing'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Permit Approve By Administration",
+            "target": "({'Permit Approve By Administration', 'Request For Payment Approve By Supervisor'}, {'Payment Handled'})"
+        },
+        {
+            "source": "({'Permit Approve By Supervisor'}, {'Synthetic End', 'Employee Pre-Approver Payment Resubmission Loop'})",
+            "target": "Employee Pre-Approver Payment Resubmission Loop"
+        },
+        {
+            "source": "Request For Payment Approve By Supervisor",
+            "target": "({'Request For Payment Approve By Supervisor'}, {'Permit Rejected By Missing', 'Request For Payment Approve By Director'})"
+        },
+        {
+            "source": "Request For Payment Saved By Employee",
+            "target": "({'Request For Payment Rejected By Administration', 'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee', 'Request For Payment Rejected By Missing', 'Payment Handled'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Employee Payment Administration Loop",
+            "target": "({'Request For Payment Approve By Administration', 'Employee Payment Administration Loop'}, {'Request For Payment Approve By Budget Owner'})"
+        },
+        {
+            "source": "({'Employee Permit Submission Loop (No clear retry pattern)'}, {'Permit Approve By Administration'})",
+            "target": "Permit Approve By Administration"
+        },
+        {
+            "source": "({'Submit Payment Request'}, {'Permit Approve By Budget Owner', 'Request For Payment Rejected By Missing'})",
+            "target": "Permit Approve By Budget Owner"
+        },
+        {
+            "source": "({'Permit Approve By Director', 'Synthetic Start'}, {'Request For Payment Rejected By Employee', 'Request For Payment Saved By Employee'})",
+            "target": "Request For Payment Saved By Employee"
+        },
+        {
+            "source": "({'Permit Approve By Administration'}, {'Request For Payment Saved By Employee', 'Employee Budget Owner Payment Resubmission Loop', 'Submit Payment Request', 'Employee Payment Resubmission Loop'})",
+            "target": "Request For Payment Saved By Employee"
+        },
+        {
+            "source": "Permit Approve By Supervisor",
+            "target": "({'Permit Approve By Supervisor'}, {'Request For Payment Rejected By Employee', 'Employee Pre-Approver Payment Resubmission Loop'})"
+        },
+        {
+            "source": "({'Synthetic Start'}, {'Permit Approve By Pre Approver', 'Employee Payment Administration Loop', 'Request For Payment Saved By Employee', 'Request For Payment Rejected By Employee', 'Permit Administration Resubmission Loop', 'Employee Permit Submission Loop (No clear retry pattern)', 'Administration Permit Approval Loop', 'Employee-Supervisor Permit Retry', 'Employee Pre-Approver Permit Submission Loop (No clear retry pattern)'})",
+            "target": "Employee Permit Submission Loop (No clear retry pattern)"
+        }
+    ],
+    "initial_marking": [
+        "start"
+    ],
+    "final_marking": [
+        "end"
+    ]
+}

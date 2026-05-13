@@ -1,0 +1,31 @@
+
+[Cluster: Approval → regrouped into subclusters:]
+
+  - supervisor approves permit => Supervisor Approvals
+  - supervisor approves declaration => Supervisor Approvals
+  - pre-approver approves declaration => Pre-Approver Approvals
+  - pre-approver approves permit => Pre-Approver Approvals
+  - director approves permit => Management Approvals
+  - director approves declaration => Management Approvals
+  - administration approves permit => Administrative Approvals
+  - administration approves declaration => Administrative Approvals
+  - budget owner approves declaration => Budget Owner Approvals
+  - budget owner approves permit => Budget Owner Approvals
+
+[Cluster: Request → regrouped into subclusters:]
+
+  - ask for payment => Payment Requests
+  - send a reminder => Reminder Sends
+
+[Cluster: Rejection → regrouped into subclusters:]
+
+  - pre-approver rejects declaration => Declarations Rejections
+  - employee rejects declaration => Declarations Rejections
+  - permit request missing rejection => Permit Request Rejections
+  - supervisor rejects permit request => Permit Request Rejections
+  - pre-approver rejects permit request => Permit Request Rejections
+  - supervisor rejects declaration => Higher-Level Rejections
+  - director rejects declaration => Higher-Level Rejections
+  - administration rejects permit request => Administration and Budget Owner Rejections
+  - budget owner rejects declaration => Administration and Budget Owner Rejections
+  - budget owner rejects permit request => Administration and Budget Owner Rejections

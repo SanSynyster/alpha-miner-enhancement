@@ -1,0 +1,25 @@
+Batch content:
+[
+  "declaration rejected by director",
+  "({'declaration saved by employee', 'declaration submitted by employee'}, {'permit rejected by missing'})",
+  "({'permit final_approved by supervisor', 'permit final_approved by director', 'declaration rejected by missing'}, {'declaration submitted by employee'})",
+  "declaration rejected by employee",
+  "start trip"
+]
+
+LLM Output:
+ Here is a JSON dictionary that maps the non-standard or alternate forms to a standard form for the given list:
+
+```json
+{
+  "declaration rejected by director": "declaration rejected by manager",
+  '{"declaration saved by employee", "declaration submitted by employee"}': "declaration saved/submitted by employee",
+  '{ "permit rejected by missing" }': 'permit denied due to lack of information',
+  '{ "permit final_approved by supervisor", "permit final_approved by director", "declaration rejected by missing" }': 'permit final approved by superior/manager (potentially with missing information)',
+  "declaration rejected by employee": "employee declines declaration",
+  "start trip": "commence journey"
+}
+```
+
+This dictionary provides mappings for the forms that are non-standard or alternate in a business context. However, it's essential to note that these are suggestions based on assumptions and may not always be accurate depending on the specific organizational structure and terminology used within your company. It's crucial to verify the mapping with relevant stakeholders before making any changes.
+

@@ -1,0 +1,62 @@
+
+[Cluster: Start → regrouped into subclusters:]
+
+  - start trip => Initializing Journey
+  - vehicle assigned => Preparing Vehicle
+  - check vehicle condition => Preparing Vehicle
+  - set destination => Preparing Vehicle
+  - trip started => Starting the Trip
+  - report fuel consumption => Post-Trip Checks
+  - verify route taken => Post-Trip Checks
+  - trip ended => Ending the Trip
+
+[Cluster: End → regrouped into subclusters:]
+
+  - end trip => Trip Completions
+  - end service request => Service Requests Closure
+  - end order fulfillment => Order Fulfillment Completion
+  - end project => Project Closure
+  - end customer interaction => Customer Interaction Termination
+
+[Cluster: Submission → regrouped into subclusters:]
+
+  ⚠️ No subclusters returned.
+
+[Cluster: Approval → regrouped into subclusters:]
+
+  - declaration final_approved by supervisor => Supervisor Approvals
+  - permit final_approved by supervisor => Supervisor Approvals
+  - declaration approved by supervisor => Supervisor Approvals
+  - permit final_approved by director => Director Approvals
+  - declaration final_approved by director => Director Approvals
+  - permit approved by pre_approver => Pre-Approver Approvals
+  - declaration approved by pre_approver => Pre-Approver Approvals
+  - permit approved by administration => Administration Approvals
+  - declaration approved by budget owner => Budget Owner Approvals
+
+[Cluster: Rejection → regrouped into subclusters:]
+
+  - declaration rejected by supervisor => Supervisor Rejections
+  - permit rejected by supervisor => Supervisor Rejections
+  - declaration rejected by employee => Employee Rejections
+  - permit rejected by employee => Employee Rejections
+  - declaration rejected by pre_approver => Pre-Approver Rejections
+  - permit rejected by pre_approver => Pre-Approver Rejections
+  - declaration rejected by director => Higher Level Rejections
+  - permit rejected by director => Higher Level Rejections
+  - permit rejected by budget owner => Higher Level Rejections
+  - declaration rejected by budget owner => Higher Level Rejections
+  - declaration rejected by administration => Administration/Missing Rejections
+  - permit rejected by administration => Administration/Missing Rejections
+  - declaration rejected by missing => Administration/Missing Rejections
+  - permit rejected by missing => Administration/Missing Rejections
+
+[Cluster: Handling → regrouped into subclusters:]
+
+  - declaration saved by employee => Employee Actions
+  - payment handled => Payment Processing
+
+[Cluster: Request → regrouped into subclusters:]
+
+  - request payment => Payment Requests
+  - send reminder => Reminder Sends

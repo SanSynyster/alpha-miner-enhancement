@@ -1,0 +1,63 @@
+{
+    "places": [
+        "start",
+        "({'Approval - Identity Verifier'}, {'End', 'Approval - Reviewer'})",
+        "({'Start'}, {'Approval - Identity Verifier'})",
+        "({'Start'}, {'Approval - Reviewer'})",
+        "end"
+    ],
+    "transitions": [
+        "Approval - Reviewer",
+        "End",
+        "Approval - Identity Verifier",
+        "Approval - approve request",
+        "Start",
+        "Rejection - reject request",
+        "Request - submit request",
+        "Approval - Other Reviewer"
+    ],
+    "arcs": [
+        {
+            "source": "start",
+            "target": "Start"
+        },
+        {
+            "source": "End",
+            "target": "end"
+        },
+        {
+            "source": "({'Start'}, {'Approval - Identity Verifier'})",
+            "target": "Approval - Identity Verifier"
+        },
+        {
+            "source": "Start",
+            "target": "({'Start'}, {'Approval - Identity Verifier'})"
+        },
+        {
+            "source": "Start",
+            "target": "({'Start'}, {'Approval - Reviewer'})"
+        },
+        {
+            "source": "({'Start'}, {'Approval - Reviewer'})",
+            "target": "Approval - Reviewer"
+        },
+        {
+            "source": "Approval - Identity Verifier",
+            "target": "({'Approval - Identity Verifier'}, {'End', 'Approval - Reviewer'})"
+        },
+        {
+            "source": "({'Approval - Identity Verifier'}, {'End', 'Approval - Reviewer'})",
+            "target": "End"
+        },
+        {
+            "source": "({'Approval - Identity Verifier'}, {'End', 'Approval - Reviewer'})",
+            "target": "Approval - Reviewer"
+        }
+    ],
+    "initial_marking": [
+        "start"
+    ],
+    "final_marking": [
+        "end"
+    ]
+}

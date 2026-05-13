@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Process Mining Pipeline</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+<div class="container my-5">
+  <div class="mb-4">
+    <img src="{{ url_for('static', filename='images/leicester_logo.png') }}" alt="University of Leicester Logo" style="max-height: 80px;" class="mb-3">
+
+    <div class="mb-2">
+      <h5 class="text-uppercase text-secondary">School of Computing and Mathematical Sciences</h5>
+      <h6 class="text-secondary">CO7201 Individual Project</h6>
+    </div>
+
+    <div class="mb-3">
+      <h2 class="fw-bold mb-1">Final Report</h2>
+      <h4 class="text-dark">Mining Business Processes from Event Logs</h4>
+    </div>
+
+    <div class="mb-2">
+      <p class="mb-1"><strong>Sahab Taali</strong></p>
+      <p class="mb-1">st598@student.le.ac.uk</p>
+      <p class="mb-1">ID: 239060249</p>
+    </div>
+
+    <div>
+      <p class="mb-1"><strong>Project Supervisor:</strong> Dr Artur Boronat</p>
+      <p class="mb-1"><strong>Principal Marker:</strong> Dr Craig Bower</p>
+    </div>
+  </div>
+</div>
+<div class="container my-5">
+  <h2 class="mb-4">Process Mining Pipeline</h2>
+  <form method="POST" enctype="multipart/form-data">
+
+    <div class="card mb-4">
+      <div class="card-header">
+        <strong>1. Upload XES File</strong>
+      </div>
+      <div class="card-body">
+        <input type="file" name="xes_file" accept=".xes" class="form-control" required>
+      </div>
+    </div>
+
+    <div class="card mb-4">
+      <div class="card-header">
+        <strong>2. Apply Base Cleaning?</strong>
+      </div>
+      <div class="card-body">
+        <div class="form-check">
+          <input class="form-check-input" type="radio" name="base_cleaning" value="yes" id="clean_yes" checked>
+          <label class="form-check-label" for="clean_yes">Yes</label>
+        </div>
+        <div class="form-check">
+          <input class="form-check-input" type="radio" name="base_cleaning" value="no" id="clean_no">
+          <label class="form-check-label" for="clean_no">No</label>
+        </div>
+      </div>
+    </div>
+
+    <div class="card mb-4" id="preprocessing-options">
+      <div class="card-header">
+        <strong>3. Preprocessing Step</strong>
+      </div>
+      <div class="card-body">
+        <div class="form-check">
+          <input class="form-check-input" type="radio" name="preprocessing" value="none" id="none" checked>
+          <label class="form-check-label" for="none">None</label>
+        </div>
+        <div class="form-check">
+          <input class="form-check-input" type="radio" name="preprocessing" value="cluster" id="cluster">
+          <label class="form-check-label" for="cluster">Cluster Events</label>
+        </div>
+        <div class="form-check">
+          <input class="form-check-input" type="radio" name="preprocessing" value="alpha_optimize" id="alpha_optimize">
+          <label class="form-check-label" for="alpha_optimize">Alpha Optimise</label>
+        </div>
+      </div>
+    </div>
+
+    <div class="card mb-4">
+      <div class="card-header">
+        <strong>4. Discovery Methods</strong>
+      </div>
+      <div class="card-body">
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" name="discovery_methods" value="alpha" id="alpha">
+          <label class="form-check-label" for="alpha">Alpha Miner</label>
+        </div>
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" name="discovery_methods" value="dfg" id="dfg">
+          <label class="form-check-label" for="dfg">DFG</label>
+        </div>
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" name="discovery_methods" value="inductive" id="inductive">
+          <label class="form-check-label" for="inductive">Inductive Miner</label>
+        </div>
+      </div>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Run Pipeline</button>
+  </form>
+</div>
+
+<script>
+  const yesOption = document.getElementById("clean_yes");
+  const noOption = document.getElementById("clean_no");
+  const preprocessingDiv = document.getElementById("preprocessing-options");
+
+  function togglePreprocessing() {
+    preprocessingDiv.style.display = yesOption.checked ? "block" : "none";
+  }
+
+  yesOption.addEventListener("change", togglePreprocessing);
+  noOption.addEventListener("change", togglePreprocessing);
+  window.onload = togglePreprocessing;
+</script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

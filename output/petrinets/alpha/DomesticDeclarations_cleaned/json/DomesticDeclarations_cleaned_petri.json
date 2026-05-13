@@ -1,0 +1,371 @@
+{
+    "places": [
+        "start",
+        "({'Declaration For Approval By Supervisor', 'Declaration For Approval By Pre Approver', 'Declaration Approve By Supervisor'}, {'Declaration Rejected By Missing'})",
+        "({'Declaration Rejected By Supervisor'}, {'Declaration Rejected By Employee', 'Submit Payment Request'})",
+        "({'Declaration Rejected By Missing', 'Declaration Saved By Employee', 'Declaration Rejected By Employee'}, {'Synthetic End'})",
+        "({'Declaration Submit By Employee'}, {'Declaration For Approval By Supervisor', 'Declaration For Approval By Pre Approver', 'Declaration Approve By Supervisor'})",
+        "end",
+        "({'Declaration Approve By Supervisor'}, {'Declaration Rejected By Missing', 'Payment Handled'})",
+        "({'Declaration Rejected By Missing'}, {'Synthetic End', 'Declaration Submit By Employee'})",
+        "({'Declaration Rejected By Budget Owner', 'Declaration Rejected By Missing', 'Synthetic Start'}, {'Declaration Submit By Employee'})",
+        "({'Declaration Rejected By Pre Approver', 'Payment Handled', 'Declaration Rejected By Administration', 'Declaration Rejected By Supervisor', 'Declaration Rejected By Budget Owner'}, {'Declaration Rejected By Employee'})",
+        "({'Payment Handled', 'Declaration Rejected By Administration', 'Declaration Rejected By Missing', 'Declaration Saved By Employee', 'Declaration Rejected By Supervisor'}, {'Synthetic End'})",
+        "({'Declaration Approve By Pre Approver', 'Declaration Approve By Administration'}, {'Declaration Rejected By Supervisor', 'Declaration Approve By Supervisor'})",
+        "({'Declaration Submit By Employee'}, {'Declaration Approve By Pre Approver', 'Declaration For Approval By Supervisor', 'Declaration For Approval By Pre Approver', 'Declaration Approve By Administration'})",
+        "({'Declaration For Approval By Supervisor', 'Declaration For Approval By Pre Approver', 'Submit Payment Request'}, {'Declaration Rejected By Missing'})",
+        "({'Declaration Approve By Administration'}, {'Declaration Rejected By Budget Owner', 'Declaration Rejected By Supervisor', 'Declaration Approve By Supervisor'})",
+        "({'Declaration Saved By Employee', 'Declaration Rejected By Supervisor'}, {'Synthetic End', 'Submit Payment Request'})",
+        "({'Declaration Approve By Budget Owner', 'Declaration Approve By Pre Approver'}, {'Declaration Rejected By Supervisor', 'Declaration Approve By Supervisor'})",
+        "({'Submit Payment Request'}, {'Declaration Rejected By Missing', 'Payment Handled'})",
+        "({'Synthetic Start'}, {'Declaration Saved By Employee', 'Declaration Submit By Employee'})",
+        "({'Declaration Approve By Budget Owner', 'Declaration Submit By Employee'}, {'Declaration Approve By Supervisor'})",
+        "({'Declaration Approve By Administration'}, {'Declaration Rejected By Budget Owner', 'Declaration Approve By Budget Owner'})",
+        "({'Declaration Approve By Budget Owner', 'Declaration Saved By Employee'}, {'Submit Payment Request'})"
+    ],
+    "transitions": [
+        "Declaration Approve By Administration",
+        "Declaration Approve By Pre Approver",
+        "Synthetic Start",
+        "Submit Payment Request",
+        "Declaration For Approval By Administration",
+        "Declaration Approve By Supervisor",
+        "Synthetic End",
+        "Declaration Rejected By Pre Approver",
+        "Declaration For Approval By Pre Approver",
+        "Declaration Rejected By Budget Owner",
+        "Declaration Rejected By Missing",
+        "Declaration Submit By Employee",
+        "Declaration Approve By Budget Owner",
+        "Declaration Saved By Employee",
+        "Declaration For Approval By Supervisor",
+        "Declaration Rejected By Administration",
+        "Declaration Rejected By Employee",
+        "Declaration Rejected By Supervisor",
+        "Payment Handled"
+    ],
+    "arcs": [
+        {
+            "source": "({'Declaration Approve By Budget Owner', 'Declaration Saved By Employee'}, {'Submit Payment Request'})",
+            "target": "Submit Payment Request"
+        },
+        {
+            "source": "Synthetic End",
+            "target": "end"
+        },
+        {
+            "source": "({'Declaration Approve By Budget Owner', 'Declaration Approve By Pre Approver'}, {'Declaration Rejected By Supervisor', 'Declaration Approve By Supervisor'})",
+            "target": "Declaration Rejected By Supervisor"
+        },
+        {
+            "source": "Declaration Rejected By Budget Owner",
+            "target": "({'Declaration Rejected By Pre Approver', 'Payment Handled', 'Declaration Rejected By Administration', 'Declaration Rejected By Supervisor', 'Declaration Rejected By Budget Owner'}, {'Declaration Rejected By Employee'})"
+        },
+        {
+            "source": "Declaration Approve By Supervisor",
+            "target": "({'Declaration For Approval By Supervisor', 'Declaration For Approval By Pre Approver', 'Declaration Approve By Supervisor'}, {'Declaration Rejected By Missing'})"
+        },
+        {
+            "source": "({'Declaration Approve By Administration'}, {'Declaration Rejected By Budget Owner', 'Declaration Approve By Budget Owner'})",
+            "target": "Declaration Rejected By Budget Owner"
+        },
+        {
+            "source": "({'Declaration Approve By Pre Approver', 'Declaration Approve By Administration'}, {'Declaration Rejected By Supervisor', 'Declaration Approve By Supervisor'})",
+            "target": "Declaration Approve By Supervisor"
+        },
+        {
+            "source": "({'Declaration Approve By Administration'}, {'Declaration Rejected By Budget Owner', 'Declaration Rejected By Supervisor', 'Declaration Approve By Supervisor'})",
+            "target": "Declaration Approve By Supervisor"
+        },
+        {
+            "source": "({'Declaration Submit By Employee'}, {'Declaration Approve By Pre Approver', 'Declaration For Approval By Supervisor', 'Declaration For Approval By Pre Approver', 'Declaration Approve By Administration'})",
+            "target": "Declaration For Approval By Pre Approver"
+        },
+        {
+            "source": "({'Declaration Approve By Supervisor'}, {'Declaration Rejected By Missing', 'Payment Handled'})",
+            "target": "Payment Handled"
+        },
+        {
+            "source": "Declaration Approve By Budget Owner",
+            "target": "({'Declaration Approve By Budget Owner', 'Declaration Submit By Employee'}, {'Declaration Approve By Supervisor'})"
+        },
+        {
+            "source": "Declaration Saved By Employee",
+            "target": "({'Declaration Rejected By Missing', 'Declaration Saved By Employee', 'Declaration Rejected By Employee'}, {'Synthetic End'})"
+        },
+        {
+            "source": "({'Declaration Rejected By Pre Approver', 'Payment Handled', 'Declaration Rejected By Administration', 'Declaration Rejected By Supervisor', 'Declaration Rejected By Budget Owner'}, {'Declaration Rejected By Employee'})",
+            "target": "Declaration Rejected By Employee"
+        },
+        {
+            "source": "Declaration Saved By Employee",
+            "target": "({'Payment Handled', 'Declaration Rejected By Administration', 'Declaration Rejected By Missing', 'Declaration Saved By Employee', 'Declaration Rejected By Supervisor'}, {'Synthetic End'})"
+        },
+        {
+            "source": "({'Submit Payment Request'}, {'Declaration Rejected By Missing', 'Payment Handled'})",
+            "target": "Declaration Rejected By Missing"
+        },
+        {
+            "source": "Declaration Rejected By Supervisor",
+            "target": "({'Declaration Rejected By Supervisor'}, {'Declaration Rejected By Employee', 'Submit Payment Request'})"
+        },
+        {
+            "source": "({'Declaration Approve By Budget Owner', 'Declaration Approve By Pre Approver'}, {'Declaration Rejected By Supervisor', 'Declaration Approve By Supervisor'})",
+            "target": "Declaration Approve By Supervisor"
+        },
+        {
+            "source": "({'Declaration Submit By Employee'}, {'Declaration For Approval By Supervisor', 'Declaration For Approval By Pre Approver', 'Declaration Approve By Supervisor'})",
+            "target": "Declaration Approve By Supervisor"
+        },
+        {
+            "source": "Declaration Rejected By Budget Owner",
+            "target": "({'Declaration Rejected By Budget Owner', 'Declaration Rejected By Missing', 'Synthetic Start'}, {'Declaration Submit By Employee'})"
+        },
+        {
+            "source": "({'Declaration Approve By Administration'}, {'Declaration Rejected By Budget Owner', 'Declaration Approve By Budget Owner'})",
+            "target": "Declaration Approve By Budget Owner"
+        },
+        {
+            "source": "Declaration Rejected By Pre Approver",
+            "target": "({'Declaration Rejected By Pre Approver', 'Payment Handled', 'Declaration Rejected By Administration', 'Declaration Rejected By Supervisor', 'Declaration Rejected By Budget Owner'}, {'Declaration Rejected By Employee'})"
+        },
+        {
+            "source": "({'Declaration For Approval By Supervisor', 'Declaration For Approval By Pre Approver', 'Declaration Approve By Supervisor'}, {'Declaration Rejected By Missing'})",
+            "target": "Declaration Rejected By Missing"
+        },
+        {
+            "source": "Declaration Submit By Employee",
+            "target": "({'Declaration Approve By Budget Owner', 'Declaration Submit By Employee'}, {'Declaration Approve By Supervisor'})"
+        },
+        {
+            "source": "Declaration Rejected By Employee",
+            "target": "({'Declaration Rejected By Missing', 'Declaration Saved By Employee', 'Declaration Rejected By Employee'}, {'Synthetic End'})"
+        },
+        {
+            "source": "({'Declaration Submit By Employee'}, {'Declaration Approve By Pre Approver', 'Declaration For Approval By Supervisor', 'Declaration For Approval By Pre Approver', 'Declaration Approve By Administration'})",
+            "target": "Declaration Approve By Administration"
+        },
+        {
+            "source": "Declaration For Approval By Supervisor",
+            "target": "({'Declaration For Approval By Supervisor', 'Declaration For Approval By Pre Approver', 'Submit Payment Request'}, {'Declaration Rejected By Missing'})"
+        },
+        {
+            "source": "Declaration Saved By Employee",
+            "target": "({'Declaration Saved By Employee', 'Declaration Rejected By Supervisor'}, {'Synthetic End', 'Submit Payment Request'})"
+        },
+        {
+            "source": "({'Submit Payment Request'}, {'Declaration Rejected By Missing', 'Payment Handled'})",
+            "target": "Payment Handled"
+        },
+        {
+            "source": "Synthetic Start",
+            "target": "({'Synthetic Start'}, {'Declaration Saved By Employee', 'Declaration Submit By Employee'})"
+        },
+        {
+            "source": "({'Declaration Rejected By Supervisor'}, {'Declaration Rejected By Employee', 'Submit Payment Request'})",
+            "target": "Declaration Rejected By Employee"
+        },
+        {
+            "source": "Declaration Rejected By Supervisor",
+            "target": "({'Payment Handled', 'Declaration Rejected By Administration', 'Declaration Rejected By Missing', 'Declaration Saved By Employee', 'Declaration Rejected By Supervisor'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Payment Handled",
+            "target": "({'Declaration Rejected By Pre Approver', 'Payment Handled', 'Declaration Rejected By Administration', 'Declaration Rejected By Supervisor', 'Declaration Rejected By Budget Owner'}, {'Declaration Rejected By Employee'})"
+        },
+        {
+            "source": "Declaration Rejected By Missing",
+            "target": "({'Declaration Rejected By Budget Owner', 'Declaration Rejected By Missing', 'Synthetic Start'}, {'Declaration Submit By Employee'})"
+        },
+        {
+            "source": "Declaration Rejected By Missing",
+            "target": "({'Declaration Rejected By Missing'}, {'Synthetic End', 'Declaration Submit By Employee'})"
+        },
+        {
+            "source": "({'Declaration Approve By Budget Owner', 'Declaration Submit By Employee'}, {'Declaration Approve By Supervisor'})",
+            "target": "Declaration Approve By Supervisor"
+        },
+        {
+            "source": "({'Declaration Rejected By Missing', 'Declaration Saved By Employee', 'Declaration Rejected By Employee'}, {'Synthetic End'})",
+            "target": "Synthetic End"
+        },
+        {
+            "source": "Declaration For Approval By Pre Approver",
+            "target": "({'Declaration For Approval By Supervisor', 'Declaration For Approval By Pre Approver', 'Submit Payment Request'}, {'Declaration Rejected By Missing'})"
+        },
+        {
+            "source": "Declaration Submit By Employee",
+            "target": "({'Declaration Submit By Employee'}, {'Declaration For Approval By Supervisor', 'Declaration For Approval By Pre Approver', 'Declaration Approve By Supervisor'})"
+        },
+        {
+            "source": "Payment Handled",
+            "target": "({'Payment Handled', 'Declaration Rejected By Administration', 'Declaration Rejected By Missing', 'Declaration Saved By Employee', 'Declaration Rejected By Supervisor'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Declaration Rejected By Supervisor",
+            "target": "({'Declaration Saved By Employee', 'Declaration Rejected By Supervisor'}, {'Synthetic End', 'Submit Payment Request'})"
+        },
+        {
+            "source": "({'Synthetic Start'}, {'Declaration Saved By Employee', 'Declaration Submit By Employee'})",
+            "target": "Declaration Saved By Employee"
+        },
+        {
+            "source": "({'Declaration Rejected By Supervisor'}, {'Declaration Rejected By Employee', 'Submit Payment Request'})",
+            "target": "Submit Payment Request"
+        },
+        {
+            "source": "Declaration Approve By Pre Approver",
+            "target": "({'Declaration Approve By Pre Approver', 'Declaration Approve By Administration'}, {'Declaration Rejected By Supervisor', 'Declaration Approve By Supervisor'})"
+        },
+        {
+            "source": "Declaration Submit By Employee",
+            "target": "({'Declaration Submit By Employee'}, {'Declaration Approve By Pre Approver', 'Declaration For Approval By Supervisor', 'Declaration For Approval By Pre Approver', 'Declaration Approve By Administration'})"
+        },
+        {
+            "source": "Declaration Approve By Administration",
+            "target": "({'Declaration Approve By Administration'}, {'Declaration Rejected By Budget Owner', 'Declaration Rejected By Supervisor', 'Declaration Approve By Supervisor'})"
+        },
+        {
+            "source": "({'Payment Handled', 'Declaration Rejected By Administration', 'Declaration Rejected By Missing', 'Declaration Saved By Employee', 'Declaration Rejected By Supervisor'}, {'Synthetic End'})",
+            "target": "Synthetic End"
+        },
+        {
+            "source": "Declaration Approve By Budget Owner",
+            "target": "({'Declaration Approve By Budget Owner', 'Declaration Saved By Employee'}, {'Submit Payment Request'})"
+        },
+        {
+            "source": "start",
+            "target": "Synthetic Start"
+        },
+        {
+            "source": "Synthetic Start",
+            "target": "({'Declaration Rejected By Budget Owner', 'Declaration Rejected By Missing', 'Synthetic Start'}, {'Declaration Submit By Employee'})"
+        },
+        {
+            "source": "Declaration Approve By Budget Owner",
+            "target": "({'Declaration Approve By Budget Owner', 'Declaration Approve By Pre Approver'}, {'Declaration Rejected By Supervisor', 'Declaration Approve By Supervisor'})"
+        },
+        {
+            "source": "Declaration Rejected By Administration",
+            "target": "({'Declaration Rejected By Pre Approver', 'Payment Handled', 'Declaration Rejected By Administration', 'Declaration Rejected By Supervisor', 'Declaration Rejected By Budget Owner'}, {'Declaration Rejected By Employee'})"
+        },
+        {
+            "source": "Declaration Rejected By Administration",
+            "target": "({'Payment Handled', 'Declaration Rejected By Administration', 'Declaration Rejected By Missing', 'Declaration Saved By Employee', 'Declaration Rejected By Supervisor'}, {'Synthetic End'})"
+        },
+        {
+            "source": "Declaration For Approval By Supervisor",
+            "target": "({'Declaration For Approval By Supervisor', 'Declaration For Approval By Pre Approver', 'Declaration Approve By Supervisor'}, {'Declaration Rejected By Missing'})"
+        },
+        {
+            "source": "({'Declaration Rejected By Missing'}, {'Synthetic End', 'Declaration Submit By Employee'})",
+            "target": "Synthetic End"
+        },
+        {
+            "source": "({'Declaration Submit By Employee'}, {'Declaration For Approval By Supervisor', 'Declaration For Approval By Pre Approver', 'Declaration Approve By Supervisor'})",
+            "target": "Declaration For Approval By Supervisor"
+        },
+        {
+            "source": "Submit Payment Request",
+            "target": "({'Declaration For Approval By Supervisor', 'Declaration For Approval By Pre Approver', 'Submit Payment Request'}, {'Declaration Rejected By Missing'})"
+        },
+        {
+            "source": "({'Declaration Saved By Employee', 'Declaration Rejected By Supervisor'}, {'Synthetic End', 'Submit Payment Request'})",
+            "target": "Synthetic End"
+        },
+        {
+            "source": "({'Synthetic Start'}, {'Declaration Saved By Employee', 'Declaration Submit By Employee'})",
+            "target": "Declaration Submit By Employee"
+        },
+        {
+            "source": "Declaration Approve By Supervisor",
+            "target": "({'Declaration Approve By Supervisor'}, {'Declaration Rejected By Missing', 'Payment Handled'})"
+        },
+        {
+            "source": "Declaration Approve By Administration",
+            "target": "({'Declaration Approve By Pre Approver', 'Declaration Approve By Administration'}, {'Declaration Rejected By Supervisor', 'Declaration Approve By Supervisor'})"
+        },
+        {
+            "source": "({'Declaration Approve By Administration'}, {'Declaration Rejected By Budget Owner', 'Declaration Rejected By Supervisor', 'Declaration Approve By Supervisor'})",
+            "target": "Declaration Rejected By Budget Owner"
+        },
+        {
+            "source": "({'Declaration Submit By Employee'}, {'Declaration Approve By Pre Approver', 'Declaration For Approval By Supervisor', 'Declaration For Approval By Pre Approver', 'Declaration Approve By Administration'})",
+            "target": "Declaration Approve By Pre Approver"
+        },
+        {
+            "source": "Declaration Saved By Employee",
+            "target": "({'Declaration Approve By Budget Owner', 'Declaration Saved By Employee'}, {'Submit Payment Request'})"
+        },
+        {
+            "source": "({'Declaration Rejected By Budget Owner', 'Declaration Rejected By Missing', 'Synthetic Start'}, {'Declaration Submit By Employee'})",
+            "target": "Declaration Submit By Employee"
+        },
+        {
+            "source": "Declaration Approve By Pre Approver",
+            "target": "({'Declaration Approve By Budget Owner', 'Declaration Approve By Pre Approver'}, {'Declaration Rejected By Supervisor', 'Declaration Approve By Supervisor'})"
+        },
+        {
+            "source": "Declaration Rejected By Supervisor",
+            "target": "({'Declaration Rejected By Pre Approver', 'Payment Handled', 'Declaration Rejected By Administration', 'Declaration Rejected By Supervisor', 'Declaration Rejected By Budget Owner'}, {'Declaration Rejected By Employee'})"
+        },
+        {
+            "source": "({'Declaration Submit By Employee'}, {'Declaration For Approval By Supervisor', 'Declaration For Approval By Pre Approver', 'Declaration Approve By Supervisor'})",
+            "target": "Declaration For Approval By Pre Approver"
+        },
+        {
+            "source": "Declaration For Approval By Pre Approver",
+            "target": "({'Declaration For Approval By Supervisor', 'Declaration For Approval By Pre Approver', 'Declaration Approve By Supervisor'}, {'Declaration Rejected By Missing'})"
+        },
+        {
+            "source": "Declaration Rejected By Missing",
+            "target": "({'Payment Handled', 'Declaration Rejected By Administration', 'Declaration Rejected By Missing', 'Declaration Saved By Employee', 'Declaration Rejected By Supervisor'}, {'Synthetic End'})"
+        },
+        {
+            "source": "({'Declaration Rejected By Missing'}, {'Synthetic End', 'Declaration Submit By Employee'})",
+            "target": "Declaration Submit By Employee"
+        },
+        {
+            "source": "Submit Payment Request",
+            "target": "({'Submit Payment Request'}, {'Declaration Rejected By Missing', 'Payment Handled'})"
+        },
+        {
+            "source": "Declaration Approve By Administration",
+            "target": "({'Declaration Approve By Administration'}, {'Declaration Rejected By Budget Owner', 'Declaration Approve By Budget Owner'})"
+        },
+        {
+            "source": "({'Declaration For Approval By Supervisor', 'Declaration For Approval By Pre Approver', 'Submit Payment Request'}, {'Declaration Rejected By Missing'})",
+            "target": "Declaration Rejected By Missing"
+        },
+        {
+            "source": "({'Declaration Approve By Administration'}, {'Declaration Rejected By Budget Owner', 'Declaration Rejected By Supervisor', 'Declaration Approve By Supervisor'})",
+            "target": "Declaration Rejected By Supervisor"
+        },
+        {
+            "source": "({'Declaration Saved By Employee', 'Declaration Rejected By Supervisor'}, {'Synthetic End', 'Submit Payment Request'})",
+            "target": "Submit Payment Request"
+        },
+        {
+            "source": "({'Declaration Submit By Employee'}, {'Declaration Approve By Pre Approver', 'Declaration For Approval By Supervisor', 'Declaration For Approval By Pre Approver', 'Declaration Approve By Administration'})",
+            "target": "Declaration For Approval By Supervisor"
+        },
+        {
+            "source": "({'Declaration Approve By Supervisor'}, {'Declaration Rejected By Missing', 'Payment Handled'})",
+            "target": "Declaration Rejected By Missing"
+        },
+        {
+            "source": "Declaration Rejected By Missing",
+            "target": "({'Declaration Rejected By Missing', 'Declaration Saved By Employee', 'Declaration Rejected By Employee'}, {'Synthetic End'})"
+        },
+        {
+            "source": "({'Declaration Approve By Pre Approver', 'Declaration Approve By Administration'}, {'Declaration Rejected By Supervisor', 'Declaration Approve By Supervisor'})",
+            "target": "Declaration Rejected By Supervisor"
+        }
+    ],
+    "initial_marking": [
+        "start"
+    ],
+    "final_marking": [
+        "end"
+    ]
+}

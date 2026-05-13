@@ -1,0 +1,283 @@
+{
+    "places": [
+        "({'administration approves declaration'}, {'budget owner approves declaration', 'permit rejected (no information provided)'})",
+        "({'administration approves declaration'}, {'supervisor rejects declaration', 'supervisor approves declaration'})",
+        "end",
+        "({'pre-approver approves declaration', 'administration approves declaration'}, {'supervisor rejects declaration'})",
+        "({'administration approves declaration'}, {'supervisor rejects declaration', 'permit rejected (no information provided)'})",
+        "({'budget owner approves declaration'}, {'supervisor rejects declaration', 'supervisor approves declaration'})",
+        "({'pre-approver approves declaration'}, {'supervisor rejects declaration', 'director approves declaration'})",
+        "({'pre-approver approves declaration', 'budget owner approves declaration'}, {'supervisor rejects declaration', 'request for payment'})",
+        "({'supervisor approves declaration'}, {'payment processed', 'director rejects declaration'})",
+        "start",
+        "({'pre-approver rejects declaration', 'administration approves declaration'}, {'permit rejected (no information provided)'})",
+        "({'budget owner approves declaration', 'director approves declaration'}, {'request for payment'})",
+        "({'administration rejects permit', 'pre-approver rejects permit', 'budget owner rejects permit', 'permit rejected by director', 'supervisor rejects permit'}, {'employee rejects permit'})"
+    ],
+    "transitions": [
+        "supervisor approves declaration",
+        "supervisor approves permit",
+        "supervisor rejects permit",
+        "declaration rejected (no information provided)",
+        "budget owner approves permit",
+        "supervisor rejects declaration",
+        "request for payment",
+        "director approves permit",
+        "director approves declaration",
+        "pre-approver approves permit",
+        "administration approves declaration",
+        "administration approves permit",
+        "administration rejects permit",
+        "pre-approver approves declaration",
+        "permit rejected by director",
+        "pre-approver rejects declaration",
+        "payment processed",
+        "employee saves declaration",
+        "begin journey",
+        "employee rejects declaration",
+        "employee requests permit",
+        "employee submits declaration",
+        "director rejects declaration",
+        "budget owner rejects declaration",
+        "budget owner rejects permit",
+        "send notification",
+        "employee rejects permit",
+        "permit rejected (no information provided)",
+        "budget owner approves declaration",
+        "pre-approver rejects permit",
+        "administration rejects declaration"
+    ],
+    "arcs": [
+        {
+            "source": "payment processed",
+            "target": "end"
+        },
+        {
+            "source": "administration approves declaration",
+            "target": "({'administration approves declaration'}, {'budget owner approves declaration', 'permit rejected (no information provided)'})"
+        },
+        {
+            "source": "administration approves declaration",
+            "target": "({'administration approves declaration'}, {'supervisor rejects declaration', 'permit rejected (no information provided)'})"
+        },
+        {
+            "source": "({'administration approves declaration'}, {'supervisor rejects declaration', 'permit rejected (no information provided)'})",
+            "target": "permit rejected (no information provided)"
+        },
+        {
+            "source": "budget owner approves declaration",
+            "target": "({'budget owner approves declaration', 'director approves declaration'}, {'request for payment'})"
+        },
+        {
+            "source": "supervisor approves declaration",
+            "target": "({'supervisor approves declaration'}, {'payment processed', 'director rejects declaration'})"
+        },
+        {
+            "source": "supervisor rejects permit",
+            "target": "({'administration rejects permit', 'pre-approver rejects permit', 'budget owner rejects permit', 'permit rejected by director', 'supervisor rejects permit'}, {'employee rejects permit'})"
+        },
+        {
+            "source": "start",
+            "target": "pre-approver rejects permit"
+        },
+        {
+            "source": "start",
+            "target": "director approves permit"
+        },
+        {
+            "source": "start",
+            "target": "administration approves permit"
+        },
+        {
+            "source": "administration approves declaration",
+            "target": "({'pre-approver approves declaration', 'administration approves declaration'}, {'supervisor rejects declaration'})"
+        },
+        {
+            "source": "({'pre-approver approves declaration', 'budget owner approves declaration'}, {'supervisor rejects declaration', 'request for payment'})",
+            "target": "supervisor rejects declaration"
+        },
+        {
+            "source": "budget owner rejects permit",
+            "target": "({'administration rejects permit', 'pre-approver rejects permit', 'budget owner rejects permit', 'permit rejected by director', 'supervisor rejects permit'}, {'employee rejects permit'})"
+        },
+        {
+            "source": "start",
+            "target": "begin journey"
+        },
+        {
+            "source": "start",
+            "target": "administration rejects permit"
+        },
+        {
+            "source": "supervisor rejects declaration",
+            "target": "end"
+        },
+        {
+            "source": "({'administration approves declaration'}, {'supervisor rejects declaration', 'supervisor approves declaration'})",
+            "target": "supervisor rejects declaration"
+        },
+        {
+            "source": "pre-approver approves declaration",
+            "target": "({'pre-approver approves declaration', 'administration approves declaration'}, {'supervisor rejects declaration'})"
+        },
+        {
+            "source": "({'pre-approver approves declaration', 'administration approves declaration'}, {'supervisor rejects declaration'})",
+            "target": "supervisor rejects declaration"
+        },
+        {
+            "source": "pre-approver approves declaration",
+            "target": "({'pre-approver approves declaration'}, {'supervisor rejects declaration', 'director approves declaration'})"
+        },
+        {
+            "source": "permit rejected by director",
+            "target": "({'administration rejects permit', 'pre-approver rejects permit', 'budget owner rejects permit', 'permit rejected by director', 'supervisor rejects permit'}, {'employee rejects permit'})"
+        },
+        {
+            "source": "start",
+            "target": "employee submits declaration"
+        },
+        {
+            "source": "start",
+            "target": "pre-approver approves permit"
+        },
+        {
+            "source": "begin journey",
+            "target": "end"
+        },
+        {
+            "source": "administration approves declaration",
+            "target": "({'pre-approver rejects declaration', 'administration approves declaration'}, {'permit rejected (no information provided)'})"
+        },
+        {
+            "source": "({'administration approves declaration'}, {'budget owner approves declaration', 'permit rejected (no information provided)'})",
+            "target": "budget owner approves declaration"
+        },
+        {
+            "source": "budget owner approves declaration",
+            "target": "({'budget owner approves declaration'}, {'supervisor rejects declaration', 'supervisor approves declaration'})"
+        },
+        {
+            "source": "({'budget owner approves declaration'}, {'supervisor rejects declaration', 'supervisor approves declaration'})",
+            "target": "supervisor approves declaration"
+        },
+        {
+            "source": "({'pre-approver approves declaration'}, {'supervisor rejects declaration', 'director approves declaration'})",
+            "target": "supervisor rejects declaration"
+        },
+        {
+            "source": "({'pre-approver approves declaration'}, {'supervisor rejects declaration', 'director approves declaration'})",
+            "target": "director approves declaration"
+        },
+        {
+            "source": "administration rejects permit",
+            "target": "({'administration rejects permit', 'pre-approver rejects permit', 'budget owner rejects permit', 'permit rejected by director', 'supervisor rejects permit'}, {'employee rejects permit'})"
+        },
+        {
+            "source": "({'administration rejects permit', 'pre-approver rejects permit', 'budget owner rejects permit', 'permit rejected by director', 'supervisor rejects permit'}, {'employee rejects permit'})",
+            "target": "employee rejects permit"
+        },
+        {
+            "source": "start",
+            "target": "employee requests permit"
+        },
+        {
+            "source": "request for payment",
+            "target": "end"
+        },
+        {
+            "source": "pre-approver rejects declaration",
+            "target": "({'pre-approver rejects declaration', 'administration approves declaration'}, {'permit rejected (no information provided)'})"
+        },
+        {
+            "source": "({'pre-approver rejects declaration', 'administration approves declaration'}, {'permit rejected (no information provided)'})",
+            "target": "permit rejected (no information provided)"
+        },
+        {
+            "source": "({'budget owner approves declaration', 'director approves declaration'}, {'request for payment'})",
+            "target": "request for payment"
+        },
+        {
+            "source": "start",
+            "target": "budget owner approves permit"
+        },
+        {
+            "source": "pre-approver approves declaration",
+            "target": "({'pre-approver approves declaration', 'budget owner approves declaration'}, {'supervisor rejects declaration', 'request for payment'})"
+        },
+        {
+            "source": "({'supervisor approves declaration'}, {'payment processed', 'director rejects declaration'})",
+            "target": "director rejects declaration"
+        },
+        {
+            "source": "start",
+            "target": "send notification"
+        },
+        {
+            "source": "send notification",
+            "target": "end"
+        },
+        {
+            "source": "({'administration approves declaration'}, {'budget owner approves declaration', 'permit rejected (no information provided)'})",
+            "target": "permit rejected (no information provided)"
+        },
+        {
+            "source": "({'administration approves declaration'}, {'supervisor rejects declaration', 'permit rejected (no information provided)'})",
+            "target": "supervisor rejects declaration"
+        },
+        {
+            "source": "({'budget owner approves declaration'}, {'supervisor rejects declaration', 'supervisor approves declaration'})",
+            "target": "supervisor rejects declaration"
+        },
+        {
+            "source": "start",
+            "target": "supervisor rejects permit"
+        },
+        {
+            "source": "start",
+            "target": "supervisor approves permit"
+        },
+        {
+            "source": "supervisor approves declaration",
+            "target": "end"
+        },
+        {
+            "source": "permit rejected (no information provided)",
+            "target": "end"
+        },
+        {
+            "source": "administration approves declaration",
+            "target": "({'administration approves declaration'}, {'supervisor rejects declaration', 'supervisor approves declaration'})"
+        },
+        {
+            "source": "({'administration approves declaration'}, {'supervisor rejects declaration', 'supervisor approves declaration'})",
+            "target": "supervisor approves declaration"
+        },
+        {
+            "source": "director approves declaration",
+            "target": "({'budget owner approves declaration', 'director approves declaration'}, {'request for payment'})"
+        },
+        {
+            "source": "budget owner approves declaration",
+            "target": "({'pre-approver approves declaration', 'budget owner approves declaration'}, {'supervisor rejects declaration', 'request for payment'})"
+        },
+        {
+            "source": "({'pre-approver approves declaration', 'budget owner approves declaration'}, {'supervisor rejects declaration', 'request for payment'})",
+            "target": "request for payment"
+        },
+        {
+            "source": "({'supervisor approves declaration'}, {'payment processed', 'director rejects declaration'})",
+            "target": "payment processed"
+        },
+        {
+            "source": "pre-approver rejects permit",
+            "target": "({'administration rejects permit', 'pre-approver rejects permit', 'budget owner rejects permit', 'permit rejected by director', 'supervisor rejects permit'}, {'employee rejects permit'})"
+        }
+    ],
+    "initial_marking": [
+        "start"
+    ],
+    "final_marking": [
+        "({'supervisor approves declaration'}, {'payment processed', 'director rejects declaration'})",
+        "end"
+    ]
+}

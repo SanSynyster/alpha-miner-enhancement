@@ -1,0 +1,29 @@
+Batch content:
+[
+  "({'permit submitted by employee'}, {'permit rejected by pre_approver', 'permit approved by supervisor', 'permit final_approved by supervisor'})",
+  "permit final_approved by director",
+  "declaration rejected by pre_approver",
+  "({'declaration rejected by pre_approver', 'declaration saved by employee', 'declaration rejected by missing', 'declaration approved by administration'}, {'permit rejected by missing'})",
+  "({'declaration approved by administration'}, {'permit rejected by missing', 'declaration rejected by budget owner', 'declaration rejected by supervisor', 'declaration approved by supervisor'})"
+]
+
+LLM Output:
+ Here is the JSON dictionary mapping non-standard or alternate forms to a standard form based on the provided examples:
+
+```json
+{
+  "permit submitted by employee": null, // No standard equivalent since it is not a rejection or approval event
+  "permit rejected by pre_approver": "permit rejected",
+  "permit approved by supervisor": "permit approved",
+  "permit final_approved by supervisor": "permit final approved",
+  "permit final_approved by director": "permit final approved by director",
+  "declaration rejected by pre_approver": "declaration rejected",
+  "declaration saved by employee": null, // No standard equivalent since it is not a rejection or approval event
+  "declaration rejected by missing": "declaration rejected",
+  "declaration approved by administration": "declaration approved",
+  "declaration approved by supervisor": "declaration approved"
+}
+```
+
+However, it's important to note that in some cases, a more specific mapping might be necessary if the business process has a clear distinction between different stages of "approval" or "rejection." In this example, I assumed that "approved by supervisor" and "final approved by supervisor" were the same stage, as well as "rejected by pre_approver," "rejected by missing," and "rejected by budget owner." If there is a difference between these stages in the business process, then more specific mappings might be needed.
+

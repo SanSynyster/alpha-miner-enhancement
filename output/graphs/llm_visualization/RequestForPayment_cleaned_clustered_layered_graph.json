@@ -1,0 +1,453 @@
+{
+  "nodes": [
+    {
+      "id": "synthetic start",
+      "main_cluster": "Start"
+    },
+    {
+      "id": "request for payment submit by employee",
+      "main_cluster": "Request"
+    },
+    {
+      "id": "request for payment approve by administration",
+      "main_cluster": "Approval"
+    },
+    {
+      "id": "request for payment approve by budget owner",
+      "main_cluster": "Approval"
+    },
+    {
+      "id": "request for payment approve by director",
+      "main_cluster": "Approval"
+    },
+    {
+      "id": "request for payment approve by pre approver",
+      "main_cluster": "Approval"
+    },
+    {
+      "id": "request for payment approve by supervisor",
+      "main_cluster": "Approval"
+    },
+    {
+      "id": "request for payment for approval by administration",
+      "main_cluster": "Approval"
+    },
+    {
+      "id": "request for payment for approval by supervisor",
+      "main_cluster": "Approval"
+    },
+    {
+      "id": "submit payment request",
+      "main_cluster": "Submission"
+    },
+    {
+      "id": "payment handled",
+      "main_cluster": "Handling"
+    },
+    {
+      "id": "request for payment saved by employee",
+      "main_cluster": "Handling"
+    },
+    {
+      "id": "synthetic end",
+      "main_cluster": "End"
+    },
+    {
+      "id": "request for payment rejected by administration",
+      "main_cluster": "Rejection"
+    },
+    {
+      "id": "request for payment rejected by budget owner",
+      "main_cluster": "Rejection"
+    },
+    {
+      "id": "request for payment rejected by employee",
+      "main_cluster": "Rejection"
+    },
+    {
+      "id": "request for payment rejected by missing",
+      "main_cluster": "Rejection"
+    },
+    {
+      "id": "request for payment rejected by pre approver",
+      "main_cluster": "Rejection"
+    },
+    {
+      "id": "request for payment rejected by supervisor",
+      "main_cluster": "Rejection"
+    }
+  ],
+  "edges": [
+    {
+      "source": "synthetic start",
+      "target": "request for payment submit by employee",
+      "weight": 6814,
+      "main_cluster_source": "Start",
+      "main_cluster_target": "Request"
+    },
+    {
+      "source": "synthetic start",
+      "target": "request for payment saved by employee",
+      "weight": 72,
+      "main_cluster_source": "Start",
+      "main_cluster_target": "Handling"
+    },
+    {
+      "source": "request for payment submit by employee",
+      "target": "request for payment approve by supervisor",
+      "weight": 668,
+      "main_cluster_source": "Request",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "request for payment submit by employee",
+      "target": "request for payment approve by pre approver",
+      "weight": 413,
+      "main_cluster_source": "Request",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "request for payment submit by employee",
+      "target": "request for payment rejected by pre approver",
+      "weight": 51,
+      "main_cluster_source": "Request",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "request for payment submit by employee",
+      "target": "request for payment rejected by supervisor",
+      "weight": 43,
+      "main_cluster_source": "Request",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "request for payment submit by employee",
+      "target": "request for payment approve by administration",
+      "weight": 5489,
+      "main_cluster_source": "Request",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "request for payment submit by employee",
+      "target": "request for payment rejected by administration",
+      "weight": 836,
+      "main_cluster_source": "Request",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "request for payment submit by employee",
+      "target": "request for payment for approval by administration",
+      "weight": 1,
+      "main_cluster_source": "Request",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "request for payment submit by employee",
+      "target": "request for payment rejected by employee",
+      "weight": 3,
+      "main_cluster_source": "Request",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "request for payment approve by administration",
+      "target": "request for payment approve by supervisor",
+      "weight": 3331,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "request for payment approve by administration",
+      "target": "request for payment approve by budget owner",
+      "weight": 2015,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "request for payment approve by administration",
+      "target": "request for payment rejected by supervisor",
+      "weight": 95,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "request for payment approve by administration",
+      "target": "request for payment rejected by budget owner",
+      "weight": 47,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "request for payment approve by administration",
+      "target": "request for payment for approval by supervisor",
+      "weight": 1,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "request for payment approve by budget owner",
+      "target": "request for payment approve by supervisor",
+      "weight": 1963,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "request for payment approve by budget owner",
+      "target": "request for payment rejected by supervisor",
+      "weight": 38,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "request for payment approve by budget owner",
+      "target": "submit payment request",
+      "weight": 12,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Submission"
+    },
+    {
+      "source": "request for payment approve by budget owner",
+      "target": "request for payment submit by employee",
+      "weight": 1,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Request"
+    },
+    {
+      "source": "request for payment approve by budget owner",
+      "target": "payment handled",
+      "weight": 1,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Handling"
+    },
+    {
+      "source": "request for payment approve by director",
+      "target": "submit payment request",
+      "weight": 39,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Submission"
+    },
+    {
+      "source": "request for payment approve by director",
+      "target": "synthetic end",
+      "weight": 1,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "End"
+    },
+    {
+      "source": "request for payment approve by director",
+      "target": "payment handled",
+      "weight": 1,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Handling"
+    },
+    {
+      "source": "request for payment approve by pre approver",
+      "target": "request for payment approve by supervisor",
+      "weight": 410,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "request for payment approve by pre approver",
+      "target": "request for payment rejected by supervisor",
+      "weight": 3,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "request for payment approve by supervisor",
+      "target": "submit payment request",
+      "weight": 6250,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Submission"
+    },
+    {
+      "source": "request for payment approve by supervisor",
+      "target": "request for payment rejected by missing",
+      "weight": 65,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "request for payment approve by supervisor",
+      "target": "request for payment approve by director",
+      "weight": 40,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "request for payment approve by supervisor",
+      "target": "synthetic end",
+      "weight": 11,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "End"
+    },
+    {
+      "source": "request for payment approve by supervisor",
+      "target": "payment handled",
+      "weight": 18,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Handling"
+    },
+    {
+      "source": "request for payment for approval by administration",
+      "target": "request for payment submit by employee",
+      "weight": 1,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Request"
+    },
+    {
+      "source": "request for payment for approval by supervisor",
+      "target": "synthetic end",
+      "weight": 1,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "End"
+    },
+    {
+      "source": "submit payment request",
+      "target": "payment handled",
+      "weight": 6287,
+      "main_cluster_source": "Submission",
+      "main_cluster_target": "Handling"
+    },
+    {
+      "source": "submit payment request",
+      "target": "request for payment rejected by missing",
+      "weight": 1,
+      "main_cluster_source": "Submission",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "submit payment request",
+      "target": "request for payment approve by supervisor",
+      "weight": 12,
+      "main_cluster_source": "Submission",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "submit payment request",
+      "target": "request for payment approve by director",
+      "weight": 1,
+      "main_cluster_source": "Submission",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "submit payment request",
+      "target": "synthetic end",
+      "weight": 2,
+      "main_cluster_source": "Submission",
+      "main_cluster_target": "End"
+    },
+    {
+      "source": "payment handled",
+      "target": "synthetic end",
+      "weight": 6305,
+      "main_cluster_source": "Handling",
+      "main_cluster_target": "End"
+    },
+    {
+      "source": "payment handled",
+      "target": "submit payment request",
+      "weight": 2,
+      "main_cluster_source": "Handling",
+      "main_cluster_target": "Submission"
+    },
+    {
+      "source": "request for payment saved by employee",
+      "target": "synthetic end",
+      "weight": 74,
+      "main_cluster_source": "Handling",
+      "main_cluster_target": "End"
+    },
+    {
+      "source": "request for payment rejected by administration",
+      "target": "request for payment rejected by employee",
+      "weight": 811,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "request for payment rejected by administration",
+      "target": "request for payment submit by employee",
+      "weight": 23,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Request"
+    },
+    {
+      "source": "request for payment rejected by administration",
+      "target": "synthetic end",
+      "weight": 2,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "End"
+    },
+    {
+      "source": "request for payment rejected by budget owner",
+      "target": "request for payment rejected by employee",
+      "weight": 47,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "request for payment rejected by employee",
+      "target": "request for payment submit by employee",
+      "weight": 635,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Request"
+    },
+    {
+      "source": "request for payment rejected by employee",
+      "target": "synthetic end",
+      "weight": 448,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "End"
+    },
+    {
+      "source": "request for payment rejected by employee",
+      "target": "request for payment saved by employee",
+      "weight": 2,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Handling"
+    },
+    {
+      "source": "request for payment rejected by missing",
+      "target": "request for payment submit by employee",
+      "weight": 25,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Request"
+    },
+    {
+      "source": "request for payment rejected by missing",
+      "target": "synthetic end",
+      "weight": 41,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "End"
+    },
+    {
+      "source": "request for payment rejected by pre approver",
+      "target": "request for payment rejected by employee",
+      "weight": 51,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "request for payment rejected by supervisor",
+      "target": "request for payment rejected by employee",
+      "weight": 173,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "request for payment rejected by supervisor",
+      "target": "request for payment submit by employee",
+      "weight": 5,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Request"
+    },
+    {
+      "source": "request for payment rejected by supervisor",
+      "target": "synthetic end",
+      "weight": 1,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "End"
+    }
+  ]
+}

@@ -42,10 +42,12 @@ else:
 process_tree = inductive_miner.apply(log)
 net, initial_marking, final_marking = pt_converter.apply(process_tree, variant=pt_converter.Variants.TO_PETRI_NET)
 
-pnml_path = os.path.join(OUTPUT_DIR, "pnml", f"{base_name}_inductive.pnml")
-img_path = os.path.join(OUTPUT_DIR, "png", f"{base_name}_inductive.png")
+pnml_path = sys.argv[2] if len(sys.argv) > 2 else os.path.join(OUTPUT_DIR, "pnml", f"{base_name}_inductive.pnml")
+img_path = sys.argv[3] if len(sys.argv) > 3 else os.path.join(OUTPUT_DIR, "png", f"{base_name}_inductive.png")
 json_path = os.path.join(OUTPUT_DIR, "json", f"{base_name}_inductive.json")
 bpmn_path = os.path.join(OUTPUT_DIR, "bpmn", f"{base_name}_inductive.bpmn")
+os.makedirs(os.path.dirname(pnml_path) or ".", exist_ok=True)
+os.makedirs(os.path.dirname(img_path) or ".", exist_ok=True)
 
 # Export Petri net
 pnml_exporter.apply(net, initial_marking, pnml_path, final_marking=final_marking)

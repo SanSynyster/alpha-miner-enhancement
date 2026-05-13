@@ -1,0 +1,29 @@
+
+[Cluster: Request → direct mapping to subclusters:]
+
+  - request for payment submit by employee => Request - request for payment submit by employee
+  - submit payment request => Request - submit payment request
+
+[Cluster: Approval → regrouped into subclusters:]
+
+  - request for payment approve by supervisor => Approval - Supervisor
+  - request for payment for approval by supervisor => Approval - Supervisor
+  - request for payment approve by pre approver => Approval - Pre Approver
+  - request for payment approve by director => Approval - Director
+  - request for payment approve by administration => Approval - Administration
+  - request for payment for approval by administration => Approval - Administration
+  - request for payment approve by budget owner => Approval - Budget Owner
+
+[Cluster: Rejection → regrouped into subclusters:]
+
+  - request for payment rejected by missing => Rejection - Missing
+  - request for payment rejected by supervisor => Rejection - Supervisor
+  - request for payment rejected by employee => Rejection - Employee
+  - request for payment rejected by pre approver => Rejection - Pre Approver
+  - request for payment rejected by administration => Rejection - Administration
+  - request for payment rejected by budget owner => Rejection - Budget Owner
+
+[Cluster: Handling → direct mapping to subclusters:]
+
+  - payment handled => Handling - payment handled
+  - request for payment saved by employee => Handling - request for payment saved by employee

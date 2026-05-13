@@ -1,0 +1,74 @@
+{
+    "places": [
+        "start",
+        "({'Payment Triggering', 'Administrative Rejections'}, {'Unclassified'})",
+        "({'Unclassified'}, {'Initial Application'})",
+        "({'Initial Application'}, {'Initial Evaluation', 'Administrative Rejections'})",
+        "end"
+    ],
+    "transitions": [
+        "Budget Review & Decision",
+        "Supervisor Approvals",
+        "Final Budget Owner Rejection",
+        "Initial Evaluation",
+        "Preliminary Data Review",
+        "Initial Application",
+        "Administrative Rejections",
+        "Director Approvals",
+        "Unclassified",
+        "Supervisor Level Rejections",
+        "Administrative Actions",
+        "Payment Triggering",
+        "Employee Level Rejections"
+    ],
+    "arcs": [
+        {
+            "source": "start",
+            "target": "Unclassified"
+        },
+        {
+            "source": "Initial Application",
+            "target": "({'Initial Application'}, {'Initial Evaluation', 'Administrative Rejections'})"
+        },
+        {
+            "source": "Unclassified",
+            "target": "end"
+        },
+        {
+            "source": "({'Unclassified'}, {'Initial Application'})",
+            "target": "Initial Application"
+        },
+        {
+            "source": "Unclassified",
+            "target": "({'Unclassified'}, {'Initial Application'})"
+        },
+        {
+            "source": "({'Initial Application'}, {'Initial Evaluation', 'Administrative Rejections'})",
+            "target": "Initial Evaluation"
+        },
+        {
+            "source": "({'Initial Application'}, {'Initial Evaluation', 'Administrative Rejections'})",
+            "target": "Administrative Rejections"
+        },
+        {
+            "source": "Payment Triggering",
+            "target": "({'Payment Triggering', 'Administrative Rejections'}, {'Unclassified'})"
+        },
+        {
+            "source": "Administrative Rejections",
+            "target": "({'Payment Triggering', 'Administrative Rejections'}, {'Unclassified'})"
+        },
+        {
+            "source": "({'Payment Triggering', 'Administrative Rejections'}, {'Unclassified'})",
+            "target": "Unclassified"
+        }
+    ],
+    "initial_marking": [
+        "start",
+        "({'Payment Triggering', 'Administrative Rejections'}, {'Unclassified'})"
+    ],
+    "final_marking": [
+        "end",
+        "({'Unclassified'}, {'Initial Application'})"
+    ]
+}

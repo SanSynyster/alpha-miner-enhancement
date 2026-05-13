@@ -1,0 +1,632 @@
+{
+  "nodes": [
+    {
+      "id": "Unclassified",
+      "main_cluster": "End"
+    },
+    {
+      "id": "Initial Application",
+      "main_cluster": "Submission"
+    },
+    {
+      "id": "Payment Triggering",
+      "main_cluster": "Submission"
+    },
+    {
+      "id": "Administrative Actions",
+      "main_cluster": "Approval"
+    },
+    {
+      "id": "Budget Review & Decision",
+      "main_cluster": "Approval"
+    },
+    {
+      "id": "Director Approvals",
+      "main_cluster": "Approval"
+    },
+    {
+      "id": "Initial Evaluation",
+      "main_cluster": "Approval"
+    },
+    {
+      "id": "Supervisor Approvals",
+      "main_cluster": "Approval"
+    },
+    {
+      "id": "Administrative Rejections",
+      "main_cluster": "Rejection"
+    },
+    {
+      "id": "Employee Level Rejections",
+      "main_cluster": "Rejection"
+    },
+    {
+      "id": "Final Budget Owner Rejection",
+      "main_cluster": "Rejection"
+    },
+    {
+      "id": "Preliminary Data Review",
+      "main_cluster": "Rejection"
+    },
+    {
+      "id": "Supervisor Level Rejections",
+      "main_cluster": "Rejection"
+    }
+  ],
+  "edges": [
+    {
+      "source": "Unclassified",
+      "target": "Initial Application",
+      "weight": 1859,
+      "main_cluster_source": "End",
+      "main_cluster_target": "Submission"
+    },
+    {
+      "source": "Unclassified",
+      "target": "Preliminary Data Review",
+      "weight": 240,
+      "main_cluster_source": "End",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Initial Application",
+      "target": "Administrative Actions",
+      "weight": 1603,
+      "main_cluster_source": "Submission",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Initial Application",
+      "target": "Administrative Rejections",
+      "weight": 15,
+      "main_cluster_source": "Submission",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Initial Application",
+      "target": "Initial Evaluation",
+      "weight": 157,
+      "main_cluster_source": "Submission",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Initial Application",
+      "target": "Supervisor Approvals",
+      "weight": 155,
+      "main_cluster_source": "Submission",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Initial Application",
+      "target": "Preliminary Data Review",
+      "weight": 16,
+      "main_cluster_source": "Submission",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Initial Application",
+      "target": "Supervisor Level Rejections",
+      "weight": 4,
+      "main_cluster_source": "Submission",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Initial Application",
+      "target": "Director Approvals",
+      "weight": 2,
+      "main_cluster_source": "Submission",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Payment Triggering",
+      "target": "Preliminary Data Review",
+      "weight": 1958,
+      "main_cluster_source": "Submission",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Payment Triggering",
+      "target": "Director Approvals",
+      "weight": 14,
+      "main_cluster_source": "Submission",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Payment Triggering",
+      "target": "Budget Review & Decision",
+      "weight": 3,
+      "main_cluster_source": "Submission",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Payment Triggering",
+      "target": "Supervisor Approvals",
+      "weight": 13,
+      "main_cluster_source": "Submission",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Payment Triggering",
+      "target": "Unclassified",
+      "weight": 1,
+      "main_cluster_source": "Submission",
+      "main_cluster_target": "End"
+    },
+    {
+      "source": "Payment Triggering",
+      "target": "Employee Level Rejections",
+      "weight": 1,
+      "main_cluster_source": "Submission",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Administrative Actions",
+      "target": "Preliminary Data Review",
+      "weight": 168,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Administrative Actions",
+      "target": "Supervisor Approvals",
+      "weight": 1864,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Administrative Actions",
+      "target": "Budget Review & Decision",
+      "weight": 1235,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Administrative Actions",
+      "target": "Final Budget Owner Rejection",
+      "weight": 23,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Administrative Actions",
+      "target": "Supervisor Level Rejections",
+      "weight": 34,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Administrative Actions",
+      "target": "Employee Level Rejections",
+      "weight": 2,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Administrative Actions",
+      "target": "Director Approvals",
+      "weight": 1,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Administrative Actions",
+      "target": "Payment Triggering",
+      "weight": 1,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Submission"
+    },
+    {
+      "source": "Budget Review & Decision",
+      "target": "Supervisor Approvals",
+      "weight": 1216,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Budget Review & Decision",
+      "target": "Supervisor Level Rejections",
+      "weight": 7,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Budget Review & Decision",
+      "target": "Payment Triggering",
+      "weight": 7,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Submission"
+    },
+    {
+      "source": "Budget Review & Decision",
+      "target": "Preliminary Data Review",
+      "weight": 24,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Budget Review & Decision",
+      "target": "Administrative Actions",
+      "weight": 1,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Budget Review & Decision",
+      "target": "Employee Level Rejections",
+      "weight": 8,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Budget Review & Decision",
+      "target": "Administrative Rejections",
+      "weight": 1,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Budget Review & Decision",
+      "target": "Director Approvals",
+      "weight": 2,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Director Approvals",
+      "target": "Preliminary Data Review",
+      "weight": 363,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Director Approvals",
+      "target": "Payment Triggering",
+      "weight": 50,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Submission"
+    },
+    {
+      "source": "Director Approvals",
+      "target": "Employee Level Rejections",
+      "weight": 1,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Director Approvals",
+      "target": "Supervisor Approvals",
+      "weight": 8,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Director Approvals",
+      "target": "Budget Review & Decision",
+      "weight": 1,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Director Approvals",
+      "target": "Unclassified",
+      "weight": 5,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "End"
+    },
+    {
+      "source": "Initial Evaluation",
+      "target": "Supervisor Approvals",
+      "weight": 306,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Initial Evaluation",
+      "target": "Preliminary Data Review",
+      "weight": 9,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Initial Evaluation",
+      "target": "Supervisor Level Rejections",
+      "weight": 2,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Initial Evaluation",
+      "target": "Director Approvals",
+      "weight": 1,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Supervisor Approvals",
+      "target": "Payment Triggering",
+      "weight": 1930,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Submission"
+    },
+    {
+      "source": "Supervisor Approvals",
+      "target": "Preliminary Data Review",
+      "weight": 1342,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Supervisor Approvals",
+      "target": "Budget Review & Decision",
+      "weight": 14,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Supervisor Approvals",
+      "target": "Director Approvals",
+      "weight": 407,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Supervisor Approvals",
+      "target": "Employee Level Rejections",
+      "weight": 11,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Supervisor Approvals",
+      "target": "Unclassified",
+      "weight": 13,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "End"
+    },
+    {
+      "source": "Supervisor Approvals",
+      "target": "Administrative Actions",
+      "weight": 4,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Supervisor Approvals",
+      "target": "Supervisor Level Rejections",
+      "weight": 2,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Supervisor Approvals",
+      "target": "Administrative Rejections",
+      "weight": 7,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Supervisor Approvals",
+      "target": "Initial Evaluation",
+      "weight": 1,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Administrative Rejections",
+      "target": "Employee Level Rejections",
+      "weight": 221,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Administrative Rejections",
+      "target": "Supervisor Approvals",
+      "weight": 10,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Administrative Rejections",
+      "target": "Preliminary Data Review",
+      "weight": 7,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Administrative Rejections",
+      "target": "Unclassified",
+      "weight": 1,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "End"
+    },
+    {
+      "source": "Administrative Rejections",
+      "target": "Supervisor Level Rejections",
+      "weight": 2,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Administrative Rejections",
+      "target": "Budget Review & Decision",
+      "weight": 4,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Employee Level Rejections",
+      "target": "Preliminary Data Review",
+      "weight": 192,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Employee Level Rejections",
+      "target": "Unclassified",
+      "weight": 72,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "End"
+    },
+    {
+      "source": "Employee Level Rejections",
+      "target": "Initial Application",
+      "weight": 81,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Submission"
+    },
+    {
+      "source": "Employee Level Rejections",
+      "target": "Supervisor Approvals",
+      "weight": 4,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Employee Level Rejections",
+      "target": "Budget Review & Decision",
+      "weight": 1,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Employee Level Rejections",
+      "target": "Supervisor Level Rejections",
+      "weight": 3,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Final Budget Owner Rejection",
+      "target": "Employee Level Rejections",
+      "weight": 20,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Final Budget Owner Rejection",
+      "target": "Budget Review & Decision",
+      "weight": 1,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Final Budget Owner Rejection",
+      "target": "Preliminary Data Review",
+      "weight": 3,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Preliminary Data Review",
+      "target": "Administrative Actions",
+      "weight": 1718,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Preliminary Data Review",
+      "target": "Unclassified",
+      "weight": 2007,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "End"
+    },
+    {
+      "source": "Preliminary Data Review",
+      "target": "Administrative Rejections",
+      "weight": 222,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Preliminary Data Review",
+      "target": "Supervisor Approvals",
+      "weight": 154,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Preliminary Data Review",
+      "target": "Initial Evaluation",
+      "weight": 160,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Preliminary Data Review",
+      "target": "Employee Level Rejections",
+      "weight": 37,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Preliminary Data Review",
+      "target": "Payment Triggering",
+      "weight": 2,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Submission"
+    },
+    {
+      "source": "Preliminary Data Review",
+      "target": "Budget Review & Decision",
+      "weight": 7,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Preliminary Data Review",
+      "target": "Supervisor Level Rejections",
+      "weight": 5,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Preliminary Data Review",
+      "target": "Final Budget Owner Rejection",
+      "weight": 1,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Preliminary Data Review",
+      "target": "Initial Application",
+      "weight": 12,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Submission"
+    },
+    {
+      "source": "Supervisor Level Rejections",
+      "target": "Employee Level Rejections",
+      "weight": 52,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Supervisor Level Rejections",
+      "target": "Director Approvals",
+      "weight": 1,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Supervisor Level Rejections",
+      "target": "Supervisor Approvals",
+      "weight": 1,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Supervisor Level Rejections",
+      "target": "Preliminary Data Review",
+      "weight": 3,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Supervisor Level Rejections",
+      "target": "Administrative Actions",
+      "weight": 2,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Approval"
+    }
+  ]
+}

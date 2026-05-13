@@ -1,0 +1,129 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<pnml>
+  <net id="alpha_classic_net_1747084248.588494" type="http://www.pnml.org/version-2009/grammar/pnmlcoremodel">
+    <name>
+      <text>alpha_classic_net_1747084248.588494</text>
+    </name>
+    <page id="n0">
+      <place id="start">
+        <name>
+          <text>start</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+      </place>
+      <place id="end">
+        <name>
+          <text>end</text>
+        </name>
+      </place>
+      <place id="({'Reject Request'}, {'Notify Outcome', 'Archive'})">
+        <name>
+          <text>({'Reject Request'}, {'Notify Outcome', 'Archive'})</text>
+        </name>
+      </place>
+      <place id="({'Synthetic Start', 'Reject Request'}, {'Archive'})">
+        <name>
+          <text>({'Synthetic Start', 'Reject Request'}, {'Archive'})</text>
+        </name>
+      </place>
+      <place id="({'!!!Invalidevent###'}, {'Archive'})">
+        <name>
+          <text>({'!!!Invalidevent###'}, {'Archive'})</text>
+        </name>
+      </place>
+      <place id="({'Synthetic Start'}, {'Verify Identity', '!!!Invalidevent###'})">
+        <name>
+          <text>({'Synthetic Start'}, {'Verify Identity', '!!!Invalidevent###'})</text>
+        </name>
+      </place>
+      <place id="({'Synthetic Start'}, {'Verify Identity', 'Archive'})">
+        <name>
+          <text>({'Synthetic Start'}, {'Verify Identity', 'Archive'})</text>
+        </name>
+      </place>
+      <place id="({'Verify Identity'}, {'Start Review', 'Synthetic End'})">
+        <name>
+          <text>({'Verify Identity'}, {'Start Review', 'Synthetic End'})</text>
+        </name>
+      </place>
+      <transition id="Approve Request">
+        <name>
+          <text>Approve Request</text>
+        </name>
+      </transition>
+      <transition id="Synthetic Start">
+        <name>
+          <text>Synthetic Start</text>
+        </name>
+      </transition>
+      <transition id="Archive">
+        <name>
+          <text>Archive</text>
+        </name>
+      </transition>
+      <transition id="Notify Outcome">
+        <name>
+          <text>Notify Outcome</text>
+        </name>
+      </transition>
+      <transition id="Reject Request">
+        <name>
+          <text>Reject Request</text>
+        </name>
+      </transition>
+      <transition id="Verify Identity">
+        <name>
+          <text>Verify Identity</text>
+        </name>
+      </transition>
+      <transition id="Synthetic End">
+        <name>
+          <text>Synthetic End</text>
+        </name>
+      </transition>
+      <transition id="Start Review">
+        <name>
+          <text>Start Review</text>
+        </name>
+      </transition>
+      <transition id="Submit Request">
+        <name>
+          <text>Submit Request</text>
+        </name>
+      </transition>
+      <transition id="!!!Invalidevent###">
+        <name>
+          <text>!!!Invalidevent###</text>
+        </name>
+      </transition>
+      <arc id="4849043584" source="({'!!!Invalidevent###'}, {'Archive'})" target="Archive"/>
+      <arc id="4849043968" source="({'Reject Request'}, {'Notify Outcome', 'Archive'})" target="Archive"/>
+      <arc id="4849044352" source="({'Synthetic Start', 'Reject Request'}, {'Archive'})" target="Archive"/>
+      <arc id="4849044736" source="({'Synthetic Start'}, {'Verify Identity', '!!!Invalidevent###'})" target="!!!Invalidevent###"/>
+      <arc id="4849045120" source="({'Synthetic Start'}, {'Verify Identity', 'Archive'})" target="Archive"/>
+      <arc id="4849043104" source="start" target="Synthetic Start"/>
+      <arc id="4849043488" source="!!!Invalidevent###" target="({'!!!Invalidevent###'}, {'Archive'})"/>
+      <arc id="4849043872" source="({'Reject Request'}, {'Notify Outcome', 'Archive'})" target="Notify Outcome"/>
+      <arc id="4849044256" source="Reject Request" target="({'Synthetic Start', 'Reject Request'}, {'Archive'})"/>
+      <arc id="4849044640" source="({'Synthetic Start'}, {'Verify Identity', '!!!Invalidevent###'})" target="Verify Identity"/>
+      <arc id="4849045024" source="({'Synthetic Start'}, {'Verify Identity', 'Archive'})" target="Verify Identity"/>
+      <arc id="4849045408" source="({'Verify Identity'}, {'Start Review', 'Synthetic End'})" target="Start Review"/>
+      <arc id="4849043776" source="Reject Request" target="({'Reject Request'}, {'Notify Outcome', 'Archive'})"/>
+      <arc id="4849044160" source="Synthetic Start" target="({'Synthetic Start', 'Reject Request'}, {'Archive'})"/>
+      <arc id="4849044544" source="Synthetic Start" target="({'Synthetic Start'}, {'Verify Identity', '!!!Invalidevent###'})"/>
+      <arc id="4849102912" source="({'Verify Identity'}, {'Start Review', 'Synthetic End'})" target="Synthetic End"/>
+      <arc id="4849044928" source="Synthetic Start" target="({'Synthetic Start'}, {'Verify Identity', 'Archive'})"/>
+      <arc id="4849045312" source="Verify Identity" target="({'Verify Identity'}, {'Start Review', 'Synthetic End'})"/>
+      <arc id="4849043296" source="Synthetic End" target="end"/>
+    </page>
+    <finalmarkings>
+      <marking>
+        <place idref="end">
+          <text>1</text>
+        </place>
+      </marking>
+    </finalmarkings>
+  </net>
+</pnml>

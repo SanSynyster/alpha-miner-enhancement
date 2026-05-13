@@ -1,0 +1,68 @@
+
+[Cluster: Start → regrouped into subclusters:]
+
+  - start trip => Trip Initiation
+  - check vehicle => Preparation & Checks
+  - prepare for trip => Preparation & Checks
+  - assign driver => Preparation & Checks
+  - depart from location => Departure
+  - collect data => On-trip Activities
+  - provide service => On-trip Activities
+  - handle inquiries => On-trip Activities
+  - end trip => Trip Completion
+
+[Cluster: End → regrouped into subclusters:]
+
+  - end trip => Trip Completions
+  - project_end => Project Closures
+  - subscription_terminate => Subscription Terminations
+  - contract_expire => Contract Expirations
+  - customer_account_deactivate => Customer Account Deactivations
+
+[Cluster: Submission → regrouped into subclusters:]
+
+  - permit submitted by employee => Employee Submissions
+  - declaration submitted by employee => Employee Submissions
+
+[Cluster: Approval → regrouped into subclusters:]
+
+  - permit final_approved by supervisor => Supervisor Approvals
+  - declaration final_approved by supervisor => Supervisor Approvals
+  - permit approved by supervisor => Supervisor Approvals
+  - declaration approved by supervisor => Supervisor Approvals
+  - permit approved by pre_approver => Pre-Approver Approvals
+  - declaration approved by pre_approver => Pre-Approver Approvals
+  - declaration approved by administration => Administration Approvals
+  - permit approved by administration => Administration Approvals
+  - permit approved by budget owner => Budget Owner Approvals
+  - declaration approved by budget owner => Budget Owner Approvals
+  - permit final_approved by budget owner => Budget Owner Approvals
+  - declaration final_approved by director => Top-Level Approvals
+  - permit final_approved by director => Top-Level Approvals
+
+[Cluster: Request → regrouped into subclusters:]
+
+  - request payment => Initial Requests
+  - send reminder => Follow-up Actions
+
+[Cluster: Rejection → regrouped into subclusters:]
+
+  - declaration rejected by pre_approver => Pre-Approver Rejections
+  - permit rejected by pre_approver => Pre-Approver Rejections
+  - declaration rejected by employee => Employee Rejections
+  - permit rejected by employee => Employee Rejections
+  - declaration rejected by supervisor => Supervisor Rejections
+  - permit rejected by supervisor => Supervisor Rejections
+  - declaration rejected by administration => Administration Rejections
+  - permit rejected by administration => Administration Rejections
+  - declaration rejected by budget owner => Budget Owner Rejections
+  - permit rejected by budget owner => Budget Owner Rejections
+  - declaration rejected by director => Upper Management Rejections
+  - permit rejected by director => Upper Management Rejections
+  - declaration rejected by missing => Missing Approver Rejections
+  - permit rejected by missing => Missing Approver Rejections
+
+[Cluster: Handling → regrouped into subclusters:]
+
+  - declaration saved by employee => Employee Interactions
+  - payment handled => Payment Processing

@@ -1,0 +1,278 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<pnml>
+  <net id="" type="http://www.pnml.org/version-2009/grammar/pnmlcoremodel">
+    <name>
+      <text></text>
+    </name>
+    <page id="n0">
+      <place id="source">
+        <name>
+          <text>source</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+      </place>
+      <place id="!!!Invalidevent###">
+        <name>
+          <text>!!!Invalidevent###</text>
+        </name>
+      </place>
+      <place id="sink">
+        <name>
+          <text>sink</text>
+        </name>
+      </place>
+      <place id="Archive">
+        <name>
+          <text>Archive</text>
+        </name>
+      </place>
+      <place id="Notify Outcome">
+        <name>
+          <text>Notify Outcome</text>
+        </name>
+      </place>
+      <place id="Redoing Rejection Due to Invalid Event">
+        <name>
+          <text>Redoing Rejection Due to Invalid Event</text>
+        </name>
+      </place>
+      <place id="Retry of Archival Process After Review">
+        <name>
+          <text>Retry of Archival Process After Review</text>
+        </name>
+      </place>
+      <place id="Approve Request">
+        <name>
+          <text>Approve Request</text>
+        </name>
+      </place>
+      <place id="Identity Verification Confirmation Loop">
+        <name>
+          <text>Identity Verification Confirmation Loop</text>
+        </name>
+      </place>
+      <place id="Reject Request">
+        <name>
+          <text>Reject Request</text>
+        </name>
+      </place>
+      <place id="Start Review">
+        <name>
+          <text>Start Review</text>
+        </name>
+      </place>
+      <place id="Submit Request">
+        <name>
+          <text>Submit Request</text>
+        </name>
+      </place>
+      <place id="Synthetic End">
+        <name>
+          <text>Synthetic End</text>
+        </name>
+      </place>
+      <place id="Synthetic Start">
+        <name>
+          <text>Synthetic Start</text>
+        </name>
+      </place>
+      <place id="Verify Identity">
+        <name>
+          <text>Verify Identity</text>
+        </name>
+      </place>
+      <transition id="Synthetic End_7">
+        <name>
+          <text>Synthetic End</text>
+        </name>
+      </transition>
+      <transition id="Submit Request_11">
+        <name>
+          <text>Submit Request</text>
+        </name>
+      </transition>
+      <transition id="Submit Request_15">
+        <name>
+          <text>Submit Request</text>
+        </name>
+      </transition>
+      <transition id="!!!Invalidevent###_21">
+        <name>
+          <text>!!!Invalidevent###</text>
+        </name>
+      </transition>
+      <transition id="Retry of Archival Process After Review_25">
+        <name>
+          <text>Retry of Archival Process After Review</text>
+        </name>
+      </transition>
+      <transition id="Synthetic Start_1">
+        <name>
+          <text>Synthetic Start</text>
+        </name>
+      </transition>
+      <transition id="Synthetic End_2">
+        <name>
+          <text>Synthetic End_2</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="9d63080b-3a2b-41dc-82ff-27fff2c8fb70"/>
+      </transition>
+      <transition id="Redoing Rejection Due to Invalid Event_4">
+        <name>
+          <text>Redoing Rejection Due to Invalid Event</text>
+        </name>
+      </transition>
+      <transition id="Approve Request_8">
+        <name>
+          <text>Approve Request</text>
+        </name>
+      </transition>
+      <transition id="Identity Verification Confirmation Loop_18">
+        <name>
+          <text>Identity Verification Confirmation Loop</text>
+        </name>
+      </transition>
+      <transition id="Approve Request_12">
+        <name>
+          <text>Approve Request</text>
+        </name>
+      </transition>
+      <transition id="Submit Request_16">
+        <name>
+          <text>Submit Request</text>
+        </name>
+      </transition>
+      <transition id="Archive_22">
+        <name>
+          <text>Archive</text>
+        </name>
+      </transition>
+      <transition id="Approve Request_26">
+        <name>
+          <text>Approve Request</text>
+        </name>
+      </transition>
+      <transition id="Approve Request_3">
+        <name>
+          <text>Approve Request</text>
+        </name>
+      </transition>
+      <transition id="Notify Outcome_5">
+        <name>
+          <text>Notify Outcome</text>
+        </name>
+      </transition>
+      <transition id="Reject Request_9">
+        <name>
+          <text>Reject Request</text>
+        </name>
+      </transition>
+      <transition id="Start Review_19">
+        <name>
+          <text>Start Review</text>
+        </name>
+      </transition>
+      <transition id="Synthetic End_13">
+        <name>
+          <text>Synthetic End</text>
+        </name>
+      </transition>
+      <transition id="Submit Request_17">
+        <name>
+          <text>Submit Request</text>
+        </name>
+      </transition>
+      <transition id="Verify Identity_23">
+        <name>
+          <text>Verify Identity</text>
+        </name>
+      </transition>
+      <transition id="Submit Request_6">
+        <name>
+          <text>Submit Request</text>
+        </name>
+      </transition>
+      <transition id="Archive_10">
+        <name>
+          <text>Archive</text>
+        </name>
+      </transition>
+      <transition id="Verify Identity_14">
+        <name>
+          <text>Verify Identity</text>
+        </name>
+      </transition>
+      <transition id="Synthetic End_20">
+        <name>
+          <text>Synthetic End</text>
+        </name>
+      </transition>
+      <transition id="Synthetic End_24">
+        <name>
+          <text>Synthetic End</text>
+        </name>
+      </transition>
+      <arc id="5236821632" source="Synthetic End" target="Synthetic End_2"/>
+      <arc id="5236879616" source="Approve Request" target="Redoing Rejection Due to Invalid Event_4"/>
+      <arc id="5236880000" source="Notify Outcome_5" target="Notify Outcome"/>
+      <arc id="5236880768" source="Approve Request" target="Approve Request_8"/>
+      <arc id="5236881152" source="Reject Request_9" target="Reject Request"/>
+      <arc id="5236881920" source="Submit Request" target="Approve Request_12"/>
+      <arc id="5236882304" source="Synthetic End_13" target="Synthetic End"/>
+      <arc id="5236883072" source="Submit Request" target="Submit Request_16"/>
+      <arc id="5236896000" source="Synthetic Start" target="Identity Verification Confirmation Loop_18"/>
+      <arc id="5236896384" source="Start Review_19" target="Start Review"/>
+      <arc id="5236896864" source="Synthetic Start" target="!!!Invalidevent###_21"/>
+      <arc id="5236898112" source="Retry of Archival Process After Review_25" target="Retry of Archival Process After Review"/>
+      <arc id="5236897248" source="Archive_22" target="Archive"/>
+      <arc id="5236821920" source="Synthetic Start" target="Approve Request_3"/>
+      <arc id="5236879904" source="Redoing Rejection Due to Invalid Event" target="Notify Outcome_5"/>
+      <arc id="5236881056" source="Approve Request" target="Reject Request_9"/>
+      <arc id="5236880288" source="Submit Request_6" target="Submit Request"/>
+      <arc id="5236881440" source="Archive_10" target="Archive"/>
+      <arc id="5236882208" source="Approve Request" target="Synthetic End_13"/>
+      <arc id="5236882592" source="Verify Identity_14" target="Verify Identity"/>
+      <arc id="5236883360" source="Approve Request" target="Submit Request_17"/>
+      <arc id="5236896288" source="Identity Verification Confirmation Loop" target="Start Review_19"/>
+      <arc id="5236896672" source="Synthetic End_20" target="Synthetic End"/>
+      <arc id="5236898016" source="Synthetic Start" target="Retry of Archival Process After Review_25"/>
+      <arc id="5236897152" source="!!!Invalidevent###" target="Archive_22"/>
+      <arc id="5236898400" source="Approve Request_26" target="Approve Request"/>
+      <arc id="5236897536" source="Verify Identity_23" target="Verify Identity"/>
+      <arc id="5236821440" source="Synthetic Start_1" target="Synthetic Start"/>
+      <arc id="5236879424" source="Approve Request_3" target="Approve Request"/>
+      <arc id="5236880576" source="Synthetic End_7" target="Synthetic End"/>
+      <arc id="5236880192" source="Notify Outcome" target="Submit Request_6"/>
+      <arc id="5236881344" source="Reject Request" target="Archive_10"/>
+      <arc id="5236881728" source="Submit Request_11" target="Submit Request"/>
+      <arc id="5236882496" source="Synthetic Start" target="Verify Identity_14"/>
+      <arc id="5236882880" source="Submit Request_15" target="Submit Request"/>
+      <arc id="5236895808" source="Submit Request_17" target="Submit Request"/>
+      <arc id="5236896576" source="Start Review" target="Synthetic End_20"/>
+      <arc id="5236898304" source="Retry of Archival Process After Review" target="Approve Request_26"/>
+      <arc id="5236897440" source="Submit Request" target="Verify Identity_23"/>
+      <arc id="5236821344" source="source" target="Synthetic Start_1"/>
+      <arc id="5236821728" source="Synthetic End_2" target="sink"/>
+      <arc id="5236879712" source="Redoing Rejection Due to Invalid Event_4" target="Redoing Rejection Due to Invalid Event"/>
+      <arc id="5236880480" source="Submit Request" target="Synthetic End_7"/>
+      <arc id="5236880864" source="Approve Request_8" target="Approve Request"/>
+      <arc id="5236881632" source="Archive" target="Submit Request_11"/>
+      <arc id="5236882016" source="Approve Request_12" target="Approve Request"/>
+      <arc id="5236882784" source="Verify Identity" target="Submit Request_15"/>
+      <arc id="5236883168" source="Submit Request_16" target="Submit Request"/>
+      <arc id="5236896096" source="Identity Verification Confirmation Loop_18" target="Identity Verification Confirmation Loop"/>
+      <arc id="5236896960" source="!!!Invalidevent###_21" target="!!!Invalidevent###"/>
+      <arc id="5236897824" source="Synthetic End_24" target="Synthetic End"/>
+      <arc id="5236897728" source="Verify Identity" target="Synthetic End_24"/>
+    </page>
+    <finalmarkings>
+      <marking>
+        <place idref="sink">
+          <text>1</text>
+        </place>
+      </marking>
+    </finalmarkings>
+  </net>
+</pnml>

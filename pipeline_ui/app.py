@@ -132,24 +132,22 @@ def convert_bpmn():
     pnml_file = request.form.get("pnml_file")
     if pnml_file:
         pnml_path = os.path.join(app.config["OUTPUT_FOLDER"], pnml_file)
-        try:
-            if "inductive" in pnml_file.lower():
-                script = os.path.join(os.path.dirname(__file__), "inductive_pnml_to_bpmn.py")
-                subprocess.run(["python3", script, pnml_path], check=True)
-            elif "alpha" in pnml_file.lower():
-                script = os.path.join(os.path.dirname(__file__), "pnml_to_bpmn.py")
-                subprocess.run(["python3", script, pnml_path], check=True)
-            elif "dfg" in pnml_file.lower():
-                script = os.path.join(os.path.dirname(__file__), "pnml_to_bpmn.py")
-                subprocess.run(["python3", script, pnml_path], check=True)
-        except subprocess.CalledProcessError as e:
-            flash(f"❌ Error converting BPMN: {e}")
-            return redirect(url_for("download"))
-
-        # Determine BPMN file path based on method
         method = "inductive" if "inductive" in pnml_file.lower() else "alpha" if "alpha" in pnml_file.lower() else "dfg"
         bpmn_filename = f"{method}_model.bpmn"
         bpmn_path = os.path.join(app.config["OUTPUT_FOLDER"], "BPMN", method, bpmn_filename)
+        try:
+            if "inductive" in pnml_file.lower():
+                script = os.path.join(os.path.dirname(__file__), "inductive_pnml_to_bpmn.py")
+                subprocess.run(["python3", script, pnml_path, bpmn_path], check=True)
+            elif "alpha" in pnml_file.lower():
+                script = os.path.join(os.path.dirname(__file__), "pnml_to_bpmn.py")
+                subprocess.run(["python3", script, pnml_path, bpmn_path], check=True)
+            elif "dfg" in pnml_file.lower():
+                script = os.path.join(os.path.dirname(__file__), "pnml_to_bpmn.py")
+                subprocess.run(["python3", script, pnml_path, bpmn_path], check=True)
+        except subprocess.CalledProcessError as e:
+            flash(f"❌ Error converting BPMN: {e}")
+            return redirect(url_for("download"))
 
         # Deploy to Camunda using the bpmn file
         deploy_script = os.path.join(os.path.dirname(__file__), "deploy_to_camunda.py")

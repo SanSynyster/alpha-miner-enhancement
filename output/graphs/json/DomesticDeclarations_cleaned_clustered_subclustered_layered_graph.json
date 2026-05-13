@@ -1,0 +1,396 @@
+{
+  "nodes": [
+    {
+      "id": "Start",
+      "main_cluster": "Start"
+    },
+    {
+      "id": "Submission - declaration submit by employee",
+      "main_cluster": "Submission"
+    },
+    {
+      "id": "Submission - submit payment request",
+      "main_cluster": "Submission"
+    },
+    {
+      "id": "Approval - Administration",
+      "main_cluster": "Approval"
+    },
+    {
+      "id": "Approval - Budget Owner",
+      "main_cluster": "Approval"
+    },
+    {
+      "id": "Approval - Other",
+      "main_cluster": "Approval"
+    },
+    {
+      "id": "Approval - Pre Approver",
+      "main_cluster": "Approval"
+    },
+    {
+      "id": "Approval - Supervisor",
+      "main_cluster": "Approval"
+    },
+    {
+      "id": "Handling - declaration saved by employee",
+      "main_cluster": "Handling"
+    },
+    {
+      "id": "Handling - payment handled",
+      "main_cluster": "Handling"
+    },
+    {
+      "id": "End",
+      "main_cluster": "End"
+    },
+    {
+      "id": "Rejection - Administration",
+      "main_cluster": "Rejection"
+    },
+    {
+      "id": "Rejection - Budget Owner",
+      "main_cluster": "Rejection"
+    },
+    {
+      "id": "Rejection - Employee",
+      "main_cluster": "Rejection"
+    },
+    {
+      "id": "Rejection - Missing",
+      "main_cluster": "Rejection"
+    },
+    {
+      "id": "Rejection - Pre Approver",
+      "main_cluster": "Rejection"
+    },
+    {
+      "id": "Rejection - Supervisor",
+      "main_cluster": "Rejection"
+    }
+  ],
+  "edges": [
+    {
+      "source": "Start",
+      "target": "Submission - declaration submit by employee",
+      "weight": 10365,
+      "main_cluster_source": "Start",
+      "main_cluster_target": "Submission"
+    },
+    {
+      "source": "Start",
+      "target": "Handling - declaration saved by employee",
+      "weight": 135,
+      "main_cluster_source": "Start",
+      "main_cluster_target": "Handling"
+    },
+    {
+      "source": "Submission - declaration submit by employee",
+      "target": "Approval - Administration",
+      "weight": 8202,
+      "main_cluster_source": "Submission",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Submission - declaration submit by employee",
+      "target": "Rejection - Administration",
+      "weight": 952,
+      "main_cluster_source": "Submission",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Submission - declaration submit by employee",
+      "target": "Approval - Pre Approver",
+      "weight": 686,
+      "main_cluster_source": "Submission",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Submission - declaration submit by employee",
+      "target": "Rejection - Supervisor",
+      "weight": 60,
+      "main_cluster_source": "Submission",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Submission - declaration submit by employee",
+      "target": "Rejection - Pre Approver",
+      "weight": 86,
+      "main_cluster_source": "Submission",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Submission - declaration submit by employee",
+      "target": "Rejection - Employee",
+      "weight": 7,
+      "main_cluster_source": "Submission",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Submission - declaration submit by employee",
+      "target": "Approval - Other",
+      "weight": 1,
+      "main_cluster_source": "Submission",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Submission - declaration submit by employee",
+      "target": "Approval - Supervisor",
+      "weight": 1537,
+      "main_cluster_source": "Submission",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Submission - submit payment request",
+      "target": "Handling - payment handled",
+      "weight": 10028,
+      "main_cluster_source": "Submission",
+      "main_cluster_target": "Handling"
+    },
+    {
+      "source": "Submission - submit payment request",
+      "target": "Approval - Supervisor",
+      "weight": 9,
+      "main_cluster_source": "Submission",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Submission - submit payment request",
+      "target": "Rejection - Missing",
+      "weight": 3,
+      "main_cluster_source": "Submission",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Approval - Administration",
+      "target": "Approval - Supervisor",
+      "weight": 5133,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Approval - Administration",
+      "target": "Approval - Budget Owner",
+      "weight": 2820,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Approval - Administration",
+      "target": "Rejection - Supervisor",
+      "weight": 190,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Approval - Administration",
+      "target": "Rejection - Budget Owner",
+      "weight": 59,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Approval - Budget Owner",
+      "target": "Approval - Supervisor",
+      "weight": 2779,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Approval - Budget Owner",
+      "target": "Rejection - Supervisor",
+      "weight": 32,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Approval - Budget Owner",
+      "target": "Submission - submit payment request",
+      "weight": 9,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Submission"
+    },
+    {
+      "source": "Approval - Other",
+      "target": "Submission - declaration submit by employee",
+      "weight": 1,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Submission"
+    },
+    {
+      "source": "Approval - Pre Approver",
+      "target": "Approval - Supervisor",
+      "weight": 674,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Approval - Pre Approver",
+      "target": "Rejection - Supervisor",
+      "weight": 11,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Approval - Pre Approver",
+      "target": "Rejection - Missing",
+      "weight": 1,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Approval - Supervisor",
+      "target": "Submission - submit payment request",
+      "weight": 10029,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Submission"
+    },
+    {
+      "source": "Approval - Supervisor",
+      "target": "Rejection - Missing",
+      "weight": 87,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Approval - Supervisor",
+      "target": "Handling - payment handled",
+      "weight": 16,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Handling"
+    },
+    {
+      "source": "Handling - declaration saved by employee",
+      "target": "End",
+      "weight": 134,
+      "main_cluster_source": "Handling",
+      "main_cluster_target": "End"
+    },
+    {
+      "source": "Handling - declaration saved by employee",
+      "target": "Submission - submit payment request",
+      "weight": 1,
+      "main_cluster_source": "Handling",
+      "main_cluster_target": "Submission"
+    },
+    {
+      "source": "Handling - payment handled",
+      "target": "End",
+      "weight": 10043,
+      "main_cluster_source": "Handling",
+      "main_cluster_target": "End"
+    },
+    {
+      "source": "Handling - payment handled",
+      "target": "Rejection - Employee",
+      "weight": 1,
+      "main_cluster_source": "Handling",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Rejection - Administration",
+      "target": "Rejection - Employee",
+      "weight": 928,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Rejection - Administration",
+      "target": "End",
+      "weight": 5,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "End"
+    },
+    {
+      "source": "Rejection - Administration",
+      "target": "Submission - declaration submit by employee",
+      "weight": 19,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Submission"
+    },
+    {
+      "source": "Rejection - Budget Owner",
+      "target": "Rejection - Employee",
+      "weight": 58,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Rejection - Budget Owner",
+      "target": "Submission - declaration submit by employee",
+      "weight": 1,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Submission"
+    },
+    {
+      "source": "Rejection - Employee",
+      "target": "Submission - declaration submit by employee",
+      "weight": 1081,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Submission"
+    },
+    {
+      "source": "Rejection - Employee",
+      "target": "End",
+      "weight": 284,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "End"
+    },
+    {
+      "source": "Rejection - Missing",
+      "target": "Submission - declaration submit by employee",
+      "weight": 61,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Submission"
+    },
+    {
+      "source": "Rejection - Missing",
+      "target": "End",
+      "weight": 30,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "End"
+    },
+    {
+      "source": "Rejection - Pre Approver",
+      "target": "Rejection - Employee",
+      "weight": 85,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Rejection - Pre Approver",
+      "target": "Submission - declaration submit by employee",
+      "weight": 1,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Submission"
+    },
+    {
+      "source": "Rejection - Supervisor",
+      "target": "Rejection - Employee",
+      "weight": 286,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Rejection - Supervisor",
+      "target": "Submission - declaration submit by employee",
+      "weight": 2,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Submission"
+    },
+    {
+      "source": "Rejection - Supervisor",
+      "target": "End",
+      "weight": 4,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "End"
+    },
+    {
+      "source": "Rejection - Supervisor",
+      "target": "Submission - submit payment request",
+      "weight": 1,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Submission"
+    }
+  ]
+}

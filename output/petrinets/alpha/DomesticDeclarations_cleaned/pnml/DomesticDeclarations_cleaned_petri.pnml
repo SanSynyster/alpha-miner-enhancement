@@ -1,0 +1,304 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<pnml>
+  <net id="alpha_classic_net_1746316123.3041668" type="http://www.pnml.org/version-2009/grammar/pnmlcoremodel">
+    <name>
+      <text>alpha_classic_net_1746316123.3041668</text>
+    </name>
+    <page id="n0">
+      <place id="start">
+        <name>
+          <text>start</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+      </place>
+      <place id="({'Declaration For Approval By Supervisor', 'Declaration For Approval By Pre Approver', 'Declaration Approve By Supervisor'}, {'Declaration Rejected By Missing'})">
+        <name>
+          <text>({'Declaration For Approval By Supervisor', 'Declaration For Approval By Pre Approver', 'Declaration Approve By Supervisor'}, {'Declaration Rejected By Missing'})</text>
+        </name>
+      </place>
+      <place id="({'Declaration Rejected By Supervisor'}, {'Declaration Rejected By Employee', 'Submit Payment Request'})">
+        <name>
+          <text>({'Declaration Rejected By Supervisor'}, {'Declaration Rejected By Employee', 'Submit Payment Request'})</text>
+        </name>
+      </place>
+      <place id="({'Declaration Rejected By Missing', 'Declaration Saved By Employee', 'Declaration Rejected By Employee'}, {'Synthetic End'})">
+        <name>
+          <text>({'Declaration Rejected By Missing', 'Declaration Saved By Employee', 'Declaration Rejected By Employee'}, {'Synthetic End'})</text>
+        </name>
+      </place>
+      <place id="({'Declaration Submit By Employee'}, {'Declaration For Approval By Supervisor', 'Declaration For Approval By Pre Approver', 'Declaration Approve By Supervisor'})">
+        <name>
+          <text>({'Declaration Submit By Employee'}, {'Declaration For Approval By Supervisor', 'Declaration For Approval By Pre Approver', 'Declaration Approve By Supervisor'})</text>
+        </name>
+      </place>
+      <place id="end">
+        <name>
+          <text>end</text>
+        </name>
+      </place>
+      <place id="({'Declaration Approve By Supervisor'}, {'Declaration Rejected By Missing', 'Payment Handled'})">
+        <name>
+          <text>({'Declaration Approve By Supervisor'}, {'Declaration Rejected By Missing', 'Payment Handled'})</text>
+        </name>
+      </place>
+      <place id="({'Declaration Rejected By Missing'}, {'Synthetic End', 'Declaration Submit By Employee'})">
+        <name>
+          <text>({'Declaration Rejected By Missing'}, {'Synthetic End', 'Declaration Submit By Employee'})</text>
+        </name>
+      </place>
+      <place id="({'Declaration Rejected By Budget Owner', 'Declaration Rejected By Missing', 'Synthetic Start'}, {'Declaration Submit By Employee'})">
+        <name>
+          <text>({'Declaration Rejected By Budget Owner', 'Declaration Rejected By Missing', 'Synthetic Start'}, {'Declaration Submit By Employee'})</text>
+        </name>
+      </place>
+      <place id="({'Declaration Rejected By Pre Approver', 'Payment Handled', 'Declaration Rejected By Administration', 'Declaration Rejected By Supervisor', 'Declaration Rejected By Budget Owner'}, {'Declaration Rejected By Employee'})">
+        <name>
+          <text>({'Declaration Rejected By Pre Approver', 'Payment Handled', 'Declaration Rejected By Administration', 'Declaration Rejected By Supervisor', 'Declaration Rejected By Budget Owner'}, {'Declaration Rejected By Employee'})</text>
+        </name>
+      </place>
+      <place id="({'Payment Handled', 'Declaration Rejected By Administration', 'Declaration Rejected By Missing', 'Declaration Saved By Employee', 'Declaration Rejected By Supervisor'}, {'Synthetic End'})">
+        <name>
+          <text>({'Payment Handled', 'Declaration Rejected By Administration', 'Declaration Rejected By Missing', 'Declaration Saved By Employee', 'Declaration Rejected By Supervisor'}, {'Synthetic End'})</text>
+        </name>
+      </place>
+      <place id="({'Declaration Approve By Pre Approver', 'Declaration Approve By Administration'}, {'Declaration Rejected By Supervisor', 'Declaration Approve By Supervisor'})">
+        <name>
+          <text>({'Declaration Approve By Pre Approver', 'Declaration Approve By Administration'}, {'Declaration Rejected By Supervisor', 'Declaration Approve By Supervisor'})</text>
+        </name>
+      </place>
+      <place id="({'Declaration Submit By Employee'}, {'Declaration Approve By Pre Approver', 'Declaration For Approval By Supervisor', 'Declaration For Approval By Pre Approver', 'Declaration Approve By Administration'})">
+        <name>
+          <text>({'Declaration Submit By Employee'}, {'Declaration Approve By Pre Approver', 'Declaration For Approval By Supervisor', 'Declaration For Approval By Pre Approver', 'Declaration Approve By Administration'})</text>
+        </name>
+      </place>
+      <place id="({'Declaration For Approval By Supervisor', 'Declaration For Approval By Pre Approver', 'Submit Payment Request'}, {'Declaration Rejected By Missing'})">
+        <name>
+          <text>({'Declaration For Approval By Supervisor', 'Declaration For Approval By Pre Approver', 'Submit Payment Request'}, {'Declaration Rejected By Missing'})</text>
+        </name>
+      </place>
+      <place id="({'Declaration Approve By Administration'}, {'Declaration Rejected By Budget Owner', 'Declaration Rejected By Supervisor', 'Declaration Approve By Supervisor'})">
+        <name>
+          <text>({'Declaration Approve By Administration'}, {'Declaration Rejected By Budget Owner', 'Declaration Rejected By Supervisor', 'Declaration Approve By Supervisor'})</text>
+        </name>
+      </place>
+      <place id="({'Declaration Saved By Employee', 'Declaration Rejected By Supervisor'}, {'Synthetic End', 'Submit Payment Request'})">
+        <name>
+          <text>({'Declaration Saved By Employee', 'Declaration Rejected By Supervisor'}, {'Synthetic End', 'Submit Payment Request'})</text>
+        </name>
+      </place>
+      <place id="({'Declaration Approve By Budget Owner', 'Declaration Approve By Pre Approver'}, {'Declaration Rejected By Supervisor', 'Declaration Approve By Supervisor'})">
+        <name>
+          <text>({'Declaration Approve By Budget Owner', 'Declaration Approve By Pre Approver'}, {'Declaration Rejected By Supervisor', 'Declaration Approve By Supervisor'})</text>
+        </name>
+      </place>
+      <place id="({'Submit Payment Request'}, {'Declaration Rejected By Missing', 'Payment Handled'})">
+        <name>
+          <text>({'Submit Payment Request'}, {'Declaration Rejected By Missing', 'Payment Handled'})</text>
+        </name>
+      </place>
+      <place id="({'Synthetic Start'}, {'Declaration Saved By Employee', 'Declaration Submit By Employee'})">
+        <name>
+          <text>({'Synthetic Start'}, {'Declaration Saved By Employee', 'Declaration Submit By Employee'})</text>
+        </name>
+      </place>
+      <place id="({'Declaration Approve By Budget Owner', 'Declaration Submit By Employee'}, {'Declaration Approve By Supervisor'})">
+        <name>
+          <text>({'Declaration Approve By Budget Owner', 'Declaration Submit By Employee'}, {'Declaration Approve By Supervisor'})</text>
+        </name>
+      </place>
+      <place id="({'Declaration Approve By Administration'}, {'Declaration Rejected By Budget Owner', 'Declaration Approve By Budget Owner'})">
+        <name>
+          <text>({'Declaration Approve By Administration'}, {'Declaration Rejected By Budget Owner', 'Declaration Approve By Budget Owner'})</text>
+        </name>
+      </place>
+      <place id="({'Declaration Approve By Budget Owner', 'Declaration Saved By Employee'}, {'Submit Payment Request'})">
+        <name>
+          <text>({'Declaration Approve By Budget Owner', 'Declaration Saved By Employee'}, {'Submit Payment Request'})</text>
+        </name>
+      </place>
+      <transition id="Declaration Approve By Administration">
+        <name>
+          <text>Declaration Approve By Administration</text>
+        </name>
+      </transition>
+      <transition id="Declaration Approve By Pre Approver">
+        <name>
+          <text>Declaration Approve By Pre Approver</text>
+        </name>
+      </transition>
+      <transition id="Synthetic Start">
+        <name>
+          <text>Synthetic Start</text>
+        </name>
+      </transition>
+      <transition id="Submit Payment Request">
+        <name>
+          <text>Submit Payment Request</text>
+        </name>
+      </transition>
+      <transition id="Declaration For Approval By Administration">
+        <name>
+          <text>Declaration For Approval By Administration</text>
+        </name>
+      </transition>
+      <transition id="Declaration Approve By Supervisor">
+        <name>
+          <text>Declaration Approve By Supervisor</text>
+        </name>
+      </transition>
+      <transition id="Synthetic End">
+        <name>
+          <text>Synthetic End</text>
+        </name>
+      </transition>
+      <transition id="Declaration Rejected By Pre Approver">
+        <name>
+          <text>Declaration Rejected By Pre Approver</text>
+        </name>
+      </transition>
+      <transition id="Declaration For Approval By Pre Approver">
+        <name>
+          <text>Declaration For Approval By Pre Approver</text>
+        </name>
+      </transition>
+      <transition id="Declaration Rejected By Budget Owner">
+        <name>
+          <text>Declaration Rejected By Budget Owner</text>
+        </name>
+      </transition>
+      <transition id="Declaration Rejected By Missing">
+        <name>
+          <text>Declaration Rejected By Missing</text>
+        </name>
+      </transition>
+      <transition id="Declaration Submit By Employee">
+        <name>
+          <text>Declaration Submit By Employee</text>
+        </name>
+      </transition>
+      <transition id="Declaration Approve By Budget Owner">
+        <name>
+          <text>Declaration Approve By Budget Owner</text>
+        </name>
+      </transition>
+      <transition id="Declaration Saved By Employee">
+        <name>
+          <text>Declaration Saved By Employee</text>
+        </name>
+      </transition>
+      <transition id="Declaration For Approval By Supervisor">
+        <name>
+          <text>Declaration For Approval By Supervisor</text>
+        </name>
+      </transition>
+      <transition id="Declaration Rejected By Administration">
+        <name>
+          <text>Declaration Rejected By Administration</text>
+        </name>
+      </transition>
+      <transition id="Declaration Rejected By Employee">
+        <name>
+          <text>Declaration Rejected By Employee</text>
+        </name>
+      </transition>
+      <transition id="Declaration Rejected By Supervisor">
+        <name>
+          <text>Declaration Rejected By Supervisor</text>
+        </name>
+      </transition>
+      <transition id="Payment Handled">
+        <name>
+          <text>Payment Handled</text>
+        </name>
+      </transition>
+      <arc id="13559784976" source="({'Declaration Approve By Budget Owner', 'Declaration Saved By Employee'}, {'Submit Payment Request'})" target="Submit Payment Request"/>
+      <arc id="13559774224" source="Synthetic End" target="end"/>
+      <arc id="13564107792" source="({'Declaration Approve By Budget Owner', 'Declaration Approve By Pre Approver'}, {'Declaration Rejected By Supervisor', 'Declaration Approve By Supervisor'})" target="Declaration Rejected By Supervisor"/>
+      <arc id="13559786512" source="Declaration Rejected By Budget Owner" target="({'Declaration Rejected By Pre Approver', 'Payment Handled', 'Declaration Rejected By Administration', 'Declaration Rejected By Supervisor', 'Declaration Rejected By Budget Owner'}, {'Declaration Rejected By Employee'})"/>
+      <arc id="13559784496" source="Declaration Approve By Supervisor" target="({'Declaration For Approval By Supervisor', 'Declaration For Approval By Pre Approver', 'Declaration Approve By Supervisor'}, {'Declaration Rejected By Missing'})"/>
+      <arc id="13564107312" source="({'Declaration Approve By Administration'}, {'Declaration Rejected By Budget Owner', 'Declaration Approve By Budget Owner'})" target="Declaration Rejected By Budget Owner"/>
+      <arc id="13564108368" source="({'Declaration Approve By Pre Approver', 'Declaration Approve By Administration'}, {'Declaration Rejected By Supervisor', 'Declaration Approve By Supervisor'})" target="Declaration Approve By Supervisor"/>
+      <arc id="13559787088" source="({'Declaration Approve By Administration'}, {'Declaration Rejected By Budget Owner', 'Declaration Rejected By Supervisor', 'Declaration Approve By Supervisor'})" target="Declaration Approve By Supervisor"/>
+      <arc id="13559784016" source="({'Declaration Submit By Employee'}, {'Declaration Approve By Pre Approver', 'Declaration For Approval By Supervisor', 'Declaration For Approval By Pre Approver', 'Declaration Approve By Administration'})" target="Declaration For Approval By Pre Approver"/>
+      <arc id="13564105296" source="({'Declaration Approve By Supervisor'}, {'Declaration Rejected By Missing', 'Payment Handled'})" target="Payment Handled"/>
+      <arc id="13559774800" source="Declaration Approve By Budget Owner" target="({'Declaration Approve By Budget Owner', 'Declaration Submit By Employee'}, {'Declaration Approve By Supervisor'})"/>
+      <arc id="13564106832" source="Declaration Saved By Employee" target="({'Declaration Rejected By Missing', 'Declaration Saved By Employee', 'Declaration Rejected By Employee'}, {'Synthetic End'})"/>
+      <arc id="13559786608" source="({'Declaration Rejected By Pre Approver', 'Payment Handled', 'Declaration Rejected By Administration', 'Declaration Rejected By Supervisor', 'Declaration Rejected By Budget Owner'}, {'Declaration Rejected By Employee'})" target="Declaration Rejected By Employee"/>
+      <arc id="13559799920" source="Declaration Saved By Employee" target="({'Payment Handled', 'Declaration Rejected By Administration', 'Declaration Rejected By Missing', 'Declaration Saved By Employee', 'Declaration Rejected By Supervisor'}, {'Synthetic End'})"/>
+      <arc id="13564104816" source="({'Submit Payment Request'}, {'Declaration Rejected By Missing', 'Payment Handled'})" target="Declaration Rejected By Missing"/>
+      <arc id="13564106352" source="Declaration Rejected By Supervisor" target="({'Declaration Rejected By Supervisor'}, {'Declaration Rejected By Employee', 'Submit Payment Request'})"/>
+      <arc id="13564107888" source="({'Declaration Approve By Budget Owner', 'Declaration Approve By Pre Approver'}, {'Declaration Rejected By Supervisor', 'Declaration Approve By Supervisor'})" target="Declaration Approve By Supervisor"/>
+      <arc id="13559783536" source="({'Declaration Submit By Employee'}, {'Declaration For Approval By Supervisor', 'Declaration For Approval By Pre Approver', 'Declaration Approve By Supervisor'})" target="Declaration Approve By Supervisor"/>
+      <arc id="13564105872" source="Declaration Rejected By Budget Owner" target="({'Declaration Rejected By Budget Owner', 'Declaration Rejected By Missing', 'Synthetic Start'}, {'Declaration Submit By Employee'})"/>
+      <arc id="13564107408" source="({'Declaration Approve By Administration'}, {'Declaration Rejected By Budget Owner', 'Declaration Approve By Budget Owner'})" target="Declaration Approve By Budget Owner"/>
+      <arc id="13559786128" source="Declaration Rejected By Pre Approver" target="({'Declaration Rejected By Pre Approver', 'Payment Handled', 'Declaration Rejected By Administration', 'Declaration Rejected By Supervisor', 'Declaration Rejected By Budget Owner'}, {'Declaration Rejected By Employee'})"/>
+      <arc id="13559784592" source="({'Declaration For Approval By Supervisor', 'Declaration For Approval By Pre Approver', 'Declaration Approve By Supervisor'}, {'Declaration Rejected By Missing'})" target="Declaration Rejected By Missing"/>
+      <arc id="13559774896" source="Declaration Submit By Employee" target="({'Declaration Approve By Budget Owner', 'Declaration Submit By Employee'}, {'Declaration Approve By Supervisor'})"/>
+      <arc id="13564106928" source="Declaration Rejected By Employee" target="({'Declaration Rejected By Missing', 'Declaration Saved By Employee', 'Declaration Rejected By Employee'}, {'Synthetic End'})"/>
+      <arc id="13559784112" source="({'Declaration Submit By Employee'}, {'Declaration Approve By Pre Approver', 'Declaration For Approval By Supervisor', 'Declaration For Approval By Pre Approver', 'Declaration Approve By Administration'})" target="Declaration Approve By Administration"/>
+      <arc id="13559785648" source="Declaration For Approval By Supervisor" target="({'Declaration For Approval By Supervisor', 'Declaration For Approval By Pre Approver', 'Submit Payment Request'}, {'Declaration Rejected By Missing'})"/>
+      <arc id="13559785168" source="Declaration Saved By Employee" target="({'Declaration Saved By Employee', 'Declaration Rejected By Supervisor'}, {'Synthetic End', 'Submit Payment Request'})"/>
+      <arc id="13564104912" source="({'Submit Payment Request'}, {'Declaration Rejected By Missing', 'Payment Handled'})" target="Payment Handled"/>
+      <arc id="13559774416" source="Synthetic Start" target="({'Synthetic Start'}, {'Declaration Saved By Employee', 'Declaration Submit By Employee'})"/>
+      <arc id="13564106448" source="({'Declaration Rejected By Supervisor'}, {'Declaration Rejected By Employee', 'Submit Payment Request'})" target="Declaration Rejected By Employee"/>
+      <arc id="13559800016" source="Declaration Rejected By Supervisor" target="({'Payment Handled', 'Declaration Rejected By Administration', 'Declaration Rejected By Missing', 'Declaration Saved By Employee', 'Declaration Rejected By Supervisor'}, {'Synthetic End'})"/>
+      <arc id="13559786224" source="Payment Handled" target="({'Declaration Rejected By Pre Approver', 'Payment Handled', 'Declaration Rejected By Administration', 'Declaration Rejected By Supervisor', 'Declaration Rejected By Budget Owner'}, {'Declaration Rejected By Employee'})"/>
+      <arc id="13564105968" source="Declaration Rejected By Missing" target="({'Declaration Rejected By Budget Owner', 'Declaration Rejected By Missing', 'Synthetic Start'}, {'Declaration Submit By Employee'})"/>
+      <arc id="13564105488" source="Declaration Rejected By Missing" target="({'Declaration Rejected By Missing'}, {'Synthetic End', 'Declaration Submit By Employee'})"/>
+      <arc id="13559774992" source="({'Declaration Approve By Budget Owner', 'Declaration Submit By Employee'}, {'Declaration Approve By Supervisor'})" target="Declaration Approve By Supervisor"/>
+      <arc id="13564107024" source="({'Declaration Rejected By Missing', 'Declaration Saved By Employee', 'Declaration Rejected By Employee'}, {'Synthetic End'})" target="Synthetic End"/>
+      <arc id="13559785744" source="Declaration For Approval By Pre Approver" target="({'Declaration For Approval By Supervisor', 'Declaration For Approval By Pre Approver', 'Submit Payment Request'}, {'Declaration Rejected By Missing'})"/>
+      <arc id="13564108560" source="Declaration Submit By Employee" target="({'Declaration Submit By Employee'}, {'Declaration For Approval By Supervisor', 'Declaration For Approval By Pre Approver', 'Declaration Approve By Supervisor'})"/>
+      <arc id="13559787280" source="Payment Handled" target="({'Payment Handled', 'Declaration Rejected By Administration', 'Declaration Rejected By Missing', 'Declaration Saved By Employee', 'Declaration Rejected By Supervisor'}, {'Synthetic End'})"/>
+      <arc id="13559785264" source="Declaration Rejected By Supervisor" target="({'Declaration Saved By Employee', 'Declaration Rejected By Supervisor'}, {'Synthetic End', 'Submit Payment Request'})"/>
+      <arc id="13559774512" source="({'Synthetic Start'}, {'Declaration Saved By Employee', 'Declaration Submit By Employee'})" target="Declaration Saved By Employee"/>
+      <arc id="13564106544" source="({'Declaration Rejected By Supervisor'}, {'Declaration Rejected By Employee', 'Submit Payment Request'})" target="Submit Payment Request"/>
+      <arc id="13564108080" source="Declaration Approve By Pre Approver" target="({'Declaration Approve By Pre Approver', 'Declaration Approve By Administration'}, {'Declaration Rejected By Supervisor', 'Declaration Approve By Supervisor'})"/>
+      <arc id="13559783728" source="Declaration Submit By Employee" target="({'Declaration Submit By Employee'}, {'Declaration Approve By Pre Approver', 'Declaration For Approval By Supervisor', 'Declaration For Approval By Pre Approver', 'Declaration Approve By Administration'})"/>
+      <arc id="13559786800" source="Declaration Approve By Administration" target="({'Declaration Approve By Administration'}, {'Declaration Rejected By Budget Owner', 'Declaration Rejected By Supervisor', 'Declaration Approve By Supervisor'})"/>
+      <arc id="13559800112" source="({'Payment Handled', 'Declaration Rejected By Administration', 'Declaration Rejected By Missing', 'Declaration Saved By Employee', 'Declaration Rejected By Supervisor'}, {'Synthetic End'})" target="Synthetic End"/>
+      <arc id="13559784784" source="Declaration Approve By Budget Owner" target="({'Declaration Approve By Budget Owner', 'Declaration Saved By Employee'}, {'Submit Payment Request'})"/>
+      <arc id="13559774032" source="start" target="Synthetic Start"/>
+      <arc id="13564106064" source="Synthetic Start" target="({'Declaration Rejected By Budget Owner', 'Declaration Rejected By Missing', 'Synthetic Start'}, {'Declaration Submit By Employee'})"/>
+      <arc id="13564107600" source="Declaration Approve By Budget Owner" target="({'Declaration Approve By Budget Owner', 'Declaration Approve By Pre Approver'}, {'Declaration Rejected By Supervisor', 'Declaration Approve By Supervisor'})"/>
+      <arc id="13559786320" source="Declaration Rejected By Administration" target="({'Declaration Rejected By Pre Approver', 'Payment Handled', 'Declaration Rejected By Administration', 'Declaration Rejected By Supervisor', 'Declaration Rejected By Budget Owner'}, {'Declaration Rejected By Employee'})"/>
+      <arc id="13559787376" source="Declaration Rejected By Administration" target="({'Payment Handled', 'Declaration Rejected By Administration', 'Declaration Rejected By Missing', 'Declaration Saved By Employee', 'Declaration Rejected By Supervisor'}, {'Synthetic End'})"/>
+      <arc id="13559784304" source="Declaration For Approval By Supervisor" target="({'Declaration For Approval By Supervisor', 'Declaration For Approval By Pre Approver', 'Declaration Approve By Supervisor'}, {'Declaration Rejected By Missing'})"/>
+      <arc id="13564105584" source="({'Declaration Rejected By Missing'}, {'Synthetic End', 'Declaration Submit By Employee'})" target="Synthetic End"/>
+      <arc id="13564108656" source="({'Declaration Submit By Employee'}, {'Declaration For Approval By Supervisor', 'Declaration For Approval By Pre Approver', 'Declaration Approve By Supervisor'})" target="Declaration For Approval By Supervisor"/>
+      <arc id="13559785840" source="Submit Payment Request" target="({'Declaration For Approval By Supervisor', 'Declaration For Approval By Pre Approver', 'Submit Payment Request'}, {'Declaration Rejected By Missing'})"/>
+      <arc id="13559785360" source="({'Declaration Saved By Employee', 'Declaration Rejected By Supervisor'}, {'Synthetic End', 'Submit Payment Request'})" target="Synthetic End"/>
+      <arc id="13559774608" source="({'Synthetic Start'}, {'Declaration Saved By Employee', 'Declaration Submit By Employee'})" target="Declaration Submit By Employee"/>
+      <arc id="13564105104" source="Declaration Approve By Supervisor" target="({'Declaration Approve By Supervisor'}, {'Declaration Rejected By Missing', 'Payment Handled'})"/>
+      <arc id="13564108176" source="Declaration Approve By Administration" target="({'Declaration Approve By Pre Approver', 'Declaration Approve By Administration'}, {'Declaration Rejected By Supervisor', 'Declaration Approve By Supervisor'})"/>
+      <arc id="13559786896" source="({'Declaration Approve By Administration'}, {'Declaration Rejected By Budget Owner', 'Declaration Rejected By Supervisor', 'Declaration Approve By Supervisor'})" target="Declaration Rejected By Budget Owner"/>
+      <arc id="13559783824" source="({'Declaration Submit By Employee'}, {'Declaration Approve By Pre Approver', 'Declaration For Approval By Supervisor', 'Declaration For Approval By Pre Approver', 'Declaration Approve By Administration'})" target="Declaration Approve By Pre Approver"/>
+      <arc id="13559784880" source="Declaration Saved By Employee" target="({'Declaration Approve By Budget Owner', 'Declaration Saved By Employee'}, {'Submit Payment Request'})"/>
+      <arc id="13564106160" source="({'Declaration Rejected By Budget Owner', 'Declaration Rejected By Missing', 'Synthetic Start'}, {'Declaration Submit By Employee'})" target="Declaration Submit By Employee"/>
+      <arc id="13564107696" source="Declaration Approve By Pre Approver" target="({'Declaration Approve By Budget Owner', 'Declaration Approve By Pre Approver'}, {'Declaration Rejected By Supervisor', 'Declaration Approve By Supervisor'})"/>
+      <arc id="13559786416" source="Declaration Rejected By Supervisor" target="({'Declaration Rejected By Pre Approver', 'Payment Handled', 'Declaration Rejected By Administration', 'Declaration Rejected By Supervisor', 'Declaration Rejected By Budget Owner'}, {'Declaration Rejected By Employee'})"/>
+      <arc id="13564108752" source="({'Declaration Submit By Employee'}, {'Declaration For Approval By Supervisor', 'Declaration For Approval By Pre Approver', 'Declaration Approve By Supervisor'})" target="Declaration For Approval By Pre Approver"/>
+      <arc id="13559784400" source="Declaration For Approval By Pre Approver" target="({'Declaration For Approval By Supervisor', 'Declaration For Approval By Pre Approver', 'Declaration Approve By Supervisor'}, {'Declaration Rejected By Missing'})"/>
+      <arc id="13559787472" source="Declaration Rejected By Missing" target="({'Payment Handled', 'Declaration Rejected By Administration', 'Declaration Rejected By Missing', 'Declaration Saved By Employee', 'Declaration Rejected By Supervisor'}, {'Synthetic End'})"/>
+      <arc id="13564105680" source="({'Declaration Rejected By Missing'}, {'Synthetic End', 'Declaration Submit By Employee'})" target="Declaration Submit By Employee"/>
+      <arc id="13559775184" source="Submit Payment Request" target="({'Submit Payment Request'}, {'Declaration Rejected By Missing', 'Payment Handled'})"/>
+      <arc id="13564107216" source="Declaration Approve By Administration" target="({'Declaration Approve By Administration'}, {'Declaration Rejected By Budget Owner', 'Declaration Approve By Budget Owner'})"/>
+      <arc id="13559785936" source="({'Declaration For Approval By Supervisor', 'Declaration For Approval By Pre Approver', 'Submit Payment Request'}, {'Declaration Rejected By Missing'})" target="Declaration Rejected By Missing"/>
+      <arc id="13559786992" source="({'Declaration Approve By Administration'}, {'Declaration Rejected By Budget Owner', 'Declaration Rejected By Supervisor', 'Declaration Approve By Supervisor'})" target="Declaration Rejected By Supervisor"/>
+      <arc id="13559785456" source="({'Declaration Saved By Employee', 'Declaration Rejected By Supervisor'}, {'Synthetic End', 'Submit Payment Request'})" target="Submit Payment Request"/>
+      <arc id="13559783920" source="({'Declaration Submit By Employee'}, {'Declaration Approve By Pre Approver', 'Declaration For Approval By Supervisor', 'Declaration For Approval By Pre Approver', 'Declaration Approve By Administration'})" target="Declaration For Approval By Supervisor"/>
+      <arc id="13564105200" source="({'Declaration Approve By Supervisor'}, {'Declaration Rejected By Missing', 'Payment Handled'})" target="Declaration Rejected By Missing"/>
+      <arc id="13564106736" source="Declaration Rejected By Missing" target="({'Declaration Rejected By Missing', 'Declaration Saved By Employee', 'Declaration Rejected By Employee'}, {'Synthetic End'})"/>
+      <arc id="13564108272" source="({'Declaration Approve By Pre Approver', 'Declaration Approve By Administration'}, {'Declaration Rejected By Supervisor', 'Declaration Approve By Supervisor'})" target="Declaration Rejected By Supervisor"/>
+    </page>
+    <finalmarkings>
+      <marking>
+        <place idref="end">
+          <text>1</text>
+        </place>
+      </marking>
+    </finalmarkings>
+  </net>
+</pnml>

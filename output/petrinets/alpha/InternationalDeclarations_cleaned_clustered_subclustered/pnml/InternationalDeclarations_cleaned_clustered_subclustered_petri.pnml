@@ -1,0 +1,273 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<pnml>
+  <net id="alpha_classic_net_1746829669.654071" type="http://www.pnml.org/version-2009/grammar/pnmlcoremodel">
+    <name>
+      <text>alpha_classic_net_1746829669.654071</text>
+    </name>
+    <page id="n0">
+      <place id="start">
+        <name>
+          <text>start</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+      </place>
+      <place id="({'Approval - Supervisor'}, {'Handling - declaration saved by employee', 'Handling - payment handled', 'Rejection - Director'})">
+        <name>
+          <text>({'Approval - Supervisor'}, {'Handling - declaration saved by employee', 'Handling - payment handled', 'Rejection - Director'})</text>
+        </name>
+      </place>
+      <place id="end">
+        <name>
+          <text>end</text>
+        </name>
+      </place>
+      <place id="({'Approval - Supervisor', 'Start', 'Rejection - Employee'}, {'Handling - declaration saved by employee'})">
+        <name>
+          <text>({'Approval - Supervisor', 'Start', 'Rejection - Employee'}, {'Handling - declaration saved by employee'})</text>
+        </name>
+      </place>
+      <place id="({'Approval - Director'}, {'Handling - declaration saved by employee', 'Request - submit payment request'})">
+        <name>
+          <text>({'Approval - Director'}, {'Handling - declaration saved by employee', 'Request - submit payment request'})</text>
+        </name>
+      </place>
+      <place id="({'Handling - payment handled', 'Rejection - Employee'}, {'End'})">
+        <name>
+          <text>({'Handling - payment handled', 'Rejection - Employee'}, {'End'})</text>
+        </name>
+      </place>
+      <place id="({'Approval - Administration'}, {'Rejection - Budget Owner', 'Approval - Budget Owner'})">
+        <name>
+          <text>({'Approval - Administration'}, {'Rejection - Budget Owner', 'Approval - Budget Owner'})</text>
+        </name>
+      </place>
+      <place id="({'Rejection - Administration', 'Rejection - Director', 'Rejection - Supervisor', 'Rejection - Budget Owner', 'Rejection - Pre Approver'}, {'Rejection - Employee'})">
+        <name>
+          <text>({'Rejection - Administration', 'Rejection - Director', 'Rejection - Supervisor', 'Rejection - Budget Owner', 'Rejection - Pre Approver'}, {'Rejection - Employee'})</text>
+        </name>
+      </place>
+      <place id="({'Approval - Budget Owner', 'Approval - Pre Approver'}, {'Approval - Director', 'Rejection - Supervisor'})">
+        <name>
+          <text>({'Approval - Budget Owner', 'Approval - Pre Approver'}, {'Approval - Director', 'Rejection - Supervisor'})</text>
+        </name>
+      </place>
+      <place id="({'Approval - Budget Owner'}, {'Request - submit payment request', 'Rejection - Supervisor'})">
+        <name>
+          <text>({'Approval - Budget Owner'}, {'Request - submit payment request', 'Rejection - Supervisor'})</text>
+        </name>
+      </place>
+      <place id="({'Request - submit payment request', 'Rejection - Employee'}, {'End'})">
+        <name>
+          <text>({'Request - submit payment request', 'Rejection - Employee'}, {'End'})</text>
+        </name>
+      </place>
+      <place id="({'Approval - Supervisor', 'Rejection - Employee'}, {'End'})">
+        <name>
+          <text>({'Approval - Supervisor', 'Rejection - Employee'}, {'End'})</text>
+        </name>
+      </place>
+      <place id="({'Approval - Pre Approver', 'Approval - Administration'}, {'Rejection - Supervisor'})">
+        <name>
+          <text>({'Approval - Pre Approver', 'Approval - Administration'}, {'Rejection - Supervisor'})</text>
+        </name>
+      </place>
+      <place id="({'Handling - declaration saved by employee', 'Handling - payment handled', 'Rejection - Supervisor'}, {'End'})">
+        <name>
+          <text>({'Handling - declaration saved by employee', 'Handling - payment handled', 'Rejection - Supervisor'}, {'End'})</text>
+        </name>
+      </place>
+      <place id="({'Approval - Director', 'Start', 'Rejection - Employee'}, {'Handling - declaration saved by employee'})">
+        <name>
+          <text>({'Approval - Director', 'Start', 'Rejection - Employee'}, {'Handling - declaration saved by employee'})</text>
+        </name>
+      </place>
+      <place id="({'Handling - declaration saved by employee', 'Request - submit payment request', 'Rejection - Supervisor'}, {'End'})">
+        <name>
+          <text>({'Handling - declaration saved by employee', 'Request - submit payment request', 'Rejection - Supervisor'}, {'End'})</text>
+        </name>
+      </place>
+      <place id="({'Approval - Budget Owner'}, {'Approval - Supervisor', 'Rejection - Supervisor'})">
+        <name>
+          <text>({'Approval - Budget Owner'}, {'Approval - Supervisor', 'Rejection - Supervisor'})</text>
+        </name>
+      </place>
+      <place id="({'Approval - Administration'}, {'Rejection - Budget Owner', 'Approval - Supervisor', 'Rejection - Supervisor'})">
+        <name>
+          <text>({'Approval - Administration'}, {'Rejection - Budget Owner', 'Approval - Supervisor', 'Rejection - Supervisor'})</text>
+        </name>
+      </place>
+      <place id="({'Approval - Supervisor'}, {'End', 'Rejection - Director'})">
+        <name>
+          <text>({'Approval - Supervisor'}, {'End', 'Rejection - Director'})</text>
+        </name>
+      </place>
+      <place id="({'Approval - Supervisor', 'Rejection - Supervisor'}, {'End'})">
+        <name>
+          <text>({'Approval - Supervisor', 'Rejection - Supervisor'}, {'End'})</text>
+        </name>
+      </place>
+      <transition id="Approval - Budget Owner">
+        <name>
+          <text>Approval - Budget Owner</text>
+        </name>
+      </transition>
+      <transition id="Rejection - Budget Owner">
+        <name>
+          <text>Rejection - Budget Owner</text>
+        </name>
+      </transition>
+      <transition id="Handling - payment handled">
+        <name>
+          <text>Handling - payment handled</text>
+        </name>
+      </transition>
+      <transition id="Rejection - Supervisor">
+        <name>
+          <text>Rejection - Supervisor</text>
+        </name>
+      </transition>
+      <transition id="Rejection - Other (Employee Not Specified)">
+        <name>
+          <text>Rejection - Other (Employee Not Specified)</text>
+        </name>
+      </transition>
+      <transition id="Handling - declaration saved by employee">
+        <name>
+          <text>Handling - declaration saved by employee</text>
+        </name>
+      </transition>
+      <transition id="Rejection - Administration">
+        <name>
+          <text>Rejection - Administration</text>
+        </name>
+      </transition>
+      <transition id="Approval - Director">
+        <name>
+          <text>Approval - Director</text>
+        </name>
+      </transition>
+      <transition id="Approval - Administration">
+        <name>
+          <text>Approval - Administration</text>
+        </name>
+      </transition>
+      <transition id="Start">
+        <name>
+          <text>Start</text>
+        </name>
+      </transition>
+      <transition id="Approval - Pre Approver">
+        <name>
+          <text>Approval - Pre Approver</text>
+        </name>
+      </transition>
+      <transition id="Rejection - Director">
+        <name>
+          <text>Rejection - Director</text>
+        </name>
+      </transition>
+      <transition id="Request - submit payment request">
+        <name>
+          <text>Request - submit payment request</text>
+        </name>
+      </transition>
+      <transition id="Rejection - Employee">
+        <name>
+          <text>Rejection - Employee</text>
+        </name>
+      </transition>
+      <transition id="End">
+        <name>
+          <text>End</text>
+        </name>
+      </transition>
+      <transition id="Approval - Supervisor">
+        <name>
+          <text>Approval - Supervisor</text>
+        </name>
+      </transition>
+      <transition id="Rejection - Pre Approver">
+        <name>
+          <text>Rejection - Pre Approver</text>
+        </name>
+      </transition>
+      <arc id="13810480656" source="Approval - Supervisor" target="({'Approval - Supervisor', 'Start', 'Rejection - Employee'}, {'Handling - declaration saved by employee'})"/>
+      <arc id="13810479792" source="Request - submit payment request" target="({'Handling - declaration saved by employee', 'Request - submit payment request', 'Rejection - Supervisor'}, {'End'})"/>
+      <arc id="13810320144" source="({'Approval - Administration'}, {'Rejection - Budget Owner', 'Approval - Supervisor', 'Rejection - Supervisor'})" target="Approval - Supervisor"/>
+      <arc id="13804449168" source="Handling - payment handled" target="({'Handling - payment handled', 'Rejection - Employee'}, {'End'})"/>
+      <arc id="13804449552" source="Approval - Administration" target="({'Approval - Administration'}, {'Rejection - Budget Owner', 'Approval - Budget Owner'})"/>
+      <arc id="13810320528" source="({'Approval - Budget Owner'}, {'Request - submit payment request', 'Rejection - Supervisor'})" target="Request - submit payment request"/>
+      <arc id="13810319760" source="({'Approval - Budget Owner'}, {'Approval - Supervisor', 'Rejection - Supervisor'})" target="Rejection - Supervisor"/>
+      <arc id="13810320912" source="Rejection - Employee" target="({'Request - submit payment request', 'Rejection - Employee'}, {'End'})"/>
+      <arc id="13810321296" source="Rejection - Employee" target="({'Approval - Supervisor', 'Rejection - Employee'}, {'End'})"/>
+      <arc id="13810321680" source="Approval - Administration" target="({'Approval - Pre Approver', 'Approval - Administration'}, {'Rejection - Supervisor'})"/>
+      <arc id="13810322064" source="Handling - payment handled" target="({'Handling - declaration saved by employee', 'Handling - payment handled', 'Rejection - Supervisor'}, {'End'})"/>
+      <arc id="13810322448" source="Approval - Director" target="({'Approval - Director'}, {'Handling - declaration saved by employee', 'Request - submit payment request'})"/>
+      <arc id="13810480176" source="Approval - Director" target="({'Approval - Director', 'Start', 'Rejection - Employee'}, {'Handling - declaration saved by employee'})"/>
+      <arc id="13810481424" source="({'Approval - Supervisor'}, {'Handling - declaration saved by employee', 'Handling - payment handled', 'Rejection - Director'})" target="Rejection - Director"/>
+      <arc id="13810322928" source="Rejection - Director" target="({'Rejection - Administration', 'Rejection - Director', 'Rejection - Supervisor', 'Rejection - Budget Owner', 'Rejection - Pre Approver'}, {'Rejection - Employee'})"/>
+      <arc id="13810479696" source="Handling - declaration saved by employee" target="({'Handling - declaration saved by employee', 'Request - submit payment request', 'Rejection - Supervisor'}, {'End'})"/>
+      <arc id="13810481808" source="({'Approval - Supervisor'}, {'End', 'Rejection - Director'})" target="Rejection - Director"/>
+      <arc id="13810480944" source="({'Approval - Supervisor', 'Start', 'Rejection - Employee'}, {'Handling - declaration saved by employee'})" target="Handling - declaration saved by employee"/>
+      <arc id="13810323312" source="({'Rejection - Administration', 'Rejection - Director', 'Rejection - Supervisor', 'Rejection - Budget Owner', 'Rejection - Pre Approver'}, {'Rejection - Employee'})" target="Rejection - Employee"/>
+      <arc id="13810320048" source="({'Approval - Administration'}, {'Rejection - Budget Owner', 'Approval - Supervisor', 'Rejection - Supervisor'})" target="Rejection - Budget Owner"/>
+      <arc id="13804448688" source="start" target="Rejection - Other (Employee Not Specified)"/>
+      <arc id="13810319664" source="({'Approval - Budget Owner'}, {'Approval - Supervisor', 'Rejection - Supervisor'})" target="Approval - Supervisor"/>
+      <arc id="13810320432" source="Approval - Budget Owner" target="({'Approval - Budget Owner'}, {'Request - submit payment request', 'Rejection - Supervisor'})"/>
+      <arc id="13810320816" source="Request - submit payment request" target="({'Request - submit payment request', 'Rejection - Employee'}, {'End'})"/>
+      <arc id="13810321200" source="Approval - Supervisor" target="({'Approval - Supervisor', 'Rejection - Employee'}, {'End'})"/>
+      <arc id="13810321584" source="Approval - Pre Approver" target="({'Approval - Pre Approver', 'Approval - Administration'}, {'Rejection - Supervisor'})"/>
+      <arc id="13810321968" source="Handling - declaration saved by employee" target="({'Handling - declaration saved by employee', 'Handling - payment handled', 'Rejection - Supervisor'}, {'End'})"/>
+      <arc id="13810323120" source="Rejection - Budget Owner" target="({'Rejection - Administration', 'Rejection - Director', 'Rejection - Supervisor', 'Rejection - Budget Owner', 'Rejection - Pre Approver'}, {'Rejection - Employee'})"/>
+      <arc id="13810479216" source="Approval - Budget Owner" target="({'Approval - Budget Owner', 'Approval - Pre Approver'}, {'Approval - Director', 'Rejection - Supervisor'})"/>
+      <arc id="13810481328" source="({'Approval - Supervisor'}, {'Handling - declaration saved by employee', 'Handling - payment handled', 'Rejection - Director'})" target="Handling - payment handled"/>
+      <arc id="13810480464" source="({'Approval - Director', 'Start', 'Rejection - Employee'}, {'Handling - declaration saved by employee'})" target="Handling - declaration saved by employee"/>
+      <arc id="13810322832" source="Rejection - Administration" target="({'Rejection - Administration', 'Rejection - Director', 'Rejection - Supervisor', 'Rejection - Budget Owner', 'Rejection - Pre Approver'}, {'Rejection - Employee'})"/>
+      <arc id="13810481712" source="({'Approval - Supervisor'}, {'End', 'Rejection - Director'})" target="End"/>
+      <arc id="13810482192" source="({'Approval - Supervisor', 'Rejection - Supervisor'}, {'End'})" target="End"/>
+      <arc id="13810480848" source="Rejection - Employee" target="({'Approval - Supervisor', 'Start', 'Rejection - Employee'}, {'Handling - declaration saved by employee'})"/>
+      <arc id="13810323216" source="Rejection - Pre Approver" target="({'Rejection - Administration', 'Rejection - Director', 'Rejection - Supervisor', 'Rejection - Budget Owner', 'Rejection - Pre Approver'}, {'Rejection - Employee'})"/>
+      <arc id="13810479984" source="({'Handling - declaration saved by employee', 'Request - submit payment request', 'Rejection - Supervisor'}, {'End'})" target="End"/>
+      <arc id="13810482096" source="Rejection - Supervisor" target="({'Approval - Supervisor', 'Rejection - Supervisor'}, {'End'})"/>
+      <arc id="13810319952" source="Approval - Administration" target="({'Approval - Administration'}, {'Rejection - Budget Owner', 'Approval - Supervisor', 'Rejection - Supervisor'})"/>
+      <arc id="13810319568" source="Approval - Budget Owner" target="({'Approval - Budget Owner'}, {'Approval - Supervisor', 'Rejection - Supervisor'})"/>
+      <arc id="13804448592" source="start" target="Start"/>
+      <arc id="13804448976" source="Rejection - Other (Employee Not Specified)" target="end"/>
+      <arc id="13804449360" source="({'Handling - payment handled', 'Rejection - Employee'}, {'End'})" target="End"/>
+      <arc id="13804449744" source="({'Approval - Administration'}, {'Rejection - Budget Owner', 'Approval - Budget Owner'})" target="Approval - Budget Owner"/>
+      <arc id="13810322256" source="({'Handling - declaration saved by employee', 'Handling - payment handled', 'Rejection - Supervisor'}, {'End'})" target="End"/>
+      <arc id="13810322640" source="({'Approval - Director'}, {'Handling - declaration saved by employee', 'Request - submit payment request'})" target="Request - submit payment request"/>
+      <arc id="13810323024" source="Rejection - Supervisor" target="({'Rejection - Administration', 'Rejection - Director', 'Rejection - Supervisor', 'Rejection - Budget Owner', 'Rejection - Pre Approver'}, {'Rejection - Employee'})"/>
+      <arc id="13810479312" source="Approval - Pre Approver" target="({'Approval - Budget Owner', 'Approval - Pre Approver'}, {'Approval - Director', 'Rejection - Supervisor'})"/>
+      <arc id="13810480368" source="Rejection - Employee" target="({'Approval - Director', 'Start', 'Rejection - Employee'}, {'Handling - declaration saved by employee'})"/>
+      <arc id="13810481232" source="({'Approval - Supervisor'}, {'Handling - declaration saved by employee', 'Handling - payment handled', 'Rejection - Director'})" target="Handling - declaration saved by employee"/>
+      <arc id="13810479504" source="({'Approval - Budget Owner', 'Approval - Pre Approver'}, {'Approval - Director', 'Rejection - Supervisor'})" target="Rejection - Supervisor"/>
+      <arc id="13810481616" source="Approval - Supervisor" target="({'Approval - Supervisor'}, {'End', 'Rejection - Director'})"/>
+      <arc id="13810480752" source="Start" target="({'Approval - Supervisor', 'Start', 'Rejection - Employee'}, {'Handling - declaration saved by employee'})"/>
+      <arc id="13810479888" source="Rejection - Supervisor" target="({'Handling - declaration saved by employee', 'Request - submit payment request', 'Rejection - Supervisor'}, {'End'})"/>
+      <arc id="13810482000" source="Approval - Supervisor" target="({'Approval - Supervisor', 'Rejection - Supervisor'}, {'End'})"/>
+      <arc id="13810320240" source="({'Approval - Administration'}, {'Rejection - Budget Owner', 'Approval - Supervisor', 'Rejection - Supervisor'})" target="Rejection - Supervisor"/>
+      <arc id="13804448880" source="End" target="end"/>
+      <arc id="13804449264" source="Rejection - Employee" target="({'Handling - payment handled', 'Rejection - Employee'}, {'End'})"/>
+      <arc id="13804449648" source="({'Approval - Administration'}, {'Rejection - Budget Owner', 'Approval - Budget Owner'})" target="Rejection - Budget Owner"/>
+      <arc id="13810320624" source="({'Approval - Budget Owner'}, {'Request - submit payment request', 'Rejection - Supervisor'})" target="Rejection - Supervisor"/>
+      <arc id="13810321008" source="({'Request - submit payment request', 'Rejection - Employee'}, {'End'})" target="End"/>
+      <arc id="13810321392" source="({'Approval - Supervisor', 'Rejection - Employee'}, {'End'})" target="End"/>
+      <arc id="13810321776" source="({'Approval - Pre Approver', 'Approval - Administration'}, {'Rejection - Supervisor'})" target="Rejection - Supervisor"/>
+      <arc id="13810322160" source="Rejection - Supervisor" target="({'Handling - declaration saved by employee', 'Handling - payment handled', 'Rejection - Supervisor'}, {'End'})"/>
+      <arc id="13810322544" source="({'Approval - Director'}, {'Handling - declaration saved by employee', 'Request - submit payment request'})" target="Handling - declaration saved by employee"/>
+      <arc id="13810479408" source="({'Approval - Budget Owner', 'Approval - Pre Approver'}, {'Approval - Director', 'Rejection - Supervisor'})" target="Approval - Director"/>
+      <arc id="13810480272" source="Start" target="({'Approval - Director', 'Start', 'Rejection - Employee'}, {'Handling - declaration saved by employee'})"/>
+      <arc id="13810481136" source="Approval - Supervisor" target="({'Approval - Supervisor'}, {'Handling - declaration saved by employee', 'Handling - payment handled', 'Rejection - Director'})"/>
+    </page>
+    <finalmarkings>
+      <marking>
+        <place idref="end">
+          <text>1</text>
+        </place>
+      </marking>
+    </finalmarkings>
+  </net>
+</pnml>

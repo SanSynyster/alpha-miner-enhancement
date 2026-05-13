@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Opening Camunda...</title>
+  <script type="text/javascript">
+    window.onload = function () {
+      // Open Camunda in a new tab
+      window.open("http://localhost:8080/camunda/app/cockpit/default/#/repository?page=1&deploymentsQuery=%5B%5D&deployment=ce084d1b-313a-11f0-a427-1ee422785c5f", "_blank");
+
+      // Optionally, return to the downloads page
+      setTimeout(function () {
+        window.location.href = "/download";
+      }, 100); // Slight delay before redirecting this tab back to /download
+    };
+  </script>
+</head>
+<body>
+  <p>Opening Camunda in a new tab...</p>
+</body>
+</html>

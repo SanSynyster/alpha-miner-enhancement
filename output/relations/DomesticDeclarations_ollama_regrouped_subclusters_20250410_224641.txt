@@ -1,0 +1,40 @@
+
+[Cluster: Submission → regrouped into subclusters:]
+
+  - declaration submitted by employee => Employee Submissions
+  - declaration saved by employee => Employee Saves
+
+[Cluster: Approval → regrouped into subclusters:]
+
+  - declaration approved by pre_approver => Initial Approvals
+  - declaration approved by administration => Initial Approvals
+  - declaration for_approval by supervisor => Supervisor Pending Approvals
+  - declaration for_approval by pre_approver => Supervisor Pending Approvals
+  - declaration final_approved by supervisor => Final Approval
+  - declaration approved by budget owner => Budget Owner Approval
+
+[Cluster: Request → regrouped into subclusters:]
+
+  - request payment => Payment Requests
+  - confirm payment received => Payment Confirmations
+  - deny payment => Payment Denials
+  - escalate payment issue => Payment Escalations
+  - resolve payment dispute => Payment Resolutions
+
+[Cluster: Handling → regrouped into subclusters:]
+
+  - payment handled => Customer Payments
+  - dispute on payment => Payment Disputes
+  - payment reversed => Payment Reversals
+  - payment refunded => Payment Reversals
+  - authorization of payment => Payment Authorizations
+  - verification of payment details => Payment Verifications
+
+[Cluster: Rejection → regrouped into subclusters:]
+
+  - declaration rejected by missing => Initial Rejections
+  - declaration rejected by pre_approver => Initial Rejections
+  - declaration rejected by employee => Lower-Level Approvals Rejections
+  - declaration rejected by supervisor => Mid-Level Approvals Rejections
+  - declaration rejected by administration => High-Level Approvals Rejection
+  - declaration rejected by budget owner => Budget-Related Rejections

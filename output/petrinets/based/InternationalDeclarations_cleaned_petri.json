@@ -1,0 +1,677 @@
+{
+    "places": [
+        "({'approve final declaration'}, {'request payment', 'reject declaration (missing information)', 'save declaration'})",
+        "({'approve final declaration', 'final approve declaration (director approval step)'}, {'request payment', 'reject declaration (missing information)'})",
+        "({'approve declaration (pre-approval step)'}, {'approve declaration (supervisor approval step)', 'reject declaration (supervisor approval step)'})",
+        "end",
+        "({'reject declaration (incomplete)'}, {'handle payment'})",
+        "({'approve permit'}, {'approve final declaration', 'final approve permit - director', 'reject permit - supervisor'})",
+        "({'approve declaration (pre-approval step)'}, {'final approve declaration (director approval step)', 'reject declaration (supervisor approval step)'})",
+        "({'submit declaration'}, {'approve declaration (supervisor approval step)', 'approve declaration (preliminary approval)', 'reject declaration (pre-approval step)', 'reject declaration (preliminary review)'})",
+        "({'submit declaration'}, {'approve declaration (preliminary approval)', 'reject declaration (pre-approval step)', 'final approve declaration (director approval step)', 'reject declaration (preliminary review)'})",
+        "({'reject declaration (missing information)', 'approve declaration (preliminary approval)', 'reject declaration (administration approval step)', 'approve declaration (pre-approval step)'}, {'start journey'})",
+        "({'start journey', 'reject declaration - budget owner'}, {'end journey'})",
+        "({'approve final declaration', 'approve declaration (supervisor approval step)'}, {'request payment'})",
+        "({'reject declaration (missing information)', 'final approve permit - director'}, {'submit declaration'})",
+        "({'final approve permit - director'}, {'submit declaration', 'save declaration'})",
+        "({'approve permit'}, {'approve final declaration', 'reject permit - supervisor', 'approve permit - supervisor'})",
+        "({'approve declaration (preliminary approval)', 'approve permit'}, {'reject permit - supervisor', 'approve permit - supervisor'})",
+        "({'reject declaration (preliminary review)', 'reject permit - supervisor', 'reject declaration (reviewed by director)', 'reject declaration (administration approval step)', 'reject declaration (budget approval step)'}, {'reject permit - employee'})",
+        "({'start journey'}, {'reject declaration (pre-approval step)', 'reject declaration (supervisor approval step)'})",
+        "({'reject declaration (missing information)', 'reject declaration (pre-approval step)', 'final approve permit - director'}, {'reject declaration (incomplete)'})",
+        "({'approve declaration (pre-approval step)'}, {'start journey', 'approve declaration (supervisor approval step)'})",
+        "start",
+        "({'approve final declaration', 'final approve permit - director', 'reject declaration - employee'}, {'save declaration'})",
+        "({'end journey'}, {'reject declaration (incomplete)', 'reject declaration (budget approval step)', 'approve declaration (supervisor approval step)'})",
+        "({'submit declaration'}, {'approve declaration (pre-approval step)', 'approve declaration (preliminary approval)', 'reject declaration (pre-approval step)', 'reject declaration (preliminary review)'})",
+        "({'submit declaration'}, {'reject declaration (preliminary review)', 'reject declaration (pre-approval step)', 'approve declaration (pre-approval step)', 'approve permit - supervisor'})",
+        "({'submit declaration'}, {'reject declaration (preliminary review)', 'approve declaration (supervisor approval step)', 'reject declaration (pre-approval step)', 'approve permit - supervisor'})",
+        "({'submit declaration'}, {'reject declaration (pre-approval step)', 'approve permit - supervisor', 'final approve declaration (director approval step)', 'reject declaration (preliminary review)'})",
+        "({'reject declaration (pre-approval step)', 'reject declaration (missing information)', 'save declaration'}, {'reject declaration (incomplete)'})",
+        "({'approve declaration (pre-approval step)'}, {'start journey', 'final approve declaration (director approval step)'})",
+        "({'submit declaration', 'approve permit'}, {'approve permit - supervisor'})",
+        "({'reject declaration (supervisor approval step)', 'reject declaration (final approval step)', 'reject declaration (pre-approval step)', 'reject declaration - budget owner', 'reject declaration - admin'}, {'reject declaration - employee'})",
+        "({'approve permit - supervisor'}, {'reject declaration (reviewed by director)'})",
+        "({'approve final declaration'}, {'reject declaration (missing information)', 'handle payment', 'save declaration'})",
+        "({'reject declaration - budget owner', 'reject declaration (supervisor approval step)'}, {'end journey'})",
+        "({'approve declaration (supervisor approval step)'}, {'request payment', 'reject declaration (final approval step)'})",
+        "({'approve declaration (preliminary approval)', 'approve permit'}, {'final approve permit - director', 'reject permit - supervisor'})"
+    ],
+    "transitions": [
+        "reject declaration (pre-approval step)",
+        "approve declaration (supervisor approval step)",
+        "reject declaration (supervisor approval step)",
+        "reject declaration (missing information)",
+        "approve declaration",
+        "handle payment",
+        "final approve permit - director",
+        "reject declaration (budget approval step)",
+        "submit declaration",
+        "reject declaration - budget owner",
+        "approve permit",
+        "approve declaration (preliminary approval)",
+        "reject permit - supervisor",
+        "reject declaration (administration approval step)",
+        "approve permit - supervisor",
+        "reject declaration (preliminary review)",
+        "reject declaration - admin",
+        "reject permit - employee",
+        "reject declaration (final approval step)",
+        "save declaration",
+        "approve declaration (pre-approval step)",
+        "reject declaration (reviewed by director)",
+        "send permit/declaration reminder",
+        "start journey",
+        "request payment",
+        "approve final declaration",
+        "end journey",
+        "reject declaration (incomplete)",
+        "final approve declaration (director approval step)",
+        "reject declaration - employee"
+    ],
+    "arcs": [
+        {
+            "source": "final approve permit - director",
+            "target": "({'reject declaration (missing information)', 'reject declaration (pre-approval step)', 'final approve permit - director'}, {'reject declaration (incomplete)'})"
+        },
+        {
+            "source": "reject declaration (pre-approval step)",
+            "target": "({'reject declaration (supervisor approval step)', 'reject declaration (final approval step)', 'reject declaration (pre-approval step)', 'reject declaration - budget owner', 'reject declaration - admin'}, {'reject declaration - employee'})"
+        },
+        {
+            "source": "start journey",
+            "target": "({'start journey', 'reject declaration - budget owner'}, {'end journey'})"
+        },
+        {
+            "source": "approve permit",
+            "target": "({'approve permit'}, {'approve final declaration', 'reject permit - supervisor', 'approve permit - supervisor'})"
+        },
+        {
+            "source": "({'approve final declaration'}, {'request payment', 'reject declaration (missing information)', 'save declaration'})",
+            "target": "save declaration"
+        },
+        {
+            "source": "({'approve declaration (preliminary approval)', 'approve permit'}, {'final approve permit - director', 'reject permit - supervisor'})",
+            "target": "final approve permit - director"
+        },
+        {
+            "source": "({'submit declaration'}, {'approve declaration (pre-approval step)', 'approve declaration (preliminary approval)', 'reject declaration (pre-approval step)', 'reject declaration (preliminary review)'})",
+            "target": "approve declaration (pre-approval step)"
+        },
+        {
+            "source": "({'submit declaration'}, {'approve declaration (preliminary approval)', 'reject declaration (pre-approval step)', 'final approve declaration (director approval step)', 'reject declaration (preliminary review)'})",
+            "target": "final approve declaration (director approval step)"
+        },
+        {
+            "source": "reject declaration (missing information)",
+            "target": "({'reject declaration (pre-approval step)', 'reject declaration (missing information)', 'save declaration'}, {'reject declaration (incomplete)'})"
+        },
+        {
+            "source": "({'approve permit - supervisor'}, {'reject declaration (reviewed by director)'})",
+            "target": "reject declaration (reviewed by director)"
+        },
+        {
+            "source": "({'approve final declaration', 'final approve declaration (director approval step)'}, {'request payment', 'reject declaration (missing information)'})",
+            "target": "request payment"
+        },
+        {
+            "source": "({'approve declaration (pre-approval step)'}, {'final approve declaration (director approval step)', 'reject declaration (supervisor approval step)'})",
+            "target": "reject declaration (supervisor approval step)"
+        },
+        {
+            "source": "({'approve declaration (supervisor approval step)'}, {'request payment', 'reject declaration (final approval step)'})",
+            "target": "request payment"
+        },
+        {
+            "source": "reject declaration (administration approval step)",
+            "target": "({'reject declaration (preliminary review)', 'reject permit - supervisor', 'reject declaration (reviewed by director)', 'reject declaration (administration approval step)', 'reject declaration (budget approval step)'}, {'reject permit - employee'})"
+        },
+        {
+            "source": "({'submit declaration'}, {'reject declaration (preliminary review)', 'approve declaration (supervisor approval step)', 'reject declaration (pre-approval step)', 'approve permit - supervisor'})",
+            "target": "approve permit - supervisor"
+        },
+        {
+            "source": "reject declaration (administration approval step)",
+            "target": "({'reject declaration (missing information)', 'approve declaration (preliminary approval)', 'reject declaration (administration approval step)', 'approve declaration (pre-approval step)'}, {'start journey'})"
+        },
+        {
+            "source": "({'approve permit'}, {'approve final declaration', 'final approve permit - director', 'reject permit - supervisor'})",
+            "target": "approve final declaration"
+        },
+        {
+            "source": "({'approve declaration (preliminary approval)', 'approve permit'}, {'reject permit - supervisor', 'approve permit - supervisor'})",
+            "target": "reject permit - supervisor"
+        },
+        {
+            "source": "reject declaration - budget owner",
+            "target": "({'reject declaration - budget owner', 'reject declaration (supervisor approval step)'}, {'end journey'})"
+        },
+        {
+            "source": "save declaration",
+            "target": "end"
+        },
+        {
+            "source": "start",
+            "target": "submit declaration"
+        },
+        {
+            "source": "({'approve final declaration', 'approve declaration (supervisor approval step)'}, {'request payment'})",
+            "target": "request payment"
+        },
+        {
+            "source": "({'approve declaration (pre-approval step)'}, {'approve declaration (supervisor approval step)', 'reject declaration (supervisor approval step)'})",
+            "target": "approve declaration (supervisor approval step)"
+        },
+        {
+            "source": "({'end journey'}, {'reject declaration (incomplete)', 'reject declaration (budget approval step)', 'approve declaration (supervisor approval step)'})",
+            "target": "approve declaration (supervisor approval step)"
+        },
+        {
+            "source": "({'submit declaration'}, {'approve declaration (supervisor approval step)', 'approve declaration (preliminary approval)', 'reject declaration (pre-approval step)', 'reject declaration (preliminary review)'})",
+            "target": "approve declaration (supervisor approval step)"
+        },
+        {
+            "source": "({'submit declaration'}, {'reject declaration (pre-approval step)', 'approve permit - supervisor', 'final approve declaration (director approval step)', 'reject declaration (preliminary review)'})",
+            "target": "final approve declaration (director approval step)"
+        },
+        {
+            "source": "approve permit",
+            "target": "({'submit declaration', 'approve permit'}, {'approve permit - supervisor'})"
+        },
+        {
+            "source": "approve final declaration",
+            "target": "({'approve final declaration', 'final approve permit - director', 'reject declaration - employee'}, {'save declaration'})"
+        },
+        {
+            "source": "reject declaration - budget owner",
+            "target": "({'reject declaration (supervisor approval step)', 'reject declaration (final approval step)', 'reject declaration (pre-approval step)', 'reject declaration - budget owner', 'reject declaration - admin'}, {'reject declaration - employee'})"
+        },
+        {
+            "source": "reject declaration - budget owner",
+            "target": "({'start journey', 'reject declaration - budget owner'}, {'end journey'})"
+        },
+        {
+            "source": "send permit/declaration reminder",
+            "target": "end"
+        },
+        {
+            "source": "({'approve permit'}, {'approve final declaration', 'reject permit - supervisor', 'approve permit - supervisor'})",
+            "target": "approve final declaration"
+        },
+        {
+            "source": "({'approve declaration (preliminary approval)', 'approve permit'}, {'final approve permit - director', 'reject permit - supervisor'})",
+            "target": "reject permit - supervisor"
+        },
+        {
+            "source": "({'submit declaration'}, {'approve declaration (pre-approval step)', 'approve declaration (preliminary approval)', 'reject declaration (pre-approval step)', 'reject declaration (preliminary review)'})",
+            "target": "approve declaration (preliminary approval)"
+        },
+        {
+            "source": "submit declaration",
+            "target": "({'submit declaration'}, {'reject declaration (preliminary review)', 'reject declaration (pre-approval step)', 'approve declaration (pre-approval step)', 'approve permit - supervisor'})"
+        },
+        {
+            "source": "({'submit declaration'}, {'approve declaration (preliminary approval)', 'reject declaration (pre-approval step)', 'final approve declaration (director approval step)', 'reject declaration (preliminary review)'})",
+            "target": "reject declaration (preliminary review)"
+        },
+        {
+            "source": "({'start journey'}, {'reject declaration (pre-approval step)', 'reject declaration (supervisor approval step)'})",
+            "target": "reject declaration (supervisor approval step)"
+        },
+        {
+            "source": "final approve permit - director",
+            "target": "({'final approve permit - director'}, {'submit declaration', 'save declaration'})"
+        },
+        {
+            "source": "({'approve final declaration', 'final approve declaration (director approval step)'}, {'request payment', 'reject declaration (missing information)'})",
+            "target": "reject declaration (missing information)"
+        },
+        {
+            "source": "({'approve declaration (supervisor approval step)'}, {'request payment', 'reject declaration (final approval step)'})",
+            "target": "reject declaration (final approval step)"
+        },
+        {
+            "source": "reject declaration (budget approval step)",
+            "target": "({'reject declaration (preliminary review)', 'reject permit - supervisor', 'reject declaration (reviewed by director)', 'reject declaration (administration approval step)', 'reject declaration (budget approval step)'}, {'reject permit - employee'})"
+        },
+        {
+            "source": "approve declaration (pre-approval step)",
+            "target": "({'reject declaration (missing information)', 'approve declaration (preliminary approval)', 'reject declaration (administration approval step)', 'approve declaration (pre-approval step)'}, {'start journey'})"
+        },
+        {
+            "source": "({'start journey'}, {'reject declaration (pre-approval step)', 'reject declaration (supervisor approval step)'})",
+            "target": "reject declaration (pre-approval step)"
+        },
+        {
+            "source": "reject declaration (supervisor approval step)",
+            "target": "({'reject declaration - budget owner', 'reject declaration (supervisor approval step)'}, {'end journey'})"
+        },
+        {
+            "source": "end journey",
+            "target": "end"
+        },
+        {
+            "source": "start",
+            "target": "save declaration"
+        },
+        {
+            "source": "({'approve permit'}, {'approve final declaration', 'final approve permit - director', 'reject permit - supervisor'})",
+            "target": "final approve permit - director"
+        },
+        {
+            "source": "({'approve declaration (preliminary approval)', 'approve permit'}, {'reject permit - supervisor', 'approve permit - supervisor'})",
+            "target": "approve permit - supervisor"
+        },
+        {
+            "source": "({'approve declaration (pre-approval step)'}, {'approve declaration (supervisor approval step)', 'reject declaration (supervisor approval step)'})",
+            "target": "reject declaration (supervisor approval step)"
+        },
+        {
+            "source": "approve declaration (pre-approval step)",
+            "target": "({'approve declaration (pre-approval step)'}, {'start journey', 'approve declaration (supervisor approval step)'})"
+        },
+        {
+            "source": "({'submit declaration'}, {'approve declaration (supervisor approval step)', 'approve declaration (preliminary approval)', 'reject declaration (pre-approval step)', 'reject declaration (preliminary review)'})",
+            "target": "approve declaration (preliminary approval)"
+        },
+        {
+            "source": "submit declaration",
+            "target": "({'submit declaration'}, {'reject declaration (preliminary review)', 'approve declaration (supervisor approval step)', 'reject declaration (pre-approval step)', 'approve permit - supervisor'})"
+        },
+        {
+            "source": "({'submit declaration'}, {'reject declaration (pre-approval step)', 'approve permit - supervisor', 'final approve declaration (director approval step)', 'reject declaration (preliminary review)'})",
+            "target": "reject declaration (preliminary review)"
+        },
+        {
+            "source": "({'approve declaration (pre-approval step)'}, {'start journey', 'final approve declaration (director approval step)'})",
+            "target": "final approve declaration (director approval step)"
+        },
+        {
+            "source": "({'submit declaration', 'approve permit'}, {'approve permit - supervisor'})",
+            "target": "approve permit - supervisor"
+        },
+        {
+            "source": "final approve permit - director",
+            "target": "({'approve final declaration', 'final approve permit - director', 'reject declaration - employee'}, {'save declaration'})"
+        },
+        {
+            "source": "({'approve permit'}, {'approve final declaration', 'reject permit - supervisor', 'approve permit - supervisor'})",
+            "target": "reject permit - supervisor"
+        },
+        {
+            "source": "reject declaration - admin",
+            "target": "({'reject declaration (supervisor approval step)', 'reject declaration (final approval step)', 'reject declaration (pre-approval step)', 'reject declaration - budget owner', 'reject declaration - admin'}, {'reject declaration - employee'})"
+        },
+        {
+            "source": "approve final declaration",
+            "target": "({'approve final declaration'}, {'reject declaration (missing information)', 'handle payment', 'save declaration'})"
+        },
+        {
+            "source": "approve final declaration",
+            "target": "end"
+        },
+        {
+            "source": "({'start journey', 'reject declaration - budget owner'}, {'end journey'})",
+            "target": "end journey"
+        },
+        {
+            "source": "({'submit declaration'}, {'approve declaration (pre-approval step)', 'approve declaration (preliminary approval)', 'reject declaration (pre-approval step)', 'reject declaration (preliminary review)'})",
+            "target": "reject declaration (pre-approval step)"
+        },
+        {
+            "source": "({'submit declaration'}, {'reject declaration (preliminary review)', 'reject declaration (pre-approval step)', 'approve declaration (pre-approval step)', 'approve permit - supervisor'})",
+            "target": "reject declaration (preliminary review)"
+        },
+        {
+            "source": "({'reject declaration (pre-approval step)', 'reject declaration (missing information)', 'save declaration'}, {'reject declaration (incomplete)'})",
+            "target": "reject declaration (incomplete)"
+        },
+        {
+            "source": "approve final declaration",
+            "target": "({'approve final declaration'}, {'request payment', 'reject declaration (missing information)', 'save declaration'})"
+        },
+        {
+            "source": "reject declaration (incomplete)",
+            "target": "({'reject declaration (incomplete)'}, {'handle payment'})"
+        },
+        {
+            "source": "({'final approve permit - director'}, {'submit declaration', 'save declaration'})",
+            "target": "submit declaration"
+        },
+        {
+            "source": "({'reject declaration (preliminary review)', 'reject permit - supervisor', 'reject declaration (reviewed by director)', 'reject declaration (administration approval step)', 'reject declaration (budget approval step)'}, {'reject permit - employee'})",
+            "target": "reject permit - employee"
+        },
+        {
+            "source": "submit declaration",
+            "target": "({'submit declaration'}, {'approve declaration (preliminary approval)', 'reject declaration (pre-approval step)', 'final approve declaration (director approval step)', 'reject declaration (preliminary review)'})"
+        },
+        {
+            "source": "({'reject declaration (missing information)', 'approve declaration (preliminary approval)', 'reject declaration (administration approval step)', 'approve declaration (pre-approval step)'}, {'start journey'})",
+            "target": "start journey"
+        },
+        {
+            "source": "approve declaration (pre-approval step)",
+            "target": "({'approve declaration (pre-approval step)'}, {'start journey', 'final approve declaration (director approval step)'})"
+        },
+        {
+            "source": "request payment",
+            "target": "end"
+        },
+        {
+            "source": "reject declaration (missing information)",
+            "target": "({'reject declaration (missing information)', 'final approve permit - director'}, {'submit declaration'})"
+        },
+        {
+            "source": "({'approve permit'}, {'approve final declaration', 'final approve permit - director', 'reject permit - supervisor'})",
+            "target": "reject permit - supervisor"
+        },
+        {
+            "source": "({'approve declaration (pre-approval step)'}, {'start journey', 'approve declaration (supervisor approval step)'})",
+            "target": "start journey"
+        },
+        {
+            "source": "({'reject declaration - budget owner', 'reject declaration (supervisor approval step)'}, {'end journey'})",
+            "target": "end journey"
+        },
+        {
+            "source": "reject declaration (preliminary review)",
+            "target": "({'reject declaration (preliminary review)', 'reject permit - supervisor', 'reject declaration (reviewed by director)', 'reject declaration (administration approval step)', 'reject declaration (budget approval step)'}, {'reject permit - employee'})"
+        },
+        {
+            "source": "({'submit declaration'}, {'approve declaration (supervisor approval step)', 'approve declaration (preliminary approval)', 'reject declaration (pre-approval step)', 'reject declaration (preliminary review)'})",
+            "target": "reject declaration (pre-approval step)"
+        },
+        {
+            "source": "({'submit declaration'}, {'reject declaration (preliminary review)', 'approve declaration (supervisor approval step)', 'reject declaration (pre-approval step)', 'approve permit - supervisor'})",
+            "target": "reject declaration (preliminary review)"
+        },
+        {
+            "source": "save declaration",
+            "target": "({'reject declaration (pre-approval step)', 'reject declaration (missing information)', 'save declaration'}, {'reject declaration (incomplete)'})"
+        },
+        {
+            "source": "reject declaration (missing information)",
+            "target": "({'reject declaration (missing information)', 'reject declaration (pre-approval step)', 'final approve permit - director'}, {'reject declaration (incomplete)'})"
+        },
+        {
+            "source": "({'reject declaration (supervisor approval step)', 'reject declaration (final approval step)', 'reject declaration (pre-approval step)', 'reject declaration - budget owner', 'reject declaration - admin'}, {'reject declaration - employee'})",
+            "target": "reject declaration - employee"
+        },
+        {
+            "source": "reject declaration (supervisor approval step)",
+            "target": "end"
+        },
+        {
+            "source": "({'approve permit'}, {'approve final declaration', 'reject permit - supervisor', 'approve permit - supervisor'})",
+            "target": "approve permit - supervisor"
+        },
+        {
+            "source": "({'approve final declaration'}, {'reject declaration (missing information)', 'handle payment', 'save declaration'})",
+            "target": "reject declaration (missing information)"
+        },
+        {
+            "source": "reject declaration - employee",
+            "target": "({'approve final declaration', 'final approve permit - director', 'reject declaration - employee'}, {'save declaration'})"
+        },
+        {
+            "source": "end journey",
+            "target": "({'end journey'}, {'reject declaration (incomplete)', 'reject declaration (budget approval step)', 'approve declaration (supervisor approval step)'})"
+        },
+        {
+            "source": "({'submit declaration'}, {'approve declaration (pre-approval step)', 'approve declaration (preliminary approval)', 'reject declaration (pre-approval step)', 'reject declaration (preliminary review)'})",
+            "target": "reject declaration (preliminary review)"
+        },
+        {
+            "source": "({'submit declaration'}, {'reject declaration (preliminary review)', 'reject declaration (pre-approval step)', 'approve declaration (pre-approval step)', 'approve permit - supervisor'})",
+            "target": "reject declaration (pre-approval step)"
+        },
+        {
+            "source": "submit declaration",
+            "target": "({'submit declaration'}, {'reject declaration (pre-approval step)', 'approve permit - supervisor', 'final approve declaration (director approval step)', 'reject declaration (preliminary review)'})"
+        },
+        {
+            "source": "({'reject declaration (missing information)', 'reject declaration (pre-approval step)', 'final approve permit - director'}, {'reject declaration (incomplete)'})",
+            "target": "reject declaration (incomplete)"
+        },
+        {
+            "source": "({'submit declaration'}, {'reject declaration (pre-approval step)', 'approve permit - supervisor', 'final approve declaration (director approval step)', 'reject declaration (preliminary review)'})",
+            "target": "approve permit - supervisor"
+        },
+        {
+            "source": "reject declaration (supervisor approval step)",
+            "target": "({'reject declaration (supervisor approval step)', 'reject declaration (final approval step)', 'reject declaration (pre-approval step)', 'reject declaration - budget owner', 'reject declaration - admin'}, {'reject declaration - employee'})"
+        },
+        {
+            "source": "({'reject declaration (incomplete)'}, {'handle payment'})",
+            "target": "handle payment"
+        },
+        {
+            "source": "({'final approve permit - director'}, {'submit declaration', 'save declaration'})",
+            "target": "save declaration"
+        },
+        {
+            "source": "({'approve final declaration'}, {'request payment', 'reject declaration (missing information)', 'save declaration'})",
+            "target": "request payment"
+        },
+        {
+            "source": "approve declaration (preliminary approval)",
+            "target": "({'approve declaration (preliminary approval)', 'approve permit'}, {'final approve permit - director', 'reject permit - supervisor'})"
+        },
+        {
+            "source": "({'submit declaration'}, {'approve declaration (preliminary approval)', 'reject declaration (pre-approval step)', 'final approve declaration (director approval step)', 'reject declaration (preliminary review)'})",
+            "target": "approve declaration (preliminary approval)"
+        },
+        {
+            "source": "({'approve declaration (pre-approval step)'}, {'start journey', 'approve declaration (supervisor approval step)'})",
+            "target": "approve declaration (supervisor approval step)"
+        },
+        {
+            "source": "approve final declaration",
+            "target": "({'approve final declaration', 'final approve declaration (director approval step)'}, {'request payment', 'reject declaration (missing information)'})"
+        },
+        {
+            "source": "reject declaration (incomplete)",
+            "target": "end"
+        },
+        {
+            "source": "final approve permit - director",
+            "target": "({'reject declaration (missing information)', 'final approve permit - director'}, {'submit declaration'})"
+        },
+        {
+            "source": "approve declaration (pre-approval step)",
+            "target": "({'approve declaration (pre-approval step)'}, {'final approve declaration (director approval step)', 'reject declaration (supervisor approval step)'})"
+        },
+        {
+            "source": "reject permit - supervisor",
+            "target": "({'reject declaration (preliminary review)', 'reject permit - supervisor', 'reject declaration (reviewed by director)', 'reject declaration (administration approval step)', 'reject declaration (budget approval step)'}, {'reject permit - employee'})"
+        },
+        {
+            "source": "({'submit declaration'}, {'approve declaration (supervisor approval step)', 'approve declaration (preliminary approval)', 'reject declaration (pre-approval step)', 'reject declaration (preliminary review)'})",
+            "target": "reject declaration (preliminary review)"
+        },
+        {
+            "source": "({'submit declaration'}, {'reject declaration (preliminary review)', 'approve declaration (supervisor approval step)', 'reject declaration (pre-approval step)', 'approve permit - supervisor'})",
+            "target": "approve declaration (supervisor approval step)"
+        },
+        {
+            "source": "reject declaration (missing information)",
+            "target": "({'reject declaration (missing information)', 'approve declaration (preliminary approval)', 'reject declaration (administration approval step)', 'approve declaration (pre-approval step)'}, {'start journey'})"
+        },
+        {
+            "source": "reject declaration (pre-approval step)",
+            "target": "({'reject declaration (missing information)', 'reject declaration (pre-approval step)', 'final approve permit - director'}, {'reject declaration (incomplete)'})"
+        },
+        {
+            "source": "reject declaration (missing information)",
+            "target": "end"
+        },
+        {
+            "source": "approve final declaration",
+            "target": "({'approve final declaration', 'approve declaration (supervisor approval step)'}, {'request payment'})"
+        },
+        {
+            "source": "approve declaration (preliminary approval)",
+            "target": "({'approve declaration (preliminary approval)', 'approve permit'}, {'reject permit - supervisor', 'approve permit - supervisor'})"
+        },
+        {
+            "source": "({'approve final declaration'}, {'reject declaration (missing information)', 'handle payment', 'save declaration'})",
+            "target": "handle payment"
+        },
+        {
+            "source": "({'approve final declaration', 'final approve permit - director', 'reject declaration - employee'}, {'save declaration'})",
+            "target": "save declaration"
+        },
+        {
+            "source": "({'end journey'}, {'reject declaration (incomplete)', 'reject declaration (budget approval step)', 'approve declaration (supervisor approval step)'})",
+            "target": "reject declaration (incomplete)"
+        },
+        {
+            "source": "({'submit declaration'}, {'reject declaration (preliminary review)', 'reject declaration (pre-approval step)', 'approve declaration (pre-approval step)', 'approve permit - supervisor'})",
+            "target": "approve declaration (pre-approval step)"
+        },
+        {
+            "source": "({'submit declaration'}, {'reject declaration (pre-approval step)', 'approve permit - supervisor', 'final approve declaration (director approval step)', 'reject declaration (preliminary review)'})",
+            "target": "reject declaration (pre-approval step)"
+        },
+        {
+            "source": "start journey",
+            "target": "({'start journey'}, {'reject declaration (pre-approval step)', 'reject declaration (supervisor approval step)'})"
+        },
+        {
+            "source": "({'approve declaration (pre-approval step)'}, {'start journey', 'final approve declaration (director approval step)'})",
+            "target": "start journey"
+        },
+        {
+            "source": "reject declaration (final approval step)",
+            "target": "({'reject declaration (supervisor approval step)', 'reject declaration (final approval step)', 'reject declaration (pre-approval step)', 'reject declaration - budget owner', 'reject declaration - admin'}, {'reject declaration - employee'})"
+        },
+        {
+            "source": "({'approve final declaration'}, {'request payment', 'reject declaration (missing information)', 'save declaration'})",
+            "target": "reject declaration (missing information)"
+        },
+        {
+            "source": "approve permit",
+            "target": "({'approve declaration (preliminary approval)', 'approve permit'}, {'final approve permit - director', 'reject permit - supervisor'})"
+        },
+        {
+            "source": "submit declaration",
+            "target": "({'submit declaration'}, {'approve declaration (pre-approval step)', 'approve declaration (preliminary approval)', 'reject declaration (pre-approval step)', 'reject declaration (preliminary review)'})"
+        },
+        {
+            "source": "({'submit declaration'}, {'approve declaration (preliminary approval)', 'reject declaration (pre-approval step)', 'final approve declaration (director approval step)', 'reject declaration (preliminary review)'})",
+            "target": "reject declaration (pre-approval step)"
+        },
+        {
+            "source": "reject declaration (pre-approval step)",
+            "target": "({'reject declaration (pre-approval step)', 'reject declaration (missing information)', 'save declaration'}, {'reject declaration (incomplete)'})"
+        },
+        {
+            "source": "submit declaration",
+            "target": "({'submit declaration', 'approve permit'}, {'approve permit - supervisor'})"
+        },
+        {
+            "source": "final approve declaration (director approval step)",
+            "target": "({'approve final declaration', 'final approve declaration (director approval step)'}, {'request payment', 'reject declaration (missing information)'})"
+        },
+        {
+            "source": "approve permit - supervisor",
+            "target": "({'approve permit - supervisor'}, {'reject declaration (reviewed by director)'})"
+        },
+        {
+            "source": "reject declaration - employee",
+            "target": "end"
+        },
+        {
+            "source": "({'reject declaration (missing information)', 'final approve permit - director'}, {'submit declaration'})",
+            "target": "submit declaration"
+        },
+        {
+            "source": "({'approve declaration (pre-approval step)'}, {'final approve declaration (director approval step)', 'reject declaration (supervisor approval step)'})",
+            "target": "final approve declaration (director approval step)"
+        },
+        {
+            "source": "approve declaration (supervisor approval step)",
+            "target": "({'approve declaration (supervisor approval step)'}, {'request payment', 'reject declaration (final approval step)'})"
+        },
+        {
+            "source": "reject declaration (reviewed by director)",
+            "target": "({'reject declaration (preliminary review)', 'reject permit - supervisor', 'reject declaration (reviewed by director)', 'reject declaration (administration approval step)', 'reject declaration (budget approval step)'}, {'reject permit - employee'})"
+        },
+        {
+            "source": "({'submit declaration'}, {'reject declaration (preliminary review)', 'approve declaration (supervisor approval step)', 'reject declaration (pre-approval step)', 'approve permit - supervisor'})",
+            "target": "reject declaration (pre-approval step)"
+        },
+        {
+            "source": "approve declaration (preliminary approval)",
+            "target": "({'reject declaration (missing information)', 'approve declaration (preliminary approval)', 'reject declaration (administration approval step)', 'approve declaration (pre-approval step)'}, {'start journey'})"
+        },
+        {
+            "source": "approve permit",
+            "target": "({'approve permit'}, {'approve final declaration', 'final approve permit - director', 'reject permit - supervisor'})"
+        },
+        {
+            "source": "({'approve final declaration'}, {'reject declaration (missing information)', 'handle payment', 'save declaration'})",
+            "target": "save declaration"
+        },
+        {
+            "source": "approve declaration (pre-approval step)",
+            "target": "({'approve declaration (pre-approval step)'}, {'approve declaration (supervisor approval step)', 'reject declaration (supervisor approval step)'})"
+        },
+        {
+            "source": "approve permit",
+            "target": "({'approve declaration (preliminary approval)', 'approve permit'}, {'reject permit - supervisor', 'approve permit - supervisor'})"
+        },
+        {
+            "source": "start",
+            "target": "start journey"
+        },
+        {
+            "source": "handle payment",
+            "target": "end"
+        },
+        {
+            "source": "approve declaration (supervisor approval step)",
+            "target": "({'approve final declaration', 'approve declaration (supervisor approval step)'}, {'request payment'})"
+        },
+        {
+            "source": "({'end journey'}, {'reject declaration (incomplete)', 'reject declaration (budget approval step)', 'approve declaration (supervisor approval step)'})",
+            "target": "reject declaration (budget approval step)"
+        },
+        {
+            "source": "submit declaration",
+            "target": "({'submit declaration'}, {'approve declaration (supervisor approval step)', 'approve declaration (preliminary approval)', 'reject declaration (pre-approval step)', 'reject declaration (preliminary review)'})"
+        },
+        {
+            "source": "({'submit declaration'}, {'reject declaration (preliminary review)', 'reject declaration (pre-approval step)', 'approve declaration (pre-approval step)', 'approve permit - supervisor'})",
+            "target": "approve permit - supervisor"
+        }
+    ],
+    "initial_marking": [
+        "start",
+        "({'final approve permit - director'}, {'submit declaration', 'save declaration'})",
+        "({'reject declaration (missing information)', 'final approve permit - director'}, {'submit declaration'})",
+        "({'approve final declaration'}, {'request payment', 'reject declaration (missing information)', 'save declaration'})",
+        "({'approve final declaration', 'final approve permit - director', 'reject declaration - employee'}, {'save declaration'})",
+        "({'approve final declaration'}, {'reject declaration (missing information)', 'handle payment', 'save declaration'})",
+        "({'reject declaration (missing information)', 'approve declaration (preliminary approval)', 'reject declaration (administration approval step)', 'approve declaration (pre-approval step)'}, {'start journey'})",
+        "({'approve declaration (pre-approval step)'}, {'start journey', 'approve declaration (supervisor approval step)'})",
+        "({'approve declaration (pre-approval step)'}, {'start journey', 'final approve declaration (director approval step)'})"
+    ],
+    "final_marking": [
+        "({'reject declaration - budget owner', 'reject declaration (supervisor approval step)'}, {'end journey'})",
+        "end",
+        "({'reject declaration (supervisor approval step)', 'reject declaration (final approval step)', 'reject declaration (pre-approval step)', 'reject declaration - budget owner', 'reject declaration - admin'}, {'reject declaration - employee'})",
+        "({'reject declaration (pre-approval step)', 'reject declaration (missing information)', 'save declaration'}, {'reject declaration (incomplete)'})",
+        "({'reject declaration (missing information)', 'final approve permit - director'}, {'submit declaration'})",
+        "({'reject declaration (missing information)', 'reject declaration (pre-approval step)', 'final approve permit - director'}, {'reject declaration (incomplete)'})",
+        "({'reject declaration (missing information)', 'approve declaration (preliminary approval)', 'reject declaration (administration approval step)', 'approve declaration (pre-approval step)'}, {'start journey'})",
+        "({'approve final declaration', 'final approve permit - director', 'reject declaration - employee'}, {'save declaration'})",
+        "({'approve final declaration'}, {'reject declaration (missing information)', 'handle payment', 'save declaration'})",
+        "({'approve final declaration'}, {'request payment', 'reject declaration (missing information)', 'save declaration'})",
+        "({'approve final declaration', 'final approve declaration (director approval step)'}, {'request payment', 'reject declaration (missing information)'})",
+        "({'approve final declaration', 'approve declaration (supervisor approval step)'}, {'request payment'})",
+        "({'end journey'}, {'reject declaration (incomplete)', 'reject declaration (budget approval step)', 'approve declaration (supervisor approval step)'})",
+        "({'reject declaration (incomplete)'}, {'handle payment'})"
+    ]
+}

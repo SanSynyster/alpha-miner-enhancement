@@ -1,0 +1,46 @@
+
+[Cluster: Submission → regrouped into subclusters:]
+
+  - permit submitted by employee => Employee Submissions
+  - declaration submitted by employee => Employee Submissions
+  - start trip => Start of Trip
+  - end trip => End of Trip
+  - declaration saved by employee => Employee Declaration Saves
+
+[Cluster: Handling → regrouped into subclusters:]
+
+  - permit final_approved by supervisor => Approval Workflow
+  - permit final_approved by director => Approval Workflow
+  - permit final_approved by director (2) => Director Approvals
+  - payment handled => Payment Processing
+
+[Cluster: Approval → regrouped into subclusters:]
+
+  - declaration approved by pre_approver => Preliminary Approvals
+  - permit approved by pre_approver => Preliminary Approvals
+  - declaration final_approved by supervisor => Supervisory Approvals
+  - declaration approved by supervisor => Supervisory Approvals
+  - permit approved by supervisor => Supervisory Approvals
+  - permit approved by administration => Administrative Approvals
+  - declaration approved by budget owner => Budget Owner Approvals
+  - permit approved by budget owner => Budget Owner Approvals
+
+[Cluster: Request → regrouped into subclusters:]
+
+  - request payment => New Requests
+  - send reminder => Follow-ups and Reminders
+
+[Cluster: Rejection → regrouped into subclusters:]
+
+  - declaration rejected by pre_approver => Pre-Approver Rejections
+  - permit rejected by pre_approver => Pre-Approver Rejections
+  - declaration rejected by employee => Employee Rejections
+  - permit rejected by employee => Employee Rejections
+  - declaration rejected by supervisor => Supervisor Rejections
+  - permit rejected by supervisor => Supervisor Rejections
+  - declaration rejected by director => Director Rejections
+  - permit rejected by director => Director Rejections
+  - declaration rejected by administration => Administration & Budget Owner Rejections
+  - permit rejected by administration => Administration & Budget Owner Rejections
+  - declaration rejected by budget owner => Administration & Budget Owner Rejections
+  - permit rejected by budget owner => Administration & Budget Owner Rejections

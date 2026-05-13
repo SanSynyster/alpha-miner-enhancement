@@ -1,0 +1,814 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<pnml>
+  <net id="alpha_classic_net_1747000804.343742" type="http://www.pnml.org/version-2009/grammar/pnmlcoremodel">
+    <name>
+      <text>alpha_classic_net_1747000804.343742</text>
+    </name>
+    <page id="n0">
+      <place id="end">
+        <name>
+          <text>end</text>
+        </name>
+      </place>
+      <place id="({'Resubmission After Administrative Rejection'}, {'Resubmission After Self-Rejection'})">
+        <name>
+          <text>({'Resubmission After Administrative Rejection'}, {'Resubmission After Self-Rejection'})</text>
+        </name>
+      </place>
+      <place id="({'Permit Submit By Employee'}, {'Permit Approve By Supervisor', 'Permit Rejected By Administration', 'Permit Rejected By Pre Approver'})">
+        <name>
+          <text>({'Permit Submit By Employee'}, {'Permit Approve By Supervisor', 'Permit Rejected By Administration', 'Permit Rejected By Pre Approver'})</text>
+        </name>
+      </place>
+      <place id="({'Permit Approve By Director', 'Synthetic Start'}, {'Declaration Submit By Employee', 'Declaration Saved By Employee'})">
+        <name>
+          <text>({'Permit Approve By Director', 'Synthetic Start'}, {'Declaration Submit By Employee', 'Declaration Saved By Employee'})</text>
+        </name>
+      </place>
+      <place id="({'Declaration Approve By Pre Approver'}, {'Declaration Approve By Director', 'Declaration Rejected By Supervisor'})">
+        <name>
+          <text>({'Declaration Approve By Pre Approver'}, {'Declaration Approve By Director', 'Declaration Rejected By Supervisor'})</text>
+        </name>
+      </place>
+      <place id="({'Declaration Approve By Supervisor'}, {'Payment Handled', 'Declaration Rejected By Missing', 'Declaration Rejected By Director'})">
+        <name>
+          <text>({'Declaration Approve By Supervisor'}, {'Payment Handled', 'Declaration Rejected By Missing', 'Declaration Rejected By Director'})</text>
+        </name>
+      </place>
+      <place id="({'Double Resubmission After Administrative Rejection', 'Declaration Rejected By Supervisor', 'Declaration Saved By Employee', 'Declaration Approve By Supervisor'}, {'Synthetic End'})">
+        <name>
+          <text>({'Double Resubmission After Administrative Rejection', 'Declaration Rejected By Supervisor', 'Declaration Saved By Employee', 'Declaration Approve By Supervisor'}, {'Synthetic End'})</text>
+        </name>
+      </place>
+      <place id="({'Double Resubmission After Administrative Rejection', 'Declaration Saved By Employee', 'Declaration Rejected By Missing', 'Declaration Rejected By Supervisor', 'Submit Payment Request'}, {'Synthetic End'})">
+        <name>
+          <text>({'Double Resubmission After Administrative Rejection', 'Declaration Saved By Employee', 'Declaration Rejected By Missing', 'Declaration Rejected By Supervisor', 'Submit Payment Request'}, {'Synthetic End'})</text>
+        </name>
+      </place>
+      <place id="({'Permit Submit By Employee'}, {'Permit Approve By Administration', 'Permit Approve By Pre Approver', 'Permit Rejected By Administration', 'Permit Rejected By Pre Approver'})">
+        <name>
+          <text>({'Permit Submit By Employee'}, {'Permit Approve By Administration', 'Permit Approve By Pre Approver', 'Permit Rejected By Administration', 'Permit Rejected By Pre Approver'})</text>
+        </name>
+      </place>
+      <place id="({'Declaration Approve By Pre Approver'}, {'Declaration Approve By Director', 'Start Trip'})">
+        <name>
+          <text>({'Declaration Approve By Pre Approver'}, {'Declaration Approve By Director', 'Start Trip'})</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+      </place>
+      <place id="({'Declaration Approve By Supervisor'}, {'Permit Rejected By Missing', 'Declaration Rejected By Director'})">
+        <name>
+          <text>({'Declaration Approve By Supervisor'}, {'Permit Rejected By Missing', 'Declaration Rejected By Director'})</text>
+        </name>
+      </place>
+      <place id="({'End Trip'}, {'Permit Rejected By Budget Owner', 'Permit Rejected By Missing', 'Resubmission of Permits After Administrative Rejection', 'Double Resubmission After Administrative Rejection'})">
+        <name>
+          <text>({'End Trip'}, {'Permit Rejected By Budget Owner', 'Permit Rejected By Missing', 'Resubmission of Permits After Administrative Rejection', 'Double Resubmission After Administrative Rejection'})</text>
+        </name>
+      </place>
+      <place id="({'Declaration Approve By Supervisor'}, {'Synthetic End', 'Declaration Rejected By Director'})">
+        <name>
+          <text>({'Declaration Approve By Supervisor'}, {'Synthetic End', 'Declaration Rejected By Director'})</text>
+        </name>
+      </place>
+      <place id="({'Permit Submit By Employee', 'Permit Approve By Budget Owner'}, {'Permit Approve By Supervisor'})">
+        <name>
+          <text>({'Permit Submit By Employee', 'Permit Approve By Budget Owner'}, {'Permit Approve By Supervisor'})</text>
+        </name>
+      </place>
+      <place id="({'Declaration Approve By Administration', 'Declaration Approve By Pre Approver'}, {'Declaration Approve By Supervisor', 'Declaration Rejected By Supervisor'})">
+        <name>
+          <text>({'Declaration Approve By Administration', 'Declaration Approve By Pre Approver'}, {'Declaration Approve By Supervisor', 'Declaration Rejected By Supervisor'})</text>
+        </name>
+      </place>
+      <place id="({'Permit Approve By Administration', 'Permit Approve By Pre Approver'}, {'Permit Rejected By Supervisor'})">
+        <name>
+          <text>({'Permit Approve By Administration', 'Permit Approve By Pre Approver'}, {'Permit Rejected By Supervisor'})</text>
+        </name>
+      </place>
+      <place id="({'Permit Approve By Director', 'Declaration Rejected By Missing', 'Synthetic Start'}, {'Declaration Submit By Employee'})">
+        <name>
+          <text>({'Permit Approve By Director', 'Declaration Rejected By Missing', 'Synthetic Start'}, {'Declaration Submit By Employee'})</text>
+        </name>
+      </place>
+      <place id="({'Declaration Rejected By Missing'}, {'Start Trip', 'Synthetic End'})">
+        <name>
+          <text>({'Declaration Rejected By Missing'}, {'Start Trip', 'Synthetic End'})</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+      </place>
+      <place id="({'Permit Approve By Pre Approver', 'Permit Approve By Budget Owner'}, {'Permit Rejected By Supervisor'})">
+        <name>
+          <text>({'Permit Approve By Pre Approver', 'Permit Approve By Budget Owner'}, {'Permit Rejected By Supervisor'})</text>
+        </name>
+      </place>
+      <place id="({'Permit Approve By Supervisor'}, {'Declaration Submit By Employee', 'Declaration Saved By Employee', 'Resubmission After Administrative Rejection', 'Permit Rejected By Director'})">
+        <name>
+          <text>({'Permit Approve By Supervisor'}, {'Declaration Submit By Employee', 'Declaration Saved By Employee', 'Resubmission After Administrative Rejection', 'Permit Rejected By Director'})</text>
+        </name>
+      </place>
+      <place id="({'Double Resubmission After Administrative Rejection', 'Declaration Rejected By Supervisor', 'Permit Rejected By Missing'}, {'Synthetic End'})">
+        <name>
+          <text>({'Double Resubmission After Administrative Rejection', 'Declaration Rejected By Supervisor', 'Permit Rejected By Missing'}, {'Synthetic End'})</text>
+        </name>
+      </place>
+      <place id="({'Declaration Approve By Director'}, {'Declaration Rejected By Missing', 'Submit Payment Request'})">
+        <name>
+          <text>({'Declaration Approve By Director'}, {'Declaration Rejected By Missing', 'Submit Payment Request'})</text>
+        </name>
+      </place>
+      <place id="({'Declaration Submit By Employee'}, {'Declaration Rejected By Administration', 'Declaration Approve By Pre Approver', 'Declaration Approve By Administration', 'Declaration Rejected By Pre Approver', 'Permit Rejected By Missing'})">
+        <name>
+          <text>({'Declaration Submit By Employee'}, {'Declaration Rejected By Administration', 'Declaration Approve By Pre Approver', 'Declaration Approve By Administration', 'Declaration Rejected By Pre Approver', 'Permit Rejected By Missing'})</text>
+        </name>
+      </place>
+      <place id="({'Declaration Rejected By Supervisor'}, {'Synthetic End', 'End Trip'})">
+        <name>
+          <text>({'Declaration Rejected By Supervisor'}, {'Synthetic End', 'End Trip'})</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+      </place>
+      <place id="({'Permit Approve By Supervisor'}, {'Permit Rejected By Missing', 'Resubmission After Administrative Rejection', 'Permit Rejected By Director', 'Declaration Approve By Pre Approver'})">
+        <name>
+          <text>({'Permit Approve By Supervisor'}, {'Permit Rejected By Missing', 'Resubmission After Administrative Rejection', 'Permit Rejected By Director', 'Declaration Approve By Pre Approver'})</text>
+        </name>
+      </place>
+      <place id="({'Declaration Approve By Supervisor', 'Declaration Saved By Employee'}, {'Permit Rejected By Missing'})">
+        <name>
+          <text>({'Declaration Approve By Supervisor', 'Declaration Saved By Employee'}, {'Permit Rejected By Missing'})</text>
+        </name>
+      </place>
+      <place id="({'Permit Approve By Supervisor', 'Declaration Rejected By Missing'}, {'Permit Rejected By Missing'})">
+        <name>
+          <text>({'Permit Approve By Supervisor', 'Declaration Rejected By Missing'}, {'Permit Rejected By Missing'})</text>
+        </name>
+      </place>
+      <place id="({'Declaration Approve By Director', 'Declaration Approve By Budget Owner'}, {'Submit Payment Request'})">
+        <name>
+          <text>({'Declaration Approve By Director', 'Declaration Approve By Budget Owner'}, {'Submit Payment Request'})</text>
+        </name>
+      </place>
+      <place id="({'Payment Handled', 'Declaration Rejected By Supervisor', 'Declaration Rejected By Missing', 'Declaration Saved By Employee'}, {'Synthetic End'})">
+        <name>
+          <text>({'Payment Handled', 'Declaration Rejected By Supervisor', 'Declaration Rejected By Missing', 'Declaration Saved By Employee'}, {'Synthetic End'})</text>
+        </name>
+      </place>
+      <place id="({'Permit Rejected By Pre Approver', 'Permit Rejected By Budget Owner', 'Permit Rejected By Supervisor', 'Permit Rejected By Administration', 'Permit Rejected By Director'}, {'Permit Rejected By Employee'})">
+        <name>
+          <text>({'Permit Rejected By Pre Approver', 'Permit Rejected By Budget Owner', 'Permit Rejected By Supervisor', 'Permit Rejected By Administration', 'Permit Rejected By Director'}, {'Permit Rejected By Employee'})</text>
+        </name>
+      </place>
+      <place id="({'End Trip'}, {'Permit Rejected By Budget Owner', 'Permit Rejected By Missing', 'Resubmission After Administrative Rejection', 'Resubmission of Permits After Administrative Rejection'})">
+        <name>
+          <text>({'End Trip'}, {'Permit Rejected By Budget Owner', 'Permit Rejected By Missing', 'Resubmission After Administrative Rejection', 'Resubmission of Permits After Administrative Rejection'})</text>
+        </name>
+      </place>
+      <place id="({'Permit Approve By Pre Approver'}, {'Permit Approve By Director', 'Permit Rejected By Supervisor'})">
+        <name>
+          <text>({'Permit Approve By Pre Approver'}, {'Permit Approve By Director', 'Permit Rejected By Supervisor'})</text>
+        </name>
+      </place>
+      <place id="({'Resubmission of Permits After Administrative Rejection'}, {'Resubmission of Permits After Internal Rejection'})">
+        <name>
+          <text>({'Resubmission of Permits After Administrative Rejection'}, {'Resubmission of Permits After Internal Rejection'})</text>
+        </name>
+      </place>
+      <place id="({'Declaration Approve By Administration'}, {'Declaration Approve By Supervisor', 'Declaration Rejected By Supervisor', 'Declaration Rejected By Budget Owner'})">
+        <name>
+          <text>({'Declaration Approve By Administration'}, {'Declaration Approve By Supervisor', 'Declaration Rejected By Supervisor', 'Declaration Rejected By Budget Owner'})</text>
+        </name>
+      </place>
+      <place id="({'Permit Rejected By Missing', 'Permit Rejected By Employee', 'Synthetic Start'}, {'Permit Submit By Employee'})">
+        <name>
+          <text>({'Permit Rejected By Missing', 'Permit Rejected By Employee', 'Synthetic Start'}, {'Permit Submit By Employee'})</text>
+        </name>
+      </place>
+      <place id="({'Declaration Submit By Employee'}, {'Declaration Approve By Supervisor', 'Declaration Rejected By Pre Approver', 'Declaration Rejected By Administration'})">
+        <name>
+          <text>({'Declaration Submit By Employee'}, {'Declaration Approve By Supervisor', 'Declaration Rejected By Pre Approver', 'Declaration Rejected By Administration'})</text>
+        </name>
+      </place>
+      <place id="({'Declaration Approve By Budget Owner'}, {'Declaration Rejected By Supervisor', 'Submit Payment Request'})">
+        <name>
+          <text>({'Declaration Approve By Budget Owner'}, {'Declaration Rejected By Supervisor', 'Submit Payment Request'})</text>
+        </name>
+      </place>
+      <place id="({'Synthetic Start'}, {'Declaration Submit By Employee', 'Declaration Saved By Employee', 'Permit Submit By Employee'})">
+        <name>
+          <text>({'Synthetic Start'}, {'Declaration Submit By Employee', 'Declaration Saved By Employee', 'Permit Submit By Employee'})</text>
+        </name>
+      </place>
+      <place id="({'Permit Approve By Supervisor', 'Synthetic Start'}, {'Declaration Submit By Employee', 'Declaration Saved By Employee'})">
+        <name>
+          <text>({'Permit Approve By Supervisor', 'Synthetic Start'}, {'Declaration Submit By Employee', 'Declaration Saved By Employee'})</text>
+        </name>
+      </place>
+      <place id="({'Permit Submit By Employee'}, {'Permit Rejected By Administration', 'Permit Approve By Administration', 'Permit Approve By Director', 'Permit Rejected By Pre Approver'})">
+        <name>
+          <text>({'Permit Submit By Employee'}, {'Permit Rejected By Administration', 'Permit Approve By Administration', 'Permit Approve By Director', 'Permit Rejected By Pre Approver'})</text>
+        </name>
+      </place>
+      <place id="({'Permit Rejected By Missing'}, {'Permit Submit By Employee', 'Synthetic End'})">
+        <name>
+          <text>({'Permit Rejected By Missing'}, {'Permit Submit By Employee', 'Synthetic End'})</text>
+        </name>
+      </place>
+      <place id="({'Permit Rejected By Missing'}, {'Payment Handled', 'Permit Submit By Employee'})">
+        <name>
+          <text>({'Permit Rejected By Missing'}, {'Payment Handled', 'Permit Submit By Employee'})</text>
+        </name>
+      </place>
+      <place id="({'Permit Approve By Director', 'Declaration Rejected By Missing'}, {'Permit Rejected By Missing'})">
+        <name>
+          <text>({'Permit Approve By Director', 'Declaration Rejected By Missing'}, {'Permit Rejected By Missing'})</text>
+        </name>
+      </place>
+      <place id="({'Start Trip'}, {'Declaration Rejected By Supervisor', 'Declaration Rejected By Pre Approver'})">
+        <name>
+          <text>({'Start Trip'}, {'Declaration Rejected By Supervisor', 'Declaration Rejected By Pre Approver'})</text>
+        </name>
+      </place>
+      <place id="({'Declaration Approve By Budget Owner', 'Declaration Approve By Pre Approver'}, {'Declaration Approve By Supervisor', 'Declaration Rejected By Supervisor'})">
+        <name>
+          <text>({'Declaration Approve By Budget Owner', 'Declaration Approve By Pre Approver'}, {'Declaration Approve By Supervisor', 'Declaration Rejected By Supervisor'})</text>
+        </name>
+      </place>
+      <place id="({'Declaration Approve By Supervisor', 'Permit Approve By Supervisor'}, {'Permit Rejected By Missing'})">
+        <name>
+          <text>({'Declaration Approve By Supervisor', 'Permit Approve By Supervisor'}, {'Permit Rejected By Missing'})</text>
+        </name>
+      </place>
+      <place id="({'Declaration Saved By Employee', 'Declaration Rejected By Missing'}, {'Permit Rejected By Missing'})">
+        <name>
+          <text>({'Declaration Saved By Employee', 'Declaration Rejected By Missing'}, {'Permit Rejected By Missing'})</text>
+        </name>
+      </place>
+      <place id="({'Declaration Rejected By Missing'}, {'Declaration Submit By Employee', 'Synthetic End'})">
+        <name>
+          <text>({'Declaration Rejected By Missing'}, {'Declaration Submit By Employee', 'Synthetic End'})</text>
+        </name>
+      </place>
+      <place id="({'Declaration Approve By Supervisor', 'Permit Approve By Director'}, {'Permit Rejected By Missing'})">
+        <name>
+          <text>({'Declaration Approve By Supervisor', 'Permit Approve By Director'}, {'Permit Rejected By Missing'})</text>
+        </name>
+      </place>
+      <place id="start">
+        <name>
+          <text>start</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+      </place>
+      <place id="({'Payment Handled'}, {'Double Resubmission After Administrative Rejection'})">
+        <name>
+          <text>({'Payment Handled'}, {'Double Resubmission After Administrative Rejection'})</text>
+        </name>
+      </place>
+      <place id="({'Declaration Submit By Employee', 'Declaration Approve By Budget Owner'}, {'Declaration Approve By Supervisor'})">
+        <name>
+          <text>({'Declaration Submit By Employee', 'Declaration Approve By Budget Owner'}, {'Declaration Approve By Supervisor'})</text>
+        </name>
+      </place>
+      <place id="({'Resubmission of Permits After Internal Rejection', 'Permit Submit By Employee'}, {'Permit Approve By Administration'})">
+        <name>
+          <text>({'Resubmission of Permits After Internal Rejection', 'Permit Submit By Employee'}, {'Permit Approve By Administration'})</text>
+        </name>
+      </place>
+      <place id="({'Declaration Submit By Employee', 'Resubmission After Administrative Rejection'}, {'Declaration Approve By Administration'})">
+        <name>
+          <text>({'Declaration Submit By Employee', 'Resubmission After Administrative Rejection'}, {'Declaration Approve By Administration'})</text>
+        </name>
+      </place>
+      <place id="({'Declaration Submit By Employee', 'Resubmission After Self-Rejection'}, {'Declaration Approve By Administration'})">
+        <name>
+          <text>({'Declaration Submit By Employee', 'Resubmission After Self-Rejection'}, {'Declaration Approve By Administration'})</text>
+        </name>
+      </place>
+      <place id="({'Permit Approve By Administration'}, {'Permit Rejected By Budget Owner', 'Permit Approve By Budget Owner'})">
+        <name>
+          <text>({'Permit Approve By Administration'}, {'Permit Rejected By Budget Owner', 'Permit Approve By Budget Owner'})</text>
+        </name>
+      </place>
+      <place id="({'Permit Approve By Administration'}, {'Permit Rejected By Budget Owner', 'Permit Approve By Supervisor', 'Permit Rejected By Supervisor'})">
+        <name>
+          <text>({'Permit Approve By Administration'}, {'Permit Rejected By Budget Owner', 'Permit Approve By Supervisor', 'Permit Rejected By Supervisor'})</text>
+        </name>
+      </place>
+      <place id="({'Permit Approve By Budget Owner'}, {'Permit Approve By Supervisor', 'Permit Rejected By Supervisor'})">
+        <name>
+          <text>({'Permit Approve By Budget Owner'}, {'Permit Approve By Supervisor', 'Permit Rejected By Supervisor'})</text>
+        </name>
+      </place>
+      <place id="({'Declaration Approve By Administration'}, {'Declaration Rejected By Budget Owner', 'Declaration Approve By Budget Owner'})">
+        <name>
+          <text>({'Declaration Approve By Administration'}, {'Declaration Rejected By Budget Owner', 'Declaration Approve By Budget Owner'})</text>
+        </name>
+      </place>
+      <place id="({'Permit Approve By Supervisor'}, {'Declaration Saved By Employee', 'Resubmission After Administrative Rejection', 'Declaration Approve By Pre Approver', 'Permit Rejected By Director'})">
+        <name>
+          <text>({'Permit Approve By Supervisor'}, {'Declaration Saved By Employee', 'Resubmission After Administrative Rejection', 'Declaration Approve By Pre Approver', 'Permit Rejected By Director'})</text>
+        </name>
+      </place>
+      <place id="({'Declaration Submit By Employee', 'Declaration Saved By Employee'}, {'Permit Rejected By Missing'})">
+        <name>
+          <text>({'Declaration Submit By Employee', 'Declaration Saved By Employee'}, {'Permit Rejected By Missing'})</text>
+        </name>
+      </place>
+      <place id="({'Permit Approve By Supervisor', 'Declaration Rejected By Missing', 'Synthetic Start'}, {'Declaration Submit By Employee'})">
+        <name>
+          <text>({'Permit Approve By Supervisor', 'Declaration Rejected By Missing', 'Synthetic Start'}, {'Declaration Submit By Employee'})</text>
+        </name>
+      </place>
+      <place id="({'Declaration Rejected By Supervisor', 'Declaration Rejected By Budget Owner', 'Synthetic Start'}, {'End Trip'})">
+        <name>
+          <text>({'Declaration Rejected By Supervisor', 'Declaration Rejected By Budget Owner', 'Synthetic Start'}, {'End Trip'})</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+      </place>
+      <place id="({'Declaration Submit By Employee'}, {'Declaration Approve By Director', 'Declaration Rejected By Administration', 'Permit Rejected By Missing', 'Declaration Rejected By Pre Approver', 'Declaration Approve By Administration'})">
+        <name>
+          <text>({'Declaration Submit By Employee'}, {'Declaration Approve By Director', 'Declaration Rejected By Administration', 'Permit Rejected By Missing', 'Declaration Rejected By Pre Approver', 'Declaration Approve By Administration'})</text>
+        </name>
+      </place>
+      <place id="({'Declaration Rejected By Missing', 'Permit Approve By Pre Approver', 'Permit Rejected By Administration', 'Declaration Approve By Pre Approver'}, {'Start Trip'})">
+        <name>
+          <text>({'Declaration Rejected By Missing', 'Permit Approve By Pre Approver', 'Permit Rejected By Administration', 'Declaration Approve By Pre Approver'}, {'Start Trip'})</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+      </place>
+      <transition id="Declaration Approve By Supervisor">
+        <name>
+          <text>Declaration Approve By Supervisor</text>
+        </name>
+      </transition>
+      <transition id="Permit Rejected By Missing">
+        <name>
+          <text>Permit Rejected By Missing</text>
+        </name>
+      </transition>
+      <transition id="Start Trip">
+        <name>
+          <text>Start Trip</text>
+        </name>
+      </transition>
+      <transition id="Declaration Rejected By Missing">
+        <name>
+          <text>Declaration Rejected By Missing</text>
+        </name>
+      </transition>
+      <transition id="Declaration Rejected By Employee">
+        <name>
+          <text>Declaration Rejected By Employee</text>
+        </name>
+      </transition>
+      <transition id="Permit Rejected By Director">
+        <name>
+          <text>Permit Rejected By Director</text>
+        </name>
+      </transition>
+      <transition id="Declaration Rejected By Director">
+        <name>
+          <text>Declaration Rejected By Director</text>
+        </name>
+      </transition>
+      <transition id="Resubmission of Permits After Internal Rejection">
+        <name>
+          <text>Resubmission of Permits After Internal Rejection</text>
+        </name>
+      </transition>
+      <transition id="End Trip">
+        <name>
+          <text>End Trip</text>
+        </name>
+      </transition>
+      <transition id="Declaration Saved By Employee">
+        <name>
+          <text>Declaration Saved By Employee</text>
+        </name>
+      </transition>
+      <transition id="Permit Rejected By Employee">
+        <name>
+          <text>Permit Rejected By Employee</text>
+        </name>
+      </transition>
+      <transition id="Payment Handled">
+        <name>
+          <text>Payment Handled</text>
+        </name>
+      </transition>
+      <transition id="Permit Submit By Employee">
+        <name>
+          <text>Permit Submit By Employee</text>
+        </name>
+      </transition>
+      <transition id="Resubmission After Self-Rejection">
+        <name>
+          <text>Resubmission After Self-Rejection</text>
+        </name>
+      </transition>
+      <transition id="Permit Approve By Budget Owner">
+        <name>
+          <text>Permit Approve By Budget Owner</text>
+        </name>
+      </transition>
+      <transition id="Declaration Rejected By Administration">
+        <name>
+          <text>Declaration Rejected By Administration</text>
+        </name>
+      </transition>
+      <transition id="Permit Approve By Supervisor">
+        <name>
+          <text>Permit Approve By Supervisor</text>
+        </name>
+      </transition>
+      <transition id="Declaration Approve By Administration">
+        <name>
+          <text>Declaration Approve By Administration</text>
+        </name>
+      </transition>
+      <transition id="Resubmission of Permits After Administrative Rejection">
+        <name>
+          <text>Resubmission of Permits After Administrative Rejection</text>
+        </name>
+      </transition>
+      <transition id="Permit Rejected By Pre Approver">
+        <name>
+          <text>Permit Rejected By Pre Approver</text>
+        </name>
+      </transition>
+      <transition id="Double Resubmission After Administrative Rejection">
+        <name>
+          <text>Double Resubmission After Administrative Rejection</text>
+        </name>
+      </transition>
+      <transition id="Permit Rejected By Administration">
+        <name>
+          <text>Permit Rejected By Administration</text>
+        </name>
+      </transition>
+      <transition id="Declaration Rejected By Supervisor">
+        <name>
+          <text>Declaration Rejected By Supervisor</text>
+        </name>
+      </transition>
+      <transition id="Declaration Submit By Employee">
+        <name>
+          <text>Declaration Submit By Employee</text>
+        </name>
+      </transition>
+      <transition id="Submit Reminder">
+        <name>
+          <text>Submit Reminder</text>
+        </name>
+      </transition>
+      <transition id="Permit Approve By Administration">
+        <name>
+          <text>Permit Approve By Administration</text>
+        </name>
+      </transition>
+      <transition id="Declaration Approve By Pre Approver">
+        <name>
+          <text>Declaration Approve By Pre Approver</text>
+        </name>
+      </transition>
+      <transition id="Permit Approve By Director">
+        <name>
+          <text>Permit Approve By Director</text>
+        </name>
+      </transition>
+      <transition id="Permit Rejected By Supervisor">
+        <name>
+          <text>Permit Rejected By Supervisor</text>
+        </name>
+      </transition>
+      <transition id="Resubmission After Administrative Rejection">
+        <name>
+          <text>Resubmission After Administrative Rejection</text>
+        </name>
+      </transition>
+      <transition id="Synthetic End">
+        <name>
+          <text>Synthetic End</text>
+        </name>
+      </transition>
+      <transition id="Synthetic Start">
+        <name>
+          <text>Synthetic Start</text>
+        </name>
+      </transition>
+      <transition id="Permit Approve By Pre Approver">
+        <name>
+          <text>Permit Approve By Pre Approver</text>
+        </name>
+      </transition>
+      <transition id="Submit Payment Request">
+        <name>
+          <text>Submit Payment Request</text>
+        </name>
+      </transition>
+      <transition id="Declaration Approve By Director">
+        <name>
+          <text>Declaration Approve By Director</text>
+        </name>
+      </transition>
+      <transition id="Permit Rejected By Budget Owner">
+        <name>
+          <text>Permit Rejected By Budget Owner</text>
+        </name>
+      </transition>
+      <transition id="Declaration Approve By Budget Owner">
+        <name>
+          <text>Declaration Approve By Budget Owner</text>
+        </name>
+      </transition>
+      <transition id="Declaration Rejected By Budget Owner">
+        <name>
+          <text>Declaration Rejected By Budget Owner</text>
+        </name>
+      </transition>
+      <transition id="Declaration Rejected By Pre Approver">
+        <name>
+          <text>Declaration Rejected By Pre Approver</text>
+        </name>
+      </transition>
+      <arc id="6132921344" source="({'Resubmission of Permits After Internal Rejection', 'Permit Submit By Employee'}, {'Permit Approve By Administration'})" target="Permit Approve By Administration"/>
+      <arc id="6132922880" source="({'Permit Approve By Administration'}, {'Permit Rejected By Budget Owner', 'Permit Approve By Budget Owner'})" target="Permit Approve By Budget Owner"/>
+      <arc id="6132947456" source="({'Declaration Approve By Director'}, {'Declaration Rejected By Missing', 'Submit Payment Request'})" target="Submit Payment Request"/>
+      <arc id="6132945920" source="Permit Rejected By Employee" target="({'Permit Rejected By Missing', 'Permit Rejected By Employee', 'Synthetic Start'}, {'Permit Submit By Employee'})"/>
+      <arc id="6132986880" source="Synthetic Start" target="({'Permit Approve By Supervisor', 'Synthetic Start'}, {'Declaration Submit By Employee', 'Declaration Saved By Employee'})"/>
+      <arc id="6132988416" source="({'Declaration Submit By Employee'}, {'Declaration Rejected By Administration', 'Declaration Approve By Pre Approver', 'Declaration Approve By Administration', 'Declaration Rejected By Pre Approver', 'Permit Rejected By Missing'})" target="Declaration Approve By Pre Approver"/>
+      <arc id="6133015552" source="Permit Approve By Supervisor" target="({'Permit Approve By Supervisor'}, {'Declaration Submit By Employee', 'Declaration Saved By Employee', 'Resubmission After Administrative Rejection', 'Permit Rejected By Director'})"/>
+      <arc id="6133017088" source="({'Declaration Rejected By Supervisor'}, {'Synthetic End', 'End Trip'})" target="End Trip"/>
+      <arc id="6133031936" source="End Trip" target="({'End Trip'}, {'Permit Rejected By Budget Owner', 'Permit Rejected By Missing', 'Resubmission After Administrative Rejection', 'Resubmission of Permits After Administrative Rejection'})"/>
+      <arc id="6133033472" source="({'Permit Approve By Supervisor'}, {'Declaration Saved By Employee', 'Resubmission After Administrative Rejection', 'Declaration Approve By Pre Approver', 'Permit Rejected By Director'})" target="Permit Rejected By Director"/>
+      <arc id="6133080320" source="Declaration Approve By Supervisor" target="({'Declaration Approve By Supervisor', 'Declaration Saved By Employee'}, {'Permit Rejected By Missing'})"/>
+      <arc id="6133018144" source="({'Double Resubmission After Administrative Rejection', 'Declaration Rejected By Supervisor', 'Permit Rejected By Missing'}, {'Synthetic End'})" target="Synthetic End"/>
+      <arc id="6133034528" source="({'Permit Submit By Employee'}, {'Permit Approve By Administration', 'Permit Approve By Pre Approver', 'Permit Rejected By Administration', 'Permit Rejected By Pre Approver'})" target="Permit Approve By Pre Approver"/>
+      <arc id="6133058240" source="({'Permit Approve By Supervisor'}, {'Permit Rejected By Missing', 'Resubmission After Administrative Rejection', 'Permit Rejected By Director', 'Declaration Approve By Pre Approver'})" target="Declaration Approve By Pre Approver"/>
+      <arc id="6133081952" source="Declaration Rejected By Missing" target="({'Declaration Saved By Employee', 'Declaration Rejected By Missing'}, {'Permit Rejected By Missing'})"/>
+      <arc id="6132923936" source="Declaration Approve By Administration" target="({'Declaration Approve By Administration'}, {'Declaration Approve By Supervisor', 'Declaration Rejected By Supervisor', 'Declaration Rejected By Budget Owner'})"/>
+      <arc id="6132948512" source="Declaration Approve By Pre Approver" target="({'Declaration Approve By Budget Owner', 'Declaration Approve By Pre Approver'}, {'Declaration Approve By Supervisor', 'Declaration Rejected By Supervisor'})"/>
+      <arc id="6132887072" source="({'Payment Handled'}, {'Double Resubmission After Administrative Rejection'})" target="Double Resubmission After Administrative Rejection"/>
+      <arc id="6132920864" source="Declaration Approve By Budget Owner" target="({'Declaration Submit By Employee', 'Declaration Approve By Budget Owner'}, {'Declaration Approve By Supervisor'})"/>
+      <arc id="6132922400" source="({'Declaration Approve By Administration'}, {'Declaration Rejected By Budget Owner', 'Declaration Approve By Budget Owner'})" target="Declaration Rejected By Budget Owner"/>
+      <arc id="6132945440" source="({'Permit Approve By Administration'}, {'Permit Rejected By Budget Owner', 'Permit Approve By Supervisor', 'Permit Rejected By Supervisor'})" target="Permit Rejected By Budget Owner"/>
+      <arc id="6132946976" source="({'Permit Submit By Employee'}, {'Permit Approve By Supervisor', 'Permit Rejected By Administration', 'Permit Rejected By Pre Approver'})" target="Permit Rejected By Administration"/>
+      <arc id="6132986400" source="Declaration Rejected By Missing" target="({'Permit Approve By Supervisor', 'Declaration Rejected By Missing', 'Synthetic Start'}, {'Declaration Submit By Employee'})"/>
+      <arc id="6132987936" source="({'Permit Approve By Director', 'Synthetic Start'}, {'Declaration Submit By Employee', 'Declaration Saved By Employee'})" target="Declaration Submit By Employee"/>
+      <arc id="6132989472" source="({'Declaration Approve By Supervisor'}, {'Payment Handled', 'Declaration Rejected By Missing', 'Declaration Rejected By Director'})" target="Declaration Rejected By Missing"/>
+      <arc id="6133031072" source="({'Double Resubmission After Administrative Rejection', 'Declaration Rejected By Supervisor', 'Declaration Saved By Employee', 'Declaration Approve By Supervisor'}, {'Synthetic End'})" target="Synthetic End"/>
+      <arc id="6133018048" source="Permit Rejected By Missing" target="({'Double Resubmission After Administrative Rejection', 'Declaration Rejected By Supervisor', 'Permit Rejected By Missing'}, {'Synthetic End'})"/>
+      <arc id="6133034432" source="({'Permit Submit By Employee'}, {'Permit Approve By Administration', 'Permit Approve By Pre Approver', 'Permit Rejected By Administration', 'Permit Rejected By Pre Approver'})" target="Permit Approve By Administration"/>
+      <arc id="6133032704" source="({'End Trip'}, {'Permit Rejected By Budget Owner', 'Permit Rejected By Missing', 'Resubmission of Permits After Administrative Rejection', 'Double Resubmission After Administrative Rejection'})" target="Permit Rejected By Missing"/>
+      <arc id="6133081856" source="Declaration Saved By Employee" target="({'Declaration Saved By Employee', 'Declaration Rejected By Missing'}, {'Permit Rejected By Missing'})"/>
+      <arc id="6133056416" source="Permit Rejected By Missing" target="({'Permit Rejected By Missing'}, {'Payment Handled', 'Permit Submit By Employee'})"/>
+      <arc id="6132923456" source="Declaration Submit By Employee" target="({'Declaration Submit By Employee'}, {'Declaration Approve By Supervisor', 'Declaration Rejected By Pre Approver', 'Declaration Rejected By Administration'})"/>
+      <arc id="6132948032" source="Declaration Approve By Budget Owner" target="({'Declaration Approve By Budget Owner'}, {'Declaration Rejected By Supervisor', 'Submit Payment Request'})"/>
+      <arc id="6132920384" source="Permit Submit By Employee" target="({'Permit Submit By Employee', 'Permit Approve By Budget Owner'}, {'Permit Approve By Supervisor'})"/>
+      <arc id="6132921920" source="Declaration Submit By Employee" target="({'Declaration Submit By Employee', 'Resubmission After Self-Rejection'}, {'Declaration Approve By Administration'})"/>
+      <arc id="6132944960" source="Permit Approve By Administration" target="({'Permit Approve By Administration', 'Permit Approve By Pre Approver'}, {'Permit Rejected By Supervisor'})"/>
+      <arc id="6132946496" source="({'Declaration Approve By Administration', 'Declaration Approve By Pre Approver'}, {'Declaration Approve By Supervisor', 'Declaration Rejected By Supervisor'})" target="Declaration Approve By Supervisor"/>
+      <arc id="6132985920" source="({'Synthetic Start'}, {'Declaration Submit By Employee', 'Declaration Saved By Employee', 'Permit Submit By Employee'})" target="Declaration Submit By Employee"/>
+      <arc id="6132987456" source="Synthetic Start" target="({'Permit Approve By Director', 'Declaration Rejected By Missing', 'Synthetic Start'}, {'Declaration Submit By Employee'})"/>
+      <arc id="6132988992" source="({'Declaration Approve By Pre Approver'}, {'Declaration Approve By Director', 'Declaration Rejected By Supervisor'})" target="Declaration Approve By Director"/>
+      <arc id="6133014592" source="({'Declaration Rejected By Missing'}, {'Declaration Submit By Employee', 'Synthetic End'})" target="Synthetic End"/>
+      <arc id="6133030976" source="Declaration Approve By Supervisor" target="({'Double Resubmission After Administrative Rejection', 'Declaration Rejected By Supervisor', 'Declaration Saved By Employee', 'Declaration Approve By Supervisor'}, {'Synthetic End'})"/>
+      <arc id="6133080128" source="({'Declaration Approve By Supervisor', 'Permit Approve By Director'}, {'Permit Rejected By Missing'})" target="Permit Rejected By Missing"/>
+      <arc id="6133058048" source="({'Permit Approve By Supervisor'}, {'Permit Rejected By Missing', 'Resubmission After Administrative Rejection', 'Permit Rejected By Director', 'Declaration Approve By Pre Approver'})" target="Resubmission After Administrative Rejection"/>
+      <arc id="6133016224" source="({'Declaration Approve By Supervisor'}, {'Permit Rejected By Missing', 'Declaration Rejected By Director'})" target="Permit Rejected By Missing"/>
+      <arc id="6133032608" source="({'End Trip'}, {'Permit Rejected By Budget Owner', 'Permit Rejected By Missing', 'Resubmission of Permits After Administrative Rejection', 'Double Resubmission After Administrative Rejection'})" target="Permit Rejected By Budget Owner"/>
+      <arc id="6132886112" source="Submit Reminder" target="end"/>
+      <arc id="6132946016" source="Synthetic Start" target="({'Permit Rejected By Missing', 'Permit Rejected By Employee', 'Synthetic Start'}, {'Permit Submit By Employee'})"/>
+      <arc id="6132986976" source="({'Permit Approve By Supervisor', 'Synthetic Start'}, {'Declaration Submit By Employee', 'Declaration Saved By Employee'})" target="Declaration Submit By Employee"/>
+      <arc id="6132988512" source="({'Declaration Submit By Employee'}, {'Declaration Rejected By Administration', 'Declaration Approve By Pre Approver', 'Declaration Approve By Administration', 'Declaration Rejected By Pre Approver', 'Permit Rejected By Missing'})" target="Declaration Approve By Administration"/>
+      <arc id="6133015648" source="({'Permit Approve By Supervisor'}, {'Declaration Submit By Employee', 'Declaration Saved By Employee', 'Resubmission After Administrative Rejection', 'Permit Rejected By Director'})" target="Declaration Submit By Employee"/>
+      <arc id="6133032032" source="({'End Trip'}, {'Permit Rejected By Budget Owner', 'Permit Rejected By Missing', 'Resubmission After Administrative Rejection', 'Resubmission of Permits After Administrative Rejection'})" target="Permit Rejected By Budget Owner"/>
+      <arc id="6133056608" source="({'Permit Rejected By Missing'}, {'Payment Handled', 'Permit Submit By Employee'})" target="Permit Submit By Employee"/>
+      <arc id="6133056512" source="({'Permit Rejected By Missing'}, {'Payment Handled', 'Permit Submit By Employee'})" target="Payment Handled"/>
+      <arc id="6133058144" source="({'Permit Approve By Supervisor'}, {'Permit Rejected By Missing', 'Resubmission After Administrative Rejection', 'Permit Rejected By Director', 'Declaration Approve By Pre Approver'})" target="Permit Rejected By Director"/>
+      <arc id="6133081184" source="({'Permit Approve By Pre Approver'}, {'Permit Approve By Director', 'Permit Rejected By Supervisor'})" target="Permit Approve By Director"/>
+      <arc id="6133057952" source="({'Permit Approve By Supervisor'}, {'Permit Rejected By Missing', 'Resubmission After Administrative Rejection', 'Permit Rejected By Director', 'Declaration Approve By Pre Approver'})" target="Permit Rejected By Missing"/>
+      <arc id="6133016128" source="Declaration Approve By Supervisor" target="({'Declaration Approve By Supervisor'}, {'Permit Rejected By Missing', 'Declaration Rejected By Director'})"/>
+      <arc id="6133032512" source="End Trip" target="({'End Trip'}, {'Permit Rejected By Budget Owner', 'Permit Rejected By Missing', 'Resubmission of Permits After Administrative Rejection', 'Double Resubmission After Administrative Rejection'})"/>
+      <arc id="6133081664" source="({'Permit Approve By Director', 'Declaration Rejected By Missing'}, {'Permit Rejected By Missing'})" target="Permit Rejected By Missing"/>
+      <arc id="6133056224" source="({'Permit Rejected By Missing'}, {'Permit Submit By Employee', 'Synthetic End'})" target="Synthetic End"/>
+      <arc id="6132920960" source="({'Declaration Submit By Employee', 'Declaration Approve By Budget Owner'}, {'Declaration Approve By Supervisor'})" target="Declaration Approve By Supervisor"/>
+      <arc id="6132922496" source="({'Declaration Approve By Administration'}, {'Declaration Rejected By Budget Owner', 'Declaration Approve By Budget Owner'})" target="Declaration Approve By Budget Owner"/>
+      <arc id="6132945536" source="({'Permit Approve By Administration'}, {'Permit Rejected By Budget Owner', 'Permit Approve By Supervisor', 'Permit Rejected By Supervisor'})" target="Permit Approve By Supervisor"/>
+      <arc id="6132947072" source="({'Permit Submit By Employee'}, {'Permit Approve By Supervisor', 'Permit Rejected By Administration', 'Permit Rejected By Pre Approver'})" target="Permit Rejected By Pre Approver"/>
+      <arc id="6132924032" source="({'Declaration Approve By Administration'}, {'Declaration Approve By Supervisor', 'Declaration Rejected By Supervisor', 'Declaration Rejected By Budget Owner'})" target="Declaration Approve By Supervisor"/>
+      <arc id="6132948608" source="({'Declaration Approve By Budget Owner', 'Declaration Approve By Pre Approver'}, {'Declaration Approve By Supervisor', 'Declaration Rejected By Supervisor'})" target="Declaration Approve By Supervisor"/>
+      <arc id="6132986496" source="Synthetic Start" target="({'Permit Approve By Supervisor', 'Declaration Rejected By Missing', 'Synthetic Start'}, {'Declaration Submit By Employee'})"/>
+      <arc id="6132988032" source="({'Permit Approve By Director', 'Synthetic Start'}, {'Declaration Submit By Employee', 'Declaration Saved By Employee'})" target="Declaration Saved By Employee"/>
+      <arc id="6132989568" source="({'Declaration Approve By Supervisor'}, {'Payment Handled', 'Declaration Rejected By Missing', 'Declaration Rejected By Director'})" target="Declaration Rejected By Director"/>
+      <arc id="6133015168" source="Permit Approve By Pre Approver" target="({'Permit Approve By Pre Approver', 'Permit Approve By Budget Owner'}, {'Permit Rejected By Supervisor'})"/>
+      <arc id="6133034144" source="({'Permit Rejected By Pre Approver', 'Permit Rejected By Budget Owner', 'Permit Rejected By Supervisor', 'Permit Rejected By Administration', 'Permit Rejected By Director'}, {'Permit Rejected By Employee'})" target="Permit Rejected By Employee"/>
+      <arc id="6133057856" source="Permit Approve By Supervisor" target="({'Permit Approve By Supervisor'}, {'Permit Rejected By Missing', 'Resubmission After Administrative Rejection', 'Permit Rejected By Director', 'Declaration Approve By Pre Approver'})"/>
+      <arc id="6133083296" source="({'Declaration Approve By Pre Approver'}, {'Declaration Approve By Director', 'Start Trip'})" target="Start Trip"/>
+      <arc id="6133056128" source="({'Permit Rejected By Missing'}, {'Permit Submit By Employee', 'Synthetic End'})" target="Permit Submit By Employee"/>
+      <arc id="6133059488" source="Permit Approve By Director" target="({'Declaration Approve By Supervisor', 'Permit Approve By Director'}, {'Permit Rejected By Missing'})"/>
+      <arc id="6132923552" source="({'Declaration Submit By Employee'}, {'Declaration Approve By Supervisor', 'Declaration Rejected By Pre Approver', 'Declaration Rejected By Administration'})" target="Declaration Approve By Supervisor"/>
+      <arc id="6132948128" source="({'Declaration Approve By Budget Owner'}, {'Declaration Rejected By Supervisor', 'Submit Payment Request'})" target="Declaration Rejected By Supervisor"/>
+      <arc id="6132886688" source="Resubmission of Permits After Administrative Rejection" target="({'Resubmission of Permits After Administrative Rejection'}, {'Resubmission of Permits After Internal Rejection'})"/>
+      <arc id="6132920480" source="Permit Approve By Budget Owner" target="({'Permit Submit By Employee', 'Permit Approve By Budget Owner'}, {'Permit Approve By Supervisor'})"/>
+      <arc id="6132922016" source="Resubmission After Self-Rejection" target="({'Declaration Submit By Employee', 'Resubmission After Self-Rejection'}, {'Declaration Approve By Administration'})"/>
+      <arc id="6132945056" source="Permit Approve By Pre Approver" target="({'Permit Approve By Administration', 'Permit Approve By Pre Approver'}, {'Permit Rejected By Supervisor'})"/>
+      <arc id="6132946592" source="({'Declaration Approve By Administration', 'Declaration Approve By Pre Approver'}, {'Declaration Approve By Supervisor', 'Declaration Rejected By Supervisor'})" target="Declaration Rejected By Supervisor"/>
+      <arc id="6132986016" source="({'Synthetic Start'}, {'Declaration Submit By Employee', 'Declaration Saved By Employee', 'Permit Submit By Employee'})" target="Declaration Saved By Employee"/>
+      <arc id="6132987552" source="({'Permit Approve By Director', 'Declaration Rejected By Missing', 'Synthetic Start'}, {'Declaration Submit By Employee'})" target="Declaration Submit By Employee"/>
+      <arc id="6132989088" source="({'Declaration Approve By Pre Approver'}, {'Declaration Approve By Director', 'Declaration Rejected By Supervisor'})" target="Declaration Rejected By Supervisor"/>
+      <arc id="6133017664" source="({'Payment Handled', 'Declaration Rejected By Supervisor', 'Declaration Rejected By Missing', 'Declaration Saved By Employee'}, {'Synthetic End'})" target="Synthetic End"/>
+      <arc id="6133034048" source="Permit Rejected By Director" target="({'Permit Rejected By Pre Approver', 'Permit Rejected By Budget Owner', 'Permit Rejected By Supervisor', 'Permit Rejected By Administration', 'Permit Rejected By Director'}, {'Permit Rejected By Employee'})"/>
+      <arc id="6133083200" source="({'Declaration Approve By Pre Approver'}, {'Declaration Approve By Director', 'Start Trip'})" target="Declaration Approve By Director"/>
+      <arc id="6133081472" source="Permit Approve By Director" target="({'Permit Approve By Director', 'Declaration Rejected By Missing'}, {'Permit Rejected By Missing'})"/>
+      <arc id="6133056032" source="Permit Rejected By Missing" target="({'Permit Rejected By Missing'}, {'Permit Submit By Employee', 'Synthetic End'})"/>
+      <arc id="6133059392" source="Declaration Approve By Supervisor" target="({'Declaration Approve By Supervisor', 'Permit Approve By Director'}, {'Permit Rejected By Missing'})"/>
+      <arc id="6132923072" source="Permit Approve By Budget Owner" target="({'Permit Approve By Budget Owner'}, {'Permit Approve By Supervisor', 'Permit Rejected By Supervisor'})"/>
+      <arc id="6132947648" source="Declaration Approve By Director" target="({'Declaration Approve By Director', 'Declaration Approve By Budget Owner'}, {'Submit Payment Request'})"/>
+      <arc id="6132886208" source="Start Trip" target="end"/>
+      <arc id="6132921536" source="Declaration Submit By Employee" target="({'Declaration Submit By Employee', 'Resubmission After Administrative Rejection'}, {'Declaration Approve By Administration'})"/>
+      <arc id="6132946112" source="({'Permit Rejected By Missing', 'Permit Rejected By Employee', 'Synthetic Start'}, {'Permit Submit By Employee'})" target="Permit Submit By Employee"/>
+      <arc id="6132987072" source="({'Permit Approve By Supervisor', 'Synthetic Start'}, {'Declaration Submit By Employee', 'Declaration Saved By Employee'})" target="Declaration Saved By Employee"/>
+      <arc id="6132988608" source="({'Declaration Submit By Employee'}, {'Declaration Rejected By Administration', 'Declaration Approve By Pre Approver', 'Declaration Approve By Administration', 'Declaration Rejected By Pre Approver', 'Permit Rejected By Missing'})" target="Declaration Rejected By Pre Approver"/>
+      <arc id="6133015744" source="({'Permit Approve By Supervisor'}, {'Declaration Submit By Employee', 'Declaration Saved By Employee', 'Resubmission After Administrative Rejection', 'Permit Rejected By Director'})" target="Declaration Saved By Employee"/>
+      <arc id="6133017280" source="Payment Handled" target="({'Payment Handled', 'Declaration Rejected By Supervisor', 'Declaration Rejected By Missing', 'Declaration Saved By Employee'}, {'Synthetic End'})"/>
+      <arc id="6133032128" source="({'End Trip'}, {'Permit Rejected By Budget Owner', 'Permit Rejected By Missing', 'Resubmission After Administrative Rejection', 'Resubmission of Permits After Administrative Rejection'})" target="Permit Rejected By Missing"/>
+      <arc id="6133057664" source="({'Declaration Submit By Employee'}, {'Declaration Approve By Director', 'Declaration Rejected By Administration', 'Permit Rejected By Missing', 'Declaration Rejected By Pre Approver', 'Declaration Approve By Administration'})" target="Declaration Approve By Administration"/>
+      <arc id="6132885728" source="start" target="End Trip"/>
+      <arc id="6132887264" source="Resubmission After Administrative Rejection" target="({'Resubmission After Administrative Rejection'}, {'Resubmission After Self-Rejection'})"/>
+      <arc id="6132924128" source="({'Declaration Approve By Administration'}, {'Declaration Approve By Supervisor', 'Declaration Rejected By Supervisor', 'Declaration Rejected By Budget Owner'})" target="Declaration Rejected By Supervisor"/>
+      <arc id="6132945632" source="({'Permit Approve By Administration'}, {'Permit Rejected By Budget Owner', 'Permit Approve By Supervisor', 'Permit Rejected By Supervisor'})" target="Permit Rejected By Supervisor"/>
+      <arc id="6132948704" source="({'Declaration Approve By Budget Owner', 'Declaration Approve By Pre Approver'}, {'Declaration Approve By Supervisor', 'Declaration Rejected By Supervisor'})" target="Declaration Rejected By Supervisor"/>
+      <arc id="6132986592" source="({'Permit Approve By Supervisor', 'Declaration Rejected By Missing', 'Synthetic Start'}, {'Declaration Submit By Employee'})" target="Declaration Submit By Employee"/>
+      <arc id="6133015264" source="Permit Approve By Budget Owner" target="({'Permit Approve By Pre Approver', 'Permit Approve By Budget Owner'}, {'Permit Rejected By Supervisor'})"/>
+      <arc id="6133018336" source="Double Resubmission After Administrative Rejection" target="({'Double Resubmission After Administrative Rejection', 'Declaration Rejected By Supervisor', 'Declaration Saved By Employee', 'Declaration Approve By Supervisor'}, {'Synthetic End'})"/>
+      <arc id="6133031648" source="Submit Payment Request" target="({'Double Resubmission After Administrative Rejection', 'Declaration Saved By Employee', 'Declaration Rejected By Missing', 'Declaration Rejected By Supervisor', 'Submit Payment Request'}, {'Synthetic End'})"/>
+      <arc id="6133033184" source="({'Permit Approve By Supervisor'}, {'Declaration Saved By Employee', 'Resubmission After Administrative Rejection', 'Declaration Approve By Pre Approver', 'Permit Rejected By Director'})" target="Declaration Saved By Employee"/>
+      <arc id="6133057568" source="({'Declaration Submit By Employee'}, {'Declaration Approve By Director', 'Declaration Rejected By Administration', 'Permit Rejected By Missing', 'Declaration Rejected By Pre Approver', 'Declaration Approve By Administration'})" target="Declaration Rejected By Pre Approver"/>
+      <arc id="6133081280" source="({'Permit Approve By Pre Approver'}, {'Permit Approve By Director', 'Permit Rejected By Supervisor'})" target="Permit Rejected By Supervisor"/>
+      <arc id="6133059200" source="({'Declaration Approve By Supervisor', 'Permit Approve By Supervisor'}, {'Permit Rejected By Missing'})" target="Permit Rejected By Missing"/>
+      <arc id="6133082912" source="({'Declaration Rejected By Supervisor', 'Declaration Rejected By Budget Owner', 'Synthetic Start'}, {'End Trip'})" target="End Trip"/>
+      <arc id="6133057472" source="({'Declaration Submit By Employee'}, {'Declaration Approve By Director', 'Declaration Rejected By Administration', 'Permit Rejected By Missing', 'Declaration Rejected By Pre Approver', 'Declaration Approve By Administration'})" target="Permit Rejected By Missing"/>
+      <arc id="6132886784" source="({'Resubmission of Permits After Administrative Rejection'}, {'Resubmission of Permits After Internal Rejection'})" target="Resubmission of Permits After Internal Rejection"/>
+      <arc id="6132920576" source="({'Permit Submit By Employee', 'Permit Approve By Budget Owner'}, {'Permit Approve By Supervisor'})" target="Permit Approve By Supervisor"/>
+      <arc id="6132922112" source="({'Declaration Submit By Employee', 'Resubmission After Self-Rejection'}, {'Declaration Approve By Administration'})" target="Declaration Approve By Administration"/>
+      <arc id="6132945152" source="({'Permit Approve By Administration', 'Permit Approve By Pre Approver'}, {'Permit Rejected By Supervisor'})" target="Permit Rejected By Supervisor"/>
+      <arc id="6132923648" source="({'Declaration Submit By Employee'}, {'Declaration Approve By Supervisor', 'Declaration Rejected By Pre Approver', 'Declaration Rejected By Administration'})" target="Declaration Rejected By Pre Approver"/>
+      <arc id="6132948224" source="({'Declaration Approve By Budget Owner'}, {'Declaration Rejected By Supervisor', 'Submit Payment Request'})" target="Submit Payment Request"/>
+      <arc id="6132986112" source="({'Synthetic Start'}, {'Declaration Submit By Employee', 'Declaration Saved By Employee', 'Permit Submit By Employee'})" target="Permit Submit By Employee"/>
+      <arc id="6133014784" source="Declaration Rejected By Missing" target="({'Declaration Rejected By Missing'}, {'Start Trip', 'Synthetic End'})"/>
+      <arc id="6133016320" source="({'Declaration Approve By Supervisor'}, {'Permit Rejected By Missing', 'Declaration Rejected By Director'})" target="Declaration Rejected By Director"/>
+      <arc id="6133017856" source="Double Resubmission After Administrative Rejection" target="({'Double Resubmission After Administrative Rejection', 'Declaration Rejected By Supervisor', 'Permit Rejected By Missing'}, {'Synthetic End'})"/>
+      <arc id="6133055744" source="({'Permit Submit By Employee'}, {'Permit Rejected By Administration', 'Permit Approve By Administration', 'Permit Approve By Director', 'Permit Rejected By Pre Approver'})" target="Permit Approve By Director"/>
+      <arc id="6133059104" source="Permit Approve By Supervisor" target="({'Declaration Approve By Supervisor', 'Permit Approve By Supervisor'}, {'Permit Rejected By Missing'})"/>
+      <arc id="6133033664" source="Permit Rejected By Pre Approver" target="({'Permit Rejected By Pre Approver', 'Permit Rejected By Budget Owner', 'Permit Rejected By Supervisor', 'Permit Rejected By Administration', 'Permit Rejected By Director'}, {'Permit Rejected By Employee'})"/>
+      <arc id="6133082816" source="Synthetic Start" target="({'Declaration Rejected By Supervisor', 'Declaration Rejected By Budget Owner', 'Synthetic Start'}, {'End Trip'})"/>
+      <arc id="6133057376" source="({'Declaration Submit By Employee'}, {'Declaration Approve By Director', 'Declaration Rejected By Administration', 'Permit Rejected By Missing', 'Declaration Rejected By Pre Approver', 'Declaration Approve By Administration'})" target="Declaration Rejected By Administration"/>
+      <arc id="6132886304" source="Synthetic End" target="end"/>
+      <arc id="6132921632" source="Resubmission After Administrative Rejection" target="({'Declaration Submit By Employee', 'Resubmission After Administrative Rejection'}, {'Declaration Approve By Administration'})"/>
+      <arc id="6132947744" source="Declaration Approve By Budget Owner" target="({'Declaration Approve By Director', 'Declaration Approve By Budget Owner'}, {'Submit Payment Request'})"/>
+      <arc id="6132923168" source="({'Permit Approve By Budget Owner'}, {'Permit Approve By Supervisor', 'Permit Rejected By Supervisor'})" target="Permit Approve By Supervisor"/>
+      <arc id="6132988704" source="({'Declaration Submit By Employee'}, {'Declaration Rejected By Administration', 'Declaration Approve By Pre Approver', 'Declaration Approve By Administration', 'Declaration Rejected By Pre Approver', 'Permit Rejected By Missing'})" target="Permit Rejected By Missing"/>
+      <arc id="6133015840" source="({'Permit Approve By Supervisor'}, {'Declaration Submit By Employee', 'Declaration Saved By Employee', 'Resubmission After Administrative Rejection', 'Permit Rejected By Director'})" target="Resubmission After Administrative Rejection"/>
+      <arc id="6133017376" source="Declaration Rejected By Supervisor" target="({'Payment Handled', 'Declaration Rejected By Supervisor', 'Declaration Rejected By Missing', 'Declaration Saved By Employee'}, {'Synthetic End'})"/>
+      <arc id="6133032224" source="({'End Trip'}, {'Permit Rejected By Budget Owner', 'Permit Rejected By Missing', 'Resubmission After Administrative Rejection', 'Resubmission of Permits After Administrative Rejection'})" target="Resubmission After Administrative Rejection"/>
+      <arc id="6133033760" source="Permit Rejected By Budget Owner" target="({'Permit Rejected By Pre Approver', 'Permit Rejected By Budget Owner', 'Permit Rejected By Supervisor', 'Permit Rejected By Administration', 'Permit Rejected By Director'}, {'Permit Rejected By Employee'})"/>
+      <arc id="6133055648" source="({'Permit Submit By Employee'}, {'Permit Rejected By Administration', 'Permit Approve By Administration', 'Permit Approve By Director', 'Permit Rejected By Pre Approver'})" target="Permit Approve By Administration"/>
+      <arc id="6133081088" source="Permit Approve By Pre Approver" target="({'Permit Approve By Pre Approver'}, {'Permit Approve By Director', 'Permit Rejected By Supervisor'})"/>
+      <arc id="6133059008" source="Declaration Approve By Supervisor" target="({'Declaration Approve By Supervisor', 'Permit Approve By Supervisor'}, {'Permit Rejected By Missing'})"/>
+      <arc id="6133082720" source="Declaration Rejected By Budget Owner" target="({'Declaration Rejected By Supervisor', 'Declaration Rejected By Budget Owner', 'Synthetic Start'}, {'End Trip'})"/>
+      <arc id="6133057280" source="({'Declaration Submit By Employee'}, {'Declaration Approve By Director', 'Declaration Rejected By Administration', 'Permit Rejected By Missing', 'Declaration Rejected By Pre Approver', 'Declaration Approve By Administration'})" target="Declaration Approve By Director"/>
+      <arc id="6132922688" source="Permit Approve By Administration" target="({'Permit Approve By Administration'}, {'Permit Rejected By Budget Owner', 'Permit Approve By Budget Owner'})"/>
+      <arc id="6132947264" source="Declaration Approve By Director" target="({'Declaration Approve By Director'}, {'Declaration Rejected By Missing', 'Submit Payment Request'})"/>
+      <arc id="6132924224" source="({'Declaration Approve By Administration'}, {'Declaration Approve By Supervisor', 'Declaration Rejected By Supervisor', 'Declaration Rejected By Budget Owner'})" target="Declaration Rejected By Budget Owner"/>
+      <arc id="6132885824" source="start" target="Start Trip"/>
+      <arc id="6132887360" source="({'Resubmission After Administrative Rejection'}, {'Resubmission After Self-Rejection'})" target="Resubmission After Self-Rejection"/>
+      <arc id="6132921152" source="Resubmission of Permits After Internal Rejection" target="({'Resubmission of Permits After Internal Rejection', 'Permit Submit By Employee'}, {'Permit Approve By Administration'})"/>
+      <arc id="6132988224" source="Declaration Submit By Employee" target="({'Declaration Submit By Employee'}, {'Declaration Rejected By Administration', 'Declaration Approve By Pre Approver', 'Declaration Approve By Administration', 'Declaration Rejected By Pre Approver', 'Permit Rejected By Missing'})"/>
+      <arc id="6132989760" source="Declaration Rejected By Missing" target="({'Declaration Rejected By Missing'}, {'Declaration Submit By Employee', 'Synthetic End'})"/>
+      <arc id="6133015360" source="({'Permit Approve By Pre Approver', 'Permit Approve By Budget Owner'}, {'Permit Rejected By Supervisor'})" target="Permit Rejected By Supervisor"/>
+      <arc id="6133016896" source="Declaration Rejected By Supervisor" target="({'Declaration Rejected By Supervisor'}, {'Synthetic End', 'End Trip'})"/>
+      <arc id="6133055552" source="({'Permit Submit By Employee'}, {'Permit Rejected By Administration', 'Permit Approve By Administration', 'Permit Approve By Director', 'Permit Rejected By Pre Approver'})" target="Permit Rejected By Administration"/>
+      <arc id="6133082624" source="Declaration Rejected By Supervisor" target="({'Declaration Rejected By Supervisor', 'Declaration Rejected By Budget Owner', 'Synthetic Start'}, {'End Trip'})"/>
+      <arc id="6133057184" source="Declaration Submit By Employee" target="({'Declaration Submit By Employee'}, {'Declaration Approve By Director', 'Declaration Rejected By Administration', 'Permit Rejected By Missing', 'Declaration Rejected By Pre Approver', 'Declaration Approve By Administration'})"/>
+      <arc id="6133031744" source="({'Double Resubmission After Administrative Rejection', 'Declaration Saved By Employee', 'Declaration Rejected By Missing', 'Declaration Rejected By Supervisor', 'Submit Payment Request'}, {'Synthetic End'})" target="Synthetic End"/>
+      <arc id="6133080896" source="({'Permit Approve By Supervisor', 'Declaration Rejected By Missing'}, {'Permit Rejected By Missing'})" target="Permit Rejected By Missing"/>
+      <arc id="6132946784" source="Permit Submit By Employee" target="({'Permit Submit By Employee'}, {'Permit Approve By Supervisor', 'Permit Rejected By Administration', 'Permit Rejected By Pre Approver'})"/>
+      <arc id="6132923744" source="({'Declaration Submit By Employee'}, {'Declaration Approve By Supervisor', 'Declaration Rejected By Pre Approver', 'Declaration Rejected By Administration'})" target="Declaration Rejected By Administration"/>
+      <arc id="6132987744" source="Permit Approve By Director" target="({'Permit Approve By Director', 'Synthetic Start'}, {'Declaration Submit By Employee', 'Declaration Saved By Employee'})"/>
+      <arc id="6132989280" source="Declaration Approve By Supervisor" target="({'Declaration Approve By Supervisor'}, {'Payment Handled', 'Declaration Rejected By Missing', 'Declaration Rejected By Director'})"/>
+      <arc id="6133014880" source="({'Declaration Rejected By Missing'}, {'Start Trip', 'Synthetic End'})" target="Start Trip"/>
+      <arc id="6133017952" source="Declaration Rejected By Supervisor" target="({'Double Resubmission After Administrative Rejection', 'Declaration Rejected By Supervisor', 'Permit Rejected By Missing'}, {'Synthetic End'})"/>
+      <arc id="6133031264" source="Double Resubmission After Administrative Rejection" target="({'Double Resubmission After Administrative Rejection', 'Declaration Saved By Employee', 'Declaration Rejected By Missing', 'Declaration Rejected By Supervisor', 'Submit Payment Request'}, {'Synthetic End'})"/>
+      <arc id="6133032800" source="({'End Trip'}, {'Permit Rejected By Budget Owner', 'Permit Rejected By Missing', 'Resubmission of Permits After Administrative Rejection', 'Double Resubmission After Administrative Rejection'})" target="Resubmission of Permits After Administrative Rejection"/>
+      <arc id="6133034336" source="Permit Submit By Employee" target="({'Permit Submit By Employee'}, {'Permit Approve By Administration', 'Permit Approve By Pre Approver', 'Permit Rejected By Administration', 'Permit Rejected By Pre Approver'})"/>
+      <arc id="6133055840" source="({'Permit Submit By Employee'}, {'Permit Rejected By Administration', 'Permit Approve By Administration', 'Permit Approve By Director', 'Permit Rejected By Pre Approver'})" target="Permit Rejected By Pre Approver"/>
+      <arc id="6133058816" source="({'Declaration Rejected By Missing', 'Permit Approve By Pre Approver', 'Permit Rejected By Administration', 'Declaration Approve By Pre Approver'}, {'Start Trip'})" target="Start Trip"/>
+      <arc id="6133033376" source="({'Permit Approve By Supervisor'}, {'Declaration Saved By Employee', 'Resubmission After Administrative Rejection', 'Declaration Approve By Pre Approver', 'Permit Rejected By Director'})" target="Declaration Approve By Pre Approver"/>
+      <arc id="6133080800" source="Declaration Rejected By Missing" target="({'Permit Approve By Supervisor', 'Declaration Rejected By Missing'}, {'Permit Rejected By Missing'})"/>
+      <arc id="6132886400" source="End Trip" target="end"/>
+      <arc id="6132921728" source="({'Declaration Submit By Employee', 'Resubmission After Administrative Rejection'}, {'Declaration Approve By Administration'})" target="Declaration Approve By Administration"/>
+      <arc id="6132923264" source="({'Permit Approve By Budget Owner'}, {'Permit Approve By Supervisor', 'Permit Rejected By Supervisor'})" target="Permit Rejected By Supervisor"/>
+      <arc id="6132946304" source="Declaration Approve By Administration" target="({'Declaration Approve By Administration', 'Declaration Approve By Pre Approver'}, {'Declaration Approve By Supervisor', 'Declaration Rejected By Supervisor'})"/>
+      <arc id="6132947840" source="({'Declaration Approve By Director', 'Declaration Approve By Budget Owner'}, {'Submit Payment Request'})" target="Submit Payment Request"/>
+      <arc id="6132987264" source="Permit Approve By Director" target="({'Permit Approve By Director', 'Declaration Rejected By Missing', 'Synthetic Start'}, {'Declaration Submit By Employee'})"/>
+      <arc id="6133015936" source="({'Permit Approve By Supervisor'}, {'Declaration Submit By Employee', 'Declaration Saved By Employee', 'Resubmission After Administrative Rejection', 'Permit Rejected By Director'})" target="Permit Rejected By Director"/>
+      <arc id="6133017472" source="Declaration Rejected By Missing" target="({'Payment Handled', 'Declaration Rejected By Supervisor', 'Declaration Rejected By Missing', 'Declaration Saved By Employee'}, {'Synthetic End'})"/>
+      <arc id="6133032320" source="({'End Trip'}, {'Permit Rejected By Budget Owner', 'Permit Rejected By Missing', 'Resubmission After Administrative Rejection', 'Resubmission of Permits After Administrative Rejection'})" target="Resubmission of Permits After Administrative Rejection"/>
+      <arc id="6133033856" source="Permit Rejected By Supervisor" target="({'Permit Rejected By Pre Approver', 'Permit Rejected By Budget Owner', 'Permit Rejected By Supervisor', 'Permit Rejected By Administration', 'Permit Rejected By Director'}, {'Permit Rejected By Employee'})"/>
+      <arc id="6133058720" source="Declaration Approve By Pre Approver" target="({'Declaration Rejected By Missing', 'Permit Approve By Pre Approver', 'Permit Rejected By Administration', 'Declaration Approve By Pre Approver'}, {'Start Trip'})"/>
+      <arc id="6133033280" source="({'Permit Approve By Supervisor'}, {'Declaration Saved By Employee', 'Resubmission After Administrative Rejection', 'Declaration Approve By Pre Approver', 'Permit Rejected By Director'})" target="Resubmission After Administrative Rejection"/>
+      <arc id="6133082432" source="({'Start Trip'}, {'Declaration Rejected By Supervisor', 'Declaration Rejected By Pre Approver'})" target="Declaration Rejected By Pre Approver"/>
+      <arc id="6133031552" source="Declaration Rejected By Supervisor" target="({'Double Resubmission After Administrative Rejection', 'Declaration Saved By Employee', 'Declaration Rejected By Missing', 'Declaration Rejected By Supervisor', 'Submit Payment Request'}, {'Synthetic End'})"/>
+      <arc id="6133080704" source="Permit Approve By Supervisor" target="({'Permit Approve By Supervisor', 'Declaration Rejected By Missing'}, {'Permit Rejected By Missing'})"/>
+      <arc id="6133083104" source="Declaration Approve By Pre Approver" target="({'Declaration Approve By Pre Approver'}, {'Declaration Approve By Director', 'Start Trip'})"/>
+      <arc id="6133018528" source="Declaration Saved By Employee" target="({'Double Resubmission After Administrative Rejection', 'Declaration Rejected By Supervisor', 'Declaration Saved By Employee', 'Declaration Approve By Supervisor'}, {'Synthetic End'})"/>
+      <arc id="6133034912" source="Permit Submit By Employee" target="({'Permit Submit By Employee'}, {'Permit Rejected By Administration', 'Permit Approve By Administration', 'Permit Approve By Director', 'Permit Rejected By Pre Approver'})"/>
+      <arc id="6132885920" source="start" target="Synthetic Start"/>
+      <arc id="6132921248" source="Permit Submit By Employee" target="({'Resubmission of Permits After Internal Rejection', 'Permit Submit By Employee'}, {'Permit Approve By Administration'})"/>
+      <arc id="6132945824" source="Permit Rejected By Missing" target="({'Permit Rejected By Missing', 'Permit Rejected By Employee', 'Synthetic Start'}, {'Permit Submit By Employee'})"/>
+      <arc id="6132922784" source="({'Permit Approve By Administration'}, {'Permit Rejected By Budget Owner', 'Permit Approve By Budget Owner'})" target="Permit Rejected By Budget Owner"/>
+      <arc id="6132947360" source="({'Declaration Approve By Director'}, {'Declaration Rejected By Missing', 'Submit Payment Request'})" target="Declaration Rejected By Missing"/>
+      <arc id="6132948896" source="Synthetic Start" target="({'Synthetic Start'}, {'Declaration Submit By Employee', 'Declaration Saved By Employee', 'Permit Submit By Employee'})"/>
+      <arc id="6132986784" source="Permit Approve By Supervisor" target="({'Permit Approve By Supervisor', 'Synthetic Start'}, {'Declaration Submit By Employee', 'Declaration Saved By Employee'})"/>
+      <arc id="6132988320" source="({'Declaration Submit By Employee'}, {'Declaration Rejected By Administration', 'Declaration Approve By Pre Approver', 'Declaration Approve By Administration', 'Declaration Rejected By Pre Approver', 'Permit Rejected By Missing'})" target="Declaration Rejected By Administration"/>
+      <arc id="6132989856" source="({'Declaration Rejected By Missing'}, {'Declaration Submit By Employee', 'Synthetic End'})" target="Declaration Submit By Employee"/>
+      <arc id="6133016992" source="({'Declaration Rejected By Supervisor'}, {'Synthetic End', 'End Trip'})" target="Synthetic End"/>
+      <arc id="6133032896" source="({'End Trip'}, {'Permit Rejected By Budget Owner', 'Permit Rejected By Missing', 'Resubmission of Permits After Administrative Rejection', 'Double Resubmission After Administrative Rejection'})" target="Double Resubmission After Administrative Rejection"/>
+      <arc id="6133058624" source="Permit Rejected By Administration" target="({'Declaration Rejected By Missing', 'Permit Approve By Pre Approver', 'Permit Rejected By Administration', 'Declaration Approve By Pre Approver'}, {'Start Trip'})"/>
+      <arc id="6133082336" source="({'Start Trip'}, {'Declaration Rejected By Supervisor', 'Declaration Rejected By Pre Approver'})" target="Declaration Rejected By Supervisor"/>
+      <arc id="6133056896" source="Declaration Saved By Employee" target="({'Declaration Submit By Employee', 'Declaration Saved By Employee'}, {'Permit Rejected By Missing'})"/>
+      <arc id="6133031456" source="Declaration Rejected By Missing" target="({'Double Resubmission After Administrative Rejection', 'Declaration Saved By Employee', 'Declaration Rejected By Missing', 'Declaration Rejected By Supervisor', 'Submit Payment Request'}, {'Synthetic End'})"/>
+      <arc id="6133018432" source="Declaration Rejected By Supervisor" target="({'Double Resubmission After Administrative Rejection', 'Declaration Rejected By Supervisor', 'Declaration Saved By Employee', 'Declaration Approve By Supervisor'}, {'Synthetic End'})"/>
+      <arc id="6132948416" source="Declaration Approve By Budget Owner" target="({'Declaration Approve By Budget Owner', 'Declaration Approve By Pre Approver'}, {'Declaration Approve By Supervisor', 'Declaration Rejected By Supervisor'})"/>
+      <arc id="6132886976" source="Payment Handled" target="({'Payment Handled'}, {'Double Resubmission After Administrative Rejection'})"/>
+      <arc id="6132920768" source="Declaration Submit By Employee" target="({'Declaration Submit By Employee', 'Declaration Approve By Budget Owner'}, {'Declaration Approve By Supervisor'})"/>
+      <arc id="6132922304" source="Declaration Approve By Administration" target="({'Declaration Approve By Administration'}, {'Declaration Rejected By Budget Owner', 'Declaration Approve By Budget Owner'})"/>
+      <arc id="6132945344" source="Permit Approve By Administration" target="({'Permit Approve By Administration'}, {'Permit Rejected By Budget Owner', 'Permit Approve By Supervisor', 'Permit Rejected By Supervisor'})"/>
+      <arc id="6132946880" source="({'Permit Submit By Employee'}, {'Permit Approve By Supervisor', 'Permit Rejected By Administration', 'Permit Rejected By Pre Approver'})" target="Permit Approve By Supervisor"/>
+      <arc id="6132986304" source="Permit Approve By Supervisor" target="({'Permit Approve By Supervisor', 'Declaration Rejected By Missing', 'Synthetic Start'}, {'Declaration Submit By Employee'})"/>
+      <arc id="6132987840" source="Synthetic Start" target="({'Permit Approve By Director', 'Synthetic Start'}, {'Declaration Submit By Employee', 'Declaration Saved By Employee'})"/>
+      <arc id="6132989376" source="({'Declaration Approve By Supervisor'}, {'Payment Handled', 'Declaration Rejected By Missing', 'Declaration Rejected By Director'})" target="Payment Handled"/>
+      <arc id="6133014976" source="({'Declaration Rejected By Missing'}, {'Start Trip', 'Synthetic End'})" target="Synthetic End"/>
+      <arc id="6133016704" source="({'Declaration Approve By Supervisor'}, {'Synthetic End', 'Declaration Rejected By Director'})" target="Declaration Rejected By Director"/>
+      <arc id="6133033088" source="Permit Approve By Supervisor" target="({'Permit Approve By Supervisor'}, {'Declaration Saved By Employee', 'Resubmission After Administrative Rejection', 'Declaration Approve By Pre Approver', 'Permit Rejected By Director'})"/>
+      <arc id="6133056800" source="Declaration Submit By Employee" target="({'Declaration Submit By Employee', 'Declaration Saved By Employee'}, {'Permit Rejected By Missing'})"/>
+      <arc id="6133082240" source="Start Trip" target="({'Start Trip'}, {'Declaration Rejected By Supervisor', 'Declaration Rejected By Pre Approver'})"/>
+      <arc id="6133031360" source="Declaration Saved By Employee" target="({'Double Resubmission After Administrative Rejection', 'Declaration Saved By Employee', 'Declaration Rejected By Missing', 'Declaration Rejected By Supervisor', 'Submit Payment Request'}, {'Synthetic End'})"/>
+      <arc id="6133080512" source="({'Declaration Approve By Supervisor', 'Declaration Saved By Employee'}, {'Permit Rejected By Missing'})" target="Permit Rejected By Missing"/>
+      <arc id="6133082048" source="({'Declaration Saved By Employee', 'Declaration Rejected By Missing'}, {'Permit Rejected By Missing'})" target="Permit Rejected By Missing"/>
+      <arc id="6133034720" source="({'Permit Submit By Employee'}, {'Permit Approve By Administration', 'Permit Approve By Pre Approver', 'Permit Rejected By Administration', 'Permit Rejected By Pre Approver'})" target="Permit Rejected By Pre Approver"/>
+      <arc id="6133058432" source="Declaration Rejected By Missing" target="({'Declaration Rejected By Missing', 'Permit Approve By Pre Approver', 'Permit Rejected By Administration', 'Declaration Approve By Pre Approver'}, {'Start Trip'})"/>
+      <arc id="6132946400" source="Declaration Approve By Pre Approver" target="({'Declaration Approve By Administration', 'Declaration Approve By Pre Approver'}, {'Declaration Approve By Supervisor', 'Declaration Rejected By Supervisor'})"/>
+      <arc id="6132886496" source="Double Resubmission After Administrative Rejection" target="end"/>
+      <arc id="6132987360" source="Declaration Rejected By Missing" target="({'Permit Approve By Director', 'Declaration Rejected By Missing', 'Synthetic Start'}, {'Declaration Submit By Employee'})"/>
+      <arc id="6132988896" source="Declaration Approve By Pre Approver" target="({'Declaration Approve By Pre Approver'}, {'Declaration Approve By Director', 'Declaration Rejected By Supervisor'})"/>
+      <arc id="6133016608" source="({'Declaration Approve By Supervisor'}, {'Synthetic End', 'Declaration Rejected By Director'})" target="Synthetic End"/>
+      <arc id="6133017568" source="Declaration Saved By Employee" target="({'Payment Handled', 'Declaration Rejected By Supervisor', 'Declaration Rejected By Missing', 'Declaration Saved By Employee'}, {'Synthetic End'})"/>
+      <arc id="6133033952" source="Permit Rejected By Administration" target="({'Permit Rejected By Pre Approver', 'Permit Rejected By Budget Owner', 'Permit Rejected By Supervisor', 'Permit Rejected By Administration', 'Permit Rejected By Director'}, {'Permit Rejected By Employee'})"/>
+      <arc id="6133056992" source="({'Declaration Submit By Employee', 'Declaration Saved By Employee'}, {'Permit Rejected By Missing'})" target="Permit Rejected By Missing"/>
+      <arc id="6133058528" source="Permit Approve By Pre Approver" target="({'Declaration Rejected By Missing', 'Permit Approve By Pre Approver', 'Permit Rejected By Administration', 'Declaration Approve By Pre Approver'}, {'Start Trip'})"/>
+      <arc id="6133081568" source="Declaration Rejected By Missing" target="({'Permit Approve By Director', 'Declaration Rejected By Missing'}, {'Permit Rejected By Missing'})"/>
+      <arc id="6133080416" source="Declaration Saved By Employee" target="({'Declaration Approve By Supervisor', 'Declaration Saved By Employee'}, {'Permit Rejected By Missing'})"/>
+      <arc id="6133034624" source="({'Permit Submit By Employee'}, {'Permit Approve By Administration', 'Permit Approve By Pre Approver', 'Permit Rejected By Administration', 'Permit Rejected By Pre Approver'})" target="Permit Rejected By Administration"/>
+      <arc id="6133016512" source="Declaration Approve By Supervisor" target="({'Declaration Approve By Supervisor'}, {'Synthetic End', 'Declaration Rejected By Director'})"/>
+    </page>
+    <finalmarkings>
+      <marking>
+        <place idref="end">
+          <text>1</text>
+        </place>
+        <place idref="({'Start Trip'}, {'Declaration Rejected By Supervisor', 'Declaration Rejected By Pre Approver'})">
+          <text>1</text>
+        </place>
+        <place idref="({'End Trip'}, {'Permit Rejected By Budget Owner', 'Permit Rejected By Missing', 'Resubmission After Administrative Rejection', 'Resubmission of Permits After Administrative Rejection'})">
+          <text>1</text>
+        </place>
+        <place idref="({'End Trip'}, {'Permit Rejected By Budget Owner', 'Permit Rejected By Missing', 'Resubmission of Permits After Administrative Rejection', 'Double Resubmission After Administrative Rejection'})">
+          <text>1</text>
+        </place>
+        <place idref="({'Double Resubmission After Administrative Rejection', 'Declaration Rejected By Supervisor', 'Declaration Saved By Employee', 'Declaration Approve By Supervisor'}, {'Synthetic End'})">
+          <text>1</text>
+        </place>
+        <place idref="({'Double Resubmission After Administrative Rejection', 'Declaration Rejected By Supervisor', 'Permit Rejected By Missing'}, {'Synthetic End'})">
+          <text>1</text>
+        </place>
+        <place idref="({'Double Resubmission After Administrative Rejection', 'Declaration Saved By Employee', 'Declaration Rejected By Missing', 'Declaration Rejected By Supervisor', 'Submit Payment Request'}, {'Synthetic End'})">
+          <text>1</text>
+        </place>
+      </marking>
+    </finalmarkings>
+  </net>
+</pnml>

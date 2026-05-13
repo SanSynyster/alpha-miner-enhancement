@@ -1,0 +1,126 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<pnml>
+  <net id="alpha_classic_net_1745962614.649503" type="http://www.pnml.org/version-2009/grammar/pnmlcoremodel">
+    <name>
+      <text>alpha_classic_net_1745962614.649503</text>
+    </name>
+    <page id="n0">
+      <place id="start">
+        <name>
+          <text>start</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+      </place>
+      <place id="({'Payment Triggering', 'Administrative Rejections'}, {'Unclassified'})">
+        <name>
+          <text>({'Payment Triggering', 'Administrative Rejections'}, {'Unclassified'})</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+      </place>
+      <place id="({'Unclassified'}, {'Initial Application'})">
+        <name>
+          <text>({'Unclassified'}, {'Initial Application'})</text>
+        </name>
+      </place>
+      <place id="({'Initial Application'}, {'Initial Evaluation', 'Administrative Rejections'})">
+        <name>
+          <text>({'Initial Application'}, {'Initial Evaluation', 'Administrative Rejections'})</text>
+        </name>
+      </place>
+      <place id="end">
+        <name>
+          <text>end</text>
+        </name>
+      </place>
+      <transition id="Budget Review &amp; Decision">
+        <name>
+          <text>Budget Review &amp; Decision</text>
+        </name>
+      </transition>
+      <transition id="Supervisor Approvals">
+        <name>
+          <text>Supervisor Approvals</text>
+        </name>
+      </transition>
+      <transition id="Final Budget Owner Rejection">
+        <name>
+          <text>Final Budget Owner Rejection</text>
+        </name>
+      </transition>
+      <transition id="Initial Evaluation">
+        <name>
+          <text>Initial Evaluation</text>
+        </name>
+      </transition>
+      <transition id="Preliminary Data Review">
+        <name>
+          <text>Preliminary Data Review</text>
+        </name>
+      </transition>
+      <transition id="Initial Application">
+        <name>
+          <text>Initial Application</text>
+        </name>
+      </transition>
+      <transition id="Administrative Rejections">
+        <name>
+          <text>Administrative Rejections</text>
+        </name>
+      </transition>
+      <transition id="Director Approvals">
+        <name>
+          <text>Director Approvals</text>
+        </name>
+      </transition>
+      <transition id="Unclassified">
+        <name>
+          <text>Unclassified</text>
+        </name>
+      </transition>
+      <transition id="Supervisor Level Rejections">
+        <name>
+          <text>Supervisor Level Rejections</text>
+        </name>
+      </transition>
+      <transition id="Administrative Actions">
+        <name>
+          <text>Administrative Actions</text>
+        </name>
+      </transition>
+      <transition id="Payment Triggering">
+        <name>
+          <text>Payment Triggering</text>
+        </name>
+      </transition>
+      <transition id="Employee Level Rejections">
+        <name>
+          <text>Employee Level Rejections</text>
+        </name>
+      </transition>
+      <arc id="6060635232" source="start" target="Unclassified"/>
+      <arc id="6060635904" source="Initial Application" target="({'Initial Application'}, {'Initial Evaluation', 'Administrative Rejections'})"/>
+      <arc id="6060635424" source="Unclassified" target="end"/>
+      <arc id="6060635712" source="({'Unclassified'}, {'Initial Application'})" target="Initial Application"/>
+      <arc id="6060635616" source="Unclassified" target="({'Unclassified'}, {'Initial Application'})"/>
+      <arc id="6060636000" source="({'Initial Application'}, {'Initial Evaluation', 'Administrative Rejections'})" target="Initial Evaluation"/>
+      <arc id="6060636096" source="({'Initial Application'}, {'Initial Evaluation', 'Administrative Rejections'})" target="Administrative Rejections"/>
+      <arc id="6060636288" source="Payment Triggering" target="({'Payment Triggering', 'Administrative Rejections'}, {'Unclassified'})"/>
+      <arc id="6060636384" source="Administrative Rejections" target="({'Payment Triggering', 'Administrative Rejections'}, {'Unclassified'})"/>
+      <arc id="6060636480" source="({'Payment Triggering', 'Administrative Rejections'}, {'Unclassified'})" target="Unclassified"/>
+    </page>
+    <finalmarkings>
+      <marking>
+        <place idref="end">
+          <text>1</text>
+        </place>
+        <place idref="({'Unclassified'}, {'Initial Application'})">
+          <text>1</text>
+        </place>
+      </marking>
+    </finalmarkings>
+  </net>
+</pnml>

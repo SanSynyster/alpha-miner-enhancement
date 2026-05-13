@@ -1,0 +1,1338 @@
+{
+  "nodes": [
+    {
+      "id": "Initial Submission Stage",
+      "main_cluster": "Submission"
+    },
+    {
+      "id": "Internal Review Process",
+      "main_cluster": "Submission"
+    },
+    {
+      "id": "Director Approval Stage",
+      "main_cluster": "Approval"
+    },
+    {
+      "id": "Final Administration and Budget Owner Approval",
+      "main_cluster": "Approval"
+    },
+    {
+      "id": "Initial Approval Stage",
+      "main_cluster": "Approval"
+    },
+    {
+      "id": "Preliminary Other Review",
+      "main_cluster": "Approval"
+    },
+    {
+      "id": "Preliminary Supervisor Review",
+      "main_cluster": "Approval"
+    },
+    {
+      "id": "Supervisor Final Approval Stage",
+      "main_cluster": "Approval"
+    },
+    {
+      "id": "Administrative Rejections",
+      "main_cluster": "Rejection"
+    },
+    {
+      "id": "Higher Level Rejections",
+      "main_cluster": "Rejection"
+    },
+    {
+      "id": "Missing Information Rejections",
+      "main_cluster": "Rejection"
+    },
+    {
+      "id": "Pre-Approver Rejections",
+      "main_cluster": "Rejection"
+    },
+    {
+      "id": "User Rejections",
+      "main_cluster": "Rejection"
+    },
+    {
+      "id": "Initial Request Submission",
+      "main_cluster": "Request"
+    },
+    {
+      "id": "Payment Reminder Sequence",
+      "main_cluster": "Request"
+    },
+    {
+      "id": "User Intent Identification",
+      "main_cluster": "Start"
+    },
+    {
+      "id": "Initial Data Input",
+      "main_cluster": "Handling"
+    },
+    {
+      "id": "Payment Process Initiation",
+      "main_cluster": "Handling"
+    }
+  ],
+  "edges": [
+    {
+      "source": "Initial Submission Stage",
+      "target": "Final Administration and Budget Owner Approval",
+      "weight": 4954,
+      "main_cluster_source": "Submission",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Initial Submission Stage",
+      "target": "Initial Approval Stage",
+      "weight": 600,
+      "main_cluster_source": "Submission",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Initial Submission Stage",
+      "target": "Supervisor Final Approval Stage",
+      "weight": 708,
+      "main_cluster_source": "Submission",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Initial Submission Stage",
+      "target": "Pre-Approver Rejections",
+      "weight": 83,
+      "main_cluster_source": "Submission",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Initial Submission Stage",
+      "target": "Administrative Rejections",
+      "weight": 1510,
+      "main_cluster_source": "Submission",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Initial Submission Stage",
+      "target": "User Intent Identification",
+      "weight": 3,
+      "main_cluster_source": "Submission",
+      "main_cluster_target": "Start"
+    },
+    {
+      "source": "Initial Submission Stage",
+      "target": "User Rejections",
+      "weight": 29,
+      "main_cluster_source": "Submission",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Initial Submission Stage",
+      "target": "Preliminary Other Review",
+      "weight": 7,
+      "main_cluster_source": "Submission",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Initial Submission Stage",
+      "target": "Initial Request Submission",
+      "weight": 27,
+      "main_cluster_source": "Submission",
+      "main_cluster_target": "Request"
+    },
+    {
+      "source": "Initial Submission Stage",
+      "target": "Payment Process Initiation",
+      "weight": 2,
+      "main_cluster_source": "Submission",
+      "main_cluster_target": "Handling"
+    },
+    {
+      "source": "Initial Submission Stage",
+      "target": "Preliminary Supervisor Review",
+      "weight": 85,
+      "main_cluster_source": "Submission",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Initial Submission Stage",
+      "target": "Director Approval Stage",
+      "weight": 4,
+      "main_cluster_source": "Submission",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Initial Submission Stage",
+      "target": "Initial Data Input",
+      "weight": 1,
+      "main_cluster_source": "Submission",
+      "main_cluster_target": "Handling"
+    },
+    {
+      "source": "Initial Submission Stage",
+      "target": "Missing Information Rejections",
+      "weight": 1,
+      "main_cluster_source": "Submission",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Internal Review Process",
+      "target": "Final Administration and Budget Owner Approval",
+      "weight": 4511,
+      "main_cluster_source": "Submission",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Internal Review Process",
+      "target": "Initial Approval Stage",
+      "weight": 496,
+      "main_cluster_source": "Submission",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Internal Review Process",
+      "target": "Preliminary Supervisor Review",
+      "weight": 148,
+      "main_cluster_source": "Submission",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Internal Review Process",
+      "target": "Supervisor Final Approval Stage",
+      "weight": 565,
+      "main_cluster_source": "Submission",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Internal Review Process",
+      "target": "Administrative Rejections",
+      "weight": 81,
+      "main_cluster_source": "Submission",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Internal Review Process",
+      "target": "User Rejections",
+      "weight": 16,
+      "main_cluster_source": "Submission",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Internal Review Process",
+      "target": "Preliminary Other Review",
+      "weight": 5,
+      "main_cluster_source": "Submission",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Internal Review Process",
+      "target": "Pre-Approver Rejections",
+      "weight": 23,
+      "main_cluster_source": "Submission",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Internal Review Process",
+      "target": "User Intent Identification",
+      "weight": 2,
+      "main_cluster_source": "Submission",
+      "main_cluster_target": "Start"
+    },
+    {
+      "source": "Internal Review Process",
+      "target": "Initial Submission Stage",
+      "weight": 1,
+      "main_cluster_source": "Submission",
+      "main_cluster_target": "Submission"
+    },
+    {
+      "source": "Internal Review Process",
+      "target": "Director Approval Stage",
+      "weight": 1,
+      "main_cluster_source": "Submission",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Director Approval Stage",
+      "target": "Initial Data Input",
+      "weight": 6,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Handling"
+    },
+    {
+      "source": "Director Approval Stage",
+      "target": "Initial Submission Stage",
+      "weight": 429,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Submission"
+    },
+    {
+      "source": "Director Approval Stage",
+      "target": "Initial Request Submission",
+      "weight": 219,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Request"
+    },
+    {
+      "source": "Director Approval Stage",
+      "target": "User Intent Identification",
+      "weight": 53,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Start"
+    },
+    {
+      "source": "Director Approval Stage",
+      "target": "Preliminary Other Review",
+      "weight": 51,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Director Approval Stage",
+      "target": "Payment Reminder Sequence",
+      "weight": 11,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Request"
+    },
+    {
+      "source": "Director Approval Stage",
+      "target": "Preliminary Supervisor Review",
+      "weight": 8,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Director Approval Stage",
+      "target": "Supervisor Final Approval Stage",
+      "weight": 4,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Director Approval Stage",
+      "target": "Final Administration and Budget Owner Approval",
+      "weight": 1,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Director Approval Stage",
+      "target": "Administrative Rejections",
+      "weight": 1,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Director Approval Stage",
+      "target": "User Rejections",
+      "weight": 1,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Director Approval Stage",
+      "target": "Missing Information Rejections",
+      "weight": 11,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Final Administration and Budget Owner Approval",
+      "target": "Supervisor Final Approval Stage",
+      "weight": 6796,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Final Administration and Budget Owner Approval",
+      "target": "Missing Information Rejections",
+      "weight": 1,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Final Administration and Budget Owner Approval",
+      "target": "Preliminary Other Review",
+      "weight": 1643,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Final Administration and Budget Owner Approval",
+      "target": "Initial Submission Stage",
+      "weight": 180,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Submission"
+    },
+    {
+      "source": "Final Administration and Budget Owner Approval",
+      "target": "User Rejections",
+      "weight": 168,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Final Administration and Budget Owner Approval",
+      "target": "Higher Level Rejections",
+      "weight": 69,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Final Administration and Budget Owner Approval",
+      "target": "Preliminary Supervisor Review",
+      "weight": 371,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Final Administration and Budget Owner Approval",
+      "target": "Initial Request Submission",
+      "weight": 313,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Request"
+    },
+    {
+      "source": "Final Administration and Budget Owner Approval",
+      "target": "User Intent Identification",
+      "weight": 15,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Start"
+    },
+    {
+      "source": "Final Administration and Budget Owner Approval",
+      "target": "Payment Reminder Sequence",
+      "weight": 4,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Request"
+    },
+    {
+      "source": "Final Administration and Budget Owner Approval",
+      "target": "Initial Data Input",
+      "weight": 5,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Handling"
+    },
+    {
+      "source": "Final Administration and Budget Owner Approval",
+      "target": "Administrative Rejections",
+      "weight": 14,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Final Administration and Budget Owner Approval",
+      "target": "Director Approval Stage",
+      "weight": 4,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Final Administration and Budget Owner Approval",
+      "target": "Payment Process Initiation",
+      "weight": 4,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Handling"
+    },
+    {
+      "source": "Final Administration and Budget Owner Approval",
+      "target": "Internal Review Process",
+      "weight": 1,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Submission"
+    },
+    {
+      "source": "Initial Approval Stage",
+      "target": "Supervisor Final Approval Stage",
+      "weight": 985,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Initial Approval Stage",
+      "target": "Initial Submission Stage",
+      "weight": 36,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Submission"
+    },
+    {
+      "source": "Initial Approval Stage",
+      "target": "Missing Information Rejections",
+      "weight": 4,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Initial Approval Stage",
+      "target": "Initial Request Submission",
+      "weight": 21,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Request"
+    },
+    {
+      "source": "Initial Approval Stage",
+      "target": "User Rejections",
+      "weight": 21,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Initial Approval Stage",
+      "target": "Payment Process Initiation",
+      "weight": 2,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Handling"
+    },
+    {
+      "source": "Initial Approval Stage",
+      "target": "Preliminary Supervisor Review",
+      "weight": 23,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Initial Approval Stage",
+      "target": "Director Approval Stage",
+      "weight": 5,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Initial Approval Stage",
+      "target": "Preliminary Other Review",
+      "weight": 9,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Initial Approval Stage",
+      "target": "User Intent Identification",
+      "weight": 4,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Start"
+    },
+    {
+      "source": "Preliminary Other Review",
+      "target": "Initial Submission Stage",
+      "weight": 728,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Submission"
+    },
+    {
+      "source": "Preliminary Other Review",
+      "target": "Supervisor Final Approval Stage",
+      "weight": 1217,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Preliminary Other Review",
+      "target": "User Intent Identification",
+      "weight": 34,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Start"
+    },
+    {
+      "source": "Preliminary Other Review",
+      "target": "User Rejections",
+      "weight": 22,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Preliminary Other Review",
+      "target": "Preliminary Supervisor Review",
+      "weight": 158,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Preliminary Other Review",
+      "target": "Initial Data Input",
+      "weight": 4,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Handling"
+    },
+    {
+      "source": "Preliminary Other Review",
+      "target": "Internal Review Process",
+      "weight": 51,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Submission"
+    },
+    {
+      "source": "Preliminary Other Review",
+      "target": "Initial Request Submission",
+      "weight": 4,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Request"
+    },
+    {
+      "source": "Preliminary Other Review",
+      "target": "Payment Reminder Sequence",
+      "weight": 26,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Request"
+    },
+    {
+      "source": "Preliminary Other Review",
+      "target": "Final Administration and Budget Owner Approval",
+      "weight": 7,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Preliminary Other Review",
+      "target": "Director Approval Stage",
+      "weight": 14,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Preliminary Other Review",
+      "target": "Administrative Rejections",
+      "weight": 1,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Preliminary Other Review",
+      "target": "Initial Approval Stage",
+      "weight": 3,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Preliminary Other Review",
+      "target": "Missing Information Rejections",
+      "weight": 1,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Preliminary Supervisor Review",
+      "target": "Director Approval Stage",
+      "weight": 741,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Preliminary Supervisor Review",
+      "target": "Initial Submission Stage",
+      "weight": 26,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Submission"
+    },
+    {
+      "source": "Preliminary Supervisor Review",
+      "target": "Payment Reminder Sequence",
+      "weight": 1,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Request"
+    },
+    {
+      "source": "Preliminary Supervisor Review",
+      "target": "User Intent Identification",
+      "weight": 8,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Start"
+    },
+    {
+      "source": "Preliminary Supervisor Review",
+      "target": "Preliminary Other Review",
+      "weight": 4,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Preliminary Supervisor Review",
+      "target": "Higher Level Rejections",
+      "weight": 5,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Preliminary Supervisor Review",
+      "target": "Supervisor Final Approval Stage",
+      "weight": 9,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Preliminary Supervisor Review",
+      "target": "Initial Request Submission",
+      "weight": 8,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Request"
+    },
+    {
+      "source": "Preliminary Supervisor Review",
+      "target": "Final Administration and Budget Owner Approval",
+      "weight": 3,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Preliminary Supervisor Review",
+      "target": "User Rejections",
+      "weight": 4,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Preliminary Supervisor Review",
+      "target": "Missing Information Rejections",
+      "weight": 1,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Supervisor Final Approval Stage",
+      "target": "Initial Submission Stage",
+      "weight": 3925,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Submission"
+    },
+    {
+      "source": "Supervisor Final Approval Stage",
+      "target": "Initial Request Submission",
+      "weight": 5184,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Request"
+    },
+    {
+      "source": "Supervisor Final Approval Stage",
+      "target": "User Intent Identification",
+      "weight": 439,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Start"
+    },
+    {
+      "source": "Supervisor Final Approval Stage",
+      "target": "Missing Information Rejections",
+      "weight": 103,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Supervisor Final Approval Stage",
+      "target": "User Rejections",
+      "weight": 32,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Supervisor Final Approval Stage",
+      "target": "Initial Data Input",
+      "weight": 35,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Handling"
+    },
+    {
+      "source": "Supervisor Final Approval Stage",
+      "target": "Preliminary Other Review",
+      "weight": 380,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Supervisor Final Approval Stage",
+      "target": "Final Administration and Budget Owner Approval",
+      "weight": 35,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Supervisor Final Approval Stage",
+      "target": "Payment Reminder Sequence",
+      "weight": 171,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Request"
+    },
+    {
+      "source": "Supervisor Final Approval Stage",
+      "target": "Payment Process Initiation",
+      "weight": 14,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Handling"
+    },
+    {
+      "source": "Supervisor Final Approval Stage",
+      "target": "Administrative Rejections",
+      "weight": 5,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Supervisor Final Approval Stage",
+      "target": "Director Approval Stage",
+      "weight": 8,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Supervisor Final Approval Stage",
+      "target": "Preliminary Supervisor Review",
+      "weight": 8,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Supervisor Final Approval Stage",
+      "target": "Initial Approval Stage",
+      "weight": 5,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Supervisor Final Approval Stage",
+      "target": "Higher Level Rejections",
+      "weight": 1,
+      "main_cluster_source": "Approval",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Administrative Rejections",
+      "target": "User Rejections",
+      "weight": 1503,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Administrative Rejections",
+      "target": "Initial Submission Stage",
+      "weight": 82,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Submission"
+    },
+    {
+      "source": "Administrative Rejections",
+      "target": "Internal Review Process",
+      "weight": 1,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Submission"
+    },
+    {
+      "source": "Administrative Rejections",
+      "target": "User Intent Identification",
+      "weight": 1,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Start"
+    },
+    {
+      "source": "Administrative Rejections",
+      "target": "Initial Request Submission",
+      "weight": 12,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Request"
+    },
+    {
+      "source": "Administrative Rejections",
+      "target": "Final Administration and Budget Owner Approval",
+      "weight": 11,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Administrative Rejections",
+      "target": "Supervisor Final Approval Stage",
+      "weight": 9,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Administrative Rejections",
+      "target": "Payment Process Initiation",
+      "weight": 1,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Handling"
+    },
+    {
+      "source": "Administrative Rejections",
+      "target": "Preliminary Supervisor Review",
+      "weight": 1,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Higher Level Rejections",
+      "target": "User Rejections",
+      "weight": 73,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Higher Level Rejections",
+      "target": "Initial Submission Stage",
+      "weight": 1,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Submission"
+    },
+    {
+      "source": "Higher Level Rejections",
+      "target": "Final Administration and Budget Owner Approval",
+      "weight": 1,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Missing Information Rejections",
+      "target": "Supervisor Final Approval Stage",
+      "weight": 3,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Missing Information Rejections",
+      "target": "Initial Request Submission",
+      "weight": 5,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Request"
+    },
+    {
+      "source": "Missing Information Rejections",
+      "target": "Preliminary Other Review",
+      "weight": 1,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Missing Information Rejections",
+      "target": "User Rejections",
+      "weight": 1,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Missing Information Rejections",
+      "target": "Initial Submission Stage",
+      "weight": 93,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Submission"
+    },
+    {
+      "source": "Missing Information Rejections",
+      "target": "Internal Review Process",
+      "weight": 19,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Submission"
+    },
+    {
+      "source": "Pre-Approver Rejections",
+      "target": "Missing Information Rejections",
+      "weight": 1,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Pre-Approver Rejections",
+      "target": "Initial Submission Stage",
+      "weight": 8,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Submission"
+    },
+    {
+      "source": "Pre-Approver Rejections",
+      "target": "User Rejections",
+      "weight": 96,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Pre-Approver Rejections",
+      "target": "Initial Request Submission",
+      "weight": 1,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Request"
+    },
+    {
+      "source": "Pre-Approver Rejections",
+      "target": "Supervisor Final Approval Stage",
+      "weight": 1,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "User Rejections",
+      "target": "Supervisor Final Approval Stage",
+      "weight": 28,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "User Rejections",
+      "target": "Initial Submission Stage",
+      "weight": 1644,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Submission"
+    },
+    {
+      "source": "User Rejections",
+      "target": "Internal Review Process",
+      "weight": 223,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Submission"
+    },
+    {
+      "source": "User Rejections",
+      "target": "Initial Data Input",
+      "weight": 3,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Handling"
+    },
+    {
+      "source": "User Rejections",
+      "target": "User Intent Identification",
+      "weight": 6,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Start"
+    },
+    {
+      "source": "User Rejections",
+      "target": "Initial Request Submission",
+      "weight": 15,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Request"
+    },
+    {
+      "source": "User Rejections",
+      "target": "Preliminary Other Review",
+      "weight": 6,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "User Rejections",
+      "target": "Final Administration and Budget Owner Approval",
+      "weight": 22,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "User Rejections",
+      "target": "Preliminary Supervisor Review",
+      "weight": 2,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "User Rejections",
+      "target": "Director Approval Stage",
+      "weight": 2,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "User Rejections",
+      "target": "Administrative Rejections",
+      "weight": 1,
+      "main_cluster_source": "Rejection",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Initial Request Submission",
+      "target": "Missing Information Rejections",
+      "weight": 8,
+      "main_cluster_source": "Request",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Initial Request Submission",
+      "target": "Supervisor Final Approval Stage",
+      "weight": 62,
+      "main_cluster_source": "Request",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Initial Request Submission",
+      "target": "Initial Submission Stage",
+      "weight": 204,
+      "main_cluster_source": "Request",
+      "main_cluster_target": "Submission"
+    },
+    {
+      "source": "Initial Request Submission",
+      "target": "Payment Process Initiation",
+      "weight": 195,
+      "main_cluster_source": "Request",
+      "main_cluster_target": "Handling"
+    },
+    {
+      "source": "Initial Request Submission",
+      "target": "User Intent Identification",
+      "weight": 10,
+      "main_cluster_source": "Request",
+      "main_cluster_target": "Start"
+    },
+    {
+      "source": "Initial Request Submission",
+      "target": "Preliminary Other Review",
+      "weight": 18,
+      "main_cluster_source": "Request",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Initial Request Submission",
+      "target": "Final Administration and Budget Owner Approval",
+      "weight": 40,
+      "main_cluster_source": "Request",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Initial Request Submission",
+      "target": "Payment Reminder Sequence",
+      "weight": 2,
+      "main_cluster_source": "Request",
+      "main_cluster_target": "Request"
+    },
+    {
+      "source": "Initial Request Submission",
+      "target": "User Rejections",
+      "weight": 23,
+      "main_cluster_source": "Request",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Initial Request Submission",
+      "target": "Initial Approval Stage",
+      "weight": 4,
+      "main_cluster_source": "Request",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Initial Request Submission",
+      "target": "Initial Data Input",
+      "weight": 4,
+      "main_cluster_source": "Request",
+      "main_cluster_target": "Handling"
+    },
+    {
+      "source": "Initial Request Submission",
+      "target": "Director Approval Stage",
+      "weight": 9,
+      "main_cluster_source": "Request",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Initial Request Submission",
+      "target": "Pre-Approver Rejections",
+      "weight": 1,
+      "main_cluster_source": "Request",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Initial Request Submission",
+      "target": "Preliminary Supervisor Review",
+      "weight": 3,
+      "main_cluster_source": "Request",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Initial Request Submission",
+      "target": "Administrative Rejections",
+      "weight": 6,
+      "main_cluster_source": "Request",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Payment Reminder Sequence",
+      "target": "Initial Submission Stage",
+      "weight": 212,
+      "main_cluster_source": "Request",
+      "main_cluster_target": "Submission"
+    },
+    {
+      "source": "Payment Reminder Sequence",
+      "target": "Supervisor Final Approval Stage",
+      "weight": 6,
+      "main_cluster_source": "Request",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Payment Reminder Sequence",
+      "target": "Initial Data Input",
+      "weight": 6,
+      "main_cluster_source": "Request",
+      "main_cluster_target": "Handling"
+    },
+    {
+      "source": "User Intent Identification",
+      "target": "Preliminary Other Review",
+      "weight": 120,
+      "main_cluster_source": "Start",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "User Intent Identification",
+      "target": "Internal Review Process",
+      "weight": 77,
+      "main_cluster_source": "Start",
+      "main_cluster_target": "Submission"
+    },
+    {
+      "source": "User Intent Identification",
+      "target": "Initial Submission Stage",
+      "weight": 409,
+      "main_cluster_source": "Start",
+      "main_cluster_target": "Submission"
+    },
+    {
+      "source": "User Intent Identification",
+      "target": "Initial Data Input",
+      "weight": 5,
+      "main_cluster_source": "Start",
+      "main_cluster_target": "Handling"
+    },
+    {
+      "source": "User Intent Identification",
+      "target": "Supervisor Final Approval Stage",
+      "weight": 18,
+      "main_cluster_source": "Start",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "User Intent Identification",
+      "target": "Administrative Rejections",
+      "weight": 1,
+      "main_cluster_source": "Start",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "User Intent Identification",
+      "target": "Preliminary Supervisor Review",
+      "weight": 2,
+      "main_cluster_source": "Start",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "User Intent Identification",
+      "target": "User Rejections",
+      "weight": 1,
+      "main_cluster_source": "Start",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "User Intent Identification",
+      "target": "Payment Reminder Sequence",
+      "weight": 11,
+      "main_cluster_source": "Start",
+      "main_cluster_target": "Request"
+    },
+    {
+      "source": "User Intent Identification",
+      "target": "Final Administration and Budget Owner Approval",
+      "weight": 2,
+      "main_cluster_source": "Start",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "User Intent Identification",
+      "target": "Director Approval Stage",
+      "weight": 6,
+      "main_cluster_source": "Start",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "User Intent Identification",
+      "target": "Initial Request Submission",
+      "weight": 1,
+      "main_cluster_source": "Start",
+      "main_cluster_target": "Request"
+    },
+    {
+      "source": "Initial Data Input",
+      "target": "Missing Information Rejections",
+      "weight": 3,
+      "main_cluster_source": "Handling",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Initial Data Input",
+      "target": "Initial Submission Stage",
+      "weight": 23,
+      "main_cluster_source": "Handling",
+      "main_cluster_target": "Submission"
+    },
+    {
+      "source": "Initial Data Input",
+      "target": "Supervisor Final Approval Stage",
+      "weight": 4,
+      "main_cluster_source": "Handling",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Initial Data Input",
+      "target": "Initial Request Submission",
+      "weight": 5,
+      "main_cluster_source": "Handling",
+      "main_cluster_target": "Request"
+    },
+    {
+      "source": "Initial Data Input",
+      "target": "Administrative Rejections",
+      "weight": 1,
+      "main_cluster_source": "Handling",
+      "main_cluster_target": "Rejection"
+    },
+    {
+      "source": "Initial Data Input",
+      "target": "Preliminary Other Review",
+      "weight": 1,
+      "main_cluster_source": "Handling",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Payment Process Initiation",
+      "target": "Initial Request Submission",
+      "weight": 9,
+      "main_cluster_source": "Handling",
+      "main_cluster_target": "Request"
+    },
+    {
+      "source": "Payment Process Initiation",
+      "target": "Initial Submission Stage",
+      "weight": 12,
+      "main_cluster_source": "Handling",
+      "main_cluster_target": "Submission"
+    },
+    {
+      "source": "Payment Process Initiation",
+      "target": "Supervisor Final Approval Stage",
+      "weight": 8,
+      "main_cluster_source": "Handling",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Payment Process Initiation",
+      "target": "Director Approval Stage",
+      "weight": 1,
+      "main_cluster_source": "Handling",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Payment Process Initiation",
+      "target": "Preliminary Supervisor Review",
+      "weight": 1,
+      "main_cluster_source": "Handling",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Payment Process Initiation",
+      "target": "Initial Approval Stage",
+      "weight": 1,
+      "main_cluster_source": "Handling",
+      "main_cluster_target": "Approval"
+    },
+    {
+      "source": "Payment Process Initiation",
+      "target": "Initial Data Input",
+      "weight": 1,
+      "main_cluster_source": "Handling",
+      "main_cluster_target": "Handling"
+    },
+    {
+      "source": "Payment Process Initiation",
+      "target": "Preliminary Other Review",
+      "weight": 1,
+      "main_cluster_source": "Handling",
+      "main_cluster_target": "Approval"
+    }
+  ]
+}

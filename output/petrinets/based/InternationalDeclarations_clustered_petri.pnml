@@ -1,0 +1,299 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<pnml>
+  <net id="alpha_classic_net_1744600054.194814" type="http://www.pnml.org/version-2009/grammar/pnmlcoremodel">
+    <name>
+      <text>alpha_classic_net_1744600054.194814</text>
+    </name>
+    <page id="n0">
+      <place id="({'administration approves declaration'}, {'budget owner approves declaration', 'permit rejected (no information provided)'})">
+        <name>
+          <text>({'administration approves declaration'}, {'budget owner approves declaration', 'permit rejected (no information provided)'})</text>
+        </name>
+      </place>
+      <place id="({'administration approves declaration'}, {'supervisor rejects declaration', 'supervisor approves declaration'})">
+        <name>
+          <text>({'administration approves declaration'}, {'supervisor rejects declaration', 'supervisor approves declaration'})</text>
+        </name>
+      </place>
+      <place id="end">
+        <name>
+          <text>end</text>
+        </name>
+      </place>
+      <place id="({'pre-approver approves declaration', 'administration approves declaration'}, {'supervisor rejects declaration'})">
+        <name>
+          <text>({'pre-approver approves declaration', 'administration approves declaration'}, {'supervisor rejects declaration'})</text>
+        </name>
+      </place>
+      <place id="({'administration approves declaration'}, {'supervisor rejects declaration', 'permit rejected (no information provided)'})">
+        <name>
+          <text>({'administration approves declaration'}, {'supervisor rejects declaration', 'permit rejected (no information provided)'})</text>
+        </name>
+      </place>
+      <place id="({'budget owner approves declaration'}, {'supervisor rejects declaration', 'supervisor approves declaration'})">
+        <name>
+          <text>({'budget owner approves declaration'}, {'supervisor rejects declaration', 'supervisor approves declaration'})</text>
+        </name>
+      </place>
+      <place id="({'pre-approver approves declaration'}, {'supervisor rejects declaration', 'director approves declaration'})">
+        <name>
+          <text>({'pre-approver approves declaration'}, {'supervisor rejects declaration', 'director approves declaration'})</text>
+        </name>
+      </place>
+      <place id="({'pre-approver approves declaration', 'budget owner approves declaration'}, {'supervisor rejects declaration', 'request for payment'})">
+        <name>
+          <text>({'pre-approver approves declaration', 'budget owner approves declaration'}, {'supervisor rejects declaration', 'request for payment'})</text>
+        </name>
+      </place>
+      <place id="({'supervisor approves declaration'}, {'payment processed', 'director rejects declaration'})">
+        <name>
+          <text>({'supervisor approves declaration'}, {'payment processed', 'director rejects declaration'})</text>
+        </name>
+      </place>
+      <place id="start">
+        <name>
+          <text>start</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+      </place>
+      <place id="({'pre-approver rejects declaration', 'administration approves declaration'}, {'permit rejected (no information provided)'})">
+        <name>
+          <text>({'pre-approver rejects declaration', 'administration approves declaration'}, {'permit rejected (no information provided)'})</text>
+        </name>
+      </place>
+      <place id="({'budget owner approves declaration', 'director approves declaration'}, {'request for payment'})">
+        <name>
+          <text>({'budget owner approves declaration', 'director approves declaration'}, {'request for payment'})</text>
+        </name>
+      </place>
+      <place id="({'administration rejects permit', 'pre-approver rejects permit', 'budget owner rejects permit', 'permit rejected by director', 'supervisor rejects permit'}, {'employee rejects permit'})">
+        <name>
+          <text>({'administration rejects permit', 'pre-approver rejects permit', 'budget owner rejects permit', 'permit rejected by director', 'supervisor rejects permit'}, {'employee rejects permit'})</text>
+        </name>
+      </place>
+      <transition id="supervisor approves declaration">
+        <name>
+          <text>supervisor approves declaration</text>
+        </name>
+      </transition>
+      <transition id="supervisor approves permit">
+        <name>
+          <text>supervisor approves permit</text>
+        </name>
+      </transition>
+      <transition id="supervisor rejects permit">
+        <name>
+          <text>supervisor rejects permit</text>
+        </name>
+      </transition>
+      <transition id="declaration rejected (no information provided)">
+        <name>
+          <text>declaration rejected (no information provided)</text>
+        </name>
+      </transition>
+      <transition id="budget owner approves permit">
+        <name>
+          <text>budget owner approves permit</text>
+        </name>
+      </transition>
+      <transition id="supervisor rejects declaration">
+        <name>
+          <text>supervisor rejects declaration</text>
+        </name>
+      </transition>
+      <transition id="request for payment">
+        <name>
+          <text>request for payment</text>
+        </name>
+      </transition>
+      <transition id="director approves permit">
+        <name>
+          <text>director approves permit</text>
+        </name>
+      </transition>
+      <transition id="director approves declaration">
+        <name>
+          <text>director approves declaration</text>
+        </name>
+      </transition>
+      <transition id="pre-approver approves permit">
+        <name>
+          <text>pre-approver approves permit</text>
+        </name>
+      </transition>
+      <transition id="administration approves declaration">
+        <name>
+          <text>administration approves declaration</text>
+        </name>
+      </transition>
+      <transition id="administration approves permit">
+        <name>
+          <text>administration approves permit</text>
+        </name>
+      </transition>
+      <transition id="administration rejects permit">
+        <name>
+          <text>administration rejects permit</text>
+        </name>
+      </transition>
+      <transition id="pre-approver approves declaration">
+        <name>
+          <text>pre-approver approves declaration</text>
+        </name>
+      </transition>
+      <transition id="permit rejected by director">
+        <name>
+          <text>permit rejected by director</text>
+        </name>
+      </transition>
+      <transition id="pre-approver rejects declaration">
+        <name>
+          <text>pre-approver rejects declaration</text>
+        </name>
+      </transition>
+      <transition id="payment processed">
+        <name>
+          <text>payment processed</text>
+        </name>
+      </transition>
+      <transition id="employee saves declaration">
+        <name>
+          <text>employee saves declaration</text>
+        </name>
+      </transition>
+      <transition id="begin journey">
+        <name>
+          <text>begin journey</text>
+        </name>
+      </transition>
+      <transition id="employee rejects declaration">
+        <name>
+          <text>employee rejects declaration</text>
+        </name>
+      </transition>
+      <transition id="employee requests permit">
+        <name>
+          <text>employee requests permit</text>
+        </name>
+      </transition>
+      <transition id="employee submits declaration">
+        <name>
+          <text>employee submits declaration</text>
+        </name>
+      </transition>
+      <transition id="director rejects declaration">
+        <name>
+          <text>director rejects declaration</text>
+        </name>
+      </transition>
+      <transition id="budget owner rejects declaration">
+        <name>
+          <text>budget owner rejects declaration</text>
+        </name>
+      </transition>
+      <transition id="budget owner rejects permit">
+        <name>
+          <text>budget owner rejects permit</text>
+        </name>
+      </transition>
+      <transition id="send notification">
+        <name>
+          <text>send notification</text>
+        </name>
+      </transition>
+      <transition id="employee rejects permit">
+        <name>
+          <text>employee rejects permit</text>
+        </name>
+      </transition>
+      <transition id="permit rejected (no information provided)">
+        <name>
+          <text>permit rejected (no information provided)</text>
+        </name>
+      </transition>
+      <transition id="budget owner approves declaration">
+        <name>
+          <text>budget owner approves declaration</text>
+        </name>
+      </transition>
+      <transition id="pre-approver rejects permit">
+        <name>
+          <text>pre-approver rejects permit</text>
+        </name>
+      </transition>
+      <transition id="administration rejects declaration">
+        <name>
+          <text>administration rejects declaration</text>
+        </name>
+      </transition>
+      <arc id="6123995392" source="payment processed" target="end"/>
+      <arc id="6123996160" source="administration approves declaration" target="({'administration approves declaration'}, {'budget owner approves declaration', 'permit rejected (no information provided)'})"/>
+      <arc id="6123996928" source="administration approves declaration" target="({'administration approves declaration'}, {'supervisor rejects declaration', 'permit rejected (no information provided)'})"/>
+      <arc id="6123995776" source="({'administration approves declaration'}, {'supervisor rejects declaration', 'permit rejected (no information provided)'})" target="permit rejected (no information provided)"/>
+      <arc id="6124130944" source="budget owner approves declaration" target="({'budget owner approves declaration', 'director approves declaration'}, {'request for payment'})"/>
+      <arc id="6124131328" source="supervisor approves declaration" target="({'supervisor approves declaration'}, {'payment processed', 'director rejects declaration'})"/>
+      <arc id="6096462080" source="supervisor rejects permit" target="({'administration rejects permit', 'pre-approver rejects permit', 'budget owner rejects permit', 'permit rejected by director', 'supervisor rejects permit'}, {'employee rejects permit'})"/>
+      <arc id="6126494096" source="start" target="pre-approver rejects permit"/>
+      <arc id="6126496016" source="start" target="director approves permit"/>
+      <arc id="6126494480" source="start" target="administration approves permit"/>
+      <arc id="6123997456" source="administration approves declaration" target="({'pre-approver approves declaration', 'administration approves declaration'}, {'supervisor rejects declaration'})"/>
+      <arc id="6124131088" source="({'pre-approver approves declaration', 'budget owner approves declaration'}, {'supervisor rejects declaration', 'request for payment'})" target="supervisor rejects declaration"/>
+      <arc id="6124133776" source="budget owner rejects permit" target="({'administration rejects permit', 'pre-approver rejects permit', 'budget owner rejects permit', 'permit rejected by director', 'supervisor rejects permit'}, {'employee rejects permit'})"/>
+      <arc id="6126495776" source="start" target="begin journey"/>
+      <arc id="6126496928" source="start" target="administration rejects permit"/>
+      <arc id="6123997984" source="supervisor rejects declaration" target="end"/>
+      <arc id="6123996448" source="({'administration approves declaration'}, {'supervisor rejects declaration', 'supervisor approves declaration'})" target="supervisor rejects declaration"/>
+      <arc id="6123995680" source="pre-approver approves declaration" target="({'pre-approver approves declaration', 'administration approves declaration'}, {'supervisor rejects declaration'})"/>
+      <arc id="6123997216" source="({'pre-approver approves declaration', 'administration approves declaration'}, {'supervisor rejects declaration'})" target="supervisor rejects declaration"/>
+      <arc id="6124134304" source="pre-approver approves declaration" target="({'pre-approver approves declaration'}, {'supervisor rejects declaration', 'director approves declaration'})"/>
+      <arc id="6096461984" source="permit rejected by director" target="({'administration rejects permit', 'pre-approver rejects permit', 'budget owner rejects permit', 'permit rejected by director', 'supervisor rejects permit'}, {'employee rejects permit'})"/>
+      <arc id="6126495536" source="start" target="employee submits declaration"/>
+      <arc id="6126494768" source="start" target="pre-approver approves permit"/>
+      <arc id="6123998128" source="begin journey" target="end"/>
+      <arc id="6123995440" source="administration approves declaration" target="({'pre-approver rejects declaration', 'administration approves declaration'}, {'permit rejected (no information provided)'})"/>
+      <arc id="6123996208" source="({'administration approves declaration'}, {'budget owner approves declaration', 'permit rejected (no information provided)'})" target="budget owner approves declaration"/>
+      <arc id="6124133296" source="budget owner approves declaration" target="({'budget owner approves declaration'}, {'supervisor rejects declaration', 'supervisor approves declaration'})"/>
+      <arc id="6124132528" source="({'budget owner approves declaration'}, {'supervisor rejects declaration', 'supervisor approves declaration'})" target="supervisor approves declaration"/>
+      <arc id="6124132912" source="({'pre-approver approves declaration'}, {'supervisor rejects declaration', 'director approves declaration'})" target="supervisor rejects declaration"/>
+      <arc id="6124132144" source="({'pre-approver approves declaration'}, {'supervisor rejects declaration', 'director approves declaration'})" target="director approves declaration"/>
+      <arc id="6124131760" source="administration rejects permit" target="({'administration rejects permit', 'pre-approver rejects permit', 'budget owner rejects permit', 'permit rejected by director', 'supervisor rejects permit'}, {'employee rejects permit'})"/>
+      <arc id="6096461936" source="({'administration rejects permit', 'pre-approver rejects permit', 'budget owner rejects permit', 'permit rejected by director', 'supervisor rejects permit'}, {'employee rejects permit'})" target="employee rejects permit"/>
+      <arc id="6126497216" source="start" target="employee requests permit"/>
+      <arc id="6123998272" source="request for payment" target="end"/>
+      <arc id="6123997888" source="pre-approver rejects declaration" target="({'pre-approver rejects declaration', 'administration approves declaration'}, {'permit rejected (no information provided)'})"/>
+      <arc id="6123996736" source="({'pre-approver rejects declaration', 'administration approves declaration'}, {'permit rejected (no information provided)'})" target="permit rejected (no information provided)"/>
+      <arc id="6124134208" source="({'budget owner approves declaration', 'director approves declaration'}, {'request for payment'})" target="request for payment"/>
+      <arc id="6126496592" source="start" target="budget owner approves permit"/>
+      <arc id="6124132816" source="pre-approver approves declaration" target="({'pre-approver approves declaration', 'budget owner approves declaration'}, {'supervisor rejects declaration', 'request for payment'})"/>
+      <arc id="6124131568" source="({'supervisor approves declaration'}, {'payment processed', 'director rejects declaration'})" target="director rejects declaration"/>
+      <arc id="6126494816" source="start" target="send notification"/>
+      <arc id="6123998176" source="send notification" target="end"/>
+      <arc id="6123996640" source="({'administration approves declaration'}, {'budget owner approves declaration', 'permit rejected (no information provided)'})" target="permit rejected (no information provided)"/>
+      <arc id="6123997408" source="({'administration approves declaration'}, {'supervisor rejects declaration', 'permit rejected (no information provided)'})" target="supervisor rejects declaration"/>
+      <arc id="6124133728" source="({'budget owner approves declaration'}, {'supervisor rejects declaration', 'supervisor approves declaration'})" target="supervisor rejects declaration"/>
+      <arc id="6126494192" source="start" target="supervisor rejects permit"/>
+      <arc id="6126495344" source="start" target="supervisor approves permit"/>
+      <arc id="6123995248" source="supervisor approves declaration" target="end"/>
+      <arc id="6123998320" source="permit rejected (no information provided)" target="end"/>
+      <arc id="6123997552" source="administration approves declaration" target="({'administration approves declaration'}, {'supervisor rejects declaration', 'supervisor approves declaration'})"/>
+      <arc id="6123996784" source="({'administration approves declaration'}, {'supervisor rejects declaration', 'supervisor approves declaration'})" target="supervisor approves declaration"/>
+      <arc id="6124133488" source="director approves declaration" target="({'budget owner approves declaration', 'director approves declaration'}, {'request for payment'})"/>
+      <arc id="6124132720" source="budget owner approves declaration" target="({'pre-approver approves declaration', 'budget owner approves declaration'}, {'supervisor rejects declaration', 'request for payment'})"/>
+      <arc id="6124133104" source="({'pre-approver approves declaration', 'budget owner approves declaration'}, {'supervisor rejects declaration', 'request for payment'})" target="request for payment"/>
+      <arc id="6124134256" source="({'supervisor approves declaration'}, {'payment processed', 'director rejects declaration'})" target="payment processed"/>
+      <arc id="6124130608" source="pre-approver rejects permit" target="({'administration rejects permit', 'pre-approver rejects permit', 'budget owner rejects permit', 'permit rejected by director', 'supervisor rejects permit'}, {'employee rejects permit'})"/>
+    </page>
+    <finalmarkings>
+      <marking>
+        <place idref="({'supervisor approves declaration'}, {'payment processed', 'director rejects declaration'})">
+          <text>1</text>
+        </place>
+        <place idref="end">
+          <text>1</text>
+        </place>
+      </marking>
+    </finalmarkings>
+  </net>
+</pnml>

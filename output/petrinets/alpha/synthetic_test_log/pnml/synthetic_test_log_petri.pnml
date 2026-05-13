@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<pnml>
+  <net id="alpha_classic_net_1746837301.508589" type="http://www.pnml.org/version-2009/grammar/pnmlcoremodel">
+    <name>
+      <text>alpha_classic_net_1746837301.508589</text>
+    </name>
+    <page id="n0">
+      <place id="start">
+        <name>
+          <text>start</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+      </place>
+      <place id="({'Verify Identity'}, {'Approve Request'})">
+        <name>
+          <text>({'Verify Identity'}, {'Approve Request'})</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+      </place>
+      <place id="end">
+        <name>
+          <text>end</text>
+        </name>
+      </place>
+      <place id="({'Reject Request'}, {'Submit Request'})">
+        <name>
+          <text>({'Reject Request'}, {'Submit Request'})</text>
+        </name>
+      </place>
+      <place id="({'Verify Identity'}, {'Reject Request'})">
+        <name>
+          <text>({'Verify Identity'}, {'Reject Request'})</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+      </place>
+      <transition id="Submit Request">
+        <name>
+          <text>Submit Request</text>
+        </name>
+      </transition>
+      <transition id="Reject Request">
+        <name>
+          <text>Reject Request</text>
+        </name>
+      </transition>
+      <transition id="Approve Request">
+        <name>
+          <text>Approve Request</text>
+        </name>
+      </transition>
+      <transition id="Verify Identity">
+        <name>
+          <text>Verify Identity</text>
+        </name>
+      </transition>
+      <transition id="Notify Outcome">
+        <name>
+          <text>Notify Outcome</text>
+        </name>
+      </transition>
+      <transition id="Archive">
+        <name>
+          <text>Archive</text>
+        </name>
+      </transition>
+      <arc id="5301651440" source="({'Verify Identity'}, {'Reject Request'})" target="Reject Request"/>
+      <arc id="5301650096" source="start" target="Reject Request"/>
+      <arc id="5301650672" source="Submit Request" target="end"/>
+      <arc id="5301650288" source="start" target="Approve Request"/>
+      <arc id="5301650576" source="Notify Outcome" target="end"/>
+      <arc id="5301650384" source="start" target="Archive"/>
+      <arc id="5301650768" source="Reject Request" target="end"/>
+      <arc id="5301650864" source="Archive" target="end"/>
+      <arc id="5301651056" source="Verify Identity" target="({'Verify Identity'}, {'Approve Request'})"/>
+      <arc id="5301651152" source="({'Verify Identity'}, {'Approve Request'})" target="Approve Request"/>
+      <arc id="5301651344" source="Verify Identity" target="({'Verify Identity'}, {'Reject Request'})"/>
+      <arc id="5301651632" source="Reject Request" target="({'Reject Request'}, {'Submit Request'})"/>
+      <arc id="5301651728" source="({'Reject Request'}, {'Submit Request'})" target="Submit Request"/>
+    </page>
+    <finalmarkings>
+      <marking>
+        <place idref="end">
+          <text>1</text>
+        </place>
+        <place idref="({'Reject Request'}, {'Submit Request'})">
+          <text>1</text>
+        </place>
+      </marking>
+    </finalmarkings>
+  </net>
+</pnml>

@@ -1,0 +1,21 @@
+
+[Cluster: Request → direct mapping to subclusters:]
+
+  - submit request => Request - submit request
+  - send reminder => Request - send reminder
+
+[Cluster: Handling → regrouped into subclusters:]
+
+  - initial review => Approval - Reviewer
+  - verify identity => Approval - Identity Verifier
+  - check id => Approval - Identity Verifier
+  - finalize decision => Approval - Decision Maker
+  - close case => Approval - Decision Maker
+
+[Cluster: Approval → direct mapping to subclusters:]
+
+  - approve request => Approval - approve request
+
+[Cluster: Rejection → direct mapping to subclusters:]
+
+  - reject request => Rejection - reject request

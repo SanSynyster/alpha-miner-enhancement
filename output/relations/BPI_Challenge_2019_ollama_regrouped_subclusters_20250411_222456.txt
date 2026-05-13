@@ -1,0 +1,56 @@
+
+[Cluster: Handling → regrouped into subclusters:]
+
+  - vendor creates invoice => Invoice Management
+  - clear invoice => Invoice Management
+  - record invoice receipt => Invoice Management
+  - change price => Invoice Management
+  - change quantity => Invoice Management
+  - cancel goods receipt => Goods Receipt & Stock Management
+  - srm: delete => Invoice Management
+  - change final invoice indicator => Invoice Management
+  - record goods receipt => Goods Receipt & Stock Management
+  - change storage location => Goods Receipt & Stock Management
+  - change delivery indicator => Goods Receipt & Stock Management
+  - record service receipt => Service Receipt & Processes
+  - srm: close => Service Receipt & Processes
+  - srm: document finalized => Service Receipt & Processes
+  - srm: transaction finalized => Service Receipt & Processes
+  - receive order confirmation => Purchase Order & Requisition Management
+  - update order confirmation => Purchase Order & Requisition Management
+  - delete purchase order item => Purchase Order & Requisition Management
+  - block purchase order item => Purchase Order & Requisition Management
+  - release purchase order => Purchase Order & Requisition Management
+  - record subsequent invoice => Purchase Order & Requisition Management
+  - reactivate purchase order item => Purchase Order & Requisition Management
+  - change payment term => Payment & Financial Management
+  - release purchase requisition => Purchase Order & Requisition Management
+  - set payment block => Payment & Financial Management
+  - remove payment block => Payment & Financial Management
+  - change currency => Payment & Financial Management
+  - srm: on hold => Payment & Financial Management
+
+[Cluster: Submission → regrouped into subclusters:]
+
+  - create purchase order item => Purchase Order Creation
+  - approve purchase order item => Purchase Order Item Approval
+  - reject purchase order item => Purchase Order Item Rejection
+  - edit purchase order item => Purchase Order Item Editing
+
+[Cluster: Rejection → regrouped into subclusters:]
+
+  - cancel invoice receipt => Invoice-Related Rejections
+  - cancel subsequent invoice => Invoice-Related Rejections
+  - srm: transfer failed (e.sys.) => System Errors
+  - change rejection indicator => Change Requests
+
+[Cluster: Request → regrouped into subclusters:]
+
+  - srm: initiate => SRM Initiations
+  - srm: create => SRM Approvals
+  - srm: incomplete => SRM Updates (Incomplete)
+
+[Cluster: Approval → regrouped into subclusters:]
+
+  - approve purchase order => Purchase Order Approvals
+  - srm: pending approval => SRM Approval Requests

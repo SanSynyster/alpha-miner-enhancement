@@ -1,0 +1,232 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<pnml>
+  <net id="" type="http://www.pnml.org/version-2009/grammar/pnmlcoremodel">
+    <name>
+      <text></text>
+    </name>
+    <page id="n0">
+      <place id="source">
+        <name>
+          <text>source</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+      </place>
+      <place id="Approve Request">
+        <name>
+          <text>Approve Request</text>
+        </name>
+      </place>
+      <place id="sink">
+        <name>
+          <text>sink</text>
+        </name>
+      </place>
+      <place id="Notify Outcome">
+        <name>
+          <text>Notify Outcome</text>
+        </name>
+      </place>
+      <place id="Submit Request">
+        <name>
+          <text>Submit Request</text>
+        </name>
+      </place>
+      <place id="Verify Identity">
+        <name>
+          <text>Verify Identity</text>
+        </name>
+      </place>
+      <place id="Archive">
+        <name>
+          <text>Archive</text>
+        </name>
+      </place>
+      <place id="Reject Request">
+        <name>
+          <text>Reject Request</text>
+        </name>
+      </place>
+      <transition id="Approve Request_2">
+        <name>
+          <text>Approve Request</text>
+        </name>
+      </transition>
+      <transition id="Archive_15">
+        <name>
+          <text>Archive</text>
+        </name>
+      </transition>
+      <transition id="Archive_5">
+        <name>
+          <text>Archive_5</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="dc92e5ce-c1e1-4678-a4f3-e9c12abf5e09"/>
+      </transition>
+      <transition id="Approve Request_11">
+        <name>
+          <text>Approve Request</text>
+        </name>
+      </transition>
+      <transition id="Submit Request_19">
+        <name>
+          <text>Submit Request</text>
+        </name>
+      </transition>
+      <transition id="Archive_16">
+        <name>
+          <text>Archive</text>
+        </name>
+      </transition>
+      <transition id="Submit Request_6">
+        <name>
+          <text>Submit Request_6</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="7716e463-c853-4e74-aa4f-002e10b3918c"/>
+      </transition>
+      <transition id="Verify Identity_8">
+        <name>
+          <text>Verify Identity</text>
+        </name>
+      </transition>
+      <transition id="Reject Request_12">
+        <name>
+          <text>Reject Request</text>
+        </name>
+      </transition>
+      <transition id="Notify Outcome_20">
+        <name>
+          <text>Notify Outcome</text>
+        </name>
+      </transition>
+      <transition id="Approve Request_22">
+        <name>
+          <text>Approve Request</text>
+        </name>
+      </transition>
+      <transition id="Reject Request_13">
+        <name>
+          <text>Reject Request</text>
+        </name>
+      </transition>
+      <transition id="Notify Outcome_17">
+        <name>
+          <text>Notify Outcome</text>
+        </name>
+      </transition>
+      <transition id="Reject Request_3">
+        <name>
+          <text>Reject Request</text>
+        </name>
+      </transition>
+      <transition id="Notify Outcome_7">
+        <name>
+          <text>Notify Outcome_7</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="aa9f3fe3-1845-4157-a364-28ceffb2c66d"/>
+      </transition>
+      <transition id="Approve Request_9">
+        <name>
+          <text>Approve Request</text>
+        </name>
+      </transition>
+      <transition id="Archive_21">
+        <name>
+          <text>Archive</text>
+        </name>
+      </transition>
+      <transition id="Submit Request_23">
+        <name>
+          <text>Submit Request</text>
+        </name>
+      </transition>
+      <transition id="Archive_1">
+        <name>
+          <text>Archive</text>
+        </name>
+      </transition>
+      <transition id="Reject Request_4">
+        <name>
+          <text>Reject Request_4</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="16f16ccb-9bc7-41c4-b795-a1e087cc1b0e"/>
+      </transition>
+      <transition id="Submit Request_10">
+        <name>
+          <text>Submit Request</text>
+        </name>
+      </transition>
+      <transition id="Approve Request_14">
+        <name>
+          <text>Approve Request</text>
+        </name>
+      </transition>
+      <transition id="Reject Request_18">
+        <name>
+          <text>Reject Request</text>
+        </name>
+      </transition>
+      <transition id="Notify Outcome_24">
+        <name>
+          <text>Notify Outcome</text>
+        </name>
+      </transition>
+      <arc id="6111392432" source="Archive" target="Submit Request_23"/>
+      <arc id="6111372048" source="Approve Request_9" target="Approve Request"/>
+      <arc id="6111324816" source="source" target="Approve Request_2"/>
+      <arc id="6111325200" source="Reject Request_3" target="Reject Request"/>
+      <arc id="6111325968" source="Submit Request" target="Submit Request_6"/>
+      <arc id="6111371664" source="Archive" target="Verify Identity_8"/>
+      <arc id="6111372816" source="Approve Request" target="Reject Request_12"/>
+      <arc id="6111373200" source="Reject Request_13" target="Reject Request"/>
+      <arc id="6111373968" source="Archive" target="Archive_16"/>
+      <arc id="6111374352" source="Notify Outcome_17" target="Notify Outcome"/>
+      <arc id="6111375120" source="Reject Request" target="Notify Outcome_20"/>
+      <arc id="6111392816" source="Notify Outcome_24" target="Notify Outcome"/>
+      <arc id="6111375216" source="Notify Outcome_20" target="Notify Outcome"/>
+      <arc id="6111392720" source="Notify Outcome" target="Notify Outcome_24"/>
+      <arc id="6111371952" source="Verify Identity" target="Approve Request_9"/>
+      <arc id="6111324720" source="Archive_1" target="Archive"/>
+      <arc id="6111325104" source="source" target="Reject Request_3"/>
+      <arc id="6111325488" source="Reject Request_4" target="sink"/>
+      <arc id="6111372336" source="Submit Request_10" target="Submit Request"/>
+      <arc id="6111373104" source="Verify Identity" target="Reject Request_13"/>
+      <arc id="6111373488" source="Approve Request_14" target="Approve Request"/>
+      <arc id="6111374256" source="Archive" target="Notify Outcome_17"/>
+      <arc id="6111374640" source="Reject Request_18" target="Reject Request"/>
+      <arc id="6111391856" source="Notify Outcome" target="Archive_21"/>
+      <arc id="6111324480" source="source" target="Archive_1"/>
+      <arc id="6111392240" source="Approve Request_22" target="Approve Request"/>
+      <arc id="6111372240" source="Approve Request" target="Submit Request_10"/>
+      <arc id="6111325392" source="Reject Request" target="Reject Request_4"/>
+      <arc id="6111325776" source="Archive_5" target="sink"/>
+      <arc id="6111371472" source="Notify Outcome_7" target="sink"/>
+      <arc id="6111372624" source="Approve Request_11" target="Approve Request"/>
+      <arc id="6111373392" source="Reject Request" target="Approve Request_14"/>
+      <arc id="6111373776" source="Archive_15" target="Archive"/>
+      <arc id="6111374544" source="Notify Outcome" target="Reject Request_18"/>
+      <arc id="6111374928" source="Submit Request_19" target="Submit Request"/>
+      <arc id="6111391952" source="Archive_21" target="Archive"/>
+      <arc id="6111392144" source="Archive" target="Approve Request_22"/>
+      <arc id="6111392528" source="Submit Request_23" target="Submit Request"/>
+      <arc id="6111371760" source="Verify Identity_8" target="Verify Identity"/>
+      <arc id="6111326064" source="Submit Request_6" target="sink"/>
+      <arc id="6111324912" source="Approve Request_2" target="Approve Request"/>
+      <arc id="6111325680" source="Archive" target="Archive_5"/>
+      <arc id="6111371376" source="Notify Outcome" target="Notify Outcome_7"/>
+      <arc id="6111372528" source="Submit Request" target="Approve Request_11"/>
+      <arc id="6111372912" source="Reject Request_12" target="Reject Request"/>
+      <arc id="6111373680" source="Approve Request" target="Archive_15"/>
+      <arc id="6111374064" source="Archive_16" target="Archive"/>
+      <arc id="6111374832" source="Reject Request" target="Submit Request_19"/>
+    </page>
+    <finalmarkings>
+      <marking>
+        <place idref="sink">
+          <text>1</text>
+        </place>
+      </marking>
+    </finalmarkings>
+  </net>
+</pnml>

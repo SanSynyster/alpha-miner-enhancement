@@ -1,0 +1,17 @@
+ Here is the JSON dictionary mapping each exact 3-step pattern to a descriptive label based on the roles, rejections, submissions, and approvals provided:
+
+```json
+{
+    "Pattern": [
+        "Declaration Submit By Employee", "Declaration Rejected By Administration", "Declaration Submit By Employee"] -> "Resubmission After Administrative Rejection",
+        "Pattern": ["Declaration Declaration Rejected By Administration", "Declaration Submit By Employee", "Declaration Rejected By Administration"] -> "Double Resubmission After Two Administrative Rejections",
+        "Pattern": ["Declaration Submit By Employee", "Declaration Rejected By Administration", "Declaration Submit By Employee"] -> "Third Resubmission After Three Administrative Rejections",
+        "Pattern": ["Declaration Submit By Employee", "Declaration Rejected By Employee", "Declaration Submit By Employee"] -> "Resubmission After Employee's Rejection",
+        "Pattern": ["Declaration Submit By Employee", "Declaration For Approval By Administration", "Declaration Submit By Employee"] -> "Retry After Delay for Administrative Approval",
+        "Pattern": ["Declaration Submit By Employee", "Declaration Rejected By Administration", "Declaration Submit By Employee"] -> "Resubmission After First Administrative Rejection",
+        "Pattern": ["Declaration Submit By Employee", "Declaration Rejected By Employee", "Declaration Submit By Employee"] -> "Second Resubmission After Two Employee Rejections",
+        "Pattern": ["Declaration Submit By Employee", "Declaration Rejected By Administration", "Declaration Submit By Employee"] -> "Third Resubmission After Three Administrative Rejections"
+    ]
+}
+```
+

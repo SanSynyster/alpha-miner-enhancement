@@ -1,0 +1,42 @@
+
+[Cluster: Request → regrouped into subclusters:]
+
+  - request for payment submit by employee => Employee Payment Request Initiation
+  - system sends automated acknowledgement of payment request => Payment Request Acknowledgment
+  - payment request reviewed by manager or accounting department => Payment Review Stage
+  - approved/disapproved decision on payment request => Payment Approval Gate
+  - funds are released and paid out to the employee => Payment Disbursement Stage
+
+[Cluster: Approval → regrouped into subclusters:]
+
+  - request for payment approve by pre approver => Preliminary Approval Stage
+  - request for payment approve by administration => Final Approval Verification
+  - request for payment approve by budget owner => Budget Owner Approval Stage
+  - request for payment approve by supervisor => Supervisory Approval Stage
+  - request for payment for approval by supervisor => Supervisory Approval Stage
+  - request for payment approve by director => Directorial Approval Stage
+
+[Cluster: Rejection → regrouped into subclusters:]
+
+  - request for payment rejected by employee => User Rejections
+  - request for payment rejected by supervisor => User Rejections
+  - request for payment rejected by pre approver => Pre-approval Rejections
+  - request for payment rejected by administration => Administration Rejections
+  - request for payment rejected by budget owner => Budget Owner Rejections
+  - request for payment rejected by missing => Automated Rejections (Missing)
+
+[Cluster: Submission → regrouped into subclusters:]
+
+  - submit payment request => Initial Request
+  - validate payment details => Payment Validation
+  - verify account information => Payment Validation
+  - transfer funds to payment provider => Funds Transfer Initiation
+  - confirm receipt of payment => Status Confirmation
+  - notify user about payment status => Status Confirmation
+  - close payment request => Completion & Follow-up
+  - initiate follow-up actions if needed => Completion & Follow-up
+
+[Cluster: Handling → regrouped into subclusters:]
+
+  - payment handled => Initial Payment Processing
+  - request for payment saved by employee => Employee Record Keeping

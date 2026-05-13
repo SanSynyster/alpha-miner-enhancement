@@ -392,9 +392,10 @@ def create_bpmn_from_petrinet(net, initial_marking, final_marking, output_file):
 def main():
     parser = argparse.ArgumentParser(description="Convert PNML Petri net to BPMN XML")
     parser.add_argument("input_pnml", help="Path to PNML input file")
+    parser.add_argument("output_bpmn", nargs="?", help="Optional BPMN output path")
     args = parser.parse_args()
 
-    output_path = os.path.join("outputs", "BPMN", os.path.basename(args.input_pnml).replace(".pnml", ".bpmn"))
+    output_path = args.output_bpmn or os.path.join("outputs", "BPMN", os.path.basename(args.input_pnml).replace(".pnml", ".bpmn"))
     logging.info(f"Loading Petri net from {args.input_pnml}...")
     net, im, fm = pnml_importer.apply(args.input_pnml)
 

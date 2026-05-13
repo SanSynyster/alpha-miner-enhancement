@@ -1,0 +1,46 @@
+Batch content:
+[
+  "({'declaration approved by pre_approver', 'declaration approved by administration'}, {'declaration final_approved by supervisor', 'declaration rejected by supervisor', 'declaration approved by supervisor'})",
+  "({'permit rejected by pre_approver', 'permit rejected by director', 'permit rejected by administration', 'permit rejected by supervisor', 'permit rejected by budget owner'}, {'permit rejected by employee'})",
+  "declaration rejected by missing",
+  "declaration saved by employee",
+  "({'declaration submitted by employee'}, {'declaration rejected by pre_approver', 'declaration approved by pre_approver', 'declaration approved by administration'})"
+]
+
+LLM Output:
+ Here is the JSON dictionary that maps the non-standard or alternate forms to a standard form:
+
+```json
+{
+  // Approval events
+  "- ({'declaration approved by pre_approver', 'declaration approved by administration'}, {'declaration final_approved by supervisor', 'declaration rejected by supervisor', 'declaration approved by supervisor'})": {
+    "declaration approved by pre_approver": "declaration approved",
+    "declaration approved by administration": "declaration approved",
+    "declaration final_approved by supervisor": "declaration approved",
+    "declaration rejected by supervisor": "declaration rejected",
+  },
+
+  // Permit events
+  "- ({'permit rejected by pre_approver', 'permit rejected by director', 'permit rejected by administration', 'permit rejected by supervisor', 'permit rejected by budget owner'}, {'permit rejected by employee'})": {
+    "permit rejected by pre_approver": "permit rejected",
+    "permit rejected by director": "permit rejected",
+    "permit rejected by administration": "permit rejected",
+    "permit rejected by supervisor": "permit rejected",
+    "permit rejected by budget owner": "permit rejected",
+    "permit rejected by employee": "employee rejects permit"
+  },
+
+  // Declaration events (missing, saved)
+  "- declaration rejected by missing": "declaration rejected (no final approval)",
+  "- declaration saved by employee": "employee saves declaration",
+  "- ({'declaration submitted by employee'}, {'declaration rejected by pre_approver', 'declaration approved by pre_approver', 'declaration approved by administration'})": {
+    "declaration submitted by employee": "declaration submitted",
+    "declaration rejected by pre_approver": "declaration rejected",
+    "declaration approved by pre_approver": "declaration approved",
+    "declaration approved by administration": "declaration approved"
+  }
+}
+```
+
+This dictionary maps the event names to a standard form, providing clarity and consistency. It also includes suggestions for events that might not have a clear approver (such as "declaration rejected by missing"). The nested dictionaries are used when an event can take on multiple non-standard forms but should be mapped to the same standard form.
+

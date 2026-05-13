@@ -1,0 +1,53 @@
+
+[Cluster: Submission → regrouped into subclusters:]
+
+  - permit submit by employee => Initial Submission Phase
+  - submit payment request => Payment Request Generation
+  - internal review of permit application => Internal Review and Validation
+  - initial validation of payment request => Internal Review and Validation
+  - approve permit application => Approval or Rejection Decision
+  - reject permit application => Approval or Rejection Decision
+  - approve payment request => Approval or Rejection Decision
+  - reject payment request => Approval or Rejection Decision
+  - final approval of permit => Final Approval or Rejection
+  - final rejection of permit => Final Approval or Rejection
+  - final approval of payment => Final Approval or Rejection
+
+[Cluster: Approval → regrouped into subclusters:]
+
+  - permit approve by supervisor => Supervisor Approval Stage
+  - request for payment approve by supervisor => Supervisor Approval Stage
+  - permit approve by pre approver => Pre-Approver Stage
+  - request for payment approve by pre approver => Pre-Approver Stage
+  - permit approve by director => Director Approval Stage
+  - request for payment approve by director => Director Approval Stage
+  - permit approve by administration => Administration Approval Stage
+  - request for payment approve by administration => Administration Approval Stage
+  - permit approve by budget owner => Budget Owner Approval Stage
+  - request for payment approve by budget owner => Budget Owner Approval Stage
+
+[Cluster: Request → regrouped into subclusters:]
+
+  - request for payment submit by employee => Initial Request Submission
+  - review and verify payment information => Payment Information Verification
+  - approve or reject payment request based on company policies => Financial Approval Process
+  - process the payment if approved => Payment Execution
+  - confirm successful completion of the payment => Payment Completion Confirmation
+
+[Cluster: Rejection → regrouped into subclusters:]
+
+  - request for payment rejected by pre approver => Initial Rejection by Pre-Approver
+  - permit rejected by pre approver => Initial Rejection by Pre-Approver
+  - request for payment rejected by employee => Intermediate Rejection by Employee
+  - permit rejected by employee => Intermediate Rejection by Employee
+  - permit rejected by supervisor => Supervisory Rejection
+  - request for payment rejected by supervisor => Supervisory Rejection
+  - request for payment rejected by administration => Administrative Rejection
+  - permit rejected by administration => Administrative Rejection
+  - request for payment rejected by budget owner => Final Rejection by Budget Owner
+  - permit rejected by budget owner => Final Rejection by Budget Owner
+
+[Cluster: Handling → regrouped into subclusters:]
+
+  - payment handled => Payment Processing
+  - request for payment saved by employee => Employee Action

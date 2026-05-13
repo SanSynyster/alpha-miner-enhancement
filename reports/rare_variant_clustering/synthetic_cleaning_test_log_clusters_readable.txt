@@ -1,0 +1,14 @@
+Sequence with Single Identity Verification:
+  - Synthetic Start → Archive → Start Review → Archive → Approve Request → Synthetic End
+  - Synthetic Start → Verify Identity → Approve Request → Verify Identity → Start Review → Approve Request → Synthetic End
+
+Invalid Event Occurrence:
+  - Synthetic Start → !!!Invalidevent### → Archive → Submit Request → Verify Identity → Synthetic End
+  - Synthetic Start → Approve Request → Reject Request → !!!Invalidevent### → Reject Request → Notify Outcome → Submit Request → Synthetic End
+
+Multiple Request Submission:
+  - Synthetic Start → Verify Identity → Submit Request → Submit Request → Submit Request → Approve Request → Approve Request → Submit Request → Synthetic End
+
+Approval and Rejection:
+  - Synthetic Start → Approve Request → Approve Request → Reject Request → Archive → Submit Request → Approve Request → Synthetic End
+

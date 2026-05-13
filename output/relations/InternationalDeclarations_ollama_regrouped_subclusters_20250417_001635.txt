@@ -1,0 +1,61 @@
+
+[Cluster: Start → regrouped into subclusters:]
+
+  - start trip => Initialization
+  - trip initiated => Trip Beginning
+  - vehicle started moving => Trip Beginning
+  - rider assigned => Rider/Driver Onboarding
+  - driver accepted request => Rider/Driver Onboarding
+  - optimized route calculated => Route Planning
+  - estimated arrival time set => Route Planning
+  - payment initialized => Payment Processing
+  - fare and fees calculated => Payment Processing
+
+[Cluster: End → regrouped into subclusters:]
+
+  - end trip => Trip Completions
+  - end project associated with this trip => Project Completions
+  - end billing for completed trips or projects => Billing Completions
+  - customer rates the service or provider at end of trip or project => Customer Ratings
+  - delivery of product, service or refund at end of trip or project => Service/Product Deliveries
+
+[Cluster: Submission → regrouped into subclusters:]
+
+  - declaration submitted by employee => Employee Submissions
+  - permit submitted by employee => Permit Submissions
+
+[Cluster: Approval → regrouped into subclusters:]
+
+  - permit final_approved by supervisor => Supervisor Approvals
+  - declaration approved by supervisor => Supervisor Approvals
+  - permit final_approved by director => Director Approvals
+  - declaration final_approved by director => Director Approvals
+  - permit approved by pre_approver => Pre-Approver Approvals
+  - declaration approved by pre_approver => Pre-Approver Approvals
+  - permit approved by administration => Administration Approvals
+  - declaration approved by budget owner => Budget Owner Approvals
+
+[Cluster: Rejection → regrouped into subclusters:]
+
+  - declaration rejected by supervisor => Supervisor Rejections
+  - permit rejected by supervisor => Supervisor Rejections
+  - declaration rejected by employee => Employee Rejections
+  - permit rejected by employee => Employee Rejections
+  - declaration rejected by pre_approver => Pre-Approver Rejections
+  - permit rejected by pre_approver => Pre-Approver Rejections
+  - declaration rejected by director => Higher-Level Approval Rejections
+  - permit rejected by director => Higher-Level Approval Rejections
+  - declaration rejected by administration => Departmental Rejections
+  - permit rejected by administration => Departmental Rejections
+  - declaration rejected by budget owner => Departmental Rejections
+  - permit rejected by budget owner => Departmental Rejections
+
+[Cluster: Handling → regrouped into subclusters:]
+
+  - declaration saved by employee => Employee Activities
+  - payment handled => Payment Processing
+
+[Cluster: Request → regrouped into subclusters:]
+
+  - request payment => Initial Requests
+  - send reminder => Payment Reminders

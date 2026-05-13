@@ -1,0 +1,43 @@
+
+[Cluster: Submission → direct mapping to subclusters:]
+
+  - permit submit by employee => Submission - permit submit by employee
+  - declaration submit by employee => Submission - declaration submit by employee
+
+[Cluster: Approval → regrouped into subclusters:]
+
+  - permit approve by administration => Approval - Administration
+  - declaration approve by administration => Approval - Administration
+  - permit approve by supervisor => Approval - Supervisor
+  - declaration approve by supervisor => Approval - Supervisor
+  - permit approve by budget owner => Approval - Budget Owner
+  - declaration approve by budget owner => Approval - Budget Owner
+  - permit approve by director => Approval - Director
+  - declaration approve by director => Approval - Director
+  - permit approve by pre approver => Approval - Pre Approver
+  - declaration approve by pre approver => Approval - Pre Approver
+
+[Cluster: Request → direct mapping to subclusters:]
+
+  - submit payment request => Request - submit payment request
+  - submit reminder => Request - submit reminder
+
+[Cluster: Handling → direct mapping to subclusters:]
+
+  - payment handled => Handling - payment handled
+  - declaration saved by employee => Handling - declaration saved by employee
+
+[Cluster: Rejection → regrouped into subclusters:]
+
+  - declaration rejected by administration => Rejection - Administration
+  - permit rejected by administration => Rejection - Administration
+  - declaration rejected by employee => Rejection - Employee
+  - permit rejected by employee => Rejection - Employee
+  - declaration rejected by budget owner => Rejection - Budget Owner
+  - permit rejected by budget owner => Rejection - Budget Owner
+  - declaration rejected by supervisor => Rejection - Supervisor
+  - permit rejected by supervisor => Rejection - Supervisor
+  - declaration rejected by director => Rejection - Director
+  - permit rejected by director => Rejection - Director
+  - declaration rejected by pre approver => Rejection - Pre Approver
+  - permit rejected by pre approver => Rejection - Pre Approver

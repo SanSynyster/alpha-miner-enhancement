@@ -1,0 +1,266 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<pnml>
+  <net id="alpha_classic_net_1746835052.813791" type="http://www.pnml.org/version-2009/grammar/pnmlcoremodel">
+    <name>
+      <text>alpha_classic_net_1746835052.813791</text>
+    </name>
+    <page id="n0">
+      <place id="start">
+        <name>
+          <text>start</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+      </place>
+      <place id="({'Approval - Administration'}, {'Handling - payment handled', 'Approval - Other (suggested)', 'Handling - request for payment saved by employee'})">
+        <name>
+          <text>({'Approval - Administration'}, {'Handling - payment handled', 'Approval - Other (suggested)', 'Handling - request for payment saved by employee'})</text>
+        </name>
+      </place>
+      <place id="({'Approval - Administration'}, {'Request - submit payment request', 'Approval - Other (suggested)', 'Handling - request for payment saved by employee'})">
+        <name>
+          <text>({'Approval - Administration'}, {'Request - submit payment request', 'Approval - Other (suggested)', 'Handling - request for payment saved by employee'})</text>
+        </name>
+      </place>
+      <place id="({'Approval - Administration'}, {'Request - request for payment submit by employee', 'Handling - payment handled', 'Handling - request for payment saved by employee'})">
+        <name>
+          <text>({'Approval - Administration'}, {'Request - request for payment submit by employee', 'Handling - payment handled', 'Handling - request for payment saved by employee'})</text>
+        </name>
+      </place>
+      <place id="({'Approval - Administration'}, {'Request - submit payment request', 'Rejection - Budget Owner', 'Handling - request for payment saved by employee'})">
+        <name>
+          <text>({'Approval - Administration'}, {'Request - submit payment request', 'Rejection - Budget Owner', 'Handling - request for payment saved by employee'})</text>
+        </name>
+      </place>
+      <place id="({'Approval - Other (suggested)'}, {'Rejection - Budget Owner'})">
+        <name>
+          <text>({'Approval - Other (suggested)'}, {'Rejection - Budget Owner'})</text>
+        </name>
+      </place>
+      <place id="({'Start', 'Handling - payment handled'}, {'Submission - permit submit by employee'})">
+        <name>
+          <text>({'Start', 'Handling - payment handled'}, {'Submission - permit submit by employee'})</text>
+        </name>
+      </place>
+      <place id="end">
+        <name>
+          <text>end</text>
+        </name>
+      </place>
+      <place id="({'Handling - payment handled'}, {'Submission - permit submit by employee', 'End'})">
+        <name>
+          <text>({'Handling - payment handled'}, {'Submission - permit submit by employee', 'End'})</text>
+        </name>
+      </place>
+      <place id="({'Start'}, {'Request - request for payment submit by employee', 'Submission - permit submit by employee', 'Handling - request for payment saved by employee'})">
+        <name>
+          <text>({'Start'}, {'Request - request for payment submit by employee', 'Submission - permit submit by employee', 'Handling - request for payment saved by employee'})</text>
+        </name>
+      </place>
+      <place id="({'Request - request for payment submit by employee', 'Submission - permit submit by employee'}, {'Rejection - Pre Approver'})">
+        <name>
+          <text>({'Request - request for payment submit by employee', 'Submission - permit submit by employee'}, {'Rejection - Pre Approver'})</text>
+        </name>
+      </place>
+      <place id="({'Request - request for payment submit by employee'}, {'Rejection - Pre Approver', 'Approval - Other (suggested)'})">
+        <name>
+          <text>({'Request - request for payment submit by employee'}, {'Rejection - Pre Approver', 'Approval - Other (suggested)'})</text>
+        </name>
+      </place>
+      <place id="({'Start', 'Approval - Administration'}, {'Request - request for payment submit by employee', 'Handling - request for payment saved by employee'})">
+        <name>
+          <text>({'Start', 'Approval - Administration'}, {'Request - request for payment submit by employee', 'Handling - request for payment saved by employee'})</text>
+        </name>
+      </place>
+      <place id="({'Handling - payment handled', 'Rejection - Administration', 'Handling - request for payment saved by employee'}, {'End'})">
+        <name>
+          <text>({'Handling - payment handled', 'Rejection - Administration', 'Handling - request for payment saved by employee'}, {'End'})</text>
+        </name>
+      </place>
+      <place id="({'Submission - permit submit by employee'}, {'Rejection - Pre Approver', 'Approval - Pre Approver', 'Approval - Administration', 'Rejection - Administration'})">
+        <name>
+          <text>({'Submission - permit submit by employee'}, {'Rejection - Pre Approver', 'Approval - Pre Approver', 'Approval - Administration', 'Rejection - Administration'})</text>
+        </name>
+      </place>
+      <place id="({'Approval - Administration'}, {'Request - request for payment submit by employee', 'Request - submit payment request', 'Handling - request for payment saved by employee'})">
+        <name>
+          <text>({'Approval - Administration'}, {'Request - request for payment submit by employee', 'Request - submit payment request', 'Handling - request for payment saved by employee'})</text>
+        </name>
+      </place>
+      <place id="({'Request - submit payment request', 'Rejection - Administration', 'Handling - request for payment saved by employee'}, {'End'})">
+        <name>
+          <text>({'Request - submit payment request', 'Rejection - Administration', 'Handling - request for payment saved by employee'}, {'End'})</text>
+        </name>
+      </place>
+      <place id="({'Approval - Administration'}, {'Rejection - Budget Owner', 'Handling - payment handled', 'Handling - request for payment saved by employee'})">
+        <name>
+          <text>({'Approval - Administration'}, {'Rejection - Budget Owner', 'Handling - payment handled', 'Handling - request for payment saved by employee'})</text>
+        </name>
+      </place>
+      <transition id="Rejection - Missing">
+        <name>
+          <text>Rejection - Missing</text>
+        </name>
+      </transition>
+      <transition id="Handling - payment handled">
+        <name>
+          <text>Handling - payment handled</text>
+        </name>
+      </transition>
+      <transition id="Approval - Budget Owner">
+        <name>
+          <text>Approval - Budget Owner</text>
+        </name>
+      </transition>
+      <transition id="Handling - request for payment saved by employee">
+        <name>
+          <text>Handling - request for payment saved by employee</text>
+        </name>
+      </transition>
+      <transition id="Rejection - Administration">
+        <name>
+          <text>Rejection - Administration</text>
+        </name>
+      </transition>
+      <transition id="Start">
+        <name>
+          <text>Start</text>
+        </name>
+      </transition>
+      <transition id="Approval - Other (suggested)">
+        <name>
+          <text>Approval - Other (suggested)</text>
+        </name>
+      </transition>
+      <transition id="Approval - Pre Approver">
+        <name>
+          <text>Approval - Pre Approver</text>
+        </name>
+      </transition>
+      <transition id="Request - submit payment request">
+        <name>
+          <text>Request - submit payment request</text>
+        </name>
+      </transition>
+      <transition id="End">
+        <name>
+          <text>End</text>
+        </name>
+      </transition>
+      <transition id="Rejection - Pre Approver">
+        <name>
+          <text>Rejection - Pre Approver</text>
+        </name>
+      </transition>
+      <transition id="Approval - Director">
+        <name>
+          <text>Approval - Director</text>
+        </name>
+      </transition>
+      <transition id="Approval - Administration">
+        <name>
+          <text>Approval - Administration</text>
+        </name>
+      </transition>
+      <transition id="Rejection - Employee">
+        <name>
+          <text>Rejection - Employee</text>
+        </name>
+      </transition>
+      <transition id="Request - request for payment submit by employee">
+        <name>
+          <text>Request - request for payment submit by employee</text>
+        </name>
+      </transition>
+      <transition id="Approval - Supervisor">
+        <name>
+          <text>Approval - Supervisor</text>
+        </name>
+      </transition>
+      <transition id="Rejection - Budget Owner">
+        <name>
+          <text>Rejection - Budget Owner</text>
+        </name>
+      </transition>
+      <transition id="Submission - permit submit by employee">
+        <name>
+          <text>Submission - permit submit by employee</text>
+        </name>
+      </transition>
+      <transition id="Rejection - Supervisor">
+        <name>
+          <text>Rejection - Supervisor</text>
+        </name>
+      </transition>
+      <arc id="6431428176" source="Rejection - Administration" target="({'Request - submit payment request', 'Rejection - Administration', 'Handling - request for payment saved by employee'}, {'End'})"/>
+      <arc id="6431427312" source="({'Approval - Administration'}, {'Rejection - Budget Owner', 'Handling - payment handled', 'Handling - request for payment saved by employee'})" target="Handling - payment handled"/>
+      <arc id="6431369104" source="Start" target="({'Start'}, {'Request - request for payment submit by employee', 'Submission - permit submit by employee', 'Handling - request for payment saved by employee'})"/>
+      <arc id="6431368336" source="Start" target="({'Start', 'Handling - payment handled'}, {'Submission - permit submit by employee'})"/>
+      <arc id="6431368720" source="Handling - payment handled" target="({'Handling - payment handled'}, {'Submission - permit submit by employee', 'End'})"/>
+      <arc id="6431370640" source="({'Start', 'Approval - Administration'}, {'Request - request for payment submit by employee', 'Handling - request for payment saved by employee'})" target="Handling - request for payment saved by employee"/>
+      <arc id="6431371024" source="Handling - request for payment saved by employee" target="({'Handling - payment handled', 'Rejection - Administration', 'Handling - request for payment saved by employee'}, {'End'})"/>
+      <arc id="6431424912" source="({'Submission - permit submit by employee'}, {'Rejection - Pre Approver', 'Approval - Pre Approver', 'Approval - Administration', 'Rejection - Administration'})" target="Approval - Administration"/>
+      <arc id="6431425296" source="({'Approval - Administration'}, {'Request - request for payment submit by employee', 'Handling - payment handled', 'Handling - request for payment saved by employee'})" target="Request - request for payment submit by employee"/>
+      <arc id="6431425680" source="Approval - Administration" target="({'Approval - Administration'}, {'Request - request for payment submit by employee', 'Request - submit payment request', 'Handling - request for payment saved by employee'})"/>
+      <arc id="6431426448" source="({'Approval - Administration'}, {'Handling - payment handled', 'Approval - Other (suggested)', 'Handling - request for payment saved by employee'})" target="Handling - request for payment saved by employee"/>
+      <arc id="6431426832" source="({'Approval - Administration'}, {'Request - submit payment request', 'Approval - Other (suggested)', 'Handling - request for payment saved by employee'})" target="Approval - Other (suggested)"/>
+      <arc id="6431427696" source="({'Approval - Administration'}, {'Request - submit payment request', 'Rejection - Budget Owner', 'Handling - request for payment saved by employee'})" target="Request - submit payment request"/>
+      <arc id="6431428080" source="Request - submit payment request" target="({'Request - submit payment request', 'Rejection - Administration', 'Handling - request for payment saved by employee'}, {'End'})"/>
+      <arc id="6431427216" source="({'Approval - Administration'}, {'Rejection - Budget Owner', 'Handling - payment handled', 'Handling - request for payment saved by employee'})" target="Rejection - Budget Owner"/>
+      <arc id="6431369776" source="({'Request - request for payment submit by employee', 'Submission - permit submit by employee'}, {'Rejection - Pre Approver'})" target="Rejection - Pre Approver"/>
+      <arc id="6431367856" source="End" target="end"/>
+      <arc id="6431369392" source="({'Start'}, {'Request - request for payment submit by employee', 'Submission - permit submit by employee', 'Handling - request for payment saved by employee'})" target="Handling - request for payment saved by employee"/>
+      <arc id="6431370160" source="({'Request - request for payment submit by employee'}, {'Rejection - Pre Approver', 'Approval - Other (suggested)'})" target="Approval - Other (suggested)"/>
+      <arc id="6431370544" source="({'Start', 'Approval - Administration'}, {'Request - request for payment submit by employee', 'Handling - request for payment saved by employee'})" target="Request - request for payment submit by employee"/>
+      <arc id="6431370928" source="Rejection - Administration" target="({'Handling - payment handled', 'Rejection - Administration', 'Handling - request for payment saved by employee'}, {'End'})"/>
+      <arc id="6431424816" source="({'Submission - permit submit by employee'}, {'Rejection - Pre Approver', 'Approval - Pre Approver', 'Approval - Administration', 'Rejection - Administration'})" target="Approval - Pre Approver"/>
+      <arc id="6431425200" source="Approval - Administration" target="({'Approval - Administration'}, {'Request - request for payment submit by employee', 'Handling - payment handled', 'Handling - request for payment saved by employee'})"/>
+      <arc id="6431425968" source="({'Approval - Administration'}, {'Request - request for payment submit by employee', 'Request - submit payment request', 'Handling - request for payment saved by employee'})" target="Handling - request for payment saved by employee"/>
+      <arc id="6431426352" source="({'Approval - Administration'}, {'Handling - payment handled', 'Approval - Other (suggested)', 'Handling - request for payment saved by employee'})" target="Approval - Other (suggested)"/>
+      <arc id="6431426736" source="({'Approval - Administration'}, {'Request - submit payment request', 'Approval - Other (suggested)', 'Handling - request for payment saved by employee'})" target="Request - submit payment request"/>
+      <arc id="6431425872" source="({'Approval - Administration'}, {'Request - request for payment submit by employee', 'Request - submit payment request', 'Handling - request for payment saved by employee'})" target="Request - submit payment request"/>
+      <arc id="6431425008" source="({'Submission - permit submit by employee'}, {'Rejection - Pre Approver', 'Approval - Pre Approver', 'Approval - Administration', 'Rejection - Administration'})" target="Rejection - Administration"/>
+      <arc id="6431427120" source="Approval - Administration" target="({'Approval - Administration'}, {'Rejection - Budget Owner', 'Handling - payment handled', 'Handling - request for payment saved by employee'})"/>
+      <arc id="6431426256" source="({'Approval - Administration'}, {'Handling - payment handled', 'Approval - Other (suggested)', 'Handling - request for payment saved by employee'})" target="Handling - payment handled"/>
+      <arc id="6431427792" source="({'Approval - Administration'}, {'Request - submit payment request', 'Rejection - Budget Owner', 'Handling - request for payment saved by employee'})" target="Rejection - Budget Owner"/>
+      <arc id="6431428368" source="({'Request - submit payment request', 'Rejection - Administration', 'Handling - request for payment saved by employee'}, {'End'})" target="End"/>
+      <arc id="6431425392" source="({'Approval - Administration'}, {'Request - request for payment submit by employee', 'Handling - payment handled', 'Handling - request for payment saved by employee'})" target="Handling - payment handled"/>
+      <arc id="6431370064" source="({'Request - request for payment submit by employee'}, {'Rejection - Pre Approver', 'Approval - Other (suggested)'})" target="Rejection - Pre Approver"/>
+      <arc id="6431368144" source="({'Approval - Other (suggested)'}, {'Rejection - Budget Owner'})" target="Rejection - Budget Owner"/>
+      <arc id="6431368528" source="({'Start', 'Handling - payment handled'}, {'Submission - permit submit by employee'})" target="Submission - permit submit by employee"/>
+      <arc id="6431368912" source="({'Handling - payment handled'}, {'Submission - permit submit by employee', 'End'})" target="End"/>
+      <arc id="6431369296" source="({'Start'}, {'Request - request for payment submit by employee', 'Submission - permit submit by employee', 'Handling - request for payment saved by employee'})" target="Submission - permit submit by employee"/>
+      <arc id="6431369680" source="Submission - permit submit by employee" target="({'Request - request for payment submit by employee', 'Submission - permit submit by employee'}, {'Rejection - Pre Approver'})"/>
+      <arc id="6431370448" source="Approval - Administration" target="({'Start', 'Approval - Administration'}, {'Request - request for payment submit by employee', 'Handling - request for payment saved by employee'})"/>
+      <arc id="6431370832" source="Handling - payment handled" target="({'Handling - payment handled', 'Rejection - Administration', 'Handling - request for payment saved by employee'}, {'End'})"/>
+      <arc id="6431424720" source="({'Submission - permit submit by employee'}, {'Rejection - Pre Approver', 'Approval - Pre Approver', 'Approval - Administration', 'Rejection - Administration'})" target="Rejection - Pre Approver"/>
+      <arc id="6431425488" source="({'Approval - Administration'}, {'Request - request for payment submit by employee', 'Handling - payment handled', 'Handling - request for payment saved by employee'})" target="Handling - request for payment saved by employee"/>
+      <arc id="6431425776" source="({'Approval - Administration'}, {'Request - request for payment submit by employee', 'Request - submit payment request', 'Handling - request for payment saved by employee'})" target="Request - request for payment submit by employee"/>
+      <arc id="6431426640" source="Approval - Administration" target="({'Approval - Administration'}, {'Request - submit payment request', 'Approval - Other (suggested)', 'Handling - request for payment saved by employee'})"/>
+      <arc id="6431427888" source="({'Approval - Administration'}, {'Request - submit payment request', 'Rejection - Budget Owner', 'Handling - request for payment saved by employee'})" target="Handling - request for payment saved by employee"/>
+      <arc id="6431426160" source="Approval - Administration" target="({'Approval - Administration'}, {'Handling - payment handled', 'Approval - Other (suggested)', 'Handling - request for payment saved by employee'})"/>
+      <arc id="6431428272" source="Handling - request for payment saved by employee" target="({'Request - submit payment request', 'Rejection - Administration', 'Handling - request for payment saved by employee'}, {'End'})"/>
+      <arc id="6431427600" source="Approval - Administration" target="({'Approval - Administration'}, {'Request - submit payment request', 'Rejection - Budget Owner', 'Handling - request for payment saved by employee'})"/>
+      <arc id="6431427408" source="({'Approval - Administration'}, {'Rejection - Budget Owner', 'Handling - payment handled', 'Handling - request for payment saved by employee'})" target="Handling - request for payment saved by employee"/>
+      <arc id="6431369968" source="Request - request for payment submit by employee" target="({'Request - request for payment submit by employee'}, {'Rejection - Pre Approver', 'Approval - Other (suggested)'})"/>
+      <arc id="6431369200" source="({'Start'}, {'Request - request for payment submit by employee', 'Submission - permit submit by employee', 'Handling - request for payment saved by employee'})" target="Request - request for payment submit by employee"/>
+      <arc id="6431367664" source="start" target="Start"/>
+      <arc id="6431368048" source="Approval - Other (suggested)" target="({'Approval - Other (suggested)'}, {'Rejection - Budget Owner'})"/>
+      <arc id="6431368432" source="Handling - payment handled" target="({'Start', 'Handling - payment handled'}, {'Submission - permit submit by employee'})"/>
+      <arc id="6431368816" source="({'Handling - payment handled'}, {'Submission - permit submit by employee', 'End'})" target="Submission - permit submit by employee"/>
+      <arc id="6431369584" source="Request - request for payment submit by employee" target="({'Request - request for payment submit by employee', 'Submission - permit submit by employee'}, {'Rejection - Pre Approver'})"/>
+      <arc id="6431370352" source="Start" target="({'Start', 'Approval - Administration'}, {'Request - request for payment submit by employee', 'Handling - request for payment saved by employee'})"/>
+      <arc id="6431371120" source="({'Handling - payment handled', 'Rejection - Administration', 'Handling - request for payment saved by employee'}, {'End'})" target="End"/>
+      <arc id="6431424624" source="Submission - permit submit by employee" target="({'Submission - permit submit by employee'}, {'Rejection - Pre Approver', 'Approval - Pre Approver', 'Approval - Administration', 'Rejection - Administration'})"/>
+      <arc id="6431426928" source="({'Approval - Administration'}, {'Request - submit payment request', 'Approval - Other (suggested)', 'Handling - request for payment saved by employee'})" target="Handling - request for payment saved by employee"/>
+    </page>
+    <finalmarkings>
+      <marking>
+        <place idref="end">
+          <text>1</text>
+        </place>
+      </marking>
+    </finalmarkings>
+  </net>
+</pnml>
